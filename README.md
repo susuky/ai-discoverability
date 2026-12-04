@@ -82,7 +82,7 @@ The repository includes a fictional project served through a real local HTTP ser
 
 [Reports and reproducible method](examples/fixture-benchmark/README.md)
 
-The [productive-ui live release](examples/productive-ui/README.md) includes the original public baseline, the published audit, exact follow-up of the original 12 URLs, the initial 10-page release and subsequent 11- and 12-page public verification, and actual Google observations. The bounded crawl findings changed from 15 to 5; the owned result remained absent from the eight inspected organic results for each query.
+The [productive-ui live release](examples/productive-ui/README.md) includes the original public baseline, the published audit, exact follow-up of the original 12 URLs, the initial 10-page release and subsequent 11-, 12- and 13-page public verification, and actual Google observations. The bounded crawl findings changed from 15 to 5; the owned result remained absent from the eight inspected organic results for each query.
 
 ## Independent novice operation
 
