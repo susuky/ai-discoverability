@@ -60,3 +60,7 @@ The next provider-side action is to inspect ownership/indexing and the selected 
 [Search-provider retrieval observation](search-provider-observation.json), at 04:00 Asia/Taipei, records the exact branded queries and returned sources. Two exact-name/author queries returned no results from one provider; a second provider returned unrelated projects and an author profile, with no owned Productive UI result. The earlier Google browser observations remain the records for ordinary organic position.
 
 The resulting work queue is concrete: establish the owner's Search Console property, submit the 11-page sitemap, inspect the indexed canonical and crawl status, and repeat the recorded brand/category queries after a confirmed crawl. Record actual engine retrieval and answer citations alongside the public-page evidence as they become observable.
+
+### Subsequent fixed-query observation
+
+At 2026-12-05 04:51:48 Asia/Taipei, the same unquoted `productive-ui` query (`hl=en`, `gl=tw`, `pws=0`) opened Google’s reCAPTCHA page. No organic results were observed and no new rank was recorded. The previous ordered observations remain the last measured results. [Exact method and visible state](google-followup-challenge.json).
