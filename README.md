@@ -8,7 +8,7 @@ Traditional SEO · GEO · LLMO · AI answer citations
 
 ## Use it
 
-Install with the [Skills CLI](https://github.com/vercel-labs/skills):
+Install with the [Skills CLI](https://github.com/vercel-labs/skills), using Node.js 22.20 or later:
 
 ```bash
 npx skills add susuky/ai-discoverability --skill ai-discoverability

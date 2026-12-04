@@ -1,0 +1,40 @@
+{
+  "observed_at": "2026-12-04T18:57:49.568154+00:00",
+  "command": [
+    "npx",
+    "--yes",
+    "skills",
+    "add",
+    "susuky/ai-discoverability",
+    "--skill",
+    "ai-discoverability",
+    "--agent",
+    "codex",
+    "--copy",
+    "--yes",
+    "--json"
+  ],
+  "working_directory": "/tmp/ai-discoverability-profile-qehm7tj2",
+  "duration_seconds": 3.150968506000936,
+  "exit_code": 0,
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/implementation.md",
+    "references/measurement.md",
+    "references/providers.md",
+    "references/sources.md",
+    "scripts/audit.py"
+  ],
+  "source_files_matching": [
+    "SKILL.md",
+    "references/implementation.md",
+    "references/providers.md",
+    "references/measurement.md",
+    "references/sources.md",
+    "scripts/audit.py",
+    "agents/openai.yaml"
+  ],
+  "npm_cache": "Existing runner cache; isolated new target directory. No global installation.",
+  "profile": "GIT_TRACE_PERFORMANCE=1 supplied to ordinary CLI invocation; all standard installer assessments retained."
+}

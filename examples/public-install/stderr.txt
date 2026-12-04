@@ -1,0 +1,15 @@
+
+┌   skills 
+│
+│  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+│
+●  Selected 1 skill: ai-discoverability
+
+│
+◇  Installation Summary ────────────────╮
+│                                       │
+│  ./.agents/skills/ai-discoverability  │
+│    universal: Codex                   │
+│                                       │
+├───────────────────────────────────────╯
+

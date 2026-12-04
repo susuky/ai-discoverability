@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ai-discoverability",
+    "status": "installed",
+    "source": "susuky/ai-discoverability",
+    "ref": null,
+    "hash": "f4e816f262a846e2580a70232633993b642ed67966c650a1a29627c0dff6cf37",
+    "path": "/tmp/ai-discoverability-profile-qehm7tj2/.agents/skills/ai-discoverability",
+    "scope": "project",
+    "agents": [
+      "Codex"
+    ],
+    "mode": "copy",
+    "security": null
+  }
+]
