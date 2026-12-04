@@ -1,0 +1,2379 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-04T18:21:32.630321+00:00",
+  "request": {
+    "url": "https://susuky.github.io/productive-ui/",
+    "scope": "/productive-ui/",
+    "max_pages": 12,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.1",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "https://susuky.github.io/robots.txt",
+    "final_url": "https://susuky.github.io/robots.txt",
+    "status": 404,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [],
+    "body_excerpt": ""
+  },
+  "sitemaps": [
+    {
+      "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+      "final_url": "https://susuky.github.io/productive-ui/sitemap.xml",
+      "status": 404,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://susuky.github.io/productive-ui/",
+      "final_url": "https://susuky.github.io/productive-ui/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "11022"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-2b0e\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:22:38 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "FE9A:1E39F0:A213:AE76:6B130296"
+        ],
+        "x-github-edge-region": [
+          "southeastasia"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "529"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:27 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880087-SIN"
+        ],
+        "x-cache": [
+          "HIT"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408488.590205,VS0,VE1"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "63c10dce107bc134dd801a3b4ab970fa79f0a730"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Productive UI — Make it remarkable.",
+      "description": [
+        "One agent skill for memorable visual design, complete product experiences, and frontend craft. Start with an idea. Improve what exists. Make a great product better."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Make it remarkable.",
+      "server_html_text_characters": 2249,
+      "server_html_text_excerpt": "Skip to content productive ui The work Arena GitHub A design engineer for your agent Make it remarkable. You bring the idea. The skill brings the eye, the craft, and the working product. Installation command npx skills add susuky/productive-ui --skill productive-ui Copy Codex · Claude Code · Cursor How to use ↗ Margin From a simple brief Deploy queue Every interaction, finished Training Atlas Refine an existing product New: Afterimage, built from one brief ↗ Inbox demo 4 → 8 conversations A point of view. A product that works. Good design carries through. From the first screen to the last saved change. Describe what you want in your own words. Productive UI chooses the direction, builds the ",
+      "social_metadata": {
+        "og:title": [
+          "Productive UI — Make it remarkable."
+        ],
+        "og:description": [
+          "An idea, an existing app, a product you already love. One skill for design that looks and works beautifully."
+        ],
+        "og:image": [
+          "https://susuky.github.io/productive-ui/assets/social.png"
+        ],
+        "og:url": [
+          "https://susuky.github.io/productive-ui/"
+        ],
+        "twitter:card": [
+          "summary_large_image"
+        ]
+      },
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "./",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "#work",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/guide.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/guide.md"
+        },
+        {
+          "href": "studies/margin/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/"
+        },
+        {
+          "href": "arena/candidates/queue-productive-ui-v07-1/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/"
+        },
+        {
+          "href": "cases/?case=atlas&mode=after",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after"
+        },
+        {
+          "href": "studies/festival/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/festival/"
+        },
+        {
+          "href": "#compare-title",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/guide.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/guide.md"
+        },
+        {
+          "href": "demo/?scene=inbox&mode=after&embed=1",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/results.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/results.md"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/results.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/results.md"
+        },
+        {
+          "href": "studies/squoosh/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/"
+        },
+        {
+          "href": "studies/squoosh/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/"
+        },
+        {
+          "href": "cases/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/"
+        },
+        {
+          "href": "cases/?case=kanso&mode=after",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after"
+        },
+        {
+          "href": "cases/?case=markword&mode=after",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after"
+        },
+        {
+          "href": "cases/?case=coursehub&mode=after",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after"
+        },
+        {
+          "href": "cases/?case=atlas",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=atlas"
+        },
+        {
+          "href": "cases/?case=system-design&view=desktop",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=system-design&view=desktop"
+        },
+        {
+          "href": "cases/?case=dsa&view=desktop",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=dsa&view=desktop"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v07/README.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v07/README.md"
+        },
+        {
+          "href": "arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "./",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/sources.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/sources.md"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/README.zh-TW.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/README.zh-TW.md"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/arena/",
+      "final_url": "https://susuky.github.io/productive-ui/arena/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "2345"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-929\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:28 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "8F18:1BCDD8:150FFE:152C6A:6B1304A8"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:28 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880022-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408488.217710,VS0,VE276"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "ba47fc76ed65387cd26c1b455824dc302ad4897d"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Productive UI Arena",
+      "description": [
+        "Reproducible working-interface tasks, raw results, matching screenshots and blind visual review."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Can the task be finished?",
+      "server_html_text_characters": 268,
+      "server_html_text_excerpt": "Skip to results Productive UI Arena Protocol Source Download results Working-interface evaluations Can the task be finished? Run the same task. Keep the failures, files and screenshots. Results Blind review Run Productive UI Original fixture · local browser evaluation",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#results",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "protocol.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/protocol.md"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/arena",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/arena"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5078"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-13d6\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:28 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "76BA:367CBD:FDA9:11078:6B1304A8"
+        ],
+        "x-github-edge-region": [
+          "southeastasia"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:29 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880097-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408489.671677,VS0,VE456"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "7f34820827171d2633308210b8654cf7a41481a4"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Margin — A little room for a good book",
+      "description": [
+        "Margin, an independent bookshop. Find a good book and make a reading list of your own."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "A little room for a good book.",
+      "server_html_text_characters": 481,
+      "server_html_text_excerpt": "Skip to the books Margin The shelves Reading list 0 AN INDEPENDENT BOOKSHOP A little room for a good book. For the curious, the wandering, and the happily lost in a page. Find your next read IN THE MARGIN For the morning you choose the slow route. Small observations, with room to breathe. Open the book On our shelves 06 books Search title or author Margin A good place to get lost. Independent minds. Open books. The shelves IN THE MARGIN Your reading list, here when you return.",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#catalogue",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/"
+        },
+        {
+          "href": "index.html?view=shelves",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/index.html?view=shelves"
+        },
+        {
+          "href": "#catalogue",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/"
+        },
+        {
+          "href": "index.html?view=shelves",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/index.html?view=shelves"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "final_url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "32747"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-7feb\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "1606:60CAA:105FE:118F0:6B1304A8"
+        ],
+        "x-github-edge-region": [
+          "southeastasia"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:29 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880096-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408489.311770,VS0,VE254"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "6f7e7c99f58cde824c99db696b503ac1db2b9956"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Release queue",
+      "description": [],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Release queue",
+      "server_html_text_characters": 82,
+      "server_html_text_excerpt": "Release queue Export CSV All active 8 Blocked 3 Ready 5 Archived 0 Search releases",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": []
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5136"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1410\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "E70A:1C76E0:163E4F:165AC9:6B1304A9"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:30 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsss1830076-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408490.765765,VS0,VE281"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "f8b8064f01778fc5f40b2b9c18e3e7995721f19b"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Real products, before and after — Productive UI",
+      "description": [
+        "Actual product changes in Training Atlas, Kanso, Markword, Course Hub, System Design, and DSA. Matching screenshots, design decisions, and replayed workflows."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Keep the character. Raise the standard.",
+      "server_html_text_characters": 974,
+      "server_html_text_excerpt": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Viewport and task Before Compare After Training Atlas Open image ↗ Read the case ↗ Before After Comparison divider: reveal before on the left and after on the right What changed Replayed in the browser Kept Caught during review Conditions, revisions, and evidence What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and b",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "products/atlas/after-phone.png",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/cases/products/atlas/after-phone.png"
+        },
+        {
+          "href": "training-atlas.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas.md"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "codex-fleet.html",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/codex-fleet.html"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "3199"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-c7f\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:30 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "35FA:2EC4E4:195AD:1A945:6B1304AA"
+        ],
+        "x-github-edge-region": [
+          "uksouth"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:30 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "age": [
+          "0"
+        ],
+        "x-served-by": [
+          "cache-sin-wsss1830057-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408490.305682,VS0,VE289"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "9c9de802a51d1045785ce6e2d87b2281da3c26cd"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "AFTERIMAGE — Design on film",
+      "description": [
+        "AFTERIMAGE — a one-day festival of design on film. Explore six screenings and make the day your own."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "AFTERIMAGE",
+      "server_html_text_characters": 357,
+      "server_html_text_excerpt": "Skip to programme Design on film Programme My day 0 BRISTOL, UK ONE DAY. SIX PERSPECTIVES. AFTERIMAGE A different way to see. Saturday 19 June 2027 The Assembly · 11:00–19:20 The programme 06 All rooms Hall 1 Studio AFTERIMAGE Design, seen differently. An imagined festival · Original film programme Enable JavaScript to explore the films and save your day.",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/festival/"
+        },
+        {
+          "href": "./",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/festival/"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1",
+      "final_url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "1720"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "x-origin-cache": [
+          "HIT"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-6b8\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:30 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "4012:25D95A:19A6A:1AE1C:6B1304AA"
+        ],
+        "x-github-edge-region": [
+          "uksouth"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:31 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsss1830021-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408491.807146,VS0,VE248"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "244084ebd8b1783087250b6a1d4a655262ca5f67"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Productive UI — Try the difference",
+      "description": [
+        "Try three working interfaces before and after applying Productive UI: an inbox, a document editor, and analytics."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "",
+      "server_html_text_characters": 146,
+      "server_html_text_excerpt": "Skip to workspace productive ui Inbox Editor Analytics Before After GitHub Interactive example · Synthetic data · Saved in this browser Reset demo",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#workspace",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "noreferrer",
+          "url": "https://github.com/susuky/productive-ui"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "6743"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "x-origin-cache": [
+          "HIT"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1a57\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:31 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "D276:1BB85C:167487:1690E3:6B1304AB"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "0"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:31 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880092-SIN"
+        ],
+        "x-cache": [
+          "MISS"
+        ],
+        "x-cache-hits": [
+          "0"
+        ],
+        "x-timer": [
+          "S1796408491.305397,VS0,VE260"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "82167efc9d04b2604af884f6906e2f14b0917292"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Squoosh — One tap. The whole picture. · Productive UI",
+      "description": [
+        "Productive UI refines Squoosh: the whole photograph in one Fit action, a clearer comparison handle, keyboard-accessible settings and unchanged codec output."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "One tap. The whole picture.",
+      "server_html_text_characters": 2689,
+      "server_html_text_excerpt": "Skip to content productive ui The work Source ↗ ← Back to the work SQUOOSH / KEEP REFINING One tap. The whole picture. The photograph gets the space. The controls keep their precision. 1 tap The full 3,872 × 2,592 photograph, framed around the controls. Read the measured study ↗ See every edge. Desktop Phone Small phone Desktop Phone Small phone Before After 1440 × 900 · Current refinement · The same included Large photo after one Fit action. A sharper tool. The same familiar canvas. Fit lands where you expect. A 56 × 44 px phone action sits beside zoom, with immediate inline confirmation. Large images now use the correct layout origin, so the entire photograph fits on a 320 px phone. A ligh",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/"
+        },
+        {
+          "href": "../../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../../#work",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/v07",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/v07"
+        },
+        {
+          "href": "../../#work",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/README.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/README.md"
+        },
+        {
+          "href": "v07/refined-photo-desktop-fit.jpg",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/v07/refined-photo-desktop-fit.jpg"
+        },
+        {
+          "href": "https://squoosh.app/",
+          "rel": "",
+          "url": "https://squoosh.app/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/refinement.patch",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/refinement.patch"
+        },
+        {
+          "href": "v07/results.json",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/v07/results.json"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/verify.mjs",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/verify.mjs"
+        },
+        {
+          "href": "../../reviews/v07/products-review.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/reviews/v07/products-review.md"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/README.md",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/README.md"
+        },
+        {
+          "href": "https://github.com/GoogleChromeLabs/squoosh",
+          "rel": "",
+          "url": "https://github.com/GoogleChromeLabs/squoosh"
+        },
+        {
+          "href": "v07/UPSTREAM-LICENSE.txt",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/v07/UPSTREAM-LICENSE.txt"
+        },
+        {
+          "href": "v07/ATTRIBUTION.txt",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/v07/ATTRIBUTION.txt"
+        },
+        {
+          "href": "specimen.png",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/specimen.png"
+        },
+        {
+          "href": "../../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/",
+      "final_url": "https://susuky.github.io/productive-ui/cases/",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5136"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1410\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "E70A:1C76E0:163E4F:165AC9:6B1304A9"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:31 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "age": [
+          "2"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880063-SIN"
+        ],
+        "x-cache": [
+          "HIT"
+        ],
+        "x-cache-hits": [
+          "1"
+        ],
+        "x-timer": [
+          "S1796408492.905465,VS0,VE1"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "68d1c1fdb137a233de91e350874f888d89539f9f"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Real products, before and after — Productive UI",
+      "description": [
+        "Actual product changes in Training Atlas, Kanso, Markword, Course Hub, System Design, and DSA. Matching screenshots, design decisions, and replayed workflows."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Keep the character. Raise the standard.",
+      "server_html_text_characters": 974,
+      "server_html_text_excerpt": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Viewport and task Before Compare After Training Atlas Open image ↗ Read the case ↗ Before After Comparison divider: reveal before on the left and after on the right What changed Replayed in the browser Kept Caught during review Conditions, revisions, and evidence What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and b",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "products/atlas/after-phone.png",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/cases/products/atlas/after-phone.png"
+        },
+        {
+          "href": "training-atlas.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas.md"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "codex-fleet.html",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/codex-fleet.html"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5136"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1410\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "E70A:1C76E0:163E4F:165AC9:6B1304A9"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:32 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "age": [
+          "2"
+        ],
+        "x-served-by": [
+          "cache-sin-wsss1830021-SIN"
+        ],
+        "x-cache": [
+          "HIT"
+        ],
+        "x-cache-hits": [
+          "1"
+        ],
+        "x-timer": [
+          "S1796408492.138795,VS0,VE2"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "a70101007f6c77588b3302c82e17e452f31da071"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Real products, before and after — Productive UI",
+      "description": [
+        "Actual product changes in Training Atlas, Kanso, Markword, Course Hub, System Design, and DSA. Matching screenshots, design decisions, and replayed workflows."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Keep the character. Raise the standard.",
+      "server_html_text_characters": 974,
+      "server_html_text_excerpt": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Viewport and task Before Compare After Training Atlas Open image ↗ Read the case ↗ Before After Comparison divider: reveal before on the left and after on the right What changed Replayed in the browser Kept Caught during review Conditions, revisions, and evidence What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and b",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "products/atlas/after-phone.png",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/cases/products/atlas/after-phone.png"
+        },
+        {
+          "href": "training-atlas.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas.md"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "codex-fleet.html",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/codex-fleet.html"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5136"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1410\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "E70A:1C76E0:163E4F:165AC9:6B1304A9"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:32 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "age": [
+          "2"
+        ],
+        "x-served-by": [
+          "cache-sin-wsat1880088-SIN"
+        ],
+        "x-cache": [
+          "HIT"
+        ],
+        "x-cache-hits": [
+          "1"
+        ],
+        "x-timer": [
+          "S1796408492.349187,VS0,VE1"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "ce40a527882103cbfb064b8042beb3116bf54718"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Real products, before and after — Productive UI",
+      "description": [
+        "Actual product changes in Training Atlas, Kanso, Markword, Course Hub, System Design, and DSA. Matching screenshots, design decisions, and replayed workflows."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Keep the character. Raise the standard.",
+      "server_html_text_characters": 974,
+      "server_html_text_excerpt": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Viewport and task Before Compare After Training Atlas Open image ↗ Read the case ↗ Before After Comparison divider: reveal before on the left and after on the right What changed Replayed in the browser Kept Caught during review Conditions, revisions, and evidence What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and b",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "products/atlas/after-phone.png",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/cases/products/atlas/after-phone.png"
+        },
+        {
+          "href": "training-atlas.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas.md"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "codex-fleet.html",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/codex-fleet.html"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        }
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after",
+      "status": 200,
+      "headers": {
+        "connection": [
+          "close"
+        ],
+        "content-length": [
+          "5136"
+        ],
+        "server": [
+          "GitHub.com"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "last-modified": [
+          "Fri, 04 Dec 2026 06:52:58 GMT"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "strict-transport-security": [
+          "max-age=31556952"
+        ],
+        "etag": [
+          "\"6b12634a-1410\""
+        ],
+        "expires": [
+          "Fri, 04 Dec 2026 18:31:29 GMT"
+        ],
+        "cache-control": [
+          "max-age=600"
+        ],
+        "x-proxy-cache": [
+          "MISS"
+        ],
+        "x-github-request-id": [
+          "E70A:1C76E0:163E4F:165AC9:6B1304A9"
+        ],
+        "x-github-edge-region": [
+          "fra"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:32 GMT"
+        ],
+        "via": [
+          "1.1 varnish"
+        ],
+        "age": [
+          "3"
+        ],
+        "x-served-by": [
+          "cache-sin-wsss1830049-SIN"
+        ],
+        "x-cache": [
+          "HIT"
+        ],
+        "x-cache-hits": [
+          "1"
+        ],
+        "x-timer": [
+          "S1796408493.552138,VS0,VE1"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-fastly-request-id": [
+          "0482725a91fffd98177e9f056b3617e2b1c3ad6b"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Real products, before and after — Productive UI",
+      "description": [
+        "Actual product changes in Training Atlas, Kanso, Markword, Course Hub, System Design, and DSA. Matching screenshots, design decisions, and replayed workflows."
+      ],
+      "canonical": [],
+      "lang": "en",
+      "h1_text": "Keep the character. Raise the standard.",
+      "server_html_text_characters": 974,
+      "server_html_text_excerpt": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Viewport and task Before Compare After Training Atlas Open image ↗ Read the case ↗ Before After Comparison divider: reveal before on the left and after on the right What changed Replayed in the browser Kept Caught during review Conditions, revisions, and evidence What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and b",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "#main",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../#install-command",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "href": "products/atlas/after-phone.png",
+          "rel": "noopener",
+          "url": "https://susuky.github.io/productive-ui/cases/products/atlas/after-phone.png"
+        },
+        {
+          "href": "training-atlas.md",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas.md"
+        },
+        {
+          "href": "../arena/",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/arena/"
+        },
+        {
+          "href": "codex-fleet.html",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/cases/codex-fleet.html"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        },
+        {
+          "href": "../",
+          "rel": "",
+          "url": "https://susuky.github.io/productive-ui/"
+        },
+        {
+          "href": "https://github.com/susuky",
+          "rel": "",
+          "url": "https://github.com/susuky"
+        },
+        {
+          "href": "https://github.com/susuky/productive-ui/tree/main/docs/cases",
+          "rel": "",
+          "url": "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/arena/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/cases/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "review",
+      "code": "duplicate_title",
+      "url": "https://susuky.github.io/productive-ui/",
+      "detail": "5 fetched pages share the title: Real products, before and after — Productive UI"
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 12,
+    "discovered_document_urls": 23,
+    "unvisited_urls": [
+      "https://susuky.github.io/productive-ui/arena/protocol.md",
+      "https://susuky.github.io/productive-ui/cases/?case=atlas",
+      "https://susuky.github.io/productive-ui/cases/?case=dsa&view=desktop",
+      "https://susuky.github.io/productive-ui/cases/?case=system-design&view=desktop",
+      "https://susuky.github.io/productive-ui/cases/codex-fleet.html",
+      "https://susuky.github.io/productive-ui/cases/training-atlas.md",
+      "https://susuky.github.io/productive-ui/reviews/v07/products-review.md",
+      "https://susuky.github.io/productive-ui/studies/margin/index.html?view=shelves",
+      "https://susuky.github.io/productive-ui/studies/squoosh/v07/ATTRIBUTION.txt",
+      "https://susuky.github.io/productive-ui/studies/squoosh/v07/UPSTREAM-LICENSE.txt",
+      "https://susuky.github.io/productive-ui/studies/squoosh/v07/results.json"
+    ],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

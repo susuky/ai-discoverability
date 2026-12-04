@@ -1,0 +1,66 @@
+# Implement the highest-value changes
+
+## Read the system that serves the page
+
+Inspect build and route definitions before editing metadata. Identify the deployed directory, host, base path, trailing-slash policy, redirects, and shared template. Check that the build places each changed file at its intended public URL.
+
+For a GitHub Pages project at https://owner.github.io/project/, asset, canonical, sitemap, and navigation URLs must preserve /project/. Crawlers use https://owner.github.io/robots.txt. Report that origin response; a project-directory robots file does not govern the origin.
+
+Start with the landing page and two important user-task pages. Expand when a concrete finding points to a shared template or routing defect.
+
+For a local preview, mount the output directory under the intended deployment path and request that path over HTTP. Preserve future public canonicals and sitemap URLs. The audit compares against its observed origin: a preview can therefore report canonical_points_elsewhere and exclude future-origin sitemap entries from local discovery. Verify the intended URL mapping and local navigation explicitly, then repeat the public audit after release.
+
+## Public response and rendering
+
+Use the audit's status, redirects, headers, and server text alongside browser inspection. Little initial text is a signal to inspect rendered content and crawler accessibility. Choose server rendering, static generation, or prerendering when the key answer is otherwise absent for intended consumers. Preserve interaction.
+
+Google processes JavaScript through crawling, rendering, and indexing; server rendering also helps consumers that do not execute scripts. [Google JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
+
+Verify live statuses of removed pages and broken links. Avoid routing missing URLs to an unrelated 200 page. For login-required applications, improve public product/help pages and preserve private account content.
+
+## Canonical identity
+
+Choose the preferred public URL from deployment and product intent. Align canonical, redirects, internal links, and sitemap. Use absolute canonical URLs, including on the preferred page. Inspect cross-origin or cross-page targets before changing them.
+
+Google treats redirects and canonical annotations as strong canonicalization signals and sitemap inclusion as a weaker one. Align the signals for the intended version. [Canonical documentation](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
+
+| Reader question | Implementation |
+| --- | --- |
+| What is this? | Product name and accurate category in title, heading, and opening text |
+| Who is it for? | Specific task and user situation |
+| Can I use it? | Working install/start action and prerequisites |
+| Why believe the claim? | Visible method, actual example, linked evidence |
+| Who maintains it? | Consistent owner and source/contact link |
+| What comes next? | One clear main action and useful adjacent navigation |
+
+Keep copy short. A paragraph answering the real question carries more information than repeating keywords across labels.
+
+## Structured data
+
+Choose the type describing the actual entity. A source-code repository can use SoftwareSourceCode; a product offering may warrant another type. Add properties corresponding to facts exposed on the page. Keep entity URL/name/owner consistent with the source repository.
+
+The CLI checks JSON syntax and reports types. Inspect meaning yourself; use the provider's feature-specific validator for a supported rich result. Google's policies require markup to reflect visible, relevant, accurate content. [Structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
+
+## Original evidence
+
+Build evidence from a working example, measured benchmark, documented migration, observed user task, or annotated comparison:
+
+- Exact task or claim.
+- Measurement method, time, and environment.
+- Actual inputs/result, with reproducible command or source artifact.
+- Conditions materially affecting the result.
+- Link back to the product action.
+
+Comparisons need the same task and measurement method for every entry. Missing measurements remain unobserved. Label synthetic fixtures and live observations accurately.
+
+## Sitemap and submission
+
+Use the existing generator. Include canonical public URLs, exclude intentionally private/noindex pages, and set lastmod from real content changes. Inspect generated loc values after building a subpath deployment.
+
+After release, request indexing or notify participating engines for actual changes through available owner tools. Save the acknowledgement, then inspect provider indexing evidence.
+
+## Focused verification
+
+Rerun the public audit with identical seed, scope, and page budget. Check desktop/mobile primary actions. Run the normal build and checks connected to the edits. Keep before/after reports, change list, release reference, and external observations together.
+
+The audit's fix, error, and review levels are triage labels. Review requires a site-specific decision; a missing description or intentionally different canonical can be appropriate.

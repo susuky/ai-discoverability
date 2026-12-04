@@ -1,0 +1,121 @@
+import importlib.util
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).parent))
+from fixture_server import FixtureServer
+
+SCRIPT = Path(__file__).parents[1] / "skills/ai-discoverability/scripts/audit.py"
+spec = importlib.util.spec_from_file_location("audit", SCRIPT)
+audit = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(audit)
+
+
+class AuditFailures(unittest.TestCase):
+    def test_real_http_before_after_closes_actual_defects(self):
+        with FixtureServer() as site:
+            before = audit.audit(site.origin + "/before/")
+            after = audit.audit(site.origin + "/after/")
+        codes = {f["code"] for f in before["findings"]}
+        self.assertTrue({"googlebot_noindex", "broken_internal_url", "invalid_json_ld",
+                         "missing_title", "canonical_missing_or_ambiguous"} <= codes)
+        self.assertEqual(after["findings"], [])
+        self.assertEqual(after["coverage"]["fetched_pages"], 2)
+        self.assertEqual(before["search_outcomes"], after["search_outcomes"])
+
+    def test_origin_robots_specific_group_and_longest_allow(self):
+        with FixtureServer() as site:
+            site.extra["/robots.txt"] = (200, {"Content-Type": "text/plain"}, """
+User-agent: *
+Disallow: /
+User-agent: Googlebot
+Disallow: /after/
+Allow: /after/$
+User-agent: Googlebot
+Allow: /after/guide.html
+""")
+            result = audit.audit(site.origin + "/after/")
+            self.assertIn("/robots.txt", site.requests)
+            self.assertNotIn("/after/robots.txt", site.requests)
+        home, guide = result["pages"]
+        self.assertTrue(home["robots_policies"]["Googlebot"]["allowed"])
+        self.assertTrue(guide["robots_policies"]["Googlebot"]["allowed"])
+        self.assertFalse(home["robots_policies"]["OAI-SearchBot"]["allowed"])
+
+    def test_scoped_header_and_duplicate_headers(self):
+        with FixtureServer() as site:
+            html = '<html><head><title>A</title></head><body>A page</body></html>'
+            site.extra["/page"] = (200, {"Content-Type": "text/html", "X-Robots-Tag":
+                ["bingbot: noindex", "max-snippet: 0"]}, html)
+            result = audit.audit(site.origin + "/page", max_pages=1)
+            page = result["pages"][0]
+        self.assertFalse(page["googlebot_noindex"])
+        self.assertTrue(page["googlebot_nosnippet"])
+        self.assertEqual(len(page["headers"]["x-robots-tag"]), 2)
+
+    def test_budget_reports_unvisited_and_keeps_external_origin_unfetched(self):
+        with FixtureServer() as external, FixtureServer() as site:
+            site.extra["/"] = (200, {"Content-Type": "text/html"},
+                f'<a href="/one">one</a><a href="/two">two</a><a href="{external.origin}/external">external</a>')
+            result = audit.audit(site.origin, max_pages=1)
+            self.assertEqual(external.requests, [])
+        self.assertEqual(result["coverage"]["fetched_pages"], 1)
+        self.assertEqual(set(result["coverage"]["unvisited_urls"]),
+                         {site.origin + "/one", site.origin + "/two"})
+
+    def test_html_base_and_redirect_destination(self):
+        with FixtureServer() as site:
+            site.extra["/start"] = (301, {"Location": "/after/"}, "")
+            result = audit.audit(site.origin + "/start", max_pages=1)
+            self.assertEqual(result["pages"][0]["final_url"], site.origin + "/after/")
+            self.assertEqual(result["pages"][0]["redirects"][0]["status"], 301)
+            site.extra["/base"] = (200, {"Content-Type": "text/html"},
+                '<base href="/after/"><title>Example</title><link rel="canonical" href="guide.html">'
+                '<a href="guide.html">guide</a>')
+            result = audit.audit(site.origin + "/base", max_pages=1)
+        page = result["pages"][0]
+        self.assertEqual(page["canonical"], [site.origin + "/after/guide.html"])
+        self.assertEqual(page["links"][0]["url"], site.origin + "/after/guide.html")
+
+    def test_sitemap_index_namespace_and_nested_budget(self):
+        with FixtureServer() as site:
+            site.extra["/robots.txt"] = (200, {"Content-Type": "text/plain"},
+                f"Sitemap: {site.origin}/index.xml")
+            site.extra["/index.xml"] = (200, {"Content-Type": "application/xml"},
+                '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                f'<sitemap><loc>{site.origin}/after/sitemap.xml</loc></sitemap></sitemapindex>')
+            result = audit.audit(site.origin + "/after/", max_pages=1)
+        self.assertEqual([s["kind"] for s in result["sitemaps"]], ["sitemapindex", "urlset"])
+        self.assertIn(site.origin + "/after/guide.html", result["coverage"]["unvisited_urls"])
+
+    def test_empty_canonical_and_unusual_jsonld_shape_do_not_hide_the_page(self):
+        with FixtureServer() as site:
+            site.extra["/unusual"] = (200, {"Content-Type": "text/html"},
+                '<html><head><title>Unusual</title><link rel="canonical" href="">'
+                '<script type="application/ld+json">{"@type":[{"name":"bad"},"Thing"]}</script>'
+                '</head><body>A readable page</body></html>')
+            result = audit.audit(site.origin + "/unusual", max_pages=1)
+        page = result["pages"][0]
+        self.assertEqual(page["canonical"], [None])
+        self.assertEqual(page["json_ld"][0]["types"], ["Thing"])
+        self.assertIn("canonical_missing_or_ambiguous", {f["code"] for f in result["findings"]})
+
+    def test_bom_robots_and_unicode_http_url(self):
+        groups, _ = audit.robots_groups("\ufeffUser-agent: Googlebot\nDisallow: /private")
+        self.assertFalse(audit.robots_policy(groups, "Googlebot", "https://example.com/private", 200)["allowed"])
+        with FixtureServer() as site:
+            site.extra["/%E5%AD%B8"] = (200, {"Content-Type": "text/html"}, "<title>Learning</title><p>Available</p>")
+            result = audit.audit(site.origin + "/學", max_pages=1)
+        self.assertEqual(result["pages"][0]["status"], 200)
+
+    def test_robots_error_is_unknown_and_unicode_rule_matches(self):
+        policy = audit.robots_policy([], "Googlebot", "https://example.com/a", 503)
+        self.assertIsNone(policy["allowed"])
+        groups, _ = audit.robots_groups("User-agent: Googlebot\nDisallow: /學習\nAllow: /學習/open$")
+        self.assertFalse(audit.robots_policy(groups, "Googlebot", "https://example.com/%E5%AD%B8%E7%BF%92", 200)["allowed"])
+        self.assertTrue(audit.robots_policy(groups, "Googlebot", "https://example.com/學習/open", 200)["allowed"])
+
+
+if __name__ == "__main__":
+    unittest.main()

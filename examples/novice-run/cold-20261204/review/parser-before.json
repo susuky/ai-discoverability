@@ -1,0 +1,49 @@
+{
+  "observed_at_utc": "2026-12-04T18:41:08.774459+00:00",
+  "command": [
+    "examples/novice-run/cold-20261204/review/reproduce_inputs.py",
+    "--output",
+    "examples/novice-run/cold-20261204/review/parser-before.json"
+  ],
+  "results": [
+    {
+      "case": "malformed_link",
+      "input_html": "<title>Readable page</title><a href=\"http://[\">Broken link</a><a href=\"guide.html\">Guide</a>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml"
+      ],
+      "status": "exception",
+      "exception_type": "ValueError",
+      "message": "Invalid IPv6 URL",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/nvidia/ping/ai-discoverability/examples/novice-run/cold-20261204/review/reproduce_inputs.py\", line 26, in <module>\n    result=audit.audit(site.origin+'/probe/')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 338, in audit\n    page.update(html_report(response, groups, robots))\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 257, in html_report\n    target = clean_url(urljoin(base, link[\"href\"]))\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/miniforge3/lib/python3.12/urllib/parse.py\", line 571, in urljoin\n    urlparse(url, bscheme, allow_fragments)\n  File \"/home/nvidia/miniforge3/lib/python3.12/urllib/parse.py\", line 395, in urlparse\n    splitresult = urlsplit(url, scheme, allow_fragments)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/miniforge3/lib/python3.12/urllib/parse.py\", line 514, in urlsplit\n    raise ValueError(\"Invalid IPv6 URL\")\nValueError: Invalid IPv6 URL\n"
+    },
+    {
+      "case": "valueless_attributes",
+      "input_html": "<html><head><title>Readable page</title><meta name=\"robots\" content><link rel=\"canonical\" href></head><body><p aria-hidden>Visible answer</p><a href=\"guide.html\">Guide</a></body></html>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml"
+      ],
+      "status": "exception",
+      "exception_type": "AttributeError",
+      "message": "'NoneType' object has no attribute 'lower'",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/nvidia/ping/ai-discoverability/examples/novice-run/cold-20261204/review/reproduce_inputs.py\", line 26, in <module>\n    result=audit.audit(site.origin+'/probe/')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 338, in audit\n    page.update(html_report(response, groups, robots))\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 245, in html_report\n    parser.feed(response[\"body\"])\n  File \"/home/nvidia/miniforge3/lib/python3.12/html/parser.py\", line 142, in feed\n    self.goahead(0)\n  File \"/home/nvidia/miniforge3/lib/python3.12/html/parser.py\", line 222, in goahead\n    k = self.parse_starttag(i)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/miniforge3/lib/python3.12/html/parser.py\", line 437, in parse_starttag\n    self.handle_starttag(tag, attrs)\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 92, in handle_starttag\n    hidden = \"hidden\" in a or a.get(\"aria-hidden\", \"\").lower() == \"true\"\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'lower'\n"
+    },
+    {
+      "case": "malformed_sitemap",
+      "input_html": "<title>Readable page</title><p>An available page with a malformed discovery input.</p>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml"
+      ],
+      "status": "exception",
+      "exception_type": "ValueError",
+      "message": "Invalid IPv6 URL",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/nvidia/ping/ai-discoverability/examples/novice-run/cold-20261204/review/reproduce_inputs.py\", line 26, in <module>\n    result=audit.audit(site.origin+'/probe/')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 315, in audit\n    item = clean_url(loc)\n           ^^^^^^^^^^^^^^\n  File \"/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py\", line 24, in clean_url\n    p = urlsplit(url)\n        ^^^^^^^^^^^^^\n  File \"/home/nvidia/miniforge3/lib/python3.12/urllib/parse.py\", line 514, in urlsplit\n    raise ValueError(\"Invalid IPv6 URL\")\nValueError: Invalid IPv6 URL\n"
+    }
+  ]
+}

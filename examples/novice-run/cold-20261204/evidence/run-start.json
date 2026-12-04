@@ -1,0 +1,23 @@
+{
+  "phase": "novice-operation",
+  "started_at_utc": "2026-12-04T18:32:56.579732+00:00",
+  "start_basis": "first successful snapshot skill read completion recorded by WebCodex",
+  "source_read_boundary": [
+    "TASK.md",
+    "input-skill/",
+    "site/"
+  ],
+  "deploy_path": "/fieldnotes/",
+  "future_public_origin": "https://fieldnotes.example",
+  "observed_origin": "http://127.0.0.1:8876",
+  "tool_failures": [
+    {
+      "operation": "read_file",
+      "error": "unexpected max_bytes argument; corrected to line_count"
+    },
+    {
+      "operation": "read_file",
+      "error": "incorrect project-prefixed path; corrected to task-relative path"
+    }
+  ]
+}

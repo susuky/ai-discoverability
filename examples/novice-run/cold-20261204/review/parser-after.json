@@ -1,0 +1,775 @@
+{
+  "observed_at_utc": "2026-12-04T18:42:26.703814+00:00",
+  "command": [
+    "examples/novice-run/cold-20261204/review/reproduce_inputs.py",
+    "--output",
+    "examples/novice-run/cold-20261204/review/parser-after.json"
+  ],
+  "results": [
+    {
+      "case": "malformed_link",
+      "input_html": "<title>Readable page</title><a href=\"http://[\">Broken link</a><a href=\"guide.html\">Guide</a>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml",
+        "/probe/guide.html"
+      ],
+      "status": "report_produced",
+      "report": {
+        "schema_version": 1,
+        "observed_at_utc": "2026-12-04T18:42:25.134743+00:00",
+        "request": {
+          "url": "http://127.0.0.1:43813/probe/",
+          "scope": "/probe/",
+          "max_pages": 20,
+          "timeout_seconds": 10
+        },
+        "method": {
+          "agent": "AI-Discoverability-Audit/0.1",
+          "rendering": "initial server HTML; JavaScript is not executed",
+          "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+          "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+          "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+        },
+        "robots": {
+          "url": "http://127.0.0.1:43813/robots.txt",
+          "final_url": "http://127.0.0.1:43813/robots.txt",
+          "status": 404,
+          "redirects": [],
+          "error": null,
+          "truncated": false,
+          "sitemap_declarations": [],
+          "body_excerpt": ""
+        },
+        "sitemaps": [
+          {
+            "url": "http://127.0.0.1:43813/probe/sitemap.xml",
+            "final_url": "http://127.0.0.1:43813/probe/sitemap.xml",
+            "status": 404,
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "urls_in_scope": []
+          }
+        ],
+        "pages": [
+          {
+            "url": "http://127.0.0.1:43813/probe/",
+            "final_url": "http://127.0.0.1:43813/probe/",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:25 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Readable page",
+            "description": [],
+            "canonical": [],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 31,
+            "server_html_text_excerpt": "Readable page Broken link Guide",
+            "social_metadata": {},
+            "robots_meta": {},
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [
+              {
+                "href": "guide.html",
+                "rel": "",
+                "url": "http://127.0.0.1:43813/probe/guide.html"
+              }
+            ],
+            "invalid_urls": [
+              {
+                "attribute": "a href",
+                "value": "http://["
+              }
+            ]
+          },
+          {
+            "url": "http://127.0.0.1:43813/probe/guide.html",
+            "final_url": "http://127.0.0.1:43813/probe/guide.html",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:25 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Guide",
+            "description": [],
+            "canonical": [],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 21,
+            "server_html_text_excerpt": "Guide A working guide",
+            "social_metadata": {},
+            "robots_meta": {},
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [],
+            "invalid_urls": []
+          }
+        ],
+        "findings": [
+          {
+            "level": "fix",
+            "code": "invalid_document_url",
+            "url": "http://127.0.0.1:43813/probe/",
+            "detail": "Invalid a href: http://["
+          },
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:43813/probe/",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:43813/probe/",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:43813/probe/",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          },
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:43813/probe/guide.html",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:43813/probe/guide.html",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:43813/probe/guide.html",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          }
+        ],
+        "coverage": {
+          "fetched_pages": 2,
+          "discovered_document_urls": 2,
+          "unvisited_urls": [],
+          "pending_sitemaps": [],
+          "external_links_fetched": false
+        },
+        "search_outcomes": {
+          "google_organic_rank": {
+            "status": "unobserved"
+          },
+          "provider_indexing": {
+            "status": "unobserved"
+          },
+          "ai_answer_citations": {
+            "status": "unobserved"
+          }
+        }
+      }
+    },
+    {
+      "case": "valueless_attributes",
+      "input_html": "<html><head><title>Readable page</title><meta name=\"robots\" content><link rel=\"canonical\" href></head><body><p aria-hidden>Visible answer</p><a href=\"guide.html\">Guide</a></body></html>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml",
+        "/probe/guide.html"
+      ],
+      "status": "report_produced",
+      "report": {
+        "schema_version": 1,
+        "observed_at_utc": "2026-12-04T18:42:25.665990+00:00",
+        "request": {
+          "url": "http://127.0.0.1:46551/probe/",
+          "scope": "/probe/",
+          "max_pages": 20,
+          "timeout_seconds": 10
+        },
+        "method": {
+          "agent": "AI-Discoverability-Audit/0.1",
+          "rendering": "initial server HTML; JavaScript is not executed",
+          "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+          "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+          "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+        },
+        "robots": {
+          "url": "http://127.0.0.1:46551/robots.txt",
+          "final_url": "http://127.0.0.1:46551/robots.txt",
+          "status": 404,
+          "redirects": [],
+          "error": null,
+          "truncated": false,
+          "sitemap_declarations": [],
+          "body_excerpt": ""
+        },
+        "sitemaps": [
+          {
+            "url": "http://127.0.0.1:46551/probe/sitemap.xml",
+            "final_url": "http://127.0.0.1:46551/probe/sitemap.xml",
+            "status": 404,
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "urls_in_scope": []
+          }
+        ],
+        "pages": [
+          {
+            "url": "http://127.0.0.1:46551/probe/",
+            "final_url": "http://127.0.0.1:46551/probe/",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:25 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Readable page",
+            "description": [],
+            "canonical": [
+              null
+            ],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 20,
+            "server_html_text_excerpt": "Visible answer Guide",
+            "social_metadata": {},
+            "robots_meta": {
+              "robots": [
+                ""
+              ]
+            },
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [
+              {
+                "href": "guide.html",
+                "rel": "",
+                "url": "http://127.0.0.1:46551/probe/guide.html"
+              }
+            ],
+            "invalid_urls": []
+          },
+          {
+            "url": "http://127.0.0.1:46551/probe/guide.html",
+            "final_url": "http://127.0.0.1:46551/probe/guide.html",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:25 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Guide",
+            "description": [],
+            "canonical": [],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 21,
+            "server_html_text_excerpt": "Guide A working guide",
+            "social_metadata": {},
+            "robots_meta": {},
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [],
+            "invalid_urls": []
+          }
+        ],
+        "findings": [
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:46551/probe/",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:46551/probe/",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:46551/probe/",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          },
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:46551/probe/guide.html",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:46551/probe/guide.html",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:46551/probe/guide.html",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          }
+        ],
+        "coverage": {
+          "fetched_pages": 2,
+          "discovered_document_urls": 2,
+          "unvisited_urls": [],
+          "pending_sitemaps": [],
+          "external_links_fetched": false
+        },
+        "search_outcomes": {
+          "google_organic_rank": {
+            "status": "unobserved"
+          },
+          "provider_indexing": {
+            "status": "unobserved"
+          },
+          "ai_answer_citations": {
+            "status": "unobserved"
+          }
+        }
+      }
+    },
+    {
+      "case": "malformed_sitemap",
+      "input_html": "<title>Readable page</title><p>An available page with a malformed discovery input.</p>",
+      "http_requests": [
+        "/probe/",
+        "/robots.txt",
+        "/probe/sitemap.xml",
+        "/probe/guide.html"
+      ],
+      "status": "report_produced",
+      "report": {
+        "schema_version": 1,
+        "observed_at_utc": "2026-12-04T18:42:26.203543+00:00",
+        "request": {
+          "url": "http://127.0.0.1:43767/probe/",
+          "scope": "/probe/",
+          "max_pages": 20,
+          "timeout_seconds": 10
+        },
+        "method": {
+          "agent": "AI-Discoverability-Audit/0.1",
+          "rendering": "initial server HTML; JavaScript is not executed",
+          "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+          "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+          "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+        },
+        "robots": {
+          "url": "http://127.0.0.1:43767/robots.txt",
+          "final_url": "http://127.0.0.1:43767/robots.txt",
+          "status": 404,
+          "redirects": [],
+          "error": null,
+          "truncated": false,
+          "sitemap_declarations": [],
+          "body_excerpt": ""
+        },
+        "sitemaps": [
+          {
+            "url": "http://127.0.0.1:43767/probe/sitemap.xml",
+            "final_url": "http://127.0.0.1:43767/probe/sitemap.xml",
+            "status": 200,
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "urls_in_scope": [
+              "http://127.0.0.1:43767/probe/guide.html"
+            ],
+            "kind": "urlset",
+            "loc_count": 2,
+            "invalid_urls": [
+              "http://["
+            ]
+          }
+        ],
+        "pages": [
+          {
+            "url": "http://127.0.0.1:43767/probe/",
+            "final_url": "http://127.0.0.1:43767/probe/",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:26 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Readable page",
+            "description": [],
+            "canonical": [],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 65,
+            "server_html_text_excerpt": "Readable page An available page with a malformed discovery input.",
+            "social_metadata": {},
+            "robots_meta": {},
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [],
+            "invalid_urls": []
+          },
+          {
+            "url": "http://127.0.0.1:43767/probe/guide.html",
+            "final_url": "http://127.0.0.1:43767/probe/guide.html",
+            "status": 200,
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.12.12"
+              ],
+              "date": [
+                "Fri, 04 Dec 2026 18:42:26 GMT"
+              ],
+              "content-type": [
+                "text/html"
+              ]
+            },
+            "redirects": [],
+            "error": null,
+            "truncated": false,
+            "is_html": true,
+            "title": "Guide",
+            "description": [],
+            "canonical": [],
+            "lang": "",
+            "h1_text": "",
+            "server_html_text_characters": 21,
+            "server_html_text_excerpt": "Guide A working guide",
+            "social_metadata": {},
+            "robots_meta": {},
+            "googlebot_directives": [],
+            "googlebot_noindex": false,
+            "googlebot_nosnippet": false,
+            "robots_policies": {
+              "Googlebot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "bingbot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "OAI-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "Claude-SearchBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "GPTBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              },
+              "ClaudeBot": {
+                "allowed": true,
+                "reason": "robots.txt returned 404",
+                "matched_rules": []
+              }
+            },
+            "json_ld": [],
+            "links": [],
+            "invalid_urls": []
+          }
+        ],
+        "findings": [
+          {
+            "level": "fix",
+            "code": "invalid_sitemap_url",
+            "url": "http://127.0.0.1:43767/probe/sitemap.xml",
+            "detail": "Invalid absolute HTTP(S) loc: http://["
+          },
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:43767/probe/",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:43767/probe/",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:43767/probe/",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          },
+          {
+            "level": "review",
+            "code": "missing_description",
+            "url": "http://127.0.0.1:43767/probe/guide.html",
+            "detail": "Write an accurate summary if a useful search snippet can be supplied."
+          },
+          {
+            "level": "fix",
+            "code": "canonical_missing_or_ambiguous",
+            "url": "http://127.0.0.1:43767/probe/guide.html",
+            "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+          },
+          {
+            "level": "review",
+            "code": "little_server_html_text",
+            "url": "http://127.0.0.1:43767/probe/guide.html",
+            "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+          }
+        ],
+        "coverage": {
+          "fetched_pages": 2,
+          "discovered_document_urls": 2,
+          "unvisited_urls": [],
+          "pending_sitemaps": [],
+          "external_links_fetched": false
+        },
+        "search_outcomes": {
+          "google_organic_rank": {
+            "status": "unobserved"
+          },
+          "provider_indexing": {
+            "status": "unobserved"
+          },
+          "ai_answer_citations": {
+            "status": "unobserved"
+          }
+        }
+      }
+    }
+  ]
+}

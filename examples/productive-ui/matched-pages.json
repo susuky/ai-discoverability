@@ -1,0 +1,148 @@
+{
+  "observed_at": "2026-12-04T18:56:03.068595+00:00",
+  "method": "Fetch the exact 12 document URLs retained in the pre-release baseline; initial HTML, not rendered browser content. Frozen benchmark candidates remain unchanged.",
+  "pages": [
+    {
+      "url": "https://susuky.github.io/productive-ui/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/"
+      ],
+      "after_title": [
+        "Productive UI — UI/UX Design Engineer Skill"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/arena/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/arena/"
+      ],
+      "after_title": [
+        "Productive UI Arena — UI/UX Skill Benchmarks"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/studies/margin/"
+      ],
+      "after_title": [
+        "Margin Bookshop — A Productive UI Design Study"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/arena/candidates/queue-productive-ui-v07-1/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [],
+      "after_title": [
+        "Release queue"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "after_title": [
+        "Productive UI Case Studies — Training Atlas, Kanso and More"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      "after_title": [
+        "Afterimage Film Festival — A Productive UI Design Study"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after&embed=1",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/demo/"
+      ],
+      "after_title": [
+        "Stillwork — Productive UI Interactive Workspace Demo"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      "after_title": [
+        "Squoosh Refinement — A Productive UI Design Study"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "after_title": [
+        "Productive UI Case Studies — Training Atlas, Kanso and More"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=kanso&mode=after",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "after_title": [
+        "Productive UI Case Studies — Training Atlas, Kanso and More"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=markword&mode=after",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "after_title": [
+        "Productive UI Case Studies — Training Atlas, Kanso and More"
+      ]
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/?case=coursehub&mode=after",
+      "before_status": 200,
+      "after_status": 200,
+      "before_canonical": [],
+      "after_canonicals": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "after_title": [
+        "Productive UI Case Studies — Training Atlas, Kanso and More"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Initial publishing mkdir rejected because examples/novice-run already existed. Original output remained frozen. This independent run was then copied into cold-20261204 without reading or changing existing run material.

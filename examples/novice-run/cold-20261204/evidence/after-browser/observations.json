@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-12-04T18:37:28.307Z",
+  "browser": "Google Chrome headless via CDP; isolated profile",
+  "observations": [
+    {
+      "device": "desktop",
+      "landing": {
+        "url": "http://127.0.0.1:8876/fieldnotes/",
+        "title": "Lumen — Skill installation",
+        "text": "Lumen\n\nBuild better.\n\nGet started with the Lumen skill.\n\nGet started\nDocumentation",
+        "viewport": {
+          "width": 1440,
+          "height": 900,
+          "scrollWidth": 1440
+        },
+        "links": [
+          {
+            "text": "Get started",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 336,
+              "y": 204.78125,
+              "width": 130.5,
+              "height": 44
+            }
+          },
+          {
+            "text": "Documentation",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 482.5,
+              "y": 204.78125,
+              "width": 117.03125,
+              "height": 44
+            }
+          }
+        ]
+      },
+      "primary_action_clicked": true,
+      "primary_action_result": {
+        "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+        "title": "Get started with Lumen — Installation guide",
+        "text": "Get started with Lumen\n\nInstall the skill.\n\nHome"
+      }
+    },
+    {
+      "device": "mobile",
+      "landing": {
+        "url": "http://127.0.0.1:8876/fieldnotes/",
+        "title": "Lumen — Skill installation",
+        "text": "Lumen\n\nBuild better.\n\nGet started with the Lumen skill.\n\nGet started\nDocumentation",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390
+        },
+        "links": [
+          {
+            "text": "Get started",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 20,
+              "y": 185.578125,
+              "width": 130.5,
+              "height": 44
+            }
+          },
+          {
+            "text": "Documentation",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 166.5,
+              "y": 185.578125,
+              "width": 117.03125,
+              "height": 44
+            }
+          }
+        ]
+      },
+      "primary_action_clicked": true,
+      "primary_action_result": {
+        "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+        "title": "Get started with Lumen — Installation guide",
+        "text": "Get started with Lumen\n\nInstall the skill.\n\nHome"
+      }
+    }
+  ]
+}

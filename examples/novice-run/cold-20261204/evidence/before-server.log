@@ -1,0 +1,22 @@
+Serving /home/nvidia/ping/ai-discoverability/.work/novice-one/site at http://127.0.0.1:8876/fieldnotes/
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/ HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/ HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /robots.txt HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/sitemap.xml HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/guide.html HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/missing.html HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/ HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/guide.html HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/missing.html HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /robots.txt HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/sitemap.xml HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /fieldnotes/ HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 02:35:31] code 404, message File not found
+127.0.0.1 - - [05/Dec/2026 02:35:31] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 02:35:32] "GET /fieldnotes/guide.html HTTP/1.1" 200 -

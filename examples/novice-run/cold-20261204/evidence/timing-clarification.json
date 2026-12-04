@@ -1,0 +1,6 @@
+{
+  "measurement_window": "First successful input-skill read completion to first-output freeze.",
+  "initial_schema_and_path_corrections": "Preceded the measured window; preserved as setup failures.",
+  "earliest_recorded_failed_path_request_at_utc": "2026-12-04T18:32:49.792571+00:00",
+  "frozen_elapsed_seconds": 353.161885
+}

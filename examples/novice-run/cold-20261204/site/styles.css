@@ -1,0 +1,8 @@
+html { color-scheme: light; }
+body { max-width: 48rem; margin: 3rem auto; padding: 0 1.25rem; color: #182332; background: #fff; font: 1rem/1.6 system-ui, sans-serif; }
+h1 { margin: 0 0 .5rem; line-height: 1.2; font-size: clamp(2rem, 5vw, 3rem); }
+p { margin: .75rem 0; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+a { display: inline-flex; align-items: center; min-height: 44px; color: #134fb5; }
+a.primary { padding: 0 1.25rem; border-radius: .35rem; background: #134fb5; color: white; font-weight: 600; text-decoration: none; }
+a:focus-visible { outline: 3px solid #ba5b00; outline-offset: 4px; }

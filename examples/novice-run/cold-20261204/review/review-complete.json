@@ -1,0 +1,7 @@
+{
+  "started_at_utc": "2026-12-04T18:39:20.376342+00:00",
+  "ended_at_utc": "2026-12-04T18:48:15.002716+00:00",
+  "elapsed_seconds": 534.626374,
+  "start_basis": "First shipping skill read request after the independent first output was frozen.",
+  "result": "12 tests passed, 3 original failure cases corrected, before/after replay succeeded, source and docs ready for parent review."
+}

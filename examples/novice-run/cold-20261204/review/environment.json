@@ -1,0 +1,8 @@
+{
+  "observed_at_utc": "2026-12-04T18:46:32.313326+00:00",
+  "versions": {
+    "python": "Python 3.12.12",
+    "node": "v24.15.0",
+    "chrome": "Google Chrome 152.0.7977.82"
+  }
+}

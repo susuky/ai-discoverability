@@ -1,0 +1,65 @@
+{
+  "observed_at_utc": "2026-12-04T18:35:31.303Z",
+  "responses": [
+    {
+      "url": "http://127.0.0.1:8876/fieldnotes/",
+      "status": 200,
+      "headers": {
+        "content-length": "286",
+        "content-type": "text/html",
+        "date": "Fri, 04 Dec 2026 18:35:31 GMT",
+        "last-modified": "Fri, 04 Dec 2026 18:20:58 GMT",
+        "server": "SimpleHTTP/0.6 Python/3.12.12"
+      },
+      "body": "<!doctype html>\n<html><head><meta name=\"robots\" content=\"index,follow\">\n<script type=\"application/ld+json\">{\"@type\":\"SoftwareSourceCode\",}</script></head>\n<body><h1>Lumen</h1><p>Build better.</p><a href=\"guide.html\">Get started</a><a href=\"missing.html\">Documentation</a></body></html>\n"
+    },
+    {
+      "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+      "status": 200,
+      "headers": {
+        "content-length": "141",
+        "content-type": "text/html",
+        "date": "Fri, 04 Dec 2026 18:35:31 GMT",
+        "last-modified": "Fri, 04 Dec 2026 18:20:58 GMT",
+        "server": "SimpleHTTP/0.6 Python/3.12.12"
+      },
+      "body": "<!doctype html><html><head><title>Lumen</title></head><body><h1>Get started</h1><p>Install the skill.</p><a href=\"./\">Home</a></body></html>\n"
+    },
+    {
+      "url": "http://127.0.0.1:8876/fieldnotes/missing.html",
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "335",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Fri, 04 Dec 2026 18:35:31 GMT",
+        "server": "SimpleHTTP/0.6 Python/3.12.12"
+      },
+      "body": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: File not found.</p>\n        <p>Error code explanation: 404 - Nothing matches the given URI.</p>\n    </body>\n</html>\n"
+    },
+    {
+      "url": "http://127.0.0.1:8876/robots.txt",
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "335",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Fri, 04 Dec 2026 18:35:31 GMT",
+        "server": "SimpleHTTP/0.6 Python/3.12.12"
+      },
+      "body": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: File not found.</p>\n        <p>Error code explanation: 404 - Nothing matches the given URI.</p>\n    </body>\n</html>\n"
+    },
+    {
+      "url": "http://127.0.0.1:8876/fieldnotes/sitemap.xml",
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "335",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Fri, 04 Dec 2026 18:35:31 GMT",
+        "server": "SimpleHTTP/0.6 Python/3.12.12"
+      },
+      "body": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: File not found.</p>\n        <p>Error code explanation: 404 - Nothing matches the given URI.</p>\n    </body>\n</html>\n"
+    }
+  ]
+}

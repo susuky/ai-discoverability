@@ -1,0 +1,7 @@
+{
+  "observed_at_utc": "2026-12-04T18:37:22.367586+00:00",
+  "failure": "After HTTP contained new title/navigation, while the persistent browser profile rendered cached baseline HTML.",
+  "investigation": "No Chrome process using the novice profile remained after capture. Both after HTTP pages had the new modification time.",
+  "correction": "Disable browser HTTP cache through CDP before repeating navigation; preserve this failed observation unchanged.",
+  "category": "measurement setup"
+}

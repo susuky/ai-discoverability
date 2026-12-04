@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-04T18:21:02.131219+00:00",
+  "request": {
+    "url": "http://127.0.0.1:42319/after/",
+    "scope": "/after/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.1",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:42319/robots.txt",
+    "final_url": "http://127.0.0.1:42319/robots.txt",
+    "status": 404,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [],
+    "body_excerpt": ""
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:42319/after/sitemap.xml",
+      "final_url": "http://127.0.0.1:42319/after/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:42319/after/",
+        "http://127.0.0.1:42319/after/guide.html"
+      ],
+      "kind": "urlset",
+      "loc_count": 2
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:42319/after/",
+      "final_url": "http://127.0.0.1:42319/after/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:02 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Lumen — Example interface review skill",
+      "description": [
+        "A fictional fixture that demonstrates clear product identity, installation guidance, and directly linked evidence."
+      ],
+      "canonical": [
+        "http://127.0.0.1:42319/after/"
+      ],
+      "lang": "en",
+      "h1_text": "Lumen: an example interface review skill",
+      "server_html_text_characters": 470,
+      "server_html_text_excerpt": "Lumen: an example interface review skill Lumen is a fictional project used to demonstrate an AI Discoverability audit. Its pages show where a product explains its purpose, installation, and evidence. No customer adoption, search ranking, or AI citation outcome is claimed by this fixture. The guide explains the example workflow. The benchmark report records the actual HTTP and metadata changes between this page and the intentionally incomplete version. Read the guide",
+      "social_metadata": {
+        "og:title": [
+          "Lumen — Example interface review skill"
+        ],
+        "og:type": [
+          "website"
+        ],
+        "og:url": [
+          "http://127.0.0.1:42319/after/"
+        ]
+      },
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "SoftwareSourceCode"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "guide.html",
+          "rel": "",
+          "url": "http://127.0.0.1:42319/after/guide.html"
+        }
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:42319/after/guide.html",
+      "final_url": "http://127.0.0.1:42319/after/guide.html",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Fri, 04 Dec 2026 18:21:02 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Use the Lumen example workflow",
+      "description": [
+        "Read the fictional Lumen fixture's workflow and see how technical observations are kept separate from external search results."
+      ],
+      "canonical": [
+        "http://127.0.0.1:42319/after/guide.html"
+      ],
+      "lang": "en",
+      "h1_text": "Use the example workflow",
+      "server_html_text_characters": 480,
+      "server_html_text_excerpt": "Use the example workflow Start by describing the interface and the task that users need to complete. Inspect the existing implementation, choose one focused improvement, and check the changed page in a browser. Record the exact observations and preserve the original result for comparison. This guide is fixture content for a local audit. The test runner supplies the local canonical origin when serving it. Search engines are not involved in this test. Return to the example home",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "./",
+          "rel": "",
+          "url": "http://127.0.0.1:42319/after/"
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "coverage": {
+    "fetched_pages": 2,
+    "discovered_document_urls": 2,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

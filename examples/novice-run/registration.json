@@ -1,0 +1,10 @@
+{
+  "registeredAt": "2026-12-04T18:32:13.704646+00:00",
+  "kind": "fresh-context ordinary implementation",
+  "input": "/home/nvidia/ping/ai-discoverability/.work/novice-one/TASK.md",
+  "startingSite": "tests/fixtures/before",
+  "skillInput": "/home/nvidia/ping/ai-discoverability/.work/novice-one/input-skill",
+  "publicOrigin": "https://fieldnotes.example",
+  "deploymentPath": "/fieldnotes/",
+  "searchAndCitationOutcome": "unobserved; fictional local fixture"
+}

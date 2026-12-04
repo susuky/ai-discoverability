@@ -1,0 +1,8 @@
+{
+  "started_at_utc": "2026-12-04T18:32:56.579732+00:00",
+  "first_output_frozen_at_utc": "2026-12-04T18:38:49.741617+00:00",
+  "elapsed_seconds": 353.161885,
+  "elapsed_includes": "Reading, harness errors, process-capacity wait, implementation, HTTP/browser capture, stale-cache investigation, and writing the first output.",
+  "phase2_shipping_code_or_tests_read": false,
+  "first_output": "FIRST-OUTPUT.md"
+}

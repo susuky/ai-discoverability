@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-12-04T18:44:28.238Z",
+  "browser": "Google Chrome headless via CDP; isolated profile",
+  "observations": [
+    {
+      "device": "desktop",
+      "landing": {
+        "url": "http://127.0.0.1:8876/fieldnotes/",
+        "title": "",
+        "text": "Lumen\n\nBuild better.\n\nGet startedDocumentation",
+        "viewport": {
+          "width": 1440,
+          "height": 900,
+          "scrollWidth": 1440
+        },
+        "links": [
+          {
+            "text": "Get started",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 8,
+              "y": 113.875,
+              "width": 69.75,
+              "height": 17
+            }
+          },
+          {
+            "text": "Documentation",
+            "url": "http://127.0.0.1:8876/fieldnotes/missing.html",
+            "rect": {
+              "x": 77.75,
+              "y": 113.875,
+              "width": 98.640625,
+              "height": 17
+            }
+          }
+        ]
+      },
+      "primary_action_clicked": true,
+      "primary_action_result": {
+        "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+        "title": "Lumen",
+        "text": "Get started\n\nInstall the skill.\n\nHome"
+      }
+    },
+    {
+      "device": "mobile",
+      "landing": {
+        "url": "http://127.0.0.1:8876/fieldnotes/",
+        "title": "",
+        "text": "Lumen\n\nBuild better.\n\nGet startedDocumentation",
+        "viewport": {
+          "width": 980,
+          "height": 2121,
+          "scrollWidth": 980
+        },
+        "links": [
+          {
+            "text": "Get started",
+            "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+            "rect": {
+              "x": 8,
+              "y": 113.875,
+              "width": 69.75,
+              "height": 17
+            }
+          },
+          {
+            "text": "Documentation",
+            "url": "http://127.0.0.1:8876/fieldnotes/missing.html",
+            "rect": {
+              "x": 77.75,
+              "y": 113.875,
+              "width": 98.640625,
+              "height": 17
+            }
+          }
+        ]
+      },
+      "primary_action_clicked": true,
+      "primary_action_result": {
+        "url": "http://127.0.0.1:8876/fieldnotes/guide.html",
+        "title": "Lumen",
+        "text": "Get started\n\nInstall the skill.\n\nHome"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+---
+name: ai-discoverability
+description: Improve a website's traditional SEO, generative engine optimization (GEO), LLM optimization (LLMO), and AI answer citations through actual repository changes and live evidence. Use when a user asks to make a product discoverable in Google, Bing, ChatGPT, Claude, or AI search; diagnose indexing or citation gaps; improve entity identity and original evidence; or build a measurable discovery baseline and iterate. Accept a URL, repository, or both and carry the work through implementation and verification.
+---
+
+# AI Discoverability
+
+Make the product easy to find, understand, and cite. Work from the actual site and repository; ship focused changes and report observed outcomes.
+
+## Start from the user's goal
+
+Infer the brand, audience, public origin, deployment path, repository, and authorized actions from the conversation and project. Inspect project instructions, current edits, framework, routing, and deploy command. Preserve unrelated work.
+
+For “rank first,” fix the exact unquoted query, engine, locale, device, and target URL set before changing anything. Keep branded discovery, category discovery, and AI citations as separate observations. For a novice, make routine implementation choices yourself; ask only for information that blocks the next concrete action.
+
+Read [measurement.md](references/measurement.md) when setting a search or citation target.
+
+## 1. Capture the starting point
+
+1. Run the bundled audit against the current public URL. Use the existing project output directory or create discoverability-evidence/.
+2. Inspect the raw HTTP response and the rendered main page. Compare public text, navigation, title, canonical, index directives, and product identity.
+3. Check the repository's metadata, public assets, robots configuration, sitemap generation, and content source. Identify the files the build really publishes.
+4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
+5. For AI visibility, run the agreed prompt in a fresh search-enabled session and save the response's cited URLs and method. Record unavailable observations as unobserved.
+
+Resolve SKILL_DIR from this skill's installation path:
+
+```bash
+python3 "$SKILL_DIR/scripts/audit.py" https://example.com/product/ --max-pages 20 --output discoverability-evidence/before.json --markdown discoverability-evidence/before.md
+```
+
+The CLI reads initial server HTML, origin-root robots.txt, up to three same-origin sitemaps, and bounded document links. It reports coverage and leaves external search outcomes unobserved. Use browser rendering and provider reports for the observations they supply.
+
+## 2. Choose the changes that explain the gap
+
+Read [implementation.md](references/implementation.md) for technical patterns.
+
+Prioritize the first three changes supported by evidence:
+
+- **Access:** broken public response, unintended noindex, blocked search crawler, absent public content after rendering, broken entry links, wrong deployment base path.
+- **Identity:** ambiguous brand/category, inconsistent origin, conflicting canonical, unclear owner or source repository, generic titles across distinct pages.
+- **Useful answers:** users' actual installation, use, comparison, and troubleshooting questions lack an accessible answer.
+- **Original evidence:** a claim lacks a reproducible example, dated measurement, source, or inspectable artifact.
+
+Write a short working hypothesis for each change: observed defect → edit → expected observable result. Technical defects get HTTP or content assertions. Content hypotheses get a fixed search/citation observation and a reader task.
+
+Prefer improving the existing page and navigation. Create a new page when it serves a distinct user task with substantive original material. Keep important information public and readable in the delivered page. Use layout and concise copy; avoid repetitive SEO blocks in product flows.
+
+## 3. Implement and verify the site
+
+Edit the repository or authorized CMS. Run the relevant build and focused checks. Follow existing metadata and routing mechanisms.
+
+Use stable absolute URLs, useful unique titles and descriptions, meaningful internal links, and truthful structured data describing visible content. Fix redirects and canonical disagreement together. Include intended canonical pages in the sitemap and use genuine modification dates.
+
+Preserve established training preferences. Search access, user-triggered visits, and model training have provider-specific controls. Read [providers.md](references/providers.md) before changing them; refresh linked official documentation for the current task.
+
+For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.
+
+Treat llms.txt as optional agent navigation when it serves a real consumer. Its presence is not a Google ranking check. Do not invent AI schema properties, hidden crawler-only copy, reviews, endorsements, or external mentions.
+
+## 4. Deploy and inspect the delivered result
+
+Continue through deployment when already authorized. Otherwise finish the build, preview, and concrete diff before requesting the remaining release decision.
+
+After deployment, fetch the public URLs again and run the same audit into after.json and after.md. Inspect desktop and mobile in a browser for broken navigation, displaced primary actions, and unexpected content differences. Record the release and observed time.
+
+Compare the fields that motivated the change. Report remaining issues within the crawl coverage. Check provider ownership/indexing tools if available, including current account-level AI inclusion settings. Submit genuinely changed canonical URLs through the site's established indexing workflow when authorized; record the provider response.
+
+## 5. Measure, then iterate
+
+Repeat the original search/citation protocol. Preserve every result, including unchanged, absent, blocked, and unobserved outcomes.
+
+- An HTTP fix passes when the live response proves the intended change.
+- A content improvement passes when the intended reader can find and verify the answer.
+- A ranking target passes when the actual engine observation meets the agreed rank and query.
+- A citation target passes when the provider response links the target source for the relevant claim.
+
+Use the result to select the next focused change. If the new page has not been crawled, inspect indexing and discovery evidence. If it is indexed but loses a relevant query, compare the first results' reader value and sources. If an AI answer names the product but cites another site, inspect the exact claim and the evidence on the canonical page.
+
+End with implemented changes, before/after evidence, exact search/citation outcomes, and the next highest-value action justified by those outcomes. Keep technical findings and provider outcomes in separate columns.
+
+## References
+
+- [Implementation](references/implementation.md): crawl, canonical, content, deployment.
+- [Providers](references/providers.md): crawler roles, AI controls, submissions, optional agent navigation.
+- [Measurement](references/measurement.md): SERP/citation protocols and evidence format.
+- [Sources](references/sources.md): primary documentation and research date.

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-04T18:44:09.891613+00:00",
+  "ended_at_utc": "2026-12-04T18:44:16.341540+00:00",
+  "elapsed_seconds": 6.449927,
+  "exit_code": 0
+}

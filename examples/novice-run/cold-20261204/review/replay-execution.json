@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "python3",
+      "examples/novice-run/cold-20261204/reproduce.py",
+      "before",
+      "--output",
+      "examples/novice-run/cold-20261204/review/replay-before"
+    ],
+    "started_at_utc": "2026-12-04T18:44:25.897531+00:00",
+    "ended_at_utc": "2026-12-04T18:44:28.324542+00:00",
+    "elapsed_seconds": 2.427011,
+    "exit_code": 0,
+    "stdout": "\n[\n  {\n    \"device\": \"desktop\",\n    \"landing\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/\",\n      \"title\": \"\",\n      \"text\": \"Lumen\\n\\nBuild better.\\n\\nGet startedDocumentation\",\n      \"viewport\": {\n        \"width\": 1440,\n        \"height\": 900,\n        \"scrollWidth\": 1440\n      },\n      \"links\": [\n        {\n          \"text\": \"Get started\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 8,\n            \"y\": 113.875,\n            \"width\": 69.75,\n            \"height\": 17\n          }\n        },\n        {\n          \"text\": \"Documentation\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/missing.html\",\n          \"rect\": {\n            \"x\": 77.75,\n            \"y\": 113.875,\n            \"width\": 98.640625,\n            \"height\": 17\n          }\n        }\n      ]\n    },\n    \"primary_action_clicked\": true,\n    \"primary_action_result\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n      \"title\": \"Lumen\",\n      \"text\": \"Get started\\n\\nInstall the skill.\\n\\nHome\"\n    }\n  },\n  {\n    \"device\": \"mobile\",\n    \"landing\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/\",\n      \"title\": \"\",\n      \"text\": \"Lumen\\n\\nBuild better.\\n\\nGet startedDocumentation\",\n      \"viewport\": {\n        \"width\": 980,\n        \"height\": 2121,\n        \"scrollWidth\": 980\n      },\n      \"links\": [\n        {\n          \"text\": \"Get started\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 8,\n            \"y\": 113.875,\n            \"width\": 69.75,\n            \"height\": 17\n          }\n        },\n        {\n          \"text\": \"Documentation\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/missing.html\",\n          \"rect\": {\n            \"x\": 77.75,\n            \"y\": 113.875,\n            \"width\": 98.640625,\n            \"height\": 17\n          }\n        }\n      ]\n    },\n    \"primary_action_clicked\": true,\n    \"primary_action_result\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n      \"title\": \"Lumen\",\n      \"text\": \"Get started\\n\\nInstall the skill.\\n\\nHome\"\n    }\n  }\n]\n\nActual replay observations: /home/nvidia/ping/ai-discoverability/examples/novice-run/cold-20261204/review/replay-before\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "examples/novice-run/cold-20261204/reproduce.py",
+      "after",
+      "--output",
+      "examples/novice-run/cold-20261204/review/replay-after"
+    ],
+    "started_at_utc": "2026-12-04T18:44:28.324642+00:00",
+    "ended_at_utc": "2026-12-04T18:44:30.781418+00:00",
+    "elapsed_seconds": 2.456776,
+    "exit_code": 0,
+    "stdout": "\n[\n  {\n    \"device\": \"desktop\",\n    \"landing\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/\",\n      \"title\": \"Lumen \u2014 Skill installation\",\n      \"text\": \"Lumen\\n\\nBuild better.\\n\\nGet started with the Lumen skill.\\n\\nGet started\\nDocumentation\",\n      \"viewport\": {\n        \"width\": 1440,\n        \"height\": 900,\n        \"scrollWidth\": 1440\n      },\n      \"links\": [\n        {\n          \"text\": \"Get started\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 336,\n            \"y\": 204.78125,\n            \"width\": 130.5,\n            \"height\": 44\n          }\n        },\n        {\n          \"text\": \"Documentation\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 482.5,\n            \"y\": 204.78125,\n            \"width\": 117.03125,\n            \"height\": 44\n          }\n        }\n      ]\n    },\n    \"primary_action_clicked\": true,\n    \"primary_action_result\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n      \"title\": \"Get started with Lumen \u2014 Installation guide\",\n      \"text\": \"Get started with Lumen\\n\\nInstall the skill.\\n\\nHome\"\n    }\n  },\n  {\n    \"device\": \"mobile\",\n    \"landing\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/\",\n      \"title\": \"Lumen \u2014 Skill installation\",\n      \"text\": \"Lumen\\n\\nBuild better.\\n\\nGet started with the Lumen skill.\\n\\nGet started\\nDocumentation\",\n      \"viewport\": {\n        \"width\": 390,\n        \"height\": 844,\n        \"scrollWidth\": 390\n      },\n      \"links\": [\n        {\n          \"text\": \"Get started\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 20,\n            \"y\": 185.578125,\n            \"width\": 130.5,\n            \"height\": 44\n          }\n        },\n        {\n          \"text\": \"Documentation\",\n          \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n          \"rect\": {\n            \"x\": 166.5,\n            \"y\": 185.578125,\n            \"width\": 117.03125,\n            \"height\": 44\n          }\n        }\n      ]\n    },\n    \"primary_action_clicked\": true,\n    \"primary_action_result\": {\n      \"url\": \"http://127.0.0.1:8876/fieldnotes/guide.html\",\n      \"title\": \"Get started with Lumen \u2014 Installation guide\",\n      \"text\": \"Get started with Lumen\\n\\nInstall the skill.\\n\\nHome\"\n    }\n  }\n]\n\nActual replay observations: /home/nvidia/ping/ai-discoverability/examples/novice-run/cold-20261204/review/replay-after\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,141 @@
+--- input-skill/SKILL.md
++++ skills/ai-discoverability/SKILL.md
+@@ -17,7 +17,7 @@
+ 
+ ## 1. Capture the starting point
+ 
+-1. Run the bundled audit against the current public URL. Use the existing project output directory or create discoverability-evidence/.
++1. Run the bundled audit against the current public URL, or serve the repository at its intended base path and audit that local preview when a release is unavailable. Record the observed origin separately from the intended public origin. Use the existing project output directory or create discoverability-evidence/.
+ 2. Inspect the raw HTTP response and the rendered main page. Compare public text, navigation, title, canonical, index directives, and product identity.
+ 3. Check the repository's metadata, public assets, robots configuration, sitemap generation, and content source. Identify the files the build really publishes.
+ 4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
+@@ -56,13 +56,15 @@
+ 
+ For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.
+ 
++For a missing installation or usage answer, inspect the actual package, repository instructions, and working command first. Publish the verified procedure and expected result. If the source lacks the required package, command, or product facts, complete supported changes and record the exact missing input and unfinished reader task.
++
+ Treat llms.txt as optional agent navigation when it serves a real consumer. Its presence is not a Google ranking check. Do not invent AI schema properties, hidden crawler-only copy, reviews, endorsements, or external mentions.
+ 
+ ## 4. Deploy and inspect the delivered result
+ 
+ Continue through deployment when already authorized. Otherwise finish the build, preview, and concrete diff before requesting the remaining release decision.
+ 
+-After deployment, fetch the public URLs again and run the same audit into after.json and after.md. Inspect desktop and mobile in a browser for broken navigation, displaced primary actions, and unexpected content differences. Record the release and observed time.
++After deployment, fetch the public URLs again and run the same audit into after.json and after.md. For a local-only task, repeat against the same preview and label the evidence accordingly. Inspect desktop and mobile in a browser for broken navigation, displaced primary actions, and unexpected content differences. If rendered and raw responses disagree, inspect the actual document response and reload with browser cache disabled; retain the failed observation. Record the release or preview and observed time.
+ 
+ Compare the fields that motivated the change. Report remaining issues within the crawl coverage. Check provider ownership/indexing tools if available, including current account-level AI inclusion settings. Submit genuinely changed canonical URLs through the site's established indexing workflow when authorized; record the provider response.
+ 
+--- input-skill/references/implementation.md
++++ skills/ai-discoverability/references/implementation.md
+@@ -7,6 +7,8 @@
+ For a GitHub Pages project at https://owner.github.io/project/, asset, canonical, sitemap, and navigation URLs must preserve /project/. Crawlers use https://owner.github.io/robots.txt. Report that origin response; a project-directory robots file does not govern the origin.
+ 
+ Start with the landing page and two important user-task pages. Expand when a concrete finding points to a shared template or routing defect.
++
++For a local preview, mount the output directory under the intended deployment path and request that path over HTTP. Preserve future public canonicals and sitemap URLs. The audit compares against its observed origin: a preview can therefore report canonical_points_elsewhere and exclude future-origin sitemap entries from local discovery. Verify the intended URL mapping and local navigation explicitly, then repeat the public audit after release.
+ 
+ ## Public response and rendering
+ 
+--- input-skill/scripts/audit.py
++++ skills/ai-discoverability/scripts/audit.py
+@@ -19,9 +19,12 @@
+ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+ 
+ 
+-def clean_url(value):
+-    url = urldefrag(value)[0]
+-    p = urlsplit(url)
++def clean_url(value, base=None):
++    try:
++        url = urldefrag(urljoin(base, value) if base is not None else value)[0]
++        p = urlsplit(url)
++    except ValueError:
++        return None
+     if p.scheme not in ("http", "https") or not p.netloc:
+         return None
+     return urlunsplit((p.scheme.lower(), p.netloc.lower(), quote(p.path or "/", safe="/%:@!$&'()*+,;=-._~"), quote(p.query, safe="/?%:@!$&'()*+,;=-._~"), ""))
+@@ -88,7 +91,7 @@
+         self._json = None
+ 
+     def handle_starttag(self, tag, attrs):
+-        a = dict(attrs)
++        a = {key: value or "" for key, value in attrs}
+         hidden = "hidden" in a or a.get("aria-hidden", "").lower() == "true"
+         inherited = self.stack[-1][1] if self.stack else False
+         ignored = inherited or hidden or tag in ("script", "style", "template")
+@@ -243,8 +246,15 @@
+ def html_report(response, groups, robots_response):
+     parser = Page()
+     parser.feed(response["body"])
+-    base = urljoin(response["final_url"], parser.base or "")
+-    canonical = [clean_url(urljoin(base, c)) if c.strip() else None for c in parser.canonicals]
++    invalid_urls = []
++    base = clean_url(parser.base or "", response["final_url"])
++    if not base:
++        invalid_urls.append({"attribute": "base href", "value": parser.base})
++        base = response["final_url"]
++    canonical = [clean_url(c, base) if c.strip() else None for c in parser.canonicals]
++    for value, target in zip(parser.canonicals, canonical):
++        if value.strip() and not target:
++            invalid_urls.append({"attribute": "canonical href", "value": value})
+     structured = []
+     for block in parser.jsonld:
+         try:
+@@ -254,9 +264,11 @@
+             structured.append({"valid_json": False, "error": str(exc)})
+     links = []
+     for link in parser.links:
+-        target = clean_url(urljoin(base, link["href"]))
++        target = clean_url(link["href"], base)
+         if target:
+             links.append({**link, "url": target})
++        elif re.match(r"(?i)^(?:https?:|//)", link["href"].strip()):
++            invalid_urls.append({"attribute": "a href", "value": link["href"]})
+     policies = {bot: robots_policy(groups, bot, response["final_url"], robots_response["status"],
+                                   robots_response["truncated"]) for bot in BOTS}
+     google = directives(parser.meta, response["headers"], "googlebot")
+@@ -268,7 +280,7 @@
+             "robots_meta": {k: v for k, v in parser.meta.items() if k in ("robots", "googlebot", "bingbot")},
+             "googlebot_directives": google, "googlebot_noindex": bool({"noindex", "none"} & set(google)),
+             "googlebot_nosnippet": "nosnippet" in google or "max-snippet:0" in [d.replace(" ", "") for d in google],
+-            "robots_policies": policies, "json_ld": structured, "links": links}
++            "robots_policies": policies, "json_ld": structured, "links": links, "invalid_urls": invalid_urls}
+ 
+ 
+ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
+@@ -294,7 +306,7 @@
+     map_queue = deque(dict.fromkeys(requested_maps))
+     maps, map_urls, map_seen = [], [], set()
+     while map_queue and len(maps) < 3:
+-        current = clean_url(urljoin(site_origin + "/", map_queue.popleft()))
++        current = clean_url(map_queue.popleft(), site_origin + "/")
+         if not current or current in map_seen or origin(current) != site_origin:
+             continue
+         map_seen.add(current)
+@@ -308,8 +320,9 @@
+                 kind = xml.tag.split("}")[-1]
+                 entry["kind"] = kind
+                 entry["loc_count"] = len(locs)
++                entry["invalid_urls"] = [loc for loc in locs if not clean_url(loc)]
+                 if kind == "sitemapindex":
+-                    map_queue.extend(locs)
++                    map_queue.extend(loc for loc in locs if clean_url(loc))
+                 elif kind == "urlset":
+                     for loc in locs:
+                         item = clean_url(loc)
+@@ -352,8 +365,14 @@
+         finding("error", "entry_unavailable", start, f"Entry HTTP status {first['status']}; {first['error'] or ''}".strip())
+     if robots["status"] not in (200, 404, 410) or robots["truncated"]:
+         finding("review", "robots_unresolved", robots["url"], "Inspect live origin robots response and provider crawl logs.")
++    for sitemap_report in maps:
++        for value in sitemap_report.get("invalid_urls", []):
++            finding("fix", "invalid_sitemap_url", sitemap_report["url"], f"Invalid absolute HTTP(S) loc: {value}")
+     for page in pages:
+         target = page["url"]
++        for invalid in page.get("invalid_urls", []):
++            finding("fix", "invalid_document_url", target,
++                    f"Invalid {invalid['attribute']}: {invalid['value']}")
+         if page["error"]:
+             finding("error", "fetch_failed", target, page["error"])
+         elif page["status"] and page["status"] >= 400:

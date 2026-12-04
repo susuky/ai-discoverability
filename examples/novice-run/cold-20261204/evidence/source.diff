@@ -1,0 +1,71 @@
+--- original-site/guide.html
++++ site/guide.html
+@@ -1 +1,18 @@
+-<!doctype html><html><head><title>Lumen</title></head><body><h1>Get started</h1><p>Install the skill.</p><a href="./">Home</a></body></html>
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Get started with Lumen — Installation guide</title>
++  <meta name="description" content="The installation guide for the Lumen skill.">
++  <link rel="canonical" href="https://fieldnotes.example/fieldnotes/guide.html">
++  <link rel="stylesheet" href="styles.css">
++</head>
++<body>
++  <main>
++    <h1>Get started with Lumen</h1>
++    <p>Install the skill.</p>
++    <nav aria-label="Lumen resources"><a href="./">Home</a></nav>
++  </main>
++</body>
++</html>
+--- original-site/index.html
++++ site/index.html
+@@ -1,4 +1,24 @@
+ <!doctype html>
+-<html><head><meta name="robots" content="index,follow">
+-<script type="application/ld+json">{"@type":"SoftwareSourceCode",}</script></head>
+-<body><h1>Lumen</h1><p>Build better.</p><a href="guide.html">Get started</a><a href="missing.html">Documentation</a></body></html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Lumen — Skill installation</title>
++  <meta name="description" content="Get started with the Lumen skill. Open the installation guide.">
++  <meta name="robots" content="index,follow">
++  <link rel="canonical" href="https://fieldnotes.example/fieldnotes/">
++  <link rel="stylesheet" href="styles.css">
++  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Lumen","url":"https://fieldnotes.example/fieldnotes/"}</script>
++</head>
++<body>
++  <main>
++    <h1>Lumen</h1>
++    <p>Build better.</p>
++    <p>Get started with the Lumen skill.</p>
++    <nav aria-label="Lumen resources">
++      <a class="primary" href="guide.html">Get started</a>
++      <a href="guide.html">Documentation</a>
++    </nav>
++  </main>
++</body>
++</html>
+--- original-site/sitemap.xml
++++ site/sitemap.xml
+@@ -0,0 +1,5 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
++  <url><loc>https://fieldnotes.example/fieldnotes/</loc></url>
++  <url><loc>https://fieldnotes.example/fieldnotes/guide.html</loc></url>
++</urlset>
+--- original-site/styles.css
++++ site/styles.css
+@@ -0,0 +1,8 @@
++html { color-scheme: light; }
++body { max-width: 48rem; margin: 3rem auto; padding: 0 1.25rem; color: #182332; background: #fff; font: 1rem/1.6 system-ui, sans-serif; }
++h1 { margin: 0 0 .5rem; line-height: 1.2; font-size: clamp(2rem, 5vw, 3rem); }
++p { margin: .75rem 0; }
++nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 1.5rem; }
++a { display: inline-flex; align-items: center; min-height: 44px; color: #134fb5; }
++a.primary { padding: 0 1.25rem; border-radius: .35rem; background: #134fb5; color: white; font-weight: 600; text-decoration: none; }
++a:focus-visible { outline: 3px solid #ba5b00; outline-offset: 4px; }
