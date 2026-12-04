@@ -64,3 +64,9 @@ The resulting work queue is concrete: establish the owner's Search Console prope
 ### Subsequent fixed-query observation
 
 At 2026-12-05 04:51:48 Asia/Taipei, the same unquoted `productive-ui` query (`hl=en`, `gl=tw`, `pws=0`) opened Google’s reCAPTCHA page. No organic results were observed and no new rank was recorded. The previous ordered observations remain the last measured results. [Exact method and visible state](google-followup-challenge.json).
+
+## Current twelve-page public release
+
+[Public response record](public-release-20261205-2.json) observes Productive UI release `66b42c0`: all twelve maintained HTML pages, the sitemap, llms.txt and case-viewer data return HTTP 200. Each page has its own matching canonical and Open Graph URL, description and visible-content structured data. The live homepage opens MEND ninth and uses the sixth Squoosh refinement’s current capture; the live case data contains six products and 106 matched before/after views.
+
+The record keeps the original ten- and eleven-page releases separate. The current owner action is to submit the twelve-page sitemap in Search Console, inspect the crawled/indexed canonical and repeat the fixed Google query. The retained Google challenge observation remains the latest attempted query; this public HTTP verification adds no new rank or AI citation observation.

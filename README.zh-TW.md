@@ -121,4 +121,4 @@ python3 tests/run_fixture_benchmark.py
 
 ## 真實網站發布紀錄
 
-[Productive UI 的完整案例](examples/productive-ui/README.md)保留發布前後稽核、原始 12 個 URL 的逐頁複查、10 個 sitemap 頁面的實際 HTTP 與 metadata，以及 Google 搜尋觀察。相同 12 頁預算下，稽核發現由 15 項降至 5 項；兩次探索的 URL 集合隨導航更新而改變，完整涵蓋範圍都在報告內。兩個固定查詢各檢查 8 筆一般自然搜尋結果，發布後仍未出現自有網站或 repo。
+[Productive UI 的完整案例](examples/productive-ui/README.md)保留發布前後稽核、原始 12 個 URL 的逐頁複查、最初 10 頁、後續 11 頁與目前 12 個 sitemap 頁面的實際 HTTP 與 metadata，以及 Google 搜尋觀察。相同 12 頁預算下，稽核發現由 15 項降至 5 項；兩次探索的 URL 集合隨導航更新而改變，完整涵蓋範圍都在報告內。兩個固定查詢各檢查 8 筆一般自然搜尋結果，發布後仍未出現自有網站或 repo。
