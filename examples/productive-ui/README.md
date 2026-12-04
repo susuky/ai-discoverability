@@ -50,3 +50,13 @@ The same 12-page crawl budget produced **15 findings before and 5 after**. Navig
 The five remaining crawler findings concern one frozen benchmark candidate and the deliberate consolidation of case-view query variants onto /cases/. Benchmark inputs stay unchanged; their surrounding evidence page supplies context. Query variants share the case catalogue's title and canonical because they are alternate states of that catalogue.
 
 The next provider-side action is to inspect ownership/indexing and the selected canonical in Search Console, submit the published sitemap, and repeat the fixed query after a confirmed crawl. No provider indexing or AI-citation result has been inferred from the HTTP checks.
+
+## Continued public verification
+
+**Observed:** 2026-12-05 03:52 Asia/Taipei. Productive UI release [4c35565](https://github.com/susuky/productive-ui/commit/4c355651ae9d87cfd12655d4dc489951106555a6).
+
+[All 11 maintained sitemap pages](published-release-4c35565.json) returned HTTP 200 with matching absolute canonical and Open Graph URLs, one description and visible-content JSON-LD. The new comparison page makes all original benchmark attempts and their separate later revisions available in readable HTML. The public Chrome check also records the actual installation clipboard text and the selected example surviving a page reload.
+
+[Search-provider retrieval observation](search-provider-observation.json), at 04:00 Asia/Taipei, records the exact branded queries and returned sources. Two exact-name/author queries returned no results from one provider; a second provider returned unrelated projects and an author profile, with no owned Productive UI result. The earlier Google browser observations remain the records for ordinary organic position.
+
+The resulting work queue is concrete: establish the owner's Search Console property, submit the 11-page sitemap, inspect the indexed canonical and crawl status, and repeat the recorded brand/category queries after a confirmed crawl. Record actual engine retrieval and answer citations alongside the public-page evidence as they become observable.
