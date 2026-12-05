@@ -1,5 +1,7 @@
 # productive-ui live baseline
 
+**Latest observation:** [17 live canonical pages, the seven-URL provider receipt and actual Google query](publication-22/README.md), December 5, 2026, 21:52 Asia/Taipei.
+
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 
 **Public URL:** https://susuky.github.io/productive-ui/
@@ -114,4 +116,8 @@ The [generated-site observation](index-policy-17/README.md) retains 16 maintaine
 
 ## Published follow-up — December 5, 2026, 15:59 Taipei
 
-[The current publication record](publication-19/README.md) includes sixteen live canonical pages, the nine changed-URL submission and its provider response, and the actual Google query observation. The Google observation records a traffic challenge and a null rank.
+[The publication-19 record](publication-19/README.md) includes sixteen live canonical pages, the nine changed-URL submission and its provider response, and the actual Google query observation. The Google observation records a traffic challenge and a null rank.
+
+## Seventeen-page publication — December 5, 2026, 21:52 Taipei
+
+[Publication 22](publication-22/README.md) records the deployed 7be558 revision: all 17 maintained HTML URLs returned HTTP 200 with matching canonical/social URLs and structured data. Its seven changed URLs received an IndexNow HTTP 200 response. The actual unquoted Google query returned a traffic challenge; organic rank remains null in that observation.
