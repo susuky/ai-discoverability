@@ -1,0 +1,33 @@
+{
+  "observedAt": "2026-12-05T17:51:33.318413+00:00",
+  "method": "Parse the exact prior committed publication HTML and the actual current public response with the same audit implementation. No external linked URL is fetched.",
+  "beforeSource": "https://github.com/susuky/productive-ui/blob/30618517c06e83e094aae76712bcd64a9c007d35/docs/cases/index.html",
+  "afterUrl": "https://susuky.github.io/productive-ui/cases/",
+  "afterFinalUrl": "https://susuky.github.io/productive-ui/cases/",
+  "afterHttpStatus": 200,
+  "afterRelease": "9ac80506b0fd67062ea0a911fbcbab5e967eab2d",
+  "observations": [
+    {
+      "phase": "before",
+      "localPreviewLinks": [
+        "http://127.0.0.1:5840/assets/daily-23-22/atlas-overview-after-1440x900.png"
+      ],
+      "fullSizeImageLinks": [
+        "https://susuky.github.io/productive-ui/assets/daily-23-22/atlas-overview-before-1440x900.png",
+        "https://susuky.github.io/productive-ui/assets/daily-23-22/atlas-overview-after-1440x900.png",
+        "http://127.0.0.1:5840/assets/daily-23-22/atlas-overview-after-1440x900.png"
+      ],
+      "serverHtmlTextCharacters": 7937
+    },
+    {
+      "phase": "after",
+      "localPreviewLinks": [],
+      "fullSizeImageLinks": [
+        "https://susuky.github.io/productive-ui/assets/daily-24-23/atlas-short-home-final-before-1440x900.png",
+        "https://susuky.github.io/productive-ui/assets/daily-24-23/atlas-short-home-final-after-1440x900.png",
+        "https://susuky.github.io/productive-ui/assets/daily-24-23/atlas-short-home-final-after-1440x900.png"
+      ],
+      "serverHtmlTextCharacters": 8861
+    }
+  ]
+}

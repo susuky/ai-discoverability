@@ -82,7 +82,7 @@ The repository includes a fictional project served through a real local HTTP ser
 
 [Reports and reproducible method](examples/fixture-benchmark/README.md)
 
-The [productive-ui live release](examples/productive-ui/README.md) includes the original public baseline, the published audit, exact follow-up of the original 12 URLs, the initial 10-page release and subsequent 11-, 12-, 13-, 14- and 16-page public verification, and actual Google observations. The bounded crawl findings changed from 15 to 5; the owned result remained absent from the eight inspected organic results for each query.
+The [Productive UI live case](examples/productive-ui/README.md) retains its original baseline and every later observation. Its [latest implementation](examples/productive-ui/publication-24/README.md) repairs an actual preview-only image link, verifies 18 public pages and records 16 passing tests. The original bounded crawl changed from 15 findings to 5; those historical reports and the eight-result Google inspections remain intact.
 
 ## Independent novice operation
 
@@ -112,7 +112,7 @@ The skill also includes an IndexNow sender for pages you actually added, changed
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-The response report records HTTP 200 as received and HTTP 202 as received with ownership validation pending. Add --dry-run to prepare the request without sending it. The [provider instructions](skills/ai-discoverability/references/providers.md) describe deployment and scope. The [latest live Productive UI submission](examples/productive-ui/indexnow-response-20261205-3.json) received HTTP 200 for eleven changed URLs. The earlier 13-URL HTTP 202 receipt and subsequent six-URL HTTP 200 receipt remain in the case record.
+The response report records HTTP 200 as received and HTTP 202 as received with ownership validation pending. Add --dry-run to prepare the request without sending it. The [provider instructions](skills/ai-discoverability/references/providers.md) describe deployment and scope. The [latest actual Productive UI receipt](examples/productive-ui/publication-24/indexnow-response-9ac805.json) is HTTP 200 for seven changed URLs. Earlier responses remain in the case record.
 
 ## Development
 

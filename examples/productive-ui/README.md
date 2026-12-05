@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [17 live canonical pages, the seven-URL provider receipt and actual Google query](publication-22/README.md), December 5, 2026, 21:52 Asia/Taipei.
+**Latest observation:** [18 live pages, a repaired preview-only image link, 16 passing tests and actual Google/IndexNow observations](publication-24/README.md).
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 

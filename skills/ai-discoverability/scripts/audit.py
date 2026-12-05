@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, deque
 from datetime import datetime, timezone
 from html.parser import HTMLParser
+from ipaddress import ip_address
 import json
 from pathlib import Path
 import re
@@ -243,6 +244,17 @@ def types_from_json(value):
     return []
 
 
+def local_preview_url(value):
+    host = (urlsplit(value).hostname or "").lower().rstrip(".")
+    if host == "localhost" or host.endswith(".localhost"):
+        return True
+    try:
+        address = ip_address(host)
+        return address.is_loopback or address.is_unspecified
+    except ValueError:
+        return False
+
+
 def html_report(response, groups, robots_response):
     parser = Page()
     parser.feed(response["body"])
@@ -269,6 +281,8 @@ def html_report(response, groups, robots_response):
             links.append({**link, "url": target})
         elif re.match(r"(?i)^(?:https?:|//)", link["href"].strip()):
             invalid_urls.append({"attribute": "a href", "value": link["href"]})
+    preview_links = [] if local_preview_url(response["final_url"]) else [
+        link["url"] for link in links if local_preview_url(link["url"])]
     policies = {bot: robots_policy(groups, bot, response["final_url"], robots_response["status"],
                                   robots_response["truncated"]) for bot in BOTS}
     google = directives(parser.meta, response["headers"], "googlebot")
@@ -280,7 +294,8 @@ def html_report(response, groups, robots_response):
             "robots_meta": {k: v for k, v in parser.meta.items() if k in ("robots", "googlebot", "bingbot")},
             "googlebot_directives": google, "googlebot_noindex": bool({"noindex", "none"} & set(google)),
             "googlebot_nosnippet": "nosnippet" in google or "max-snippet:0" in [d.replace(" ", "") for d in google],
-            "robots_policies": policies, "json_ld": structured, "links": links, "invalid_urls": invalid_urls}
+            "robots_policies": policies, "json_ld": structured, "links": links,
+            "local_preview_links": sorted(set(preview_links)), "invalid_urls": invalid_urls}
 
 
 def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
@@ -383,6 +398,9 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
             finding("review", "response_truncated", target, f"Analysis limited to {MAX_BYTES} response bytes.")
         if "title" not in page:
             continue
+        for preview_url in page["local_preview_links"]:
+            finding("fix", "local_preview_link", target,
+                    f"Public HTML links to {preview_url}; publish the intended relative or public URL and replay that action.")
         if not page["title"]:
             finding("fix", "missing_title", target, "Add a specific page title that identifies this page and its purpose.")
         if not any(page["description"]):

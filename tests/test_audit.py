@@ -13,6 +13,39 @@ spec.loader.exec_module(audit)
 
 
 class AuditFailures(unittest.TestCase):
+
+    def test_public_prerendered_image_link_uses_public_deployment_path(self):
+        body = ('<title>Case study</title><a id="full-size-link" '
+                'href="http://127.0.0.1:5840/assets/after.png">Open image</a>'
+                '<a href="../assets/after.png">After</a>'
+                '<a href="https://docs.example/guide">Guide</a>')
+        response = {"body": body, "final_url": "https://owner.github.io/project/cases/",
+                    "headers": {}}
+        robots = {"status": 404, "truncated": False}
+        before = audit.html_report(response, [], robots)
+        self.assertEqual(before["local_preview_links"],
+                         ["http://127.0.0.1:5840/assets/after.png"])
+        response["body"] = body.replace("http://127.0.0.1:5840/assets/after.png",
+                                        "../assets/after.png")
+        after = audit.html_report(response, [], robots)
+        self.assertEqual(after["local_preview_links"], [])
+        self.assertEqual(after["links"][0]["url"],
+                         "https://owner.github.io/project/assets/after.png")
+
+    def test_loopback_links_are_reported_only_on_public_pages(self):
+        urls = ["http://localhost:5840/image", "http://127.0.0.2/image",
+                "http://[::1]/image", "http://preview.localhost/image",
+                "http://0.0.0.0/image"]
+        body = "".join(f'<a href="{url}">Image</a>' for url in urls)
+        robots = {"status": 404, "truncated": False}
+        response = {"body": body, "final_url": "https://example.com/cases/",
+                    "headers": {}}
+        self.assertEqual(audit.html_report(response, [], robots)["local_preview_links"],
+                         sorted(urls))
+        response["final_url"] = "http://127.0.0.1:5840/cases/"
+        self.assertEqual(audit.html_report(response, [], robots)["local_preview_links"], [])
+        self.assertFalse(audit.local_preview_url("https://notlocalhost.example/image"))
+
     def test_real_http_before_after_closes_actual_defects(self):
         with FixtureServer() as site:
             before = audit.audit(site.origin + "/before/")

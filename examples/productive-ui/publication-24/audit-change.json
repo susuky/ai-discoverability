@@ -1,0 +1,9 @@
+{
+  "implementedAt": "2026-12-05T17:39:26.914764+00:00",
+  "observedDefect": "Productive UI case prerender serialized the full-size image link with the local preview origin.",
+  "finding": "local_preview_link",
+  "scope": "HTTP(S) anchors in initial HTML on a non-local observed origin. Local audits retain legitimate local links.",
+  "fix": "Preserve the source image attribute as the relative full-size destination before serializing the page.",
+  "productRelease": "9ac80506b0fd67062ea0a911fbcbab5e967eab2d",
+  "originalBenchmarkUnchanged": true
+}

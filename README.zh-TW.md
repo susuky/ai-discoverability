@@ -80,7 +80,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-另外附上 [productive-ui 正式網站基線](examples/productive-ui/README.md)，保留實際爬取範圍與結果。搜尋引擎觀察使用獨立證據紀錄。 最新正式網站檢查涵蓋 14 個頁面；6 個實際變更網址的 IndexNow 提交收到 HTTP 200，完整回應與 Google 驗證畫面紀錄各自保留。
+[Productive UI 正式網站案例](examples/productive-ui/README.md)保留原始基線、每輪實際修改、發布與搜尋觀察。最新版本檢查 18 個主要頁面，並修掉由本機預覽網址造成的公開圖片連結問題。
 
 ## 獨立新手操作
 
@@ -110,7 +110,7 @@ Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址�
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍，不發送通知。[部署與範圍說明](skills/ai-discoverability/references/providers.md)。 [Productive UI 的實際提交](examples/productive-ui/indexnow-response-20261205.json)包含 13 個更新網址，收到 HTTP 202，等待所有權驗證。
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-24/indexnow-response-9ac805.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
 
 ## 開發與重現
 
@@ -129,8 +129,8 @@ python3 tests/run_fixture_benchmark.py
 
 ## 真實網站發布紀錄
 
-[Productive UI 的完整案例](examples/productive-ui/README.md)保留發布前後稽核、原始 12 個 URL 的逐頁複查、最初 10 頁、後續 11、12 頁與目前 13 個 sitemap 頁面的實際 HTTP 與 metadata，以及 Google 搜尋觀察。相同 12 頁預算下，稽核發現由 15 項降至 5 項；兩次探索的 URL 集合隨導航更新而改變，完整涵蓋範圍都在報告內。兩個固定查詢各檢查 8 筆一般自然搜尋結果，發布後仍未出現自有網站或 repo。
+原始案例保留相同 12 頁預算下由 15 項降至 5 項的稽核結果、完整涵蓋範圍，以及兩個固定查詢各 8 筆自然搜尋結果的歷史觀察。
 
 ## 最新公開案例
 
-[Productive UI 十六頁公開版本](examples/productive-ui/README.md#current-sixteen-page-release-with-readable-initial-html)驗證正式網址、穩定 app 入口、148 組對照與不執行 JavaScript 的初始內容。Benchmark 主要內容由 120 增至 1,815 字元，11 組試驗列直接可讀，原有切換與盲評仍可操作。十一個變更網址的 IndexNow 回應為 HTTP 200；實際 Google 品牌查詢收到流量驗證頁，沒有新排名觀測。
+[最新 18 頁公開案例](examples/productive-ui/publication-24/README.md)提供真實修正前後 HTML：本機圖片連結 1→0；新檢查器的 16 項測試全部通過。七個實際變更網址收到 IndexNow HTTP 200 回執。最新直接 Google 品牌查詢仍顯示流量驗證頁，沒有可用的自然排名。
