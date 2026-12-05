@@ -71,16 +71,27 @@ At 2026-12-05 04:51:48 Asia/Taipei, the same unquoted `productive-ui` query (`hl
 
 The record keeps the original ten- and eleven-page releases separate. The current owner action is to submit the twelve-page sitemap in Search Console, inspect the crawled/indexed canonical and repeat the fixed Google query. The retained Google challenge observation remains the latest attempted query; this public HTTP verification adds no new rank or AI citation observation.
 
-## Current thirteen-page public release
+## Thirteen-page public release
 
 [Public response record](public-release-20261205-3.json) observes Productive UI release `447ccaf`: all thirteen maintained HTML pages, the sitemap, llms.txt and case-viewer data return HTTP 200. Each maintained page has a matching canonical and Open Graph URL, description and visible-content structured data. The added ordinary-request study exposes three working products, their original inputs, before/after evidence and the common evaluator result.
 
 The homepage now displays the current Atlas 13 and Kanso 11 captures alongside MEND ninth and Squoosh sixth. The earlier 10-, 11- and 12-page records remain frozen. Search Console ownership and sitemap submission are the next account actions; the latest Google attempt remains the recorded challenge, with no new organic rank or AI citation observed.
 
-## Current refinements and search follow-up
+## Thirteen-page refinement checkpoint and search follow-up
 
 [Public response record](public-release-20261205-4.json) observes release 6ae00b2: thirteen maintained HTML pages have successful responses, matching canonical/social URLs, descriptions and structured data. The published entry points show Atlas 14, Kanso 12, Squoosh 7 and the three ordinary-product refinements; case data includes 125 matched views.
 
 The [later unquoted productive-ui retrieval](search-provider-followup-6ae00b2.json) returned nine unrelated sources with no owned result. Its provider ordering is recorded separately from Google organic rank.
 
 The secure Search Console sign-in was [canceled](search-console-auth-cancelled.json); property verification, sitemap submission and URL inspection were not performed. The published site has a scoped IndexNow notification workflow. Its [actual 13-URL response](indexnow-response-20261205.json), at 2026-12-05 08:38:57 Asia/Taipei, is HTTP 202: received, with ownership validation pending. [Executed workflow](https://github.com/susuky/productive-ui/actions/runs/47455852120).
+
+
+## Current fourteen-page release and successful notification
+
+At **2026-12-05 09:40:03 Asia/Taipei**, the [public release observation](public-release-20261205-5.json) verified release 9747e96: fourteen maintained pages, unique titles, matching canonical/social URLs, descriptions and structured data. The public catalogue contains six products and 129 matched views; the added architecture study provides a native editable Excalidraw file, SVG, browser preview and its original task.
+
+The [same actual Google query](google-followup-9747e96.json), unquoted productive-ui with hl=en, gl=tw and pws=0, returned the traffic challenge. No new organic rank was observed. The earlier ordinary-result observations remain attached to their dates.
+
+The six changed canonical pages were then submitted once through the scoped workflow. The [actual provider response](indexnow-response-20261205-2.json) is **HTTP 200, received**, at **09:44:18 Asia/Taipei**. The unchanged URLs were omitted. [Workflow 47463214854](https://github.com/susuky/productive-ui/actions/runs/47463214854) retains the provider artifact. The earlier 13-URL HTTP 202 receipt is preserved separately.
+
+Search Console sign-in remains canceled; no account action is repeated in this follow-up. Provider indexing, Google position 1 and AI answer citations remain unobserved for this release.

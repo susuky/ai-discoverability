@@ -80,7 +80,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-另外附上 [productive-ui 正式網站基線](examples/productive-ui/README.md)，保留實際爬取範圍與結果。搜尋引擎觀察使用獨立證據紀錄。
+另外附上 [productive-ui 正式網站基線](examples/productive-ui/README.md)，保留實際爬取範圍與結果。搜尋引擎觀察使用獨立證據紀錄。 最新正式網站檢查涵蓋 14 個頁面；6 個實際變更網址的 IndexNow 提交收到 HTTP 200，完整回應與 Google 驗證畫面紀錄各自保留。
 
 ## 獨立新手操作
 
