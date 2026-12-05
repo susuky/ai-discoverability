@@ -37,6 +37,16 @@ Google treats redirects and canonical annotations as strong canonicalization sig
 
 Keep copy short. A paragraph answering the real question carries more information than repeating keywords across labels.
 
+## Give maintained pages clear search ownership
+
+An evidence-heavy site can publish many frozen experiments, raw application outputs and exported documents beside a small set of maintained answers. Use the existing route or sitemap inventory to decide which pages should become search entry points. Keep the informative benchmark, comparison and case pages indexable, with direct links to their original evidence.
+
+Apply noindex,follow to historical or incidental HTML that should remain directly accessible without becoming a competing search entry. For reproducibility sites, insert that directive into the generated publication so frozen source evidence remains intact. Use the existing HTML/build facilities; preserve doctypes, page behavior and downloadable outputs. A canonical annotation is appropriate for equivalent preferred URLs; use noindex for a document that should not appear as its own search result.
+
+Leave these pages crawlable: a robots.txt block can prevent Google from seeing the noindex directive. [Google noindex guidance](https://developers.google.com/search/docs/crawling-indexing/block-indexing).
+
+Build the actual deployment, mount its real base path and request every intended search entry. Verify successful responses, the expected canonical and absence of noindex. Open representative historical and exported pages in a browser to verify their received directive and working content. Repeat these checks on the published site. Keep observed search positions in the separate external-outcome record.
+
 ## Structured data
 
 Choose the type describing the actual entity. A source-code repository can use SoftwareSourceCode; a product offering may warrant another type. Add properties corresponding to facts exposed on the page. Keep entity URL/name/owner consistent with the source repository.

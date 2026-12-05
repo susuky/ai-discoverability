@@ -107,3 +107,7 @@ This result suggests a reusable implementation step: render the actual evidence 
 The actual unquoted productive-ui Google query at **2026-12-05 12:44:50 Asia/Taipei** returned a traffic challenge. [Exact query context](google-followup-668ee86.json) records no organic results and no new rank. Search Console sign-in remains canceled.
 
 The eleven genuinely changed canonical URLs were notified once. The [provider response](indexnow-response-20261205-3.json), at **12:46:24 Asia/Taipei**, is **HTTP 200, received**. [Executed workflow](https://github.com/susuky/productive-ui/actions/runs/47480344976). The earlier submissions and first organic-result observations remain intact.
+
+## Search entry points for an evidence-heavy site
+
+The [generated-site observation](index-policy-17/README.md) retains 16 maintained search entries while adding noindex,follow to 263 historical/test/export HTML pages. The build changes publication copies, preserving frozen source evidence. All current canonicals and representative browser-rendered artifacts were checked. This implementation lesson is now included in the skill; public verification and Google-query observations remain separate records.
