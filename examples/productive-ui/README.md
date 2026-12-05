@@ -111,3 +111,7 @@ The eleven genuinely changed canonical URLs were notified once. The [provider re
 ## Search entry points for an evidence-heavy site
 
 The [generated-site observation](index-policy-17/README.md) retains 16 maintained search entries while adding noindex,follow to 263 historical/test/export HTML pages. The build changes publication copies, preserving frozen source evidence. All current canonicals and representative browser-rendered artifacts were checked. This implementation lesson is now included in the skill; public verification and Google-query observations remain separate records.
+
+## Published follow-up — December 5, 2026, 15:59 Taipei
+
+[The current publication record](publication-19/README.md) includes sixteen live canonical pages, the nine changed-URL submission and its provider response, and the actual Google query observation. The Google observation records a traffic challenge and a null rank.
