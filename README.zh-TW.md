@@ -110,7 +110,7 @@ Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址�
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-24/indexnow-response-9ac805.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-31/indexnow-response-fbec87b.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
 
 ## 開發與重現
 
@@ -133,4 +133,4 @@ python3 tests/run_fixture_benchmark.py
 
 ## 最新公開案例
 
-[最新 18 頁公開案例](examples/productive-ui/publication-24/README.md)提供真實修正前後 HTML：本機圖片連結 1→0；新檢查器的 16 項測試全部通過。七個實際變更網址收到 IndexNow HTTP 200 回執。最新直接 Google 品牌查詢仍顯示流量驗證頁，沒有可用的自然排名。
+[最新 18 頁公開案例](examples/productive-ui/publication-31/README.md)記錄第31輪的公開部署、單一實際變更網址的 IndexNow HTTP 200 回執與直接 Google 品牌查詢。該次 Google 顯示流量驗證頁，自然排名維持未觀察，第一名驗收維持未達成。[前輪實作](examples/productive-ui/publication-24/README.md)保留本機圖片連結 1→0、完整前後 HTML、16 項通過測試與當時的七網址回執。

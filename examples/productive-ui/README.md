@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [18 live pages, a repaired preview-only image link, 16 passing tests and actual Google/IndexNow observations](publication-24/README.md).
+**Latest observation:** [Release 31: 18 verified public pages, the actual one-URL receipt and a new direct Google query](publication-31/README.md).
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 
