@@ -14,6 +14,8 @@ For a local preview, mount the output directory under the intended deployment pa
 
 Use the audit's status, redirects, headers, and server text alongside browser inspection. Little initial text is a signal to inspect rendered content and crawler accessibility. Choose server rendering, static generation, or prerendering when the key answer is otherwise absent for intended consumers. Preserve interaction.
 
+For a client-rendered evidence table or catalogue, generate the meaningful default content into the existing initial HTML. Keep the same data and visible claims for people and crawlers. Preserve the page metadata, make ordinary links useful before scripts run, and replay selection, filtering and downloads after the interactive code starts. Compare the actual main content with JavaScript disabled before and after; a character count supports inspection of the answer that became accessible.
+
 Google processes JavaScript through crawling, rendering, and indexing; server rendering also helps consumers that do not execute scripts. [Google JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 
 Verify live statuses of removed pages and broken links. Avoid routing missing URLs to an unrelated 200 page. For login-required applications, improve public product/help pages and preserve private account content.

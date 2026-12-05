@@ -86,7 +86,7 @@ The [later unquoted productive-ui retrieval](search-provider-followup-6ae00b2.js
 The secure Search Console sign-in was [canceled](search-console-auth-cancelled.json); property verification, sitemap submission and URL inspection were not performed. The published site has a scoped IndexNow notification workflow. Its [actual 13-URL response](indexnow-response-20261205.json), at 2026-12-05 08:38:57 Asia/Taipei, is HTTP 202: received, with ownership validation pending. [Executed workflow](https://github.com/susuky/productive-ui/actions/runs/47455852120).
 
 
-## Current fourteen-page release and successful notification
+## Fourteen-page release and successful notification
 
 At **2026-12-05 09:40:03 Asia/Taipei**, the [public release observation](public-release-20261205-5.json) verified release 9747e96: fourteen maintained pages, unique titles, matching canonical/social URLs, descriptions and structured data. The public catalogue contains six products and 129 matched views; the added architecture study provides a native editable Excalidraw file, SVG, browser preview and its original task.
 
@@ -95,3 +95,15 @@ The [same actual Google query](google-followup-9747e96.json), unquoted productiv
 The six changed canonical pages were then submitted once through the scoped workflow. The [actual provider response](indexnow-response-20261205-2.json) is **HTTP 200, received**, at **09:44:18 Asia/Taipei**. The unchanged URLs were omitted. [Workflow 47463214854](https://github.com/susuky/productive-ui/actions/runs/47463214854) retains the provider artifact. The earlier 13-URL HTTP 202 receipt is preserved separately.
 
 Search Console sign-in remains canceled; no account action is repeated in this follow-up. Provider indexing, Google position 1 and AI answer citations remain unobserved for this release.
+
+## Current sixteen-page release with readable initial HTML
+
+Release [668ee86](https://github.com/susuky/productive-ui/commit/668ee869487232565ac80a7ff1e673cbc5611e5d) publishes sixteen canonical routes, three stable working-app addresses and 148 matched product views. [The public response record](public-release-20261205-6.json) verifies every route returns HTTP 200 with matching canonical/social URLs and individual descriptions. GitHub Check, install-branch publication and the site workflow all succeeded.
+
+The main content of the benchmark page previously contained only 120 readable characters without JavaScript. Its [published initial HTML](static-arena-20261205.json) now contains 1,815 characters and all eleven unchanged trial rows. Trial links open raw observations when scripts are disabled; the same links select the corresponding run when scripts are enabled. Blind-pair interaction was replayed. The [case catalogue](static-cases-20261205.json) likewise includes the current change, checks and source report in its initial response while preserving interactive product selection.
+
+This result suggests a reusable implementation step: render the actual evidence content into the existing public page, then operate the enhanced controls again. Preserve the original data, source links and publication metadata. The initial-content measurement describes access to the evidence; the separate provider observations below record external discovery.
+
+The actual unquoted productive-ui Google query at **2026-12-05 12:44:50 Asia/Taipei** returned a traffic challenge. [Exact query context](google-followup-668ee86.json) records no organic results and no new rank. Search Console sign-in remains canceled.
+
+The eleven genuinely changed canonical URLs were notified once. The [provider response](indexnow-response-20261205-3.json), at **12:46:24 Asia/Taipei**, is **HTTP 200, received**. [Executed workflow](https://github.com/susuky/productive-ui/actions/runs/47480344976). The earlier submissions and first organic-result observations remain intact.
