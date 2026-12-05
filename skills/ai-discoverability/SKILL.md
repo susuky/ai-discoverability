@@ -66,7 +66,7 @@ Continue through deployment when already authorized. Otherwise finish the build,
 
 After deployment, fetch the public URLs again and run the same audit into after.json and after.md. For a local-only task, repeat against the same preview and label the evidence accordingly. Inspect desktop and mobile in a browser for broken navigation, displaced primary actions, and unexpected content differences. If rendered and raw responses disagree, inspect the actual document response and reload with browser cache disabled; retain the failed observation. Record the release or preview and observed time.
 
-Compare the fields that motivated the change. Report remaining issues within the crawl coverage. Check provider ownership/indexing tools if available, including current account-level AI inclusion settings. Submit genuinely changed canonical URLs through the site's established indexing workflow when authorized; record the provider response.
+Compare the fields that motivated the change. Report remaining issues within the crawl coverage. Check provider ownership/indexing tools if available, including current account-level AI inclusion settings. Submit genuinely changed canonical URLs through the site's established indexing workflow when authorized; record the provider response. For IndexNow, use [submit_indexnow.py](scripts/submit_indexnow.py) with the deployed key location and an explicit file of changed URLs. Read the provider's response before reporting receipt; retain a pending validation or rejection exactly as returned.
 
 ## 5. Measure, then iterate
 

@@ -76,3 +76,11 @@ The record keeps the original ten- and eleven-page releases separate. The curren
 [Public response record](public-release-20261205-3.json) observes Productive UI release `447ccaf`: all thirteen maintained HTML pages, the sitemap, llms.txt and case-viewer data return HTTP 200. Each maintained page has a matching canonical and Open Graph URL, description and visible-content structured data. The added ordinary-request study exposes three working products, their original inputs, before/after evidence and the common evaluator result.
 
 The homepage now displays the current Atlas 13 and Kanso 11 captures alongside MEND ninth and Squoosh sixth. The earlier 10-, 11- and 12-page records remain frozen. Search Console ownership and sitemap submission are the next account actions; the latest Google attempt remains the recorded challenge, with no new organic rank or AI citation observed.
+
+## Current refinements and search follow-up
+
+[Public response record](public-release-20261205-4.json) observes release 6ae00b2: thirteen maintained HTML pages have successful responses, matching canonical/social URLs, descriptions and structured data. The published entry points show Atlas 14, Kanso 12, Squoosh 7 and the three ordinary-product refinements; case data includes 125 matched views.
+
+The [later unquoted productive-ui retrieval](search-provider-followup-6ae00b2.json) returned nine unrelated sources with no owned result. Its provider ordering is recorded separately from Google organic rank.
+
+The secure Search Console sign-in was [canceled](search-console-auth-cancelled.json); property verification, sitemap submission and URL inspection were not performed. The published site has a scoped IndexNow notification workflow. Its [actual 13-URL response](indexnow-response-20261205.json), at 2026-12-05 08:38:57 Asia/Taipei, is HTTP 202: received, with ownership validation pending. [Executed workflow](https://github.com/susuky/productive-ui/actions/runs/47455852120).

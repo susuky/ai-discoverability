@@ -104,6 +104,14 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 工作流程會保留既有訓練偏好、檢查搜尋存取；有帳號存取時，讀取目前 AI 納入設定。可選的 agent 導覽檔依實際使用情境測量效果。[服務差異](skills/ai-discoverability/references/providers.md)
 
+## 通知搜尋引擎頁面更新
+
+Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址放入 changed-urls.txt，每行一個；key-location 使用已部署在網站授權路徑內的金鑰檔：
+
+    python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
+
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍，不發送通知。[部署與範圍說明](skills/ai-discoverability/references/providers.md)。 [Productive UI 的實際提交](examples/productive-ui/indexnow-response-20261205.json)包含 13 個更新網址，收到 HTTP 202，等待所有權驗證。
+
 ## 開發與重現
 
 ```bash

@@ -36,7 +36,11 @@ Review current Bing guidance when changing grounding/training preferences. Use B
 
 IndexNow announces genuinely added, updated, or removed URLs to participating engines. Verify the live ownership key and URL scope first. A subdirectory key authorizes URLs under its path when supplied through keyLocation. Record HTTP 200 as received; HTTP 202 indicates pending ownership validation. [IndexNow protocol](https://www.indexnow.org/documentation)
 
-Submit actual changes, using the site's established workflow.
+Submit actual changes, using the site's established workflow. The bundled sender reads a deployed ownership key and the explicit changed URL list:
+
+    python3 "$SKILL_DIR/scripts/submit_indexnow.py" --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output discoverability-evidence/indexnow-response.json
+
+Use --dry-run to inspect the selected URL scope without sending a notification. Use --sitemap for a URL sitemap only when every listed page was added or changed. The sender saves the exact HTTP status and response, and does not automatically retry. Keep receipt, indexing, search position and AI citations as individually observed fields.
 
 ## Optional agent navigation
 

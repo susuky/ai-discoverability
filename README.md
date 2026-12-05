@@ -106,6 +106,14 @@ The references link directly to Google, Bing, OpenAI, Anthropic, IndexNow, and t
 
 The workflow preserves training preferences while examining search access, checks current account-level AI settings when available, and treats optional agent navigation as a consumer-specific experiment. [Provider reference](skills/ai-discoverability/references/providers.md)
 
+## Notify participating search engines
+
+The skill also includes an IndexNow sender for pages you actually added, changed or removed. Put those URLs in changed-urls.txt, one per line, and use a key file already hosted under the site's authorized path:
+
+    python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
+
+The response report records HTTP 200 as received and HTTP 202 as received with ownership validation pending. Add --dry-run to prepare the request without sending it. The [provider instructions](skills/ai-discoverability/references/providers.md) describe deployment and scope. The [live Productive UI submission](examples/productive-ui/indexnow-response-20261205.json) received HTTP 202 for 13 changed URLs; ownership validation was pending.
+
 ## Development
 
 ```bash
