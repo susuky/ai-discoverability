@@ -1,0 +1,26 @@
+https://susuky.github.io/productive-ui/ True
+https://susuky.github.io/productive-ui/about/ True
+https://susuky.github.io/productive-ui/install/ True
+https://susuky.github.io/productive-ui/evidence/ True
+https://susuky.github.io/productive-ui/arena/ True
+https://susuky.github.io/productive-ui/cases/ True
+https://susuky.github.io/productive-ui/demo/ True
+https://susuky.github.io/productive-ui/studies/margin/ True
+https://susuky.github.io/productive-ui/studies/festival/ True
+https://susuky.github.io/productive-ui/studies/squoosh/ True
+https://susuky.github.io/productive-ui/compare/ True
+https://susuky.github.io/productive-ui/apps/mend/ True
+https://susuky.github.io/productive-ui/studies/current-input/ True
+https://susuky.github.io/productive-ui/studies/editable-diagram/ True
+https://susuky.github.io/productive-ui/apps/coffee-notes/ True
+https://susuky.github.io/productive-ui/apps/release-queue/ True
+https://susuky.github.io/productive-ui/studies/figma-handoff/ True
+https://susuky.github.io/productive-ui/studies/plain-brief-native/ True
+https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/ True
+https://susuky.github.io/productive-ui/work/ True
+https://susuky.github.io/productive-ui/studies/plain-brief-photography/ True
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/examples/productive-ui/publication-91/observe-public.py", line 25, in <module>
+    result=m.fetch(base+name,timeout=30);(O/(name+'.observation.json')).write_text(json.dumps({'url':base+name,'status':result['status'],'characters':len(result['body']),'mentionsWorkGallery':'/work/' in result['body'],'mentionsSkill':'productive-ui' in result['body'],'body':result['body']},ensure_ascii=False,indent=2)+'\n');assert result['status']==200
+                                                                                                                                                                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
