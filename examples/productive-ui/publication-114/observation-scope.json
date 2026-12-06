@@ -1,0 +1,46 @@
+{
+  "preparedAt": "2026-12-06T21:30:46.841690+00:00",
+  "sourceCommit": "d724f3ccd43e3a7c57f68321a2dcc1beda29ef98",
+  "method": "Same packaged parser and21-route public-response checks as publication91; current release markers and8exact source links. Same12-page bounded crawl runs separately.",
+  "expectedReleaseMarkers": {
+    "work/": [
+      "stillwork43.jpg",
+      "manri9.jpg",
+      "bookshop7.jpg",
+      "kanso105-writing.png",
+      "atlas104.png"
+    ],
+    "demo/": [
+      "integration109"
+    ],
+    "studies/plain-brief-photography/": [
+      "integration109",
+      "owner-config.js"
+    ],
+    "studies/plain-brief-bookshop/": [
+      "refinement-7/",
+      "bookshop-refinement-7-offline.zip"
+    ],
+    "compare/": [
+      "kanso-cold-106/phase2.md",
+      "skill-evolution-114/README.md",
+      "436 matched real-product views"
+    ],
+    "cases/": [
+      "88.5",
+      "iteration-104/README.md"
+    ]
+  },
+  "exactPublishedEvidencePaths": [
+    "docs/reviews/v08/skill-evolution-114/README.md",
+    "docs/reviews/v08/skill-evolution-114/source.patch",
+    "evidence/v08/skill-evolution-114/verification.json",
+    "evidence/v08/skill-evolution-114/installed-cli-probes.json",
+    "docs/reviews/v08/kanso-cold-106/phase2.md",
+    "evidence/v08/kanso-cold-106/phase2/novice-final-result.json",
+    "docs/reviews/v08/release-checks/integration-108/README.md",
+    "docs/reviews/v08/kanso-evolution-105/INTEGRATION.md"
+  ],
+  "previousObservation": "../publication-91/README.md",
+  "googleMeasurement": "Previous successful direct Google observation is retained at../publication-91/google-ui-observation.json; no new rank assigned by HTTP audit."
+}

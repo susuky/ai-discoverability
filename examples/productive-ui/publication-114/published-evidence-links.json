@@ -1,0 +1,62 @@
+{
+  "observedAt": "2026-12-06T21:30:59.774266+00:00",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/docs/reviews/v08/skill-evolution-114/README.md",
+      "status": 200,
+      "bytes": 5330,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/docs/reviews/v08/skill-evolution-114/source.patch",
+      "status": 200,
+      "bytes": 5060,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/evidence/v08/skill-evolution-114/verification.json",
+      "status": 200,
+      "bytes": 1073,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/evidence/v08/skill-evolution-114/installed-cli-probes.json",
+      "status": 200,
+      "bytes": 23650,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/docs/reviews/v08/kanso-cold-106/phase2.md",
+      "status": 200,
+      "bytes": 23234,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/evidence/v08/kanso-cold-106/phase2/novice-final-result.json",
+      "status": 200,
+      "bytes": 225112,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/docs/reviews/v08/release-checks/integration-108/README.md",
+      "status": 200,
+      "bytes": 8555,
+      "error": null,
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/susuky/productive-ui/d724f3ccd43e3a7c57f68321a2dcc1beda29ef98/docs/reviews/v08/kanso-evolution-105/INTEGRATION.md",
+      "status": 200,
+      "bytes": 4471,
+      "error": null,
+      "truncated": false
+    }
+  ],
+  "allPassed": true
+}
