@@ -55,6 +55,11 @@ Choose the type describing the actual entity. A source-code repository can use S
 
 The CLI checks JSON syntax and reports types. Inspect meaning yourself; use the provider's feature-specific validator for a supported rich result. Google's policies require markup to reflect visible, relevant, accurate content. [Structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
 
+
+Use the site's actual ownership scope when choosing identity markup. Google site names are supported at a domain or subdomain home page. For a project published under a path such as /product/, describe the project with its appropriate entity type and canonical URL. Use the real repository or package spelling as alternateName when it is an established alias. Productive UI's published SoftwareSourceCode node already uses Productive UI, productive-ui and its source repository consistently.
+
+For a domain-level site-name request, keep name, url and any genuine alternateName in the existing WebSite node and align visible site naming. Validate that feature against [Google's site-name guidance](https://developers.google.com/search/docs/appearance/site-names); use the fixed organic-result observation to assess the ranking target.
+
 ## Original evidence
 
 Build evidence from a working example, measured benchmark, documented migration, observed user task, or annotated comparison:

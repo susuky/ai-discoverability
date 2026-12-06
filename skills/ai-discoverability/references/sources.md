@@ -11,6 +11,7 @@ Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages dur
 | Crawl policies | [Robots specification](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec) | Scope and rules |
 | Canonical identity | [Canonical documentation](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) | Preferred URLs |
 | JavaScript | [JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) | HTML and rendering |
+| Site names | [Google site-name guidance](https://developers.google.com/search/docs/appearance/site-names) | Domain/subdomain scope and actual alternate names |
 | Structured data | [Policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) | Visible-content agreement |
 | OpenAI | [Crawler docs](https://developers.openai.com/api/docs/bots) | Search/training/user visits |
 | Anthropic | [Crawler docs](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) | Search/training/user visits |
