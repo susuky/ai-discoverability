@@ -62,6 +62,8 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 | --output report.json | 儲存詳細證據，預設輸出至終端機 |
 | --markdown report.md | 另存可讀報告 |
 
+檢查器會分別判讀 Google 與 Bing 的索引及摘要控制，包含各自的 meta tag 與 HTTP header。[Bing 控制回歸案例](examples/bing-controls/README.md)保留原始 3 個失敗與完整通過測試。
+
 檢查器會讀取範圍內文件連結、最多三份 sitemap，以及來源根目錄的 robots.txt；保留 HTTP headers、redirects 與尚未檢查的網址。初始 HTML 與實際渲染畫面由不同步驟觀察，agent 會用瀏覽器檢查互動與主要操作。
 
 成功產出可連線頁面的報告時 exit code 為 0；參數錯誤或起始頁無法取得時為 2。報告中的 error、fix、review 是處理優先順序，判斷時一起看頁面用途與實際證據。

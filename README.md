@@ -64,6 +64,8 @@ Useful options:
 | --output report.json | Save detailed evidence; defaults to stdout |
 | --markdown report.md | Save a readable report |
 
+The CLI reports Google's and Bing's index/snippet directives independently, including bot-specific meta tags and response headers. [Bing control regression](examples/bing-controls/README.md) preserves the original three failures and the complete passing test run.
+
 The CLI follows in-scope document links and up to three sitemap documents. It fetches origin-root robots.txt, preserves response headers and redirects, and records unvisited URLs. It reads initial server HTML; use the agent's browser for rendered content and real user tasks.
 
 A successful report exits 0 even when it contains findings. An invalid input or unavailable entry exits 2. Findings use error, fix, and review labels; inspect the actual fact and the page's intended role.

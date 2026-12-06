@@ -1,6 +1,6 @@
 # Primary sources
 
-Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages during live work.
+Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages during live work. Bing response directives and transition dates rechecked **2026-12-06 UTC**.
 
 | Area | Primary source | Decision |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages dur
 | OpenAI | [Crawler docs](https://developers.openai.com/api/docs/bots) | Search/training/user visits |
 | Anthropic | [Crawler docs](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) | Search/training/user visits |
 | Bing | [Webmaster guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) | Indexing and grounding |
+| Bing previews | [Snippet controls](https://blogs.bing.com/webmaster/2020/4/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing/) | Meta/header preview directives |
 | Bing controls | [AI preferences](https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d) | Grounding/training settings |
 | Changed URLs | [IndexNow protocol](https://www.indexnow.org/documentation) | Ownership and receipts |
 | Agent navigation | [llms.txt proposal](https://llmstxt.org/) | Optional content index |

@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-06T06:35:35.523095+00:00",
+  "request": {
+    "url": "http://127.0.0.1:37611/before/",
+    "scope": "/before/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.1",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:37611/robots.txt",
+    "final_url": "http://127.0.0.1:37611/robots.txt",
+    "status": 404,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [],
+    "body_excerpt": ""
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:37611/before/sitemap.xml",
+      "final_url": "http://127.0.0.1:37611/before/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:37611/before/",
+        "http://127.0.0.1:37611/before/guide.html"
+      ],
+      "kind": "urlset",
+      "loc_count": 2,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:37611/before/",
+      "final_url": "http://127.0.0.1:37611/before/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Sun, 06 Dec 2026 06:35:35 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "x-robots-tag": [
+          "googlebot: noindex"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "",
+      "description": [],
+      "canonical": [],
+      "lang": "",
+      "h1_text": "Lumen",
+      "server_html_text_characters": 45,
+      "server_html_text_excerpt": "Lumen Build better. Get started Documentation",
+      "social_metadata": {},
+      "robots_meta": {
+        "robots": [
+          "index,follow"
+        ]
+      },
+      "googlebot_directives": [
+        "follow",
+        "index",
+        "noindex"
+      ],
+      "googlebot_noindex": true,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [
+        "follow",
+        "index"
+      ],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [
+        {
+          "valid_json": false,
+          "error": "Expecting property name enclosed in double quotes: line 1 column 31 (char 30)"
+        }
+      ],
+      "links": [
+        {
+          "href": "guide.html",
+          "rel": "",
+          "url": "http://127.0.0.1:37611/before/guide.html"
+        },
+        {
+          "href": "missing.html",
+          "rel": "",
+          "url": "http://127.0.0.1:37611/before/missing.html"
+        }
+      ],
+      "local_preview_links": [],
+      "invalid_urls": []
+    },
+    {
+      "url": "http://127.0.0.1:37611/before/guide.html",
+      "final_url": "http://127.0.0.1:37611/before/guide.html",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Sun, 06 Dec 2026 06:35:35 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "title": "Lumen",
+      "description": [],
+      "canonical": [],
+      "lang": "",
+      "h1_text": "Get started",
+      "server_html_text_characters": 35,
+      "server_html_text_excerpt": "Get started Install the skill. Home",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "robots.txt returned 404",
+          "matched_rules": []
+        }
+      },
+      "json_ld": [],
+      "links": [
+        {
+          "href": "./",
+          "rel": "",
+          "url": "http://127.0.0.1:37611/before/"
+        }
+      ],
+      "local_preview_links": [],
+      "invalid_urls": []
+    },
+    {
+      "url": "http://127.0.0.1:37611/before/missing.html",
+      "final_url": "http://127.0.0.1:37611/before/missing.html",
+      "status": 404,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Sun, 06 Dec 2026 06:35:35 GMT"
+        ],
+        "content-type": [
+          "text/plain"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": false
+    }
+  ],
+  "findings": [
+    {
+      "level": "fix",
+      "code": "missing_title",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Add a specific page title that identifies this page and its purpose."
+    },
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "error",
+      "code": "googlebot_noindex",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Remove the applicable noindex only if this is intended to be a public search landing page."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    },
+    {
+      "level": "fix",
+      "code": "invalid_json_ld",
+      "url": "http://127.0.0.1:37611/before/",
+      "detail": "Repair JSON syntax and validate visible-content agreement with the relevant provider tool."
+    },
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "http://127.0.0.1:37611/before/guide.html",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "http://127.0.0.1:37611/before/guide.html",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:37611/before/guide.html",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    },
+    {
+      "level": "error",
+      "code": "broken_internal_url",
+      "url": "http://127.0.0.1:37611/before/missing.html",
+      "detail": "HTTP 404 from a discovered in-scope URL."
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 3,
+    "discovered_document_urls": 3,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

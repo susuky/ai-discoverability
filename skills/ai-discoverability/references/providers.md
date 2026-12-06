@@ -32,7 +32,9 @@ Anthropic documents robots controls for each. Its October 2026 update adds an ev
 
 ## Bing and IndexNow
 
-Review current Bing guidance when changing grounding/training preferences. Use Bing Webmaster Tools for actual indexing and available AI performance observations. [Webmaster guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) · [AI preferences](https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d)
+Inspect generic robots rules and Bing-specific meta/X-Robots-Tag directives. The audit exposes bingbot_directives, bingbot_noindex and bingbot_nosnippet separately from Google's fields. Bing noindex excludes a page from search and Copilot; nosnippet or max-snippet:0 restricts preview text. Inspect noarchive and nocache when diagnosing content use in Copilot, preserving the owner's training choices. Use Bing Webmaster Tools for actual indexing and available AI performance observations. [Webmaster guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) · [Snippet controls](https://blogs.bing.com/webmaster/2020/4/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing/)
+
+Bing control dates rechecked 2026-12-06 UTC: Microsoft starts honoring the new AI Training and AI Grounding preferences on 2027-02-01 as it crawls. Record their literal values now; use the provider's effective date and crawl observations when assessing their effect. For a site using noarchive/nocache, follow the published transition dates and current owner settings. Preserve a training opt-out when changing grounding access. [AI preferences and transition](https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d)
 
 IndexNow announces genuinely added, updated, or removed URLs to participating engines. Verify the live ownership key and URL scope first. A subdirectory key authorizes URLs under its path when supplied through keyLocation. Record HTTP 200 as received; HTTP 202 indicates pending ownership validation. [IndexNow protocol](https://www.indexnow.org/documentation)
 

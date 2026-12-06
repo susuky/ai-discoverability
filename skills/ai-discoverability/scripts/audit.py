@@ -226,7 +226,8 @@ def directives(meta, headers, bot):
             piece = piece.strip().lower()
             # A colon inside a directive (e.g. max-snippet: 0) does not start a bot scope.
             if ":" in piece and piece.split(":", 1)[0].strip() not in (
-                    "max-snippet", "max-image-preview", "max-video-preview", "unavailable_after"):
+                    "max-snippet", "max-image-preview", "max-video-preview", "unavailable_after",
+                    "ai-training", "ai-grounding"):
                 possible, piece = piece.split(":", 1)
                 agent = possible.strip()
             if agent in (None, bot.lower()):
@@ -286,6 +287,7 @@ def html_report(response, groups, robots_response):
     policies = {bot: robots_policy(groups, bot, response["final_url"], robots_response["status"],
                                   robots_response["truncated"]) for bot in BOTS}
     google = directives(parser.meta, response["headers"], "googlebot")
+    bing = directives(parser.meta, response["headers"], "bingbot")
     text = compact(parser.text)
     return {"title": compact(parser.title), "description": parser.meta.get("description", []),
             "canonical": canonical, "lang": parser.lang, "h1_text": compact(parser.h1),
@@ -294,6 +296,8 @@ def html_report(response, groups, robots_response):
             "robots_meta": {k: v for k, v in parser.meta.items() if k in ("robots", "googlebot", "bingbot")},
             "googlebot_directives": google, "googlebot_noindex": bool({"noindex", "none"} & set(google)),
             "googlebot_nosnippet": "nosnippet" in google or "max-snippet:0" in [d.replace(" ", "") for d in google],
+            "bingbot_directives": bing, "bingbot_noindex": "noindex" in bing,
+            "bingbot_nosnippet": "nosnippet" in bing or "max-snippet:0" in [d.replace(" ", "") for d in bing],
             "robots_policies": policies, "json_ld": structured, "links": links,
             "local_preview_links": sorted(set(preview_links)), "invalid_urls": invalid_urls}
 
@@ -413,6 +417,10 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
             finding("error", "googlebot_noindex", target, "Remove the applicable noindex only if this is intended to be a public search landing page.")
         if page["googlebot_nosnippet"]:
             finding("review", "googlebot_snippet_restricted", target, "Inspect intended preview policy and Search generative-AI eligibility.")
+        if page["bingbot_noindex"]:
+            finding("error", "bingbot_noindex", target, "Remove the applicable noindex only if this is intended to appear in Bing search or Copilot.")
+        if page["bingbot_nosnippet"]:
+            finding("review", "bingbot_snippet_restricted", target, "Inspect intended Bing preview policy and the content available for Copilot citations.")
         for bot in BOTS[:4]:
             if page["robots_policies"][bot]["allowed"] is False:
                 finding("review", "crawler_disallowed", target, f"{bot}: " + "; ".join(page["robots_policies"][bot]["matched_rules"]))
