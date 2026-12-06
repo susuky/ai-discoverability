@@ -82,7 +82,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-[Productive UI 正式網站案例](examples/productive-ui/README.md)保留原始基線、每輪實際修改、發布與搜尋觀察。最新版本檢查 18 個主要頁面與 376 組產品對照；12 頁預算的實際爬取得到 0 項 finding，所有已讀與未讀網址均保留。
+[Productive UI 正式網站案例](examples/productive-ui/README.md)保留原始基線與每輪觀察。[最新紀錄](examples/productive-ui/publication-70/README.md)涵蓋 19 個正式頁面、399 組產品對照；相同 12 頁爬取範圍得到 0 項 finding，並保存五個更新網址的接收回執與兩個原始 Google 查詢。這輪也修正了五個只在工作目錄可讀的證據連結，讓對應來源公開可讀。
 
 ## 獨立新手操作
 
@@ -112,7 +112,7 @@ Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址�
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-40/indexnow-response-4171186.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-70/indexnow-response-70.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
 
 ## 開發與重現
 

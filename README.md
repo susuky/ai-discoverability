@@ -84,7 +84,7 @@ The repository includes a fictional project served through a real local HTTP ser
 
 [Reports and reproducible method](examples/fixture-benchmark/README.md)
 
-The [Productive UI live case](examples/productive-ui/README.md) retains its original baseline and every later observation. Its [latest public record](examples/productive-ui/publication-40/README.md) verifies 18 maintained pages and 376 paired product views, records 0 findings in the same 12-page crawl, retains a six-URL notification and repeats the exact original Google query. It also links the subsequent independently detected first-document failure and its operated repair. The [preceding implementation](examples/productive-ui/publication-24/README.md) retains the preview-only image-link repair and 16 passing tests. The eight-result Google inspections remain intact.
+The [Productive UI live case](examples/productive-ui/README.md) retains its original baseline and every later observation. Its [latest public record](examples/productive-ui/publication-70/README.md) verifies 19 maintained pages and 399 matched product views, records 0 findings in the same 12-page crawl, retains the five-URL notification and repeats both original Google queries. The record also documents a release defect: five evidence links worked only in the working directory until their exact source artifacts were published at stable paths. The [preceding release](examples/productive-ui/publication-40/README.md) and all original ranking observations remain intact.
 
 ## Independent novice operation
 
