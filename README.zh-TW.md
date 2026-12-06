@@ -80,7 +80,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-[Productive UI 正式網站案例](examples/productive-ui/README.md)保留原始基線、每輪實際修改、發布與搜尋觀察。最新版本檢查 18 個主要頁面，並修掉由本機預覽網址造成的公開圖片連結問題。
+[Productive UI 正式網站案例](examples/productive-ui/README.md)保留原始基線、每輪實際修改、發布與搜尋觀察。最新版本檢查18個主要頁面；12頁預算的實際爬取得到0個finding，所有已讀與未讀網址均保留。
 
 ## 獨立新手操作
 
@@ -110,7 +110,7 @@ Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址�
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-31/indexnow-response-fbec87b.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-34/indexnow-response-e99f8b1.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
 
 ## 開發與重現
 
@@ -133,4 +133,4 @@ python3 tests/run_fixture_benchmark.py
 
 ## 最新公開案例
 
-[最新 18 頁公開案例](examples/productive-ui/publication-31/README.md)記錄第31輪的公開部署、單一實際變更網址的 IndexNow HTTP 200 回執與直接 Google 品牌查詢。該次 Google 顯示流量驗證頁，自然排名維持未觀察，第一名驗收維持未達成。[前輪實作](examples/productive-ui/publication-24/README.md)保留本機圖片連結 1→0、完整前後 HTML、16 項通過測試與當時的七網址回執。
+[最新 18 頁公開案例](examples/productive-ui/publication-34/README.md)記錄第34輪的公開部署、12頁爬取的0個finding、單一實際變更網址的 IndexNow HTTP200回執與直接Google品牌查詢。該次 Google 顯示流量驗證頁，自然排名維持未觀察，第一名驗收維持未達成。[前輪實作](examples/productive-ui/publication-24/README.md)保留本機圖片連結 1→0、完整前後 HTML、16 項通過測試與當時的七網址回執。

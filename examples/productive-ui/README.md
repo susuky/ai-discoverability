@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [Release 31: 18 verified public pages, the actual one-URL receipt and a new direct Google query](publication-31/README.md).
+**Latest observation:** [Release 34: 18 verified public pages, a 12-page crawl with 0 findings, the actual one-URL receipt and a direct Google query](publication-34/README.md).
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 
