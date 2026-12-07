@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [Release 114: 21 public routes, 436 matched views, 12-page crawl with 0 findings,162discovered documents and the original Google outcomes](publication-114/README.md). [Previous release91](publication-91/README.md) and [release70](publication-70/README.md) remain available.
+**Latest observation:** [Release154: six desktop/phone views, six complete installed Skill files, seven source/download deliveries and current original review citations](publication-154/README.md). [Release114's route/crawl](publication-114/README.md), [release91](publication-91/README.md) and [release70](publication-70/README.md) retain their exact inputs and observations.
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 

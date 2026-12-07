@@ -84,7 +84,7 @@ The repository includes a fictional project served through a real local HTTP ser
 
 [Reports and reproducible method](examples/fixture-benchmark/README.md)
 
-The [Productive UI live case](examples/productive-ui/README.md) retains its baseline and every later observation. Its [latest public record](examples/productive-ui/publication-114/README.md) verifies 21 maintained canonical pages and 436 matched views, with 0 findings in the same 12-page bounded crawl (162 discovered URLs, 150 unvisited) and 8 readable exact-version replay/report sources. All three site workflows succeeded. The last successful direct Google page contains 8 organic entries with the target absent; the later attempt displays verification. The [previous public record and notification receipt](examples/productive-ui/publication-91/README.md) remain intact.
+The [Productive UI live case](examples/productive-ui/README.md) retains its baseline and every observation. Its [latest public record](examples/productive-ui/publication-154/README.md) operates comparison, evidence and gallery at desktop/phone widths, verifies six installed Skill files and seven complete source/download deliveries. Current independent scores are linked in initial HTML and the agent navigation index; all three release workflows succeeded. The [earlier21-route and12-page crawl](examples/productive-ui/publication-114/README.md) retains0 findings,162 discovered URLs and150 unvisited under its original scope. The last completed direct Google page contains8 organic entries with the owned targets absent; later verification pages contain no ordered result list.
 
 ## Independent novice operation
 

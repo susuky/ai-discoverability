@@ -82,7 +82,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-[Productive UI 正式網站案例](examples/productive-ui/README.md)保留基線與每輪觀察。[最新公開紀錄](examples/productive-ui/publication-114/README.md)實測21條正式canonical路徑、436組產品對照；相同12頁範圍得到0項finding，發現162個文件網址、150個未訪問，8個精確版本replay／報告來源公開可讀，三項網站CI均成功。最近一次成功讀取的Google結果含8筆自然搜尋、目標未出現，後續查詢顯示驗證頁。[前一輪公開紀錄與通知回執](examples/productive-ui/publication-91/README.md)完整保留。
+[Productive UI 正式網站案例](examples/productive-ui/README.md)保留基線與每輪觀察。[最新公開紀錄](examples/productive-ui/publication-154/README.md)實際操作比較頁、證據頁與作品集的桌面／手機版，核對6個正式Skill檔案及7份完整公開來源／下載交付；最新獨立成績直接出現在初始HTML與agent導覽索引，三項發布CI均成功。[前一輪21條路徑與12頁爬取](examples/productive-ui/publication-114/README.md)保留原本0項finding、162個已發現網址與150個未訪問的範圍。最近一次完整Google結果含8筆自然搜尋、兩個目標皆未出現；後續驗證頁沒有可記錄的排序列表。
 
 ## 獨立新手操作
 
