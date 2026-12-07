@@ -1,0 +1,7 @@
+{
+  "mode": "applied",
+  "files": [
+    "skills/ai-discoverability/scripts/audit.py",
+    "tests/test_canonical.py"
+  ]
+}

@@ -1,0 +1,109 @@
+--- a/skills/ai-discoverability/scripts/audit.py
++++ b/skills/ai-discoverability/scripts/audit.py
+@@ -14,10 +14,12 @@
+ from urllib.request import HTTPRedirectHandler, Request, build_opener
+ import xml.etree.ElementTree as ET
+ 
+-USER_AGENT = "AI-Discoverability-Audit/0.1"
++USER_AGENT = "AI-Discoverability-Audit/0.2-cold219"
+ MAX_BYTES = 2 * 1024 * 1024
+ BOTS = ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot", "GPTBot", "ClaudeBot")
+-VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
++VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
++HEAD_TAGS = {"html", "head", "base", "basefont", "bgsound", "link", "meta", "title",
++             "noscript", "noframes", "script", "style", "template"}
+ 
+ 
+ def clean_url(value, base=None):
+@@ -89,10 +91,14 @@
+         self.lang = ""
+         self.base = None
+         self.jsonld = []
+-        self._json = None
+-
+-    def handle_starttag(self, tag, attrs):
+-        a = {key: value or "" for key, value in attrs}
++        self._json = None
++        self._body_started = False
++
++    def handle_starttag(self, tag, attrs):
++        a = {key: value or "" for key, value in attrs}
++        in_template = any(t == "template" for t, _ in self.stack)
++        if not in_template and tag not in HEAD_TAGS:
++            self._body_started = True
+         hidden = "hidden" in a or a.get("aria-hidden", "").lower() == "true"
+         inherited = self.stack[-1][1] if self.stack else False
+         ignored = inherited or hidden or tag in ("script", "style", "template")
+@@ -103,8 +109,9 @@
+         if tag == "meta":
+             key = (a.get("name") or a.get("property") or "").lower()
+             self.meta.setdefault(key, []).append(a.get("content", ""))
+-        if tag == "link" and "canonical" in a.get("rel", "").lower().split():
+-            self.canonicals.append(a.get("href", ""))
++        if (tag == "link" and "canonical" in a.get("rel", "").lower().split()
++                and not self._body_started and not in_template):
++            self.canonicals.append(a.get("href", ""))
+         if tag == "a" and a.get("href"):
+             self.links.append({"href": a["href"], "rel": a.get("rel", "")})
+         if tag == "script" and a.get("type", "").lower() == "application/ld+json":
+@@ -126,8 +133,10 @@
+                 del self.stack[i:]
+                 break
+ 
+-    def handle_data(self, data):
+-        tags = [t for t, _ in self.stack]
++    def handle_data(self, data):
++        tags = [t for t, _ in self.stack]
++        if data.strip() and not any(t in HEAD_TAGS - {"html"} for t in tags):
++            self._body_started = True
+         if self._json is not None:
+             self._json.append(data)
+         if "title" in tags:
+@@ -256,7 +265,24 @@
+         return False
+ 
+ 
+-def html_report(response, groups, robots_response):
++def header_canonicals(headers, base):
++    """Read canonical link targets for this response, preserving header URL context."""
++    targets = []
++    for header in headers.get("link", []):
++        for link in re.finditer(r'<([^<>]*)>\s*((?:[^<>,"]|"(?:\\.|[^"\\])*")*)', header):
++            params = {}
++            for param in re.finditer(r';\s*([^\s=;]+)\s*=\s*(?:"((?:\\.|[^"\\])*)"|([^;\s,]+))', link[2]):
++                value = re.sub(r'\\(.)', r'\1', param[2]) if param[2] is not None else param[3]
++                params.setdefault(param[1].lower(), value)
++            if "canonical" not in params.get("rel", "").lower().split():
++                continue
++            if "anchor" in params and clean_url(params["anchor"], base) != clean_url(base):
++                continue
++            targets.append(link[1])
++    return targets
++
++
++def html_report(response, groups, robots_response):
+     parser = Page()
+     parser.feed(response["body"])
+     invalid_urls = []
+@@ -264,10 +290,17 @@
+     if not base:
+         invalid_urls.append({"attribute": "base href", "value": parser.base})
+         base = response["final_url"]
+-    canonical = [clean_url(c, base) if c.strip() else None for c in parser.canonicals]
+-    for value, target in zip(parser.canonicals, canonical):
+-        if value.strip() and not target:
+-            invalid_urls.append({"attribute": "canonical href", "value": value})
++    canonical = []
++    for attribute, values, context in (
++            ("canonical href", parser.canonicals, base),
++            ("Link canonical", header_canonicals(response["headers"], response["final_url"]),
++             response["final_url"])):
++        for value in values:
++            target = clean_url(value, context) if value.strip() else None
++            if target not in canonical:
++                canonical.append(target)
++            if value.strip() and not target:
++                invalid_urls.append({"attribute": attribute, "value": value})
+     structured = []
+     for block in parser.jsonld:
+         try:

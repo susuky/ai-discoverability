@@ -1,0 +1,18 @@
+[
+  {
+    "case": "header_only",
+    "canonical": []
+  },
+  {
+    "case": "header_html_conflict",
+    "canonical": [
+      "https://example.com/guide"
+    ]
+  },
+  {
+    "case": "body_only",
+    "canonical": [
+      "https://example.com/guide"
+    ]
+  }
+]

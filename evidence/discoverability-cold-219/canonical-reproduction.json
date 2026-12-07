@@ -1,0 +1,383 @@
+{
+  "observed_at_utc": "2026-12-07T20:31:18.664122+00:00",
+  "reviewed_commit": "4551ac7feae60fc876d29ce49a74dffbdcb41aaa",
+  "method": "Deterministic HTTP response objects injected into audit.fetch; zero network",
+  "original_script": "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py",
+  "original_agent": "AI-Discoverability-Audit/0.1",
+  "candidate_script": "/home/nvidia/ping/ai-discoverability/evidence/discoverability-cold-219/audit-canonical.py",
+  "candidate_agent": "AI-Discoverability-Audit/0.2-cold219",
+  "cases": [
+    {
+      "name": "header_only",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://example.com/guide>; rel=\"canonical\""
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "header_html_conflict",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://example.com/other>; rel=\"canonical\""
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"><link rel=\"canonical\" href=\"https://example.com/guide\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide",
+          "https://example.com/other"
+        ],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide",
+          "https://example.com/other"
+        ],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "body_only",
+      "request_url": "https://example.com/guide",
+      "response_headers": {},
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><link rel=\"canonical\" href=\"https://example.com/guide\"><p>Guide</p></body></html>",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "expected_after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "head_only",
+      "request_url": "https://example.com/guide",
+      "response_headers": {},
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"><link rel=\"canonical\" href=\"https://example.com/guide\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "matching_html_header",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://example.com/guide>; rel=\"canonical\""
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"><link rel=\"canonical\" href=\"https://example.com/guide\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "repeated_header_values",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://cdn.example/font.woff2>; rel=preload; as=font",
+          "<https://example.com/guide>; rel=canonical"
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "combined_header_with_quoted_delimiters",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://cdn.example/image>; rel=preload; title=\"x, y; rel=canonical\", <https://example.com/guide>; rel=\"canonical\""
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "header_relative_url_ignores_html_base",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<guide>; rel=canonical"
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"><base href=\"/assets/\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "omitted_head_tags",
+      "request_url": "https://example.com/guide",
+      "response_headers": {},
+      "response_body": "<title>Guide</title><link rel=\"canonical\" href=\"https://example.com/guide\"><p>Guide</p>",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "passed": true
+    },
+    {
+      "name": "implied_body",
+      "request_url": "https://example.com/guide",
+      "response_headers": {},
+      "response_body": "<title>Guide</title><p>Guide</p><link rel=\"canonical\" href=\"https://example.com/guide\">",
+      "before": {
+        "canonical": [
+          "https://example.com/guide"
+        ],
+        "canonical_findings": []
+      },
+      "after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "expected_after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "template_is_not_document_canonical",
+      "request_url": "https://example.com/guide",
+      "response_headers": {},
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"><template><link rel=\"canonical\" href=\"https://example.com/other\"></template></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [
+          "https://example.com/other"
+        ],
+        "canonical_findings": [
+          "canonical_points_elsewhere"
+        ]
+      },
+      "after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "expected_after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "foreign_link_context",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://example.com/other>; rel=canonical; anchor=\"https://example.com/different-resource\""
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "expected_after": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "uri_comma_is_preserved",
+      "request_url": "https://example.com/guide",
+      "response_headers": {
+        "link": [
+          "<https://example.com/guide?tag=a,b>; rel=canonical"
+        ]
+      },
+      "response_body": "<html><head><title>Guide</title><meta name=\"description\" content=\"A useful guide.\"></head><body><p>An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. An actionable guide with complete reader instructions. </p></body></html>",
+      "before": {
+        "canonical": [],
+        "canonical_findings": [
+          "canonical_missing_or_ambiguous"
+        ]
+      },
+      "after": {
+        "canonical": [
+          "https://example.com/guide?tag=a,b"
+        ],
+        "canonical_findings": [
+          "canonical_points_elsewhere"
+        ]
+      },
+      "expected_after": {
+        "canonical": [
+          "https://example.com/guide?tag=a,b"
+        ],
+        "canonical_findings": [
+          "canonical_points_elsewhere"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "passed": 13,
+  "total": 13
+}
