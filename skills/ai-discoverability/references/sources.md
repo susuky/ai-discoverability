@@ -1,6 +1,6 @@
 # Primary sources
 
-Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages during live work. Bing response directives and transition dates rechecked **2026-12-06 UTC**.
+Last researched: **2026-12-05, Asia/Taipei**. Reopen relevant provider pages during live work. Bing response directives and transition dates rechecked **2026-12-06 UTC**. Google JavaScript rendering guidance reopened **2026-12-07 UTC** for the publication164 freshness check.
 
 | Area | Primary source | Decision |
 | --- | --- | --- |

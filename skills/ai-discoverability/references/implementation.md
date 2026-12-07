@@ -16,6 +16,8 @@ Use the audit's status, redirects, headers, and server text alongside browser in
 
 For a client-rendered evidence table or catalogue, generate the meaningful default content into the existing initial HTML. Keep the same data and visible claims for people and crawlers. Preserve the page metadata, make ordinary links useful before scripts run, and replay selection, filtering and downloads after the interactive code starts. Compare the actual main content with JavaScript disabled before and after; a character count supports inspection of the answer that became accessible.
 
+When the underlying catalogue or cited result changes, regenerate its initial HTML in the same release. Compare the current claim, validation text and report destination in the raw response or JavaScript-disabled page with the interactive version. Previously generated HTML can remain readable while describing an older result; inspect the actual answer and links when checking freshness.
+
 When serializing a local browser render, preserve deployment-relative links or use the actual public origin. A DOM property such as image.src can expand a relative asset into http://127.0.0.1:5840/... and leave an unusable public download link. Inspect the serialized HTML and operate the link after deployment. The audit reports local_preview_link for localhost or loopback targets on a public page; local preview audits keep their local links.
 
 Google processes JavaScript through crawling, rendering, and indexing; server rendering also helps consumers that do not execute scripts. [Google JavaScript SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
