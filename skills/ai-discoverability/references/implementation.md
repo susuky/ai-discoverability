@@ -43,7 +43,11 @@ Keep copy short. A paragraph answering the real question carries more informatio
 
 ## Give maintained pages clear search ownership
 
-An evidence-heavy site can publish many frozen experiments, raw application outputs and exported documents beside a small set of maintained answers. Use the existing route or sitemap inventory to decide which pages should become search entry points. Keep the informative benchmark, comparison and case pages indexable, with direct links to their original evidence.
+An evidence-heavy site can publish many frozen experiments, raw application outputs and exported documents beside a small set of maintained answers. Identify current search entry points from the user's intended destination, product ownership and visible navigation first. Compare that set with the existing route inventory, generated index policy and sitemap. A new maintained app can be missing from all three. Keep informative benchmark, comparison and case pages indexable, with direct links to their original evidence.
+
+When a finished product still opens at a revision-specific experiment URL, promote the intended version to its stable public route using the existing deployment structure. Keep the app's behavior and required assets together. Align the visible catalogue link, structured-data URL, canonical and sitemap with that route; retain historical versions and their original evidence.
+
+If source HTML looks correct but the live response contains noindex, inspect the generated deployment policy before editing the page again. Update the existing maintained-entry rule for the product's intended route. Check the resulting HTML at that exact path, including any response-header directives.
 
 Apply noindex,follow to historical or incidental HTML that should remain directly accessible without becoming a competing search entry. For reproducibility sites, insert that directive into the generated publication so frozen source evidence remains intact. Use the existing HTML/build facilities; preserve doctypes, page behavior and downloadable outputs. A canonical annotation is appropriate for equivalent preferred URLs; use noindex for a document that should not appear as its own search result.
 
@@ -82,6 +86,6 @@ After release, request indexing or notify participating engines for actual chang
 
 ## Focused verification
 
-Rerun the public audit with identical seed, scope, and page budget. Check desktop/mobile primary actions. Run the normal build and checks connected to the edits. Keep before/after reports, change list, release reference, and external observations together.
+Rerun the public audit with the same auditor, seed, scope, and page budget. When promoting an entry, compare that exact URL before and after alongside an existing maintained entry whose indexability should remain unchanged. Check desktop/mobile primary actions. Run the normal build and checks connected to the edits. Keep before/after reports, change list, release reference, and external observations together.
 
 The audit's fix, error, and review levels are triage labels. Review requires a site-specific decision; a missing description or intentionally different canonical can be appropriate.

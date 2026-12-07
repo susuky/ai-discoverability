@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [Release164: current initial catalogue HTML, six desktop/phone views, seven complete installed Skill files and eight source/download deliveries](publication-164/README.md). [Release154](publication-154/README.md), [release114's route/crawl](publication-114/README.md), [release91](publication-91/README.md) and [release70](publication-70/README.md) retain their exact inputs and observations.
+**Latest observation:** [Publication213: same-URL before/after for Frame and Morrow stable entries, gallery indexability and the 21-to-23-URL sitemap](publication-213/README.md). [Publication164](publication-164/README.md) retains initial-catalogue freshness and delivered files; [publication154](publication-154/README.md), [publication114](publication-114/README.md), [publication91](publication-91/README.md) and [publication70](publication-70/README.md) retain their original observations.
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 

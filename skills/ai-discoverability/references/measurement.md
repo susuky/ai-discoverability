@@ -10,6 +10,12 @@ Default coverage: 20 document-like URLs from same-origin anchors and at most thr
 
 External search fields remain unobserved until separately measured. Exit 0 means a report was produced for a reachable entry; findings can require work. Exit 2 means invalid arguments or an unavailable entry. Inspect findings, coverage, and statuses.
 
+## Compare the same entry points
+
+For a route or index-policy repair, capture each affected stable URL directly before editing and after publication, using the same auditor and arguments. Include an existing maintained entry whose indexability should remain unchanged. Derive these URLs from the current product and navigation; a sitemap-only sample can miss the very entry being added.
+
+With --max-pages 1, the report fetches the seed and records robots/sitemap/link discovery. Compare that seed's HTTP status, index directives, canonical, description and relevant sitemap membership. Keep discovery counts and unvisited URLs in the raw reports. Describe distinct defects by URL: entry_unavailable and broken_internal_url can both describe the same failed HTTP response. Record concurrent edits to the comparison page, such as a catalogue link updated to the new stable route.
+
 ## Organic rank
 
 Freeze the target before editing:

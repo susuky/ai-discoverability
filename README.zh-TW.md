@@ -4,7 +4,7 @@
 
 傳統 SEO · GEO · LLMO · AI 回答引用
 
-[English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [前後實測](examples/fixture-benchmark/README.md) · [獨立新手操作](examples/novice-run/cold-20261204/README.md) · [官方來源](skills/ai-discoverability/references/sources.md)
+[English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [前後實測](examples/productive-ui/publication-213/README.md) · [獨立新手操作](examples/novice-run/cold-20261204/README.md) · [官方來源](skills/ai-discoverability/references/sources.md)
 
 ## 開始使用
 
@@ -70,6 +70,20 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 ## 看前後差異
 
+[Productive UI 最新正式網站案例](examples/productive-ui/publication-213/README.md)保留三個相同網址、同一檢查器與相同參數的發布前後觀察：
+
+| 正式入口 | 修改前 | 發布後 |
+| --- | --- | --- |
+| Frame Studio | HTTP 200，但有 noindex，缺 canonical 與 description | HTTP 200，允許索引，具備對應 canonical 與 description |
+| Morrow Press | 選定的穩定網址回 404；作品集開啟第四版實驗頁 | 穩定網址回 200，作品集連到正式入口 |
+| 作品集 | HTTP 200，允許索引 | 維持可索引，Morrow 連結同步更新 |
+
+兩個產品入口加入既有 sitemap，網址數從 21 增至 23。檢查器程式保持相同；三次各一頁的 after 檢查均無 finding，原始報告保留已發現與未訪問網址。Morrow 原本的兩個 finding 代碼對應同一個 404 回應。
+
+歷史紀錄保留[初始 HTML 新鮮度與完整交付](examples/productive-ui/publication-164/README.md)、[下載驗證](examples/productive-ui/publication-154/README.md)及[原本 21 條路徑／12 頁爬取](examples/productive-ui/publication-114/README.md)。最近一次完整 Google 結果含八筆自然搜尋，兩個目標皆未出現；後續驗證頁保留原始紀錄，沒有新的名次。AI 回答引用仍未觀察。
+
+### 本機控制範例
+
 範例使用虛構產品，透過真正的本機 HTTP server 執行。原始首頁有 Google 專用 noindex header、錯誤 JSON-LD、缺少 title/canonical，以及失效文件連結。修改後提供清楚產品身分、正確 metadata、可用導覽與公開內容。
 
 | 本機控制範例 | 修改前 | 修改後 |
@@ -82,7 +96,7 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 [原始報告與重現方式](examples/fixture-benchmark/README.md)
 
-[Productive UI 正式網站案例](examples/productive-ui/README.md)保留基線與每輪觀察。[最新公開紀錄](examples/productive-ui/publication-164/README.md)修正初始 HTML 的過期案例，實際操作比較頁、證據頁與作品集的桌面／手機版，核對 7 個正式 Skill 檔案及 8 份完整公開來源／下載交付。初始 HTML 與互動頁的案例內容、驗證文字和報告連結已一致，三項發布 CI 均成功。[Publication 154](examples/productive-ui/publication-154/README.md)保留前一輪檢查。[前一輪 21 條路徑與 12 頁爬取](examples/productive-ui/publication-114/README.md)保留原本 0 項 finding、162 個已發現網址與 150 個未訪問的範圍。最近一次完整 Google 結果含 8 筆自然搜尋，兩個目標皆未出現；後續驗證頁沒有可記錄的排序列表。
+
 
 ## 獨立新手操作
 

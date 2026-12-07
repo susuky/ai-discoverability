@@ -19,7 +19,7 @@ Read [measurement.md](references/measurement.md) when setting a search or citati
 
 1. Run the bundled audit against the current public URL, or serve the repository at its intended base path and audit that local preview when a release is unavailable. Record the observed origin separately from the intended public origin. Use the existing project output directory or create discoverability-evidence/.
 2. Inspect the raw HTTP response and the rendered main page. Compare public text, navigation, title, canonical, index directives, and product identity.
-3. Check the repository's metadata, public assets, robots configuration, sitemap generation, and content source. Identify the files the build really publishes.
+3. Identify maintained public entry points from the user's intended destination and current product navigation, then compare them with the route inventory and sitemap. Check metadata, public assets, robots configuration, content sources, and the files the build really publishes. Audit newly promoted entries explicitly; an existing allowlist can omit them.
 4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
 5. For AI visibility, run the agreed prompt in a fresh search-enabled session and save the response's cited URLs and method. Record unavailable observations as unobserved.
 

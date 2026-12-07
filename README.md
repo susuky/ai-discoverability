@@ -4,7 +4,7 @@
 
 Traditional SEO · GEO · LLMO · AI answer citations
 
-[繁體中文](README.zh-TW.md) · [Skill](skills/ai-discoverability/SKILL.md) · [Measured example](examples/fixture-benchmark/README.md) · [Independent novice run](examples/novice-run/cold-20261204/README.md) · [Primary sources](skills/ai-discoverability/references/sources.md)
+[繁體中文](README.zh-TW.md) · [Skill](skills/ai-discoverability/SKILL.md) · [Live before/after](examples/productive-ui/publication-213/README.md) · [Independent novice run](examples/novice-run/cold-20261204/README.md) · [Primary sources](skills/ai-discoverability/references/sources.md)
 
 ## Use it
 
@@ -72,6 +72,20 @@ A successful report exits 0 even when it contains findings. An invalid input or 
 
 ## See the before and after
 
+The [Productive UI live case](examples/productive-ui/publication-213/README.md) now records three identical public audits before and after an actual release:
+
+| Public entry | Before | Published |
+| --- | --- | --- |
+| Frame Studio | HTTP 200, noindex, no canonical or description | HTTP 200, indexable, matching canonical and description |
+| Morrow Press | Chosen stable route returned 404; gallery opened refinement 4 | Stable route returns 200; gallery uses it |
+| Work gallery | HTTP 200 and indexable | Remains indexable; Morrow destination updated |
+
+Both product entries appear in the maintained sitemap, which grows from 21 to 23 URLs. The unchanged auditor reports no findings in the three one-page after runs; each raw report retains its discovery and unvisited-URL coverage. The original Morrow findings describe one 404 response.
+
+Earlier records preserve [catalogue freshness and delivered files](examples/productive-ui/publication-164/README.md), [download verification](examples/productive-ui/publication-154/README.md) and the [21-route/12-page crawl](examples/productive-ui/publication-114/README.md). The last completed Google page contains eight organic entries with the owned targets absent; subsequent challenge records supply no new rank. AI answer citations remain unobserved.
+
+### Controlled HTTP fixture
+
 The repository includes a fictional project served through a real local HTTP server. Its original home has a Google-specific noindex header, invalid JSON-LD, no title/canonical, and a broken documentation link. The revised pages contain clear identity, accurate metadata, working navigation, and crawlable content.
 
 | Controlled fixture | Before | After |
@@ -84,7 +98,7 @@ The repository includes a fictional project served through a real local HTTP ser
 
 [Reports and reproducible method](examples/fixture-benchmark/README.md)
 
-The [Productive UI live case](examples/productive-ui/README.md) retains its baseline and every observation. Its [latest public record](examples/productive-ui/publication-164/README.md) repairs stale initial catalogue HTML, operates comparison, evidence and gallery at desktop/phone widths, and verifies seven installed Skill files and eight complete source/download deliveries. The actual case text and report links now agree across initial HTML and the interactive view; all three release workflows succeeded. [Publication 154](examples/productive-ui/publication-154/README.md) preserves the previous checks. The [earlier 21-route and 12-page crawl](examples/productive-ui/publication-114/README.md) retains 0 findings, 162 discovered URLs and 150 unvisited under its original scope. The last completed direct Google page contains 8 organic entries with the owned targets absent; later verification pages contain no ordered result list.
+
 
 ## Independent novice operation
 
