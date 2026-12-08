@@ -31,6 +31,8 @@ python3 "$SKILL_DIR/scripts/audit.py" https://example.com/product/ --max-pages 2
 
 The CLI reads initial server HTML, origin-root robots.txt, up to three same-origin sitemaps, and bounded document links. It reports coverage and leaves external search outcomes unobserved. Use browser rendering and provider reports for the observations they supply.
 
+Resolve index controls against the page's actual role. A sitemap-listed page with noindex needs an explicit choice: make the intended public entry indexable, or remove the intentional archive from the sitemap. Keep historical evidence and other deliberately excluded pages excluded. An absent sitemap entry leaves intent undecided; inspect current navigation and newly promoted products. Confirm query variants' chosen canonical before changing their metadata.
+
 ## 2. Choose the changes that explain the gap
 
 Read [implementation.md](references/implementation.md) for technical patterns.

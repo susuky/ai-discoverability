@@ -1,0 +1,5 @@
+usage: audit.py [-h] [--max-pages MAX_PAGES] [--scope SCOPE]
+                [--sitemap SITEMAP] [--timeout TIMEOUT] [--output OUTPUT]
+                [--markdown MARKDOWN]
+                url
+audit.py: error: --max-pages must be 1..200 and --timeout must be greater than 0 and at most 60.

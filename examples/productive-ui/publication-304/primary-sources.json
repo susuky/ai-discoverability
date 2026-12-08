@@ -1,0 +1,17 @@
+{
+  "observedAt": "2026-12-08T18:13:24.648972+00:00",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "applied": "Sitemap entries express the URLs intended for search results."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+      "applied": "Keep deliberate noindex exclusions crawlable so their directives can be read."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "applied": "Resolve canonical variants consistently; preserve deliberate query consolidation."
+    }
+  ]
+}

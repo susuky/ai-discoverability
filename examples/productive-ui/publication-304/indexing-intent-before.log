@@ -1,0 +1,39 @@
+test_noindex_on_declared_search_entry_requires_an_intent_decision (test_indexing_intent.IndexingIntent.test_noindex_on_declared_search_entry_requires_an_intent_decision) ... FAIL
+test_provider_specific_noindex_keeps_other_provider_metadata_actionable (test_indexing_intent.IndexingIntent.test_provider_specific_noindex_keeps_other_provider_metadata_actionable) ... FAIL
+test_unlisted_noindexed_archive_remains_a_policy_review (test_indexing_intent.IndexingIntent.test_unlisted_noindexed_archive_remains_a_policy_review) ... FAIL
+test_unlisted_public_page_keeps_its_canonical_fix (test_indexing_intent.IndexingIntent.test_unlisted_public_page_keeps_its_canonical_fix) ... ok
+
+======================================================================
+FAIL: test_noindex_on_declared_search_entry_requires_an_intent_decision (test_indexing_intent.IndexingIntent.test_noindex_on_declared_search_entry_requires_an_intent_decision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_indexing_intent.py", line 31, in test_noindex_on_declared_search_entry_requires_an_intent_decision
+    self.assertIn("sitemap", findings["googlebot_noindex"]["detail"].lower())
+AssertionError: 'sitemap' not found in 'remove the applicable noindex only if this is intended to be a public search landing page.'
+
+======================================================================
+FAIL: test_provider_specific_noindex_keeps_other_provider_metadata_actionable (test_indexing_intent.IndexingIntent.test_provider_specific_noindex_keeps_other_provider_metadata_actionable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_indexing_intent.py", line 53, in test_provider_specific_noindex_keeps_other_provider_metadata_actionable
+    self.assertEqual(findings["googlebot_noindex"]["level"], "review")
+AssertionError: 'error' != 'review'
+- error
++ review
+
+
+======================================================================
+FAIL: test_unlisted_noindexed_archive_remains_a_policy_review (test_indexing_intent.IndexingIntent.test_unlisted_noindexed_archive_remains_a_policy_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_indexing_intent.py", line 16, in test_unlisted_noindexed_archive_remains_a_policy_review
+    self.assertEqual(findings["googlebot_noindex"]["level"], "review")
+AssertionError: 'error' != 'review'
+- error
++ review
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.236s
+
+FAILED (failures=3)

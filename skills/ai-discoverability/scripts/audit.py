@@ -399,6 +399,7 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
         content_type = " ".join(response["headers"].get("content-type", [])).lower()
         is_html = "text/html" in content_type or "application/xhtml+xml" in content_type
         page["is_html"] = is_html
+        page["sitemap_listed"] = current in map_urls or response["final_url"] in map_urls
         if is_html and response["status"] == 200:
             page.update(html_report(response, groups, robots))
             for link in page["links"]:
@@ -443,15 +444,24 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
         if not any(page["description"]):
             finding("review", "missing_description", target, "Write an accurate summary if a useful search snippet can be supplied.")
         if len(page["canonical"]) != 1 or not page["canonical"][0]:
-            finding("fix", "canonical_missing_or_ambiguous", target, "Choose one absolute preferred URL; resolve duplicate variants.")
+            archived_candidate = page["googlebot_noindex"] and page["bingbot_noindex"] and not page["sitemap_listed"]
+            finding("review" if archived_candidate else "fix", "canonical_missing_or_ambiguous", target,
+                    "This noindexed document has no single canonical. Confirm its intended archival role before adding search metadata."
+                    if archived_candidate else "Choose one absolute preferred URL; resolve duplicate variants.")
         elif page["canonical"][0] != clean_url(page["final_url"]):
             finding("review", "canonical_points_elsewhere", target, f"Canonical points to {page['canonical'][0]}; verify intended consolidation.")
         if page["googlebot_noindex"]:
-            finding("error", "googlebot_noindex", target, "Remove the applicable noindex only if this is intended to be a public search landing page.")
+            finding("error" if page["sitemap_listed"] else "review", "googlebot_noindex", target,
+                    "This sitemap-listed URL excludes Google Search. Make the intended entry indexable, or remove an intentional archive from the sitemap."
+                    if page["sitemap_listed"] else
+                    "Google Search is excluded here. Confirm this URL's intended role: retain intentional archive controls and review newly promoted public entries.")
         if page["googlebot_nosnippet"]:
             finding("review", "googlebot_snippet_restricted", target, "Inspect intended preview policy and Search generative-AI eligibility.")
         if page["bingbot_noindex"]:
-            finding("error", "bingbot_noindex", target, "Remove the applicable noindex only if this is intended to appear in Bing search or Copilot.")
+            finding("error" if page["sitemap_listed"] else "review", "bingbot_noindex", target,
+                    "This sitemap-listed URL excludes Bing Search. Make the intended entry indexable, or remove an intentional archive from the sitemap."
+                    if page["sitemap_listed"] else
+                    "Bing Search is excluded here. Confirm this URL's intended role: retain intentional archive controls and review newly promoted public entries.")
         if page["bingbot_nosnippet"]:
             finding("review", "bingbot_snippet_restricted", target, "Inspect intended Bing preview policy and the content available for Copilot citations.")
         for bot in BOTS[:4]:
@@ -494,13 +504,13 @@ def markdown(report):
         rows.append("No findings in the inspected fields and crawl coverage.")
     for item in report["findings"]:
         rows.append(f"- **{item['level']} · {item['code']}** — {item['url']}: {item['detail']}")
-    rows.extend(["", "## Page observations", "", "| URL | HTTP | Title | Canonical | Server text characters |",
-                 "| --- | --- | --- | --- | --- |"])
+    rows.extend(["", "## Page observations", "", "| URL | HTTP | In sitemap | Title | Canonical | Server text characters |",
+                 "| --- | --- | --- | --- | --- | --- |"])
     def cell(value):
         return str(value).replace("|", r"\|").replace("\n", " ")
     for page in report["pages"]:
         rows.append("| " + " | ".join(cell(value) for value in (
-            page["url"], page["status"], page.get("title", ""), ", ".join(c or "" for c in page.get("canonical", [])),
+            page["url"], page["status"], "yes" if page.get("sitemap_listed") else "no", page.get("title", ""), ", ".join(c or "" for c in page.get("canonical", [])),
             page.get("server_html_text_characters", ""))) + " |")
     return "\n".join(rows) + "\n"
 

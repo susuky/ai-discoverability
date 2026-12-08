@@ -70,6 +70,8 @@ The CLI follows in-scope document links and up to three sitemap documents. It fe
 
 A successful report exits 0 even when it contains findings. An invalid input or unavailable entry exits 2. Findings use error, fix, and review labels; inspect the actual fact and the page's intended role.
 
+The [200-page public crawl and indexing-intent case](examples/productive-ui/publication-304/README.md) compares the auditor against unchanged live responses. It covers all 24 sitemap entries and keeps 67 deliberately noindexed historical pages excluded. The CLI now identifies sitemap membership, preserves provider-specific controls and asks for the appropriate page-intent decision. The original three failed HTTP regressions and the complete 24-test passing run are retained.
+
 ## See the before and after
 
 The [Productive UI live case](examples/productive-ui/publication-213/README.md) now records three identical public audits before and after an actual release:

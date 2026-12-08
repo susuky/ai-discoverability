@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "/home/nvidia/ping/markword/.venv/bin/python",
+    "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/audit.py",
+    "https://susuky.github.io/productive-ui/",
+    "--max-pages",
+    "200",
+    "--scope",
+    "/productive-ui/",
+    "--sitemap",
+    "https://susuky.github.io/productive-ui/sitemap.xml",
+    "--timeout",
+    "12",
+    "--output",
+    "/home/nvidia/ping/ai-discoverability/examples/productive-ui/publication-304/full-live-audit.json",
+    "--markdown",
+    "/home/nvidia/ping/ai-discoverability/examples/productive-ui/publication-304/full-live-audit.md"
+  ],
+  "pid": 3371806,
+  "startedAt": "2026-12-08T17:54:06.414977+00:00",
+  "sourceCommit": "2d31b856563c58bf681a560d443d1f0391acfda8",
+  "previousAttempt": {
+    "maxPages": 250,
+    "exitCode": 2,
+    "reason": "CLI maximum is 200; no requests performed"
+  }
+}

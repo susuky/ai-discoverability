@@ -6,6 +6,8 @@
 
 [English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [前後實測](examples/productive-ui/publication-213/README.md) · [獨立新手操作](examples/novice-run/cold-20261204/README.md) · [官方來源](skills/ai-discoverability/references/sources.md)
 
+最新的 [200 頁公開爬取與索引意圖案例](examples/productive-ui/publication-304/README.md)涵蓋 sitemap 的全部 24 個入口，保留 67 個歷史頁刻意設定的 noindex。CLI 現在列出 sitemap 成員資格，對實際搜尋入口與歷史檔案提出對應處理，保留各搜尋引擎自己的控制。前後 200 頁觀察值完全一致；原始三個失敗案例與修改後全部 24 項通過結果均可讀取。
+
 ## 開始使用
 
 透過 [Skills CLI](https://github.com/vercel-labs/skills) 安裝：
