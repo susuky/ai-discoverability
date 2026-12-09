@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://susuky.github.io/productive-ui/evidence/",
+    "finalUrl": "https://susuky.github.io/productive-ui/evidence/",
+    "status": 200,
+    "bytes": 82671,
+    "observedAt": "2026-12-09T13:25:18.582236+00:00",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Last-Modified": "Wed, 09 Dec 2026 09:12:43 GMT",
+      "Cache-Control": "max-age=600"
+    }
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/llms.txt",
+    "finalUrl": "https://susuky.github.io/productive-ui/llms.txt",
+    "status": 200,
+    "bytes": 17016,
+    "observedAt": "2026-12-09T13:25:19.166257+00:00",
+    "headers": {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Last-Modified": "Wed, 09 Dec 2026 09:12:43 GMT",
+      "Cache-Control": "max-age=600"
+    }
+  }
+]

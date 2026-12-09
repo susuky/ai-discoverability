@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://susuky.github.io/productive-ui/evidence/",
+    "status": 200,
+    "finalHost": "susuky.github.io",
+    "contentLength": "87125",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Wed, 09 Dec 2026 13:37:37 GMT",
+    "path": "evidence/index.html",
+    "bytes": 87125,
+    "expectedBytes": 87125,
+    "wholeFileEqual": true,
+    "observedAt": "2026-12-09T13:46:02.297717+00:00"
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/llms.txt",
+    "status": 200,
+    "finalHost": "susuky.github.io",
+    "contentLength": "9161",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": "Wed, 09 Dec 2026 13:37:36 GMT",
+    "path": "llms.txt",
+    "bytes": 9161,
+    "expectedBytes": 9161,
+    "wholeFileEqual": true,
+    "observedAt": "2026-12-09T13:46:02.297717+00:00"
+  }
+]

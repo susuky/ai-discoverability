@@ -80,7 +80,9 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 ## 看前後差異
 
-[Productive UI 最新正式網站案例](examples/productive-ui/publication-213/README.md)保留三個相同網址、同一檢查器與相同參數的發布前後觀察：
+[目前證據導覽案例](examples/productive-ui/evidence-navigation-391/README.md)將實際受評版本、獨立結論與完整重現材料放到公開證據頁前段，保留每份歷史評分。可選的 agent 導覽檔由 17,016 降至 9,161 bytes；23 個公開完整回應與 60 個安裝檔逐一吻合，更新頁面取得 IndexNow HTTP 200 回執。
+
+[Productive UI 正式網站案例](examples/productive-ui/publication-213/README.md)保留三個相同網址、同一檢查器與相同參數的發布前後觀察：
 
 | 正式入口 | 修改前 | 發布後 |
 | --- | --- | --- |

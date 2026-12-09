@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-12-09T13:51:51Z",
+  "surface": "Cloud Browser / Chrome, normal public Google Search UI",
+  "query": "productive-ui",
+  "requestUrl": "https://www.google.com/search?q=productive-ui&hl=en&gl=tw&pws=0",
+  "languageParameter": "en",
+  "regionParameter": "tw",
+  "personalizationParameter": "pws=0",
+  "result": "blocked",
+  "finalPageKind": "google.com/sorry/index unusual-traffic page",
+  "httpStatus": 429,
+  "visibleExcerpt": "Our systems have detected unusual traffic from your computer network.",
+  "captchaVisible": true,
+  "captchaAttempted": false,
+  "signInAttempted": false,
+  "organicResultsObserved": 0,
+  "ownedOrganicPosition": null,
+  "acceptanceMet": false,
+  "method": "Direct observation of the rendered search page. No search result appeared; the previous completed first-page observation remains unchanged."
+}

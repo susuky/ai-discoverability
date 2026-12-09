@@ -1,0 +1,28 @@
+{
+  "sourceRevision": "d3811e2bfbf7cd641ca1b72eee0b76c3188c4077",
+  "observedAt": "2026-12-09T13:46:02.297717+00:00",
+  "publicResponseCount": 23,
+  "installedFiles": 60,
+  "releaseAssets": 28,
+  "indexNowStatus": 200,
+  "googleAcceptanceMet": false,
+  "googleObservation": "Existing completed Google first page: targets absent from eight organic results; no new position assigned.",
+  "urls": [
+    {
+      "url": "https://susuky.github.io/productive-ui/evidence/",
+      "beforeStatus": 200,
+      "afterStatus": 200,
+      "beforeBytes": 82671,
+      "afterBytes": 87125,
+      "wholePublishedResponseEqual": true
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/llms.txt",
+      "beforeStatus": 200,
+      "afterStatus": 200,
+      "beforeBytes": 17016,
+      "afterBytes": 9161,
+      "wholePublishedResponseEqual": true
+    }
+  ]
+}

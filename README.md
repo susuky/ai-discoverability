@@ -74,6 +74,8 @@ The [200-page public crawl and indexing-intent case](examples/productive-ui/publ
 
 ## Keep release claims current
 
+The [current-evidence navigation case](examples/productive-ui/evidence-navigation-391/README.md) brings the tested source, independent verdict and complete replay materials to the front of the maintained evidence page. It preserves every historical score, reduces the optional agent directory from 17,016 to 9,161 bytes, verifies 23 complete public responses and all 60 installed files, and retains the changed-page IndexNow HTTP 200 receipt.
+
 [The measured workflow case](examples/productive-ui/workflow-378/README.md) reduces the actual search-notification checkout from 335 seconds to 1 second, and the install publisher's source checkout from 259 seconds to 2 seconds. Both jobs succeeded; 18 complete public responses and all 60 installed Skill files match their intended sources, and the changed evidence URL received an IndexNow HTTP 200 response.
 
 The [complete-app promotion case](examples/productive-ui/promotion-362/README.md) carries forward two live routes' canonical, description, index directives, social metadata and full entity data while preserving the new application bodies. Both apps retain complete native import/export and render without horizontal overflow at 1440, 390 and 320px; all 17 changed public responses match the release build.

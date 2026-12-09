@@ -1,0 +1,33 @@
+{
+  "baselineRevision": "eb0737f76f2def1b7880f9d3f2451b70f14d3856",
+  "files": [
+    {
+      "path": "README.md",
+      "beforeBytes": 7998,
+      "afterBytes": 8611,
+      "beforeLines": 92,
+      "afterLines": 95
+    },
+    {
+      "path": "README.zh-TW.md",
+      "beforeBytes": 7507,
+      "afterBytes": 8011,
+      "beforeLines": 92,
+      "afterLines": 95
+    },
+    {
+      "path": "docs/llms.txt",
+      "beforeBytes": 17016,
+      "afterBytes": 9161,
+      "beforeLines": 117,
+      "afterLines": 80
+    },
+    {
+      "path": "docs/evidence/index.html",
+      "beforeBytes": 82671,
+      "afterBytes": 87125,
+      "beforeLines": 48,
+      "afterLines": 48
+    }
+  ]
+}
