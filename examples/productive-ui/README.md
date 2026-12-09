@@ -1,6 +1,6 @@
 # productive-ui live baseline
 
-**Latest observation:** [Publication213: same-URL before/after for Frame and Morrow stable entries, gallery indexability and the 21-to-23-URL sitemap](publication-213/README.md). [Publication164](publication-164/README.md) retains initial-catalogue freshness and delivered files; [publication154](publication-154/README.md), [publication114](publication-114/README.md), [publication91](publication-91/README.md) and [publication70](publication-70/README.md) retain their original observations.
+**Latest implementation observation:** [Workflow378: actual checkout and whole-job timings, unchanged complete installation, public-response verification and the one-URL IndexNow receipt](workflow-378/README.md). [Promotion362](promotion-362/README.md) retains complete-app publication; [publication304](publication-304/README.md) records the 200-page crawl; [publication213](publication-213/README.md) retains the matched Frame/Morrow before-and-after observations.
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 

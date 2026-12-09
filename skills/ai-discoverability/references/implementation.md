@@ -92,6 +92,14 @@ After deployment, request the changed public answers and their cited artifacts. 
 
 The [Productive UI source-alignment case](https://github.com/susuky/ai-discoverability/blob/main/examples/productive-ui/publication-348/README.md) preserves the stale sources, the revised human and agent-facing sources, six complete-response comparisons and the one-URL IndexNow receipt.
 
+## Keep publication and notification timely
+
+When an observed release spends minutes preparing a short publication or notification task, read the actual workflow job and step timestamps. Identify the files consumed by that job before changing its checkout. With GitHub Actions, the existing actions/checkout supports file patterns through sparse-checkout and sparse-checkout-cone-mode: false. Keep the build and tests at the scope their work requires. [Official checkout documentation](https://github.com/actions/checkout#fetch-only-a-single-file).
+
+Execute the changed workflow once and retain its actual before/after job responses. Compare the delivered package or public answer with its intended source, and read the provider's returned receipt. A faster workflow is reported with its measured duration and completed output.
+
+The [Productive UI workflow case](https://github.com/susuky/ai-discoverability/blob/main/examples/productive-ui/workflow-378/README.md) records notification checkout 335→1 seconds and install-source checkout 259→2 seconds. It retains all original workflow sources, job timestamps, 18 complete public-response comparisons, all 60 installed Skill files and the one-URL HTTP 200 IndexNow receipt.
+
 ## Sitemap and submission
 
 Use the existing generator. Include canonical public URLs, exclude intentionally private/noindex pages, and set lastmod from real content changes. Inspect generated loc values after building a subpath deployment.

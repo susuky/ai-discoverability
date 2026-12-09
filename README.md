@@ -74,6 +74,8 @@ The [200-page public crawl and indexing-intent case](examples/productive-ui/publ
 
 ## Keep release claims current
 
+[The measured workflow case](examples/productive-ui/workflow-378/README.md) reduces the actual search-notification checkout from 335 seconds to 1 second, and the install publisher's source checkout from 259 seconds to 2 seconds. Both jobs succeeded; 18 complete public responses and all 60 installed Skill files match their intended sources, and the changed evidence URL received an IndexNow HTTP 200 response.
+
 The [complete-app promotion case](examples/productive-ui/promotion-362/README.md) carries forward two live routes' canonical, description, index directives, social metadata and full entity data while preserving the new application bodies. Both apps retain complete native import/export and render without horizontal overflow at 1440, 390 and 320px; all 17 changed public responses match the release build.
 
 The [Productive UI source-alignment case](examples/productive-ui/publication-348/README.md) updates an older 59-file package description to the published 60-file package and reconnects each product score to the version actually reviewed. The visible evidence page and agent directory now describe the same release. Six public responses match the intended build in full, and the changed evidence page received an IndexNow HTTP 200 receipt. The existing Google observation remains unchanged.
