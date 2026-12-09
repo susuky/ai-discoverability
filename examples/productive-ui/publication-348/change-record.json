@@ -1,0 +1,27 @@
+{
+  "sourceRelease": "80c97789791994b533057b95666bbb51d5001203",
+  "changed": [
+    "skills/ai-discoverability/SKILL.md",
+    "skills/ai-discoverability/references/implementation.md",
+    "README.md",
+    "README.zh-TW.md"
+  ],
+  "caseFiles": [
+    "examples/productive-ui/publication-348/README.md",
+    "examples/productive-ui/publication-348/apply-lesson.py",
+    "examples/productive-ui/publication-348/release/source-change-record.json",
+    "examples/productive-ui/publication-348/release/public-http-first-log.txt",
+    "examples/productive-ui/publication-348/release/github-runs-final.json",
+    "examples/productive-ui/publication-348/release/indexnow-dispatch.json",
+    "examples/productive-ui/publication-348/release/github-runs-current.json",
+    "examples/productive-ui/publication-348/release/public-http-changed.json",
+    "examples/productive-ui/publication-348/release/static-check-result.json",
+    "examples/productive-ui/publication-348/release/public-http-first-script.py",
+    "examples/productive-ui/publication-348/release/indexnow-response/indexnow-response.json",
+    "examples/productive-ui/publication-348/release/source-before/docs/llms.txt",
+    "examples/productive-ui/publication-348/release/source-before/docs/evidence/index.html",
+    "examples/productive-ui/publication-348/source-after/docs/llms.txt",
+    "examples/productive-ui/publication-348/source-after/docs/evidence/index.html"
+  ],
+  "implementation": "documentation and complete observed publication case; auditor and provider controls unchanged"
+}

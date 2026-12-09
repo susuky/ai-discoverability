@@ -78,6 +78,18 @@ Build evidence from a working example, measured benchmark, documented migration,
 
 Comparisons need the same task and measurement method for every entry. Missing measurements remain unobserved. Label synthetic fixtures and live observations accurately.
 
+## Keep current claims tied to their tested version
+
+A reachable page can still describe an older product. When a new release changes the package, candidate or independent evaluation, inspect the actual answer in the README, visible evidence page, initial HTML and any maintained agent directory. Compare the source version, package contents, review target, score, adoption decision and destination links.
+
+Use the existing content source or generator to update those surfaces together. If the site has no shared content model, edit the small set of existing files directly.
+
+Keep each result attached to the input it actually tested. A historical review can remain valuable and directly linked. A newer candidate gets its own observed status until its review is complete. Describe an adoption decision using the reviewer's actual scope, such as primary Skill, sole Skill or retained specialist tools.
+
+After deployment, request the changed public answers and their cited artifacts. Read the received version and claim, compare the full response with the intended build when available, and operate important links. Record the exact release and unchanged external search observations. Send only genuinely changed canonical URLs through the established notification workflow.
+
+The [Productive UI source-alignment case](https://github.com/susuky/ai-discoverability/blob/main/examples/productive-ui/publication-348/README.md) preserves the stale sources, the revised human and agent-facing sources, six complete-response comparisons and the one-URL IndexNow receipt.
+
 ## Sitemap and submission
 
 Use the existing generator. Include canonical public URLs, exclude intentionally private/noindex pages, and set lastmod from real content changes. Inspect generated loc values after building a subpath deployment.

@@ -58,6 +58,8 @@ Preserve established training preferences. Search access, user-triggered visits,
 
 For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.
 
+For an evolving product, name the source version that each review actually tested. Update the visible evidence page, initial HTML, README and any maintained agent directory together when that source changes. Keep historical results linked to their original inputs; give an unreviewed candidate its actual review status.
+
 For a missing installation or usage answer, inspect the actual package, repository instructions, and working command first. Publish the verified procedure and expected result. If the source lacks the required package, command, or product facts, complete supported changes and record the exact missing input and unfinished reader task.
 
 Treat llms.txt as optional agent navigation when it serves a real consumer. Its presence is not a Google ranking check. Do not invent AI schema properties, hidden crawler-only copy, reviews, endorsements, or external mentions.

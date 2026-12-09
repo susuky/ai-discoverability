@@ -1,0 +1,68 @@
+{
+  "observedAt": "2026-12-09T02:34:17.263158+00:00",
+  "publishedCommit": "80c97789791994b533057b95666bbb51d5001203",
+  "method": "GET full response; compare complete bytes to exact-source 348 build. No ranking or indexing inference.",
+  "results": [
+    {
+      "url": "https://susuky.github.io/productive-ui/llms.txt",
+      "path": "llms.txt",
+      "status": 200,
+      "localBytes": 10841,
+      "receivedBytes": 10841,
+      "exactFullBytesEqual": true,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/evidence/",
+      "path": "evidence/index.html",
+      "status": 200,
+      "localBytes": 80528,
+      "receivedBytes": 80528,
+      "exactFullBytesEqual": true,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/reviews/v08/skill-evolution-342/README.md",
+      "path": "reviews/v08/skill-evolution-342/README.md",
+      "status": 200,
+      "localBytes": 9129,
+      "receivedBytes": 9129,
+      "exactFullBytesEqual": true,
+      "contentType": "text/markdown; charset=utf-8",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/reviews/v08/actual-refinement-338/REVIEWER-START.md",
+      "path": "reviews/v08/actual-refinement-338/REVIEWER-START.md",
+      "status": 200,
+      "localBytes": 2687,
+      "receivedBytes": 2687,
+      "exactFullBytesEqual": true,
+      "contentType": "text/markdown; charset=utf-8",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/reviews/v08/novice-refinement-340/reviewer-entry.md",
+      "path": "reviews/v08/novice-refinement-340/reviewer-entry.md",
+      "status": 200,
+      "localBytes": 2248,
+      "receivedBytes": 2248,
+      "exactFullBytesEqual": true,
+      "contentType": "text/markdown; charset=utf-8",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/reviews/v08/kanso-cold-339/PUBLIC-MATERIALS.md",
+      "path": "reviews/v08/kanso-cold-339/PUBLIC-MATERIALS.md",
+      "status": 200,
+      "localBytes": 3983,
+      "receivedBytes": 3983,
+      "exactFullBytesEqual": true,
+      "contentType": "text/markdown; charset=utf-8",
+      "cacheControl": "max-age=600"
+    }
+  ],
+  "pass": true
+}

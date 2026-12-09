@@ -72,6 +72,10 @@ A successful report exits 0 even when it contains findings. An invalid input or 
 
 The [200-page public crawl and indexing-intent case](examples/productive-ui/publication-304/README.md) compares the auditor against unchanged live responses. It covers all 24 sitemap entries and keeps 67 deliberately noindexed historical pages excluded. The CLI now identifies sitemap membership, preserves provider-specific controls and asks for the appropriate page-intent decision. The original three failed HTTP regressions and the complete 24-test passing run are retained.
 
+## Keep release claims current
+
+The [Productive UI source-alignment case](examples/productive-ui/publication-348/README.md) updates an older 59-file package description to the published 60-file package and reconnects each product score to the version actually reviewed. The visible evidence page and agent directory now describe the same release. Six public responses match the intended build in full, and the changed evidence page received an IndexNow HTTP 200 receipt. The existing Google observation remains unchanged.
+
 ## See the before and after
 
 The [Productive UI live case](examples/productive-ui/publication-213/README.md) now records three identical public audits before and after an actual release:
@@ -130,7 +134,7 @@ The skill also includes an IndexNow sender for pages you actually added, changed
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-The response report records HTTP 200 as received and HTTP 202 as received with ownership validation pending. Add --dry-run to prepare the request without sending it. The [provider instructions](skills/ai-discoverability/references/providers.md) describe deployment and scope. The [latest actual Productive UI receipt](examples/productive-ui/publication-91/release/indexnow-response.json) is HTTP 200 for seven changed canonical URLs. Earlier responses remain in the case record.
+The response report records HTTP 200 as received and HTTP 202 as received with ownership validation pending. Add --dry-run to prepare the request without sending it. The [provider instructions](skills/ai-discoverability/references/providers.md) describe deployment and scope. The [Productive UI publication 348 receipt](examples/productive-ui/publication-348/release/indexnow-response/indexnow-response.json) is HTTP 200 for the changed canonical evidence page. Earlier responses remain in the case record.
 
 ## Development
 

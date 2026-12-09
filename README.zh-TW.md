@@ -8,6 +8,10 @@
 
 最新的 [200 頁公開爬取與索引意圖案例](examples/productive-ui/publication-304/README.md)涵蓋 sitemap 的全部 24 個入口，保留 67 個歷史頁刻意設定的 noindex。CLI 現在列出 sitemap 成員資格，對實際搜尋入口與歷史檔案提出對應處理，保留各搜尋引擎自己的控制。前後 200 頁觀察值完全一致；原始三個失敗案例與修改後全部 24 項通過結果均可讀取。
 
+## 發布版本與實測證據同步
+
+[Productive UI 來源同步案例](examples/productive-ui/publication-348/README.md)把過期的 59 檔案描述更新到已發布的 60 檔案套件，並讓每個產品評分連回它實際評估的版本。公開證據頁與 agent 導覽檔同步更新；六個正式 HTTP 回應的完整 bytes 與預定建置相同，真正修改的證據頁收到 IndexNow HTTP 200 回執。原有 Google 搜尋觀察保持原樣。
+
 ## 開始使用
 
 透過 [Skills CLI](https://github.com/vercel-labs/skills) 安裝：
@@ -128,7 +132,7 @@ Skill 內含 IndexNow 提交工具。將實際新增、修改或移除的網址�
 
     python3 skills/ai-discoverability/scripts/submit_indexnow.py --key-location https://example.com/product/KEY.txt --urls-file changed-urls.txt --output indexnow-response.json
 
-回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[最新實際回執](examples/productive-ui/publication-91/release/indexnow-response.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
+回應紀錄將 HTTP 200 記為已接收、HTTP 202 記為已接收且等待所有權驗證。加上 --dry-run 可以檢查提交範圍。[部署與範圍說明](skills/ai-discoverability/references/providers.md)與[第 348 輪實際回執](examples/productive-ui/publication-348/release/indexnow-response/indexnow-response.json)可直接檢查；原始 13 個 URL 的 202 回應及之後每輪回應都保留在案例紀錄。
 
 ## 開發與重現
 
