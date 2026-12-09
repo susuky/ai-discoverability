@@ -54,6 +54,8 @@ Edit the repository or authorized CMS. Run the relevant build and focused checks
 
 Use stable absolute URLs, useful unique titles and descriptions, meaningful internal links, and truthful structured data describing visible content. Fix redirects and canonical disagreement together. Include intended canonical pages in the sitemap and use genuine modification dates.
 
+When promoting an isolated product candidate, merge its application changes with the live route's still-accurate canonical, description, index directives, social metadata and structured data. Build the actual deployment path and operate the relevant native workflow with complete existing data before checking the public response.
+
 Preserve established training preferences. Search access, user-triggered visits, and model training have provider-specific controls. Read [providers.md](references/providers.md) before changing them; refresh linked official documentation for the current task.
 
 For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.

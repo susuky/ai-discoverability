@@ -1,0 +1,44 @@
+--- before/README.md
++++ after/README.md
+@@ -73,6 +73,8 @@
+ The [200-page public crawl and indexing-intent case](examples/productive-ui/publication-304/README.md) compares the auditor against unchanged live responses. It covers all 24 sitemap entries and keeps 67 deliberately noindexed historical pages excluded. The CLI now identifies sitemap membership, preserves provider-specific controls and asks for the appropriate page-intent decision. The original three failed HTTP regressions and the complete 24-test passing run are retained.
+ 
+ ## Keep release claims current
++
++The [complete-app promotion case](examples/productive-ui/promotion-362/README.md) carries forward two live routes' canonical, description, index directives, social metadata and full entity data while preserving the new application bodies. Both apps retain complete native import/export and render without horizontal overflow at 1440, 390 and 320px; all 17 changed public responses match the release build.
+ 
+ The [Productive UI source-alignment case](examples/productive-ui/publication-348/README.md) updates an older 59-file package description to the published 60-file package and reconnects each product score to the version actually reviewed. The visible evidence page and agent directory now describe the same release. Six public responses match the intended build in full, and the changed evidence page received an IndexNow HTTP 200 receipt. The existing Google observation remains unchanged.
+ 
+--- before/README.zh-TW.md
++++ after/README.zh-TW.md
+@@ -9,6 +9,8 @@
+ 最新的 [200 頁公開爬取與索引意圖案例](examples/productive-ui/publication-304/README.md)涵蓋 sitemap 的全部 24 個入口，保留 67 個歷史頁刻意設定的 noindex。CLI 現在列出 sitemap 成員資格，對實際搜尋入口與歷史檔案提出對應處理，保留各搜尋引擎自己的控制。前後 200 頁觀察值完全一致；原始三個失敗案例與修改後全部 24 項通過結果均可讀取。
+ 
+ ## 發布版本與實測證據同步
++
++[完整應用發布案例](examples/productive-ui/promotion-362/README.md)保留兩個正式入口的 canonical、description、索引指令、社群 metadata 與完整 entity 資料，同時採用新候選的完整應用內容。兩個產品都實際完成原生完整匯入與匯出，1440、390、320px 均無橫向溢出；17 個修改後的公開回應與正式建置完整相等。
+ 
+ [Productive UI 來源同步案例](examples/productive-ui/publication-348/README.md)把過期的 59 檔案描述更新到已發布的 60 檔案套件，並讓每個產品評分連回它實際評估的版本。公開證據頁與 agent 導覽檔同步更新；六個正式 HTTP 回應的完整 bytes 與預定建置相同，真正修改的證據頁收到 IndexNow HTTP 200 回執。原有 Google 搜尋觀察保持原樣。
+ 
+--- before/skills/ai-discoverability/SKILL.md
++++ after/skills/ai-discoverability/SKILL.md
+@@ -54,6 +54,8 @@
+ 
+ Use stable absolute URLs, useful unique titles and descriptions, meaningful internal links, and truthful structured data describing visible content. Fix redirects and canonical disagreement together. Include intended canonical pages in the sitemap and use genuine modification dates.
+ 
++When promoting an isolated product candidate, merge its application changes with the live route's still-accurate canonical, description, index directives, social metadata and structured data. Build the actual deployment path and operate the relevant native workflow with complete existing data before checking the public response.
++
+ Preserve established training preferences. Search access, user-triggered visits, and model training have provider-specific controls. Read [providers.md](references/providers.md) before changing them; refresh linked official documentation for the current task.
+ 
+ For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.
+--- before/skills/ai-discoverability/references/implementation.md
++++ after/skills/ai-discoverability/references/implementation.md
+@@ -46,6 +46,8 @@
+ An evidence-heavy site can publish many frozen experiments, raw application outputs and exported documents beside a small set of maintained answers. Identify current search entry points from the user's intended destination, product ownership and visible navigation first. Compare that set with the existing route inventory, generated index policy and sitemap. A new maintained app can be missing from all three. Keep informative benchmark, comparison and case pages indexable, with direct links to their original evidence.
+ 
+ When a finished product still opens at a revision-specific experiment URL, promote the intended version to its stable public route using the existing deployment structure. Keep the app's behavior and required assets together. Align the visible catalogue link, structured-data URL, canonical and sitemap with that route; retain historical versions and their original evidence.
++
++For an update to an existing public app, compare the current maintained head with the isolated candidate before replacing files. Carry forward the route's still-accurate canonical, description, index directives, social metadata and entity data while keeping the candidate's styles, scripts and application body together. Build under the intended base path and operate the native workflow with complete original data. The [complete-app promotion case](https://github.com/susuky/ai-discoverability/blob/main/examples/productive-ui/promotion-362/README.md) retains both full inputs, the published HTML, native import/export observations and 17 exact public-response comparisons.
+ 
+ If source HTML looks correct but the live response contains noindex, inspect the generated deployment policy before editing the page again. Update the existing maintained-entry rule for the product's intended route. Check the resulting HTML at that exact path, including any response-header directives.
+ 

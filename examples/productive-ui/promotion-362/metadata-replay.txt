@@ -1,0 +1,174 @@
+{
+  "route": "cue-desk",
+  "sources": {
+    "isolated-candidate": {
+      "title": "Cue Desk · 場務工作台",
+      "description": null,
+      "canonical": null,
+      "robots": null,
+      "social": {},
+      "structuredData": []
+    },
+    "maintained-before": {
+      "title": "Cue Desk · 場務工作台",
+      "description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+      "canonical": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+      "robots": "index,follow,max-image-preview:large",
+      "social": {
+        "og:type": "website",
+        "og:site_name": "Productive UI",
+        "og:title": "Cue Desk — 場務工作台",
+        "og:description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+        "og:url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+        "og:image": "https://susuky.github.io/productive-ui/assets/social.png",
+        "twitter:card": "summary_large_image"
+      },
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/cue-desk/#app",
+          "name": "Cue Desk",
+          "alternateName": "場務工作台",
+          "url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+          "description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ]
+    },
+    "published-build": {
+      "title": "Cue Desk · 場務工作台",
+      "description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+      "canonical": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+      "robots": "index,follow,max-image-preview:large",
+      "social": {
+        "og:type": "website",
+        "og:site_name": "Productive UI",
+        "og:title": "Cue Desk — 場務工作台",
+        "og:description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+        "og:url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+        "og:image": "https://susuky.github.io/productive-ui/assets/social.png",
+        "twitter:card": "summary_large_image"
+      },
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/cue-desk/#app",
+          "name": "Cue Desk",
+          "alternateName": "場務工作台",
+          "url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+          "description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ]
+    }
+  }
+}
+{
+  "route": "shoe-bench",
+  "sources": {
+    "isolated-candidate": {
+      "title": "履修所 · 修鞋店務",
+      "description": null,
+      "canonical": null,
+      "robots": null,
+      "social": {},
+      "structuredData": []
+    },
+    "maintained-before": {
+      "title": "履修所 · 修鞋店務",
+      "description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+      "canonical": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+      "robots": "index,follow,max-image-preview:large",
+      "social": {
+        "og:type": "website",
+        "og:site_name": "Productive UI",
+        "og:title": "Shoe Bench — 履修所",
+        "og:description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+        "og:url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+        "og:image": "https://susuky.github.io/productive-ui/assets/social.png",
+        "twitter:card": "summary_large_image"
+      },
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/shoe-bench/#app",
+          "name": "Shoe Bench",
+          "alternateName": "履修所",
+          "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+          "description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ]
+    },
+    "published-build": {
+      "title": "履修所 · 修鞋店務",
+      "description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+      "canonical": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+      "robots": "index,follow,max-image-preview:large",
+      "social": {
+        "og:type": "website",
+        "og:site_name": "Productive UI",
+        "og:title": "Shoe Bench — 履修所",
+        "og:description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+        "og:url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+        "og:image": "https://susuky.github.io/productive-ui/assets/social.png",
+        "twitter:card": "summary_large_image"
+      },
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/shoe-bench/#app",
+          "name": "Shoe Bench",
+          "alternateName": "履修所",
+          "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+          "description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ]
+    }
+  }
+}

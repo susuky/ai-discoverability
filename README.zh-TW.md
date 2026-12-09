@@ -10,6 +10,8 @@
 
 ## 發布版本與實測證據同步
 
+[完整應用發布案例](examples/productive-ui/promotion-362/README.md)保留兩個正式入口的 canonical、description、索引指令、社群 metadata 與完整 entity 資料，同時採用新候選的完整應用內容。兩個產品都實際完成原生完整匯入與匯出，1440、390、320px 均無橫向溢出；17 個修改後的公開回應與正式建置完整相等。
+
 [Productive UI 來源同步案例](examples/productive-ui/publication-348/README.md)把過期的 59 檔案描述更新到已發布的 60 檔案套件，並讓每個產品評分連回它實際評估的版本。公開證據頁與 agent 導覽檔同步更新；六個正式 HTTP 回應的完整 bytes 與預定建置相同，真正修改的證據頁收到 IndexNow HTTP 200 回執。原有 Google 搜尋觀察保持原樣。
 
 ## 開始使用
