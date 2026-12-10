@@ -1,0 +1,59 @@
+[
+  {
+    "name": "audit-atlas-sitemap",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "--max-pages",
+      "1",
+      "--sitemap",
+      "https://susuky.github.io/productive-ui/sitemap.xml",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/atlas-sitemap-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/atlas-sitemap-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1385,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-atlas-sitemap.log"
+  },
+  {
+    "name": "audit-kanso-sitemap",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/cases/kanso/",
+      "--max-pages",
+      "1",
+      "--sitemap",
+      "https://susuky.github.io/productive-ui/sitemap.xml",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/kanso-sitemap-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/kanso-sitemap-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1345,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-kanso-sitemap.log"
+  },
+  {
+    "name": "audit-evidence-sitemap",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/evidence/",
+      "--max-pages",
+      "1",
+      "--sitemap",
+      "https://susuky.github.io/productive-ui/sitemap.xml",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/evidence-sitemap-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/evidence-sitemap-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1587,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-evidence-sitemap.log"
+  }
+]

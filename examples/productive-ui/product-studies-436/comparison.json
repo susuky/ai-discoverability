@@ -1,0 +1,268 @@
+{
+  "method": "Same six public URLs, same fetch_url method; complete original responses retained. HTML facts parsed using the unchanged shipping Page parser. Response headers are supplied by the separate live CLI audits.",
+  "observations": [
+    {
+      "url": "https://susuky.github.io/productive-ui/",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 14732,
+        "title": "Productive UI — UI/UX Design Engineer Skill",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/"
+        ],
+        "description": [
+          "An open-source UI/UX design engineering skill for Codex, Claude Code and Cursor. Build distinctive interfaces, improve real workflows, and inspect browser-tested results."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 1385,
+        "studyLinks": [],
+        "citations": [],
+        "allCitationsVisible": true
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 14675,
+        "title": "Productive UI — UI/UX Design Engineer Skill",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/"
+        ],
+        "description": [
+          "An open-source UI/UX design engineering skill for Codex, Claude Code and Cursor. Build distinctive interfaces, improve real workflows, and inspect browser-tested results."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 1372,
+        "studyLinks": [
+          "https://susuky.github.io/productive-ui/cases/kanso/",
+          "https://susuky.github.io/productive-ui/cases/training-atlas/"
+        ],
+        "citations": [],
+        "allCitationsVisible": true
+      }
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+        "status": 404,
+        "completeResponse": true,
+        "utf8Bytes": 9379,
+        "title": "Page not found · GitHub Pages",
+        "canonical": [],
+        "description": [],
+        "robots": [],
+        "initialTextCharacters": 380,
+        "studyLinks": [],
+        "citations": [],
+        "allCitationsVisible": true
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 8488,
+        "title": "Training Atlas UI/UX redesign — Productive UI",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/cases/training-atlas/"
+        ],
+        "description": [
+          "Record the next set. Find a past session. Productive UI gives Training Atlas more working space while preserving complete records, media and drafts."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 2176,
+        "studyLinks": [],
+        "citations": [
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/actual-refinement-428/REPORT.md",
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/actual-refinement-428/PORTABLE.md",
+          "https://github.com/susuky/productive-ui/blob/main/evidence/v08/actual-refinement-428/source-overlay.patch",
+          "https://github.com/susuky/productive-ui/blob/main/evidence/v08/actual-refinement-428/natives/50-complete-receiver.atlas",
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/atlas-cold-430/PRODUCT.md"
+        ],
+        "allCitationsVisible": true
+      }
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+        "status": 404,
+        "completeResponse": true,
+        "utf8Bytes": 9379,
+        "title": "Page not found · GitHub Pages",
+        "canonical": [],
+        "description": [],
+        "robots": [],
+        "initialTextCharacters": 380,
+        "studyLinks": [],
+        "citations": [],
+        "allCitationsVisible": true
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 8336,
+        "title": "Kanso UI/UX redesign — Productive UI",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/cases/kanso/"
+        ],
+        "description": [
+          "A clearer note list and more room to write. Productive UI keeps Kanso’s complete notes, versions, attachments and unfinished work together."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 2171,
+        "studyLinks": [],
+        "citations": [
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/actual-refinement-427/RESULT.md",
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/actual-refinement-427/FRAME-PAIRING.md",
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/actual-refinement-427/REVIEWER-START.md",
+          "https://github.com/susuky/productive-ui/blob/main/evidence/v08/actual-refinement-427/natives/final-receiver-workspace.zip",
+          "https://github.com/susuky/productive-ui/blob/main/docs/reviews/v08/kanso-cold-431/PRODUCT.md"
+        ],
+        "allCitationsVisible": true
+      }
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/cases/",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/cases/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 34198,
+        "title": "Productive UI Case Studies — Training Atlas, Kanso and More",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/cases/"
+        ],
+        "description": [
+          "Matching before-and-after product studies for Training Atlas, Kanso, Markword, Course Hub, System Design and DSA, with design decisions and replay records."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 12182,
+        "studyLinks": [],
+        "citations": [],
+        "allCitationsVisible": true
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/cases/",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 35270,
+        "title": "Productive UI Case Studies — Training Atlas, Kanso and More",
+        "canonical": [
+          "https://susuky.github.io/productive-ui/cases/"
+        ],
+        "description": [
+          "Matching before-and-after product studies for Training Atlas, Kanso, Markword, Course Hub, System Design and DSA, with design decisions and replay records."
+        ],
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ],
+        "initialTextCharacters": 12718,
+        "studyLinks": [],
+        "citations": [],
+        "allCitationsVisible": true
+      }
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/llms.txt",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/llms.txt",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 7337
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/llms.txt",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 8278
+      }
+    },
+    {
+      "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+      "before": {
+        "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 2537,
+        "sitemapUrls": [
+          "https://susuky.github.io/productive-ui/",
+          "https://susuky.github.io/productive-ui/about/",
+          "https://susuky.github.io/productive-ui/install/",
+          "https://susuky.github.io/productive-ui/evidence/",
+          "https://susuky.github.io/productive-ui/arena/",
+          "https://susuky.github.io/productive-ui/cases/",
+          "https://susuky.github.io/productive-ui/demo/",
+          "https://susuky.github.io/productive-ui/studies/margin/",
+          "https://susuky.github.io/productive-ui/studies/festival/",
+          "https://susuky.github.io/productive-ui/studies/squoosh/",
+          "https://susuky.github.io/productive-ui/compare/",
+          "https://susuky.github.io/productive-ui/apps/mend/",
+          "https://susuky.github.io/productive-ui/studies/current-input/",
+          "https://susuky.github.io/productive-ui/studies/editable-diagram/",
+          "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+          "https://susuky.github.io/productive-ui/apps/release-queue/",
+          "https://susuky.github.io/productive-ui/studies/figma-handoff/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-native/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/",
+          "https://susuky.github.io/productive-ui/work/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+          "https://susuky.github.io/productive-ui/studies/frame-studio/",
+          "https://susuky.github.io/productive-ui/studies/morrow-press/",
+          "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+          "https://susuky.github.io/productive-ui/apps/cue-desk/",
+          "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+        ]
+      },
+      "after": {
+        "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "status": 200,
+        "completeResponse": true,
+        "utf8Bytes": 2784,
+        "sitemapUrls": [
+          "https://susuky.github.io/productive-ui/",
+          "https://susuky.github.io/productive-ui/about/",
+          "https://susuky.github.io/productive-ui/install/",
+          "https://susuky.github.io/productive-ui/evidence/",
+          "https://susuky.github.io/productive-ui/arena/",
+          "https://susuky.github.io/productive-ui/cases/",
+          "https://susuky.github.io/productive-ui/demo/",
+          "https://susuky.github.io/productive-ui/studies/margin/",
+          "https://susuky.github.io/productive-ui/studies/festival/",
+          "https://susuky.github.io/productive-ui/studies/squoosh/",
+          "https://susuky.github.io/productive-ui/compare/",
+          "https://susuky.github.io/productive-ui/apps/mend/",
+          "https://susuky.github.io/productive-ui/studies/current-input/",
+          "https://susuky.github.io/productive-ui/studies/editable-diagram/",
+          "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+          "https://susuky.github.io/productive-ui/apps/release-queue/",
+          "https://susuky.github.io/productive-ui/studies/figma-handoff/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-native/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/",
+          "https://susuky.github.io/productive-ui/work/",
+          "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+          "https://susuky.github.io/productive-ui/studies/frame-studio/",
+          "https://susuky.github.io/productive-ui/studies/morrow-press/",
+          "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+          "https://susuky.github.io/productive-ui/apps/cue-desk/",
+          "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+          "https://susuky.github.io/productive-ui/cases/training-atlas/",
+          "https://susuky.github.io/productive-ui/cases/kanso/"
+        ]
+      }
+    }
+  ]
+}

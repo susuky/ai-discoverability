@@ -1,0 +1,59 @@
+{
+  "comparisonUrls": 6,
+  "finalAudits": {
+    "atlas": {
+      "status": 200,
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      "sitemapListed": true,
+      "googlebotNoindex": false,
+      "bingbotNoindex": false,
+      "findings": [],
+      "coverage": {
+        "fetched_pages": 1,
+        "discovered_document_urls": 1,
+        "unvisited_urls": [],
+        "pending_sitemaps": [],
+        "external_links_fetched": false
+      }
+    },
+    "kanso": {
+      "status": 200,
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      "sitemapListed": true,
+      "googlebotNoindex": false,
+      "bingbotNoindex": false,
+      "findings": [],
+      "coverage": {
+        "fetched_pages": 1,
+        "discovered_document_urls": 1,
+        "unvisited_urls": [],
+        "pending_sitemaps": [],
+        "external_links_fetched": false
+      }
+    },
+    "evidence": {
+      "status": 200,
+      "canonical": [
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      "sitemapListed": true,
+      "googlebotNoindex": false,
+      "bingbotNoindex": false,
+      "findings": [],
+      "coverage": {
+        "fetched_pages": 1,
+        "discovered_document_urls": 1,
+        "unvisited_urls": [],
+        "pending_sitemaps": [],
+        "external_links_fetched": false
+      }
+    }
+  },
+  "referenceBytesBefore": 14118,
+  "referenceBytesAfter": 16040,
+  "cliUnchanged": true
+}

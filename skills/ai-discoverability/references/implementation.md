@@ -24,6 +24,16 @@ Google processes JavaScript through crawling, rendering, and indexing; server re
 
 Verify live statuses of removed pages and broken links. Avoid routing missing URLs to an unrelated 200 page. For login-required applications, improve public product/help pages and preserve private account content.
 
+## Turn a product comparison into a readable study
+
+When a comparison viewer contains substantive original work for different products, give each distinct story a maintained URL that answers its own reader's question. Generate the story from the viewer's existing current-publication data: the actual task, matched viewport and content, measured changes, complete-work evidence and the review's exact source version. Keep the interactive viewer and historical comparisons available.
+
+Put the meaningful text, image and source links in the initial HTML. Use the same visible source links in structured citations. Connect the story through existing product links and the sitemap so the deployment's index policy includes it. Preserve full screenshots; select the appropriate real phone or desktop image and comparison destination for the reader's viewport.
+
+Verify the built deployment at its real base path, then fetch the public pages after release. For a project hosted under a subpath, pass its actual sitemap URL to the auditor when the origin-root discovery does not include that map; retain the first coverage result and the explicit-sitemap replay. Check the story, sources and comparison action with JavaScript disabled and enabled where needed. A new route's earlier 404 records that it did not exist; assess its reader value through the content and working journey. Keep Google position and AI citations in their actual observation fields.
+
+The [Productive UI product-study case](https://github.com/susuky/ai-discoverability/blob/main/examples/productive-ui/product-studies-436/README.md) records the original viewer, newly readable Atlas/Kanso stories and actual publication observations. Google's [generative AI guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) emphasizes original useful material, accurate current information, readable organization and relevant images.
+
 ## Canonical identity
 
 Choose the preferred public URL from deployment and product intent. Align canonical, redirects, internal links, and sitemap. Use absolute canonical URLs, including on the preferred page. Inspect cross-origin or cross-page targets before changing them.

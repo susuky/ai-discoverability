@@ -1,0 +1,108 @@
+{
+  "atlas": {
+    "scopeMethod": "default sitemap discovery",
+    "coverage": {
+      "fetched_pages": 1,
+      "discovered_document_urls": 1,
+      "unvisited_urls": [],
+      "pending_sitemaps": [],
+      "external_links_fetched": false
+    },
+    "findings": [],
+    "page": {
+      "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "status": 200,
+      "title": "Training Atlas UI/UX redesign — Productive UI",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      "description": [
+        "Record the next set. Find a past session. Productive UI gives Training Atlas more working space while preserving complete records, media and drafts."
+      ],
+      "sitemap_listed": false,
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "ImageObject",
+            "SoftwareSourceCode",
+            "WebPage",
+            "WebSite"
+          ]
+        }
+      ]
+    }
+  },
+  "kanso": {
+    "scopeMethod": "default sitemap discovery",
+    "coverage": {
+      "fetched_pages": 1,
+      "discovered_document_urls": 1,
+      "unvisited_urls": [],
+      "pending_sitemaps": [],
+      "external_links_fetched": false
+    },
+    "findings": [],
+    "page": {
+      "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+      "status": 200,
+      "title": "Kanso UI/UX redesign — Productive UI",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      "description": [
+        "A clearer note list and more room to write. Productive UI keeps Kanso’s complete notes, versions, attachments and unfinished work together."
+      ],
+      "sitemap_listed": false,
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "ImageObject",
+            "SoftwareSourceCode",
+            "WebPage",
+            "WebSite"
+          ]
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "scopeMethod": "default sitemap discovery",
+    "coverage": {
+      "fetched_pages": 1,
+      "discovered_document_urls": 1,
+      "unvisited_urls": [],
+      "pending_sitemaps": [],
+      "external_links_fetched": false
+    },
+    "findings": [],
+    "page": {
+      "url": "https://susuky.github.io/productive-ui/evidence/",
+      "status": 200,
+      "title": "Productive UI Evidence — Working Products, Benchmarks and Reviews",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      "description": [
+        "Operate Productive UI examples and inspect matched before-and-after cases, all original benchmark attempts and independent review records."
+      ],
+      "sitemap_listed": false,
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "CollectionPage",
+            "SoftwareSourceCode"
+          ]
+        }
+      ]
+    }
+  }
+}

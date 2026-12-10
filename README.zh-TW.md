@@ -6,9 +6,11 @@
 
 [English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [前後實測](examples/productive-ui/publication-213/README.md) · [獨立新手操作](examples/novice-run/cold-20261204/README.md) · [官方來源](skills/ai-discoverability/references/sources.md)
 
-最新的 [200 頁公開爬取與索引意圖案例](examples/productive-ui/publication-304/README.md)涵蓋 sitemap 的全部 24 個入口，保留 67 個歷史頁刻意設定的 noindex。CLI 現在列出 sitemap 成員資格，對實際搜尋入口與歷史檔案提出對應處理，保留各搜尋引擎自己的控制。前後 200 頁觀察值完全一致；原始三個失敗案例與修改後全部 24 項通過結果均可讀取。
+[200 頁公開爬取與索引意圖案例](examples/productive-ui/publication-304/README.md)涵蓋 sitemap 的全部 24 個入口，保留 67 個歷史頁刻意設定的 noindex。CLI 現在列出 sitemap 成員資格，對實際搜尋入口與歷史檔案提出對應處理，保留各搜尋引擎自己的控制。前後 200 頁觀察值完全一致；原始三個失敗案例與修改後全部 24 項通過結果均可讀取。
 
 ## 發布版本與實測證據同步
+
+[可直接閱讀的產品案例](examples/productive-ui/product-studies-436/README.md)把 Atlas／Kanso 的原始對比整理成正式入口，初始 HTML 就包含真實畫面、同條件量測與各版本的獨立判斷。六個相同網址保留發布前後完整回應，sitemap 從 26 增至 28 個入口。未修改的檢查器在明確指定專案 sitemap 後，三個各一頁的檢查均為零 finding；第一次未發現子路徑 sitemap 的涵蓋範圍與來源連結修正都保留。
 
 [發布流程實測案例](examples/productive-ui/workflow-378/README.md)將實際搜尋通知 checkout 從 335 秒降到 1 秒，安裝分支來源 checkout 從 259 秒降到 2 秒。兩個工作均成功；18 個完整公開回應與全部 60 個 Skill 檔案和預定來源相等，修改的證據頁收到 IndexNow HTTP 200 回執。
 

@@ -1,0 +1,53 @@
+[
+  {
+    "name": "audit-atlas",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "--max-pages",
+      "1",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/atlas-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/atlas-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1454,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-atlas.log"
+  },
+  {
+    "name": "audit-kanso",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/cases/kanso/",
+      "--max-pages",
+      "1",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/kanso-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/kanso-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1234,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-kanso.log"
+  },
+  {
+    "name": "audit-evidence",
+    "argv": [
+      "/home/nvidia/ping/webcodex/.venv/bin/python3",
+      "skills/ai-discoverability/scripts/audit.py",
+      "https://susuky.github.io/productive-ui/evidence/",
+      "--max-pages",
+      "1",
+      "--output",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/evidence-audit.json",
+      "--markdown",
+      "/home/nvidia/ping/ai-discoverability/examples/productive-ui/product-studies-436/after/evidence-audit.md"
+    ],
+    "exitCode": 0,
+    "milliseconds": 1255,
+    "log": "examples/productive-ui/product-studies-436/execution/audit-evidence.log"
+  }
+]
