@@ -9,8 +9,7 @@
       "Add readable product studies and explicit sitemap discovery guidance"
     ],
     "exitCode": 0,
-    "milliseconds": 25,
-    "log": "examples/productive-ui/product-studies-436/execution/commit.log"
+    "milliseconds": 25
   },
   "push": {
     "name": "push",
@@ -21,8 +20,7 @@
       "main"
     ],
     "exitCode": 0,
-    "milliseconds": 2136,
-    "log": "examples/productive-ui/product-studies-436/execution/push.log"
+    "milliseconds": 2136
   },
   "remote": "197cf02c61bf9877e1c6f42c504c8907084788c7\trefs/heads/main"
 }
