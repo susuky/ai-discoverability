@@ -13,20 +13,20 @@ Infer the brand, audience, public origin, deployment path, repository, and autho
 
 For “rank first,” fix the exact unquoted query, engine, locale, device, and target URL set before changing anything. Keep branded discovery, category discovery, and AI citations as separate observations. For a novice, make routine implementation choices yourself; ask only for information that blocks the next concrete action.
 
-Read [measurement.md](references/measurement.md) when setting a search or citation target.
+Read [measurement.md](references/measurement.md) when setting a search or recommendation target. Preserve the user's keywords and natural tasks. For unsolicited recommendations, freeze non-brand category/task prompts and keep the target configuration with the evaluator; submit only the prompt to the answering session.
 
 ## 1. Capture the starting point
 
-1. Run the bundled audit against the current public URL, or serve the repository at its intended base path and audit that local preview when a release is unavailable. Record the observed origin separately from the intended public origin. Use the existing project output directory or create discoverability-evidence/.
+1. Run the bundled audit against the current public URL, or serve the repository at its intended base path and audit that local preview when a release is unavailable. Record the observed origin separately from the intended public origin. Use the existing project output directory or `.work/discoverability/` for temporary audits. Retain concise original observations in the maintained case; remove disposable captures and browser state after delivery.
 2. Inspect the raw HTTP response and the rendered main page. Compare public text, navigation, title, canonical, index directives, and product identity.
 3. Identify maintained public entry points from the user's intended destination and current product navigation, then compare them with the route inventory and sitemap. Check metadata, public assets, robots configuration, content sources, and the files the build really publishes. Audit newly promoted entries explicitly; an existing allowlist can omit them.
 4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
-5. For AI visibility, run the agreed prompt in a fresh search-enabled session and save the response's cited URLs and method. Record unavailable observations as unobserved.
+5. For AI visibility, prepare a fixed run with [evaluate.py](scripts/evaluate.py), then run each agreed prompt in a separate session. Save the complete answer, recommendation order, citation URLs, provider/model/surface/time and actual context. Keep branded, category and natural-task results separate; record blocked and unobserved trials explicitly. The [bundled bilingual suite](evals/productive-ui.json) is a starting point; configure the target and preserve existing prompts verbatim when needed.
 
 Resolve SKILL_DIR from this skill's installation path:
 
 ```bash
-python3 "$SKILL_DIR/scripts/audit.py" https://example.com/product/ --max-pages 20 --output discoverability-evidence/before.json --markdown discoverability-evidence/before.md
+python3 "$SKILL_DIR/scripts/audit.py" https://example.com/product/ --max-pages 20 --output .work/discoverability/before.json --markdown .work/discoverability/before.md
 ```
 
 The CLI reads initial server HTML, origin-root robots.txt, up to three same-origin sitemaps, and bounded document links. It reports coverage and leaves external search outcomes unobserved. Use browser rendering and provider reports for the observations they supply.
@@ -78,12 +78,13 @@ Compare the fields that motivated the change. Report remaining issues within the
 
 ## 5. Measure, then iterate
 
-Repeat the original search/citation protocol. Preserve every result, including unchanged, absent, blocked, and unobserved outcomes.
+Repeat the original search/recommendation protocol. Import the actual captures with evaluate.py and report recommendation presence, ordered top-3/top-5 inclusion, citation precision, review coverage and valid denominators. Mark unordered or unknown recommendation order explicitly; keep presence without inventing a rank. Preserve every result, including unchanged, absent, blocked and unobserved outcomes. Complete answers are grouped by collection label, actual context class, language and stratum; the strict cold-session subset requires a fresh session, no supplied target, and recorded memory/custom-instruction settings. Keep unknown settings as unknown.
 
 - An HTTP fix passes when the live response proves the intended change.
 - A content improvement passes when the intended reader can find and verify the answer.
 - A ranking target passes when the actual engine observation meets the agreed rank and query.
-- A citation target passes when the provider response links the target source for the relevant claim.
+- A recommendation target passes when the relevant non-brand provider answer recommends the target within the agreed cutoff; a brand prompt remains an assisted observation.
+- A citation target passes when the provider response links the target source and the inspected source supports the quoted claim.
 
 Use the result to select the next focused change. If the new page has not been crawled, inspect indexing and discovery evidence. If it is indexed but loses a relevant query, compare the first results' reader value and sources. If an AI answer names the product but cites another site, inspect the exact claim and the evidence on the canonical page.
 
@@ -93,5 +94,5 @@ End with implemented changes, before/after evidence, exact search/citation outco
 
 - [Implementation](references/implementation.md): crawl, canonical, content, deployment.
 - [Providers](references/providers.md): crawler roles, AI controls, submissions, optional agent navigation.
-- [Measurement](references/measurement.md): SERP/citation protocols and evidence format.
+- [Measurement](references/measurement.md): fixed prompt suites, real captures, recommendation/rank denominators and citation judgments.
 - [Sources](references/sources.md): primary documentation and research date.

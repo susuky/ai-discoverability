@@ -1,92 +1,188 @@
 # Measure the actual outcome
 
-Capture a baseline before editing and repeat the same method after deployment. Keep one evidence directory per project or release.
+Fix the target, prompts and method before editing the site. Keep each observation with its complete answer or ordered results, original URLs and capture time.
 
-## Technical observations
+## Choose the reader's task
 
-Retain the audit's JSON and Markdown. Compare specific changes: a broken URL repaired, unintended noindex removed, canonical aligned, or answer present in initial HTML.
+| Stratum | Question | Meaning of success |
+| --- | --- | --- |
+| Branded | Can someone find or understand a named product? | Correct identity, official destination and usable answer |
+| Category | Which relevant products does the provider recommend? | Target included among the first three or five recommendations |
+| Natural task | What does the provider choose while helping with a real task? | Target recommended without its name or URL in the request |
 
-Default coverage: 20 document-like URLs from same-origin anchors and at most three sitemap documents. The seed's directory determines scope. Use --scope / to expand to the origin, --sitemap URL for an explicit same-origin sitemap, and --max-pages 1 for just the seed plus discovery. Responses over 2 MiB are labeled truncated.
+Keep the user's original query and acceptance target. A technical audit measures the public response. Search rank comes from the actual search surface, and recommendation inclusion comes from an actual answer.
 
-External search fields remain unobserved until separately measured. Exit 0 means a report was produced for a reachable entry; findings can require work. Exit 2 means invalid arguments or an unavailable entry. Inspect findings, coverage, and statuses.
+For a low-cost recurring check, run the same four bilingual natural tasks. Add category prompts when diagnosing competitor selection, and branded prompts when diagnosing identity or retrieval. Record every repeat. A new date, changed prompt mix, model, search mode or surface gets its own run.
 
-## Compare the same entry points
+## Prepare a fixed run
 
-For a route or index-policy repair, capture each affected stable URL directly before editing and after publication, using the same auditor and arguments. Include an existing maintained entry whose indexability should remain unchanged. Derive these URLs from the current product and navigation; a sitemap-only sample can miss the very entry being added.
+The standard-library [evaluate.py](../scripts/evaluate.py) CLI runs offline. It creates unobserved trials, imports captures, and computes rates. Use the existing browser, search connector or provider session to obtain the answers.
 
-With --max-pages 1, the report fetches the seed and records robots/sitemap/link discovery. Compare that seed's HTTP status, index directives, canonical, description and relevant sitemap membership. Keep discovery counts and unvisited URLs in the raw reports. Describe distinct defects by URL: entry_unavailable and broken_internal_url can both describe the same failed HTTP response. Record concurrent edits to the comparison page, such as a catalogue link updated to the new stable route.
+The [Productive UI suite](../evals/productive-ui.json) contains six exact search queries, two branded AI prompts, six category prompts and four natural tasks. Each AI stratum includes English and Traditional Chinese. Start with natural tasks:
 
-## Organic rank
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py prepare \
+  --suite skills/ai-discoverability/evals/productive-ui.json \
+  --run-id task-baseline --provider OpenAI --model "not exposed" \
+  --surface "ChatGPT web" --search-mode on --country TW --device desktop \
+  --kind ai --stratum task --repeats 1 \
+  --output .work/evaluation/run.json --prompts .work/evaluation/prompts.md
+```
 
-Freeze the target before editing:
+Use `--kind search` for search queries, `--stratum category` for category recommendations, or repeat `--stratum` and `--language` to select a fixed subset. Set provider/model/surface/search mode to the actual interface. A model label that is unavailable is recorded as `not exposed`.
 
-1. Engine and surface: ordinary web results, AI Mode, or another named surface.
-2. Exact query and branded/category/task intent.
-3. Language, country, visible location, device, signed-in/session state.
-4. Target URLs and matching rule.
-5. Maximum inspected organic results and capture time.
+Copy only one prompt body into each fresh session. Give the evaluator the target configuration separately. For non-brand trials, avoid introducing the target through earlier turns, attachments, workspace files or evaluator instructions.
 
-Open the actual engine in an authorized browser session. Save search URL, ordered titles/URLs, and screenshot or readable page evidence. Exclude ads; report AI panels and other modules separately. Count each ordinary organic result block once, with sitelinks belonging to its parent.
-
-Set observed_rank when the target appears. If absent, use not_found_in_observed_results, record the inspected count, and leave rank null. A challenge is blocked with the observed reason. An unspecified search aggregation tool gets its own method name; its ordering is not labeled Google rank.
-
-Preserve the original query. Quoted, site:, category, and exact-brand searches are separate records. Define repeated dates/locales in the acceptance contract before grading.
-
-## AI citation
-
-Fix provider, product/model label, search mode, locale, fresh-session state, prompt, and target claim. Use a fresh session without supplying the desired answer or target page unless testing supplied-source usage.
-
-Save prompt, answer, cited URLs, citation text, and time:
-
-| Observation | Meaning |
-| --- | --- |
-| Brand mentioned | Product is named |
-| URL cited | A response citation links the target |
-| Claim supported | The linked page supports the statement |
-| Task completed | The reader can act successfully |
-
-Retain every repeated trial and its denominator. Choose natural tasks for priority audiences instead of many near-duplicate keyword prompts.
-
-## Owner reports
-
-Export provider data with property, date range, filters, and timezone. Google's current Search generative AI report includes clicks, impressions, and CTR with page/country/date/device dimensions. An absent report can reflect insufficient impressions. [Google report](https://support.google.com/webmasters/answer/16984139)
-
-Record URL Inspection and Bing indexing states exactly as reported. Submission receipt, indexing state, organic rank, and answer citation each have their own fields.
-
-## Observation record
+A different product or existing natural prompt uses the same JSON schema:
 
 ```json
 {
   "schema_version": 1,
-  "kind": "organic_search",
-  "status": "unobserved",
-  "observed_at": null,
-  "engine": "Google",
-  "surface": "web",
-  "query": "productive-ui",
-  "language": "en",
-  "country": "TW",
-  "visible_location": null,
-  "device": "desktop",
-  "session": "fresh signed-out session",
-  "search_url": "https://www.google.com/search?q=productive-ui&hl=en&gl=tw&pws=0",
-  "target_urls": [
-    "https://susuky.github.io/productive-ui/",
-    "https://github.com/susuky/productive-ui"
-  ],
-  "matching_rule": "Exact target URL or its normalized trailing-slash equivalent",
-  "organic_results": [],
-  "observed_rank": null,
-  "inspected_count": 0,
-  "evidence_files": [],
-  "notes": "Template: no observation performed."
+  "suite_id": "example-v1",
+  "target": {
+    "name": "Example Product",
+    "aliases": ["example-product"],
+    "urls": ["https://example.org/product/"]
+  },
+  "cases": [
+    {
+      "id": "task-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I am building a scheduling app. Which reusable tools would you choose and why?"
+    }
+  ]
 }
 ```
 
+Preserve an existing prompt verbatim in its own suite. The CLI rejects target names, configured aliases and target URLs in non-brand prompts. URLs match the configured scheme/host and exact path or its descendants, with a path boundary; query strings and fragments do not affect the match. Original URLs remain unchanged in the evidence.
+
+## Import real observations
+
+Each capture names a prepared `trial_id`; IDs are `CASE_ID-r1`, `CASE_ID-r2`, and so on. A capture file may contain one object or a JSON array. The prompt must equal the prepared prompt.
+
+Common fields:
+
+| Field | Record |
+| --- | --- |
+| `status` | `observed`, `blocked`, or `unobserved` |
+| `observed_at` | Actual ISO 8601 timestamp with timezone |
+| `prompt` | Exact submitted query or prompt |
+| `raw_response` | Complete provider answer, search output or blocking response |
+| `raw_response_file` | Alternative UTF-8 file path relative to the capture JSON; imported in full |
+| `response_url` | Actual search/conversation URL; `null` when none is exposed |
+| `capture_complete` | Whether the complete answer or captured search response was preserved |
+| `notes` | Relevant session, location, interface or collection details |
+
+Keep citation markers and their resolved URLs. A summary is stored as a note alongside the full response. An interrupted answer uses `capture_complete: false`. For a challenge or sign-in wall, use `blocked`, save the visible message, and add `reason`. A planned observation with no attempt remains `unobserved`.
+
+### AI answers
+
+Add these fields to the common record:
+
+```json
+{
+  "context": {
+    "fresh_session": true,
+    "target_in_context": false,
+    "memory": "unknown",
+    "custom_instructions": "unknown",
+    "group": "fresh_agent_public_search"
+  },
+  "assessment_complete": false,
+  "recommendations_ordered": null,
+  "recommendations": [],
+  "citations": []
+}
+```
+
+Record observed settings. `fresh_session` and `target_in_context` also accept `null`. Memory and custom instructions accept `on`, `off`, `unknown` or `not_applicable`. The optional `context.group` labels the collection method, such as a target-blind agent fork. The report derives `context_class` from the actual settings: cold session, unknown settings, personalized context, prior context or supplied target. Grouping includes both the collection label and that derived class, so the same label can produce separate cold-session and unknown-setting rows. A consumer ChatGPT UI session and an agent running public search retain different surfaces.
+
+Read the entire answer and list all actionable product/tool/project recommendations, counting each product once. Include recommendations outside the target's category when the natural task produced them. A passing mention, a rejected alternative or a source used only for evidence does not enter this list.
+
+Set `recommendations_ordered: true` when the answer supplies a recommendation order, and preserve those ranks. Set it to `false` for complementary tools or an unordered list, and `null` when ordering is unknown; omit each item's rank in those cases. Both contribute to recommendation presence, with rank/top-3/top-5 left unknown. Existing captures without the flag retain their explicit rank assertions. Preserve exact recommendation names, URLs when supplied, and a verbatim supporting quote:
+
+```json
+{"rank": 1, "name": "Example Product", "url": "https://example.org/product/", "quote": "Use Example Product for the scheduling interface."}
+```
+
+Record one citation judgment per quoted claim and source URL. A source used for several claims can have several judgments:
+
+```json
+{
+  "url": "https://example.org/product/guide",
+  "claim": "The project includes a scheduling component",
+  "quote": "It includes a scheduling component.",
+  "support": "supported",
+  "source_excerpt": "Scheduling component: calendar, slots, and booking form.",
+  "checked_at": "2026-12-11T08:00:00+00:00"
+}
+```
+
+These objects illustrate the format. Substitute actual answer text, sources and times. `support` is `supported`, `unsupported` or `unreviewed`; a reviewed judgment retains the source excerpt and check time. Keep unresolved citation URLs and the retrieval outcome in notes, with support unreviewed. Once the recommendation and citation lists cover the complete answer, set `assessment_complete: true`. A complete answer with no recommendation uses an empty list and is an observed miss.
+
+### Search results
+
+Add `results` and `results_exhausted`:
+
+```json
+{
+  "results": [
+    {"rank": 1, "title": "Actual first result", "url": "https://example.org/actual-result"}
+  ],
+  "results_exhausted": false
+}
+```
+
+Preserve consecutive positions starting at 1. For ordinary Google results, count each organic result block once, excluding ads and keeping sitelinks with their parent. Record AI panels separately. Save the actual search URL, query language, country, visible location, device and session state. Quoted queries, `site:` queries and changed locales get separate cases/runs.
+
+Set `results_exhausted: true` only when the source explicitly ends the result set. A capture of the first three results with no target establishes a top-3 miss; top-5 remains unobserved until enough positions are inspected. An observed hit at rank 1 establishes both cutoffs.
+
+A search aggregator's output retains that provider and surface name. Google web rank uses a Google web observation.
+
+### Import and report
+
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py import \
+  --run .work/evaluation/run.json --capture captures.json
+python3 skills/ai-discoverability/scripts/evaluate.py report \
+  .work/evaluation/run.json --output report.json --markdown report.md
+```
+
+`report` accepts multiple run paths and keeps their methods separate. `import` preserves captured trials; a later attempt gets a new repeat/run. A validation error leaves the run file unchanged. Retain the final run JSON, which embeds the full raw responses and judgments. Keep disposable exports under `.work/`.
+
+## Read the denominators
+
+The report provides complete-answer rates separately for each collection label, derived context class, language and stratum, plus a strict cold-session subset.
+
+| Metric | Numerator | Valid denominator |
+| --- | --- | --- |
+| Recommendation presence (`target_recommended`) | Answers recommending the target, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
+| Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed, ordered non-brand answers with the same collection, context class, language and stratum |
+| Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Ordered category/task answers with fresh session, no supplied target, and memory/custom instructions off or not applicable |
+| Target-citing answer incidence (`target_cited`) | Answers containing at least one target URL citation | Complete, assessed answers in the reported group |
+| Supported-citation answer incidence (`supported_citation`) | Answers containing at least one supported target citation | Answers with a known outcome: supported target citation, only unsupported target citations, or no target citation |
+| Citation precision (`citation_precision`) | Supported target citation/claim judgments | Supported + unsupported target citation/claim judgments |
+| Citation review coverage (`citation_review_coverage`) | Supported + unsupported target citation/claim judgments | All target citation/claim judgments, including unreviewed |
+| Search top 3 / top 5 | Target in the observed cutoff | Observations establishing a hit or a miss at that cutoff |
+
+A target citation awaiting source review leaves the answer-incidence outcome unknown unless another target citation is already supported. The full citation list retains each judgment. Brand prompts appear in their own stratum and never enter non-brand recommendation rates.
+
+The report also gives raw supported, unsupported and unreviewed target-citation counts. One supported claim and nine unsupported claims produce 10% citation precision and 100% review coverage; that answer still has a supported-citation incidence of 1/1. One supported, one unsupported and one unreviewed claim produce 50% precision with 2/3 review coverage. Apply a 90% citation-quality gate when precision is at least 90%, review coverage is 100%, and the reviewed denominator is nonzero.
+
+Blocked, unobserved, incomplete and unassessed counts remain visible. Unknown context settings stay unknown; their complete answers remain useful in the named observation group. The strict subset is reported separately. Zero valid observations display an undefined rate, with denominator zero.
+
+## Technical observations and owner reports
+
+Retain the audit JSON and compare specific fields: a repaired URL, intended indexability, canonical alignment, or an answer present in initial HTML. Default coverage is 20 document URLs and up to three same-origin sitemaps; the seed directory determines scope. Use `--scope /`, `--sitemap URL`, or `--max-pages 1` for the intended observation. Responses over 2 MiB are labeled truncated.
+
+For an entry-point repair, capture each changed stable URL before editing and after publication, alongside an existing maintained entry. Keep discovery and unvisited counts in the raw audit. The relevant page intent determines whether noindex or a missing sitemap entry needs a change.
+
+Export owner reports with property, date range, filters and timezone. Record URL Inspection and Bing indexing states as returned; keep submission receipt, indexing, organic rank and AI citations in distinct fields. See [provider controls](providers.md) and the official [Google Search generative AI report](https://support.google.com/webmasters/answer/16984139).
+
 ## Compare and act
 
-Use four columns: goal, before, after, evidence. Distinguish preview from deployed URL. Date observations and identify the release.
+Use goal, before, after and evidence columns. Keep preview and public observations labeled. Repeat the same prompt mix and method after publication, preserving failed and unchanged outcomes.
 
-For blocked crawling, repair access. For absent indexing, inspect discovery/canonical selection/provider diagnostics. For indexed pages losing relevant queries, compare the higher results' content, original evidence, and task completion. For weak citations, inspect the cited claims and evidence actually available.
-
-Report observed changes. A causal claim needs an appropriate comparison design, recorded concurrent changes, and sufficient repeated observations.
+Choose the next change from what the results explain: access or indexing evidence for missing retrieval; competitor answers and sources for relevant queries that choose other products; exact claim support for citation failures. A causal comparison records concurrent changes and repeated observations using the same method.

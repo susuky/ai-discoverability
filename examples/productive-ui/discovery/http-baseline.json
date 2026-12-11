@@ -1,0 +1,98 @@
+{
+  "observed_at_utc": "2026-12-11T07:49:15.038813+00:00",
+  "request": {
+    "url": "https://susuky.github.io/productive-ui/",
+    "scope": "/productive-ui/",
+    "max_pages": 1,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "homepage": {
+    "url": "https://susuky.github.io/productive-ui/",
+    "status": 200,
+    "title": "Productive UI — UI/UX Design Engineer Skill",
+    "canonical": [
+      "https://susuky.github.io/productive-ui/"
+    ],
+    "googlebot_noindex": false,
+    "bingbot_noindex": false,
+    "server_html_text_characters": 1316,
+    "json_ld": [
+      {
+        "valid_json": true,
+        "types": [
+          "ImageObject",
+          "Person",
+          "SoftwareSourceCode"
+        ]
+      }
+    ]
+  },
+  "robots": {
+    "url": "https://susuky.github.io/robots.txt",
+    "status": 404,
+    "policies": {
+      "Googlebot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      },
+      "bingbot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      },
+      "OAI-SearchBot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      },
+      "Claude-SearchBot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      },
+      "GPTBot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      },
+      "ClaudeBot": {
+        "allowed": true,
+        "reason": "robots.txt returned 404",
+        "matched_rules": []
+      }
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+      "status": 200,
+      "loc_count": 28
+    }
+  ],
+  "findings": [],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 35,
+    "unvisited_count": 34
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  },
+  "source": "Condensed from the original audit.py live HTTP capture. Full response headers and duplicate discovered links omitted."
+}

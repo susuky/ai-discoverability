@@ -1,0 +1,508 @@
+#!/usr/bin/env python3
+"""Prepare blind prompts, import captured observations, and score discovery offline."""
+import argparse
+import copy
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
+import sys
+from urllib.parse import urlsplit
+
+SCHEMA_VERSION = 1
+STRATA = {"branded", "category", "task"}
+KINDS = {"ai", "search"}
+STATES = {"unobserved", "observed", "blocked"}
+SUPPORT = {"supported", "unsupported", "unreviewed"}
+
+
+def utc_now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def write_json(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def nonempty(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def timestamp(value):
+    require(nonempty(value), "observed_at must be an ISO 8601 timestamp with timezone")
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError("invalid timestamp: " + value) from exc
+    require(parsed.tzinfo is not None, "timestamp needs a timezone: " + value)
+
+
+def valid_url(value):
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = urlsplit(value)
+        return parsed.scheme in {"http", "https"} and bool(parsed.hostname) and not parsed.username
+    except ValueError:
+        return False
+
+
+def url_parts(value):
+    parsed = urlsplit(value)
+    port = parsed.port
+    host = parsed.hostname.lower()
+    if port and not ((parsed.scheme == "https" and port == 443) or (parsed.scheme == "http" and port == 80)):
+        host += ":" + str(port)
+    return parsed.scheme.lower(), host, parsed.path.rstrip("/") or "/"
+
+
+def target_url(value, target):
+    if not valid_url(value):
+        return False
+    try:
+        scheme, host, path = url_parts(value)
+        for root in target["urls"]:
+            rscheme, rhost, rpath = url_parts(root)
+            if scheme == rscheme and host == rhost and (path == rpath or path.startswith(rpath.rstrip("/") + "/")):
+                return True
+    except ValueError:
+        return False
+    return False
+
+
+def normalized(value):
+    return re.sub(r"[^\w]+", " ", value.casefold()).strip()
+
+
+def contains_name(text, name):
+    value, token = normalized(text), normalized(name)
+    if not token:
+        return False
+    if re.search(r"[\u3400-\u9fff]", token):
+        return token in value
+    return re.search(r"(?<!\w)" + re.escape(token) + r"(?!\w)", value) is not None
+
+
+def target_name(value, target):
+    return any(contains_name(value, name) for name in [target["name"]] + target.get("aliases", []))
+
+
+def leaked_prompt(prompt, target):
+    identifiers = [target["name"]] + target.get("aliases", [])
+    identifiers += [urlsplit(url).netloc + urlsplit(url).path.rstrip("/") for url in target["urls"]]
+    return any(contains_name(prompt, token) for token in identifiers)
+
+
+def validate_suite(suite):
+    require(isinstance(suite, dict) and suite.get("schema_version") == SCHEMA_VERSION, "unsupported suite schema")
+    require(nonempty(suite.get("suite_id")), "suite_id is required")
+    target = suite.get("target", {})
+    require(isinstance(target, dict) and nonempty(target.get("name")), "target.name is required")
+    require(isinstance(target.get("aliases", []), list) and all(nonempty(x) for x in target.get("aliases", [])), "target.aliases must be strings")
+    require(isinstance(target.get("urls"), list) and bool(target["urls"]) and all(valid_url(x) for x in target["urls"]), "target.urls must contain HTTP(S) URLs")
+    cases = suite.get("cases")
+    require(isinstance(cases, list) and bool(cases), "suite.cases is empty")
+    seen = set()
+    for case in cases:
+        require(isinstance(case, dict), "case must be an object")
+        case_id = case.get("id")
+        require(nonempty(case_id) and case_id not in seen, "case IDs must be unique")
+        seen.add(case_id)
+        require(case.get("kind") in KINDS, "case.kind must be ai or search")
+        require(case.get("stratum") in STRATA, "invalid case.stratum")
+        require(nonempty(case.get("language")) and nonempty(case.get("prompt")), "case language and prompt are required")
+        if case["stratum"] != "branded":
+            require(not leaked_prompt(case["prompt"], target), "target leaked into non-brand prompt: " + case_id)
+    return suite
+
+
+def prepare(suite, *, run_id, provider, model, surface, search_mode, country, device, repeats=1,
+            kind=None, strata=None, languages=None):
+    validate_suite(suite)
+    require(1 <= repeats <= 100, "repeats must be between 1 and 100")
+    for name, value in {"run_id": run_id, "provider": provider, "model": model, "surface": surface,
+                        "search_mode": search_mode, "country": country, "device": device}.items():
+        require(nonempty(value), name + " must be explicit; use unknown or not exposed when applicable")
+    cases = [copy.deepcopy(c) for c in suite["cases"]
+             if (kind is None or c["kind"] == kind)
+             and (not strata or c["stratum"] in strata)
+             and (not languages or c["language"] in languages)]
+    require(bool(cases), "no cases match these filters")
+    selected = copy.deepcopy(suite)
+    selected["cases"] = cases
+    return {
+        "schema_version": SCHEMA_VERSION, "run_id": run_id, "created_at": utc_now(),
+        "suite": selected,
+        "method": {"provider": provider, "model": model, "surface": surface, "search_mode": search_mode,
+                   "country": country, "device": device},
+        "trials": [{"trial_id": c["id"] + "-r" + str(n), "case_id": c["id"], "repeat": n,
+                    "status": "unobserved"} for c in cases for n in range(1, repeats + 1)]
+    }
+
+
+def validate_capture(capture, case):
+    require(isinstance(capture, dict), "capture must be an object")
+    require(capture.get("status") in STATES, "invalid capture status")
+    require(capture.get("prompt") == case["prompt"], "captured prompt differs from the fixed prompt")
+    if capture["status"] == "unobserved":
+        return
+    timestamp(capture.get("observed_at"))
+    require(nonempty(capture.get("raw_response")), "save the full raw response or observed blocking message")
+    require(capture.get("response_url") is None or valid_url(capture.get("response_url")), "response_url must be HTTP(S) or null")
+    require("response_url" in capture, "record response_url, or null when the surface exposes no URL")
+    if capture["status"] == "blocked":
+        require(nonempty(capture.get("reason")), "blocked capture needs the observed reason")
+        return
+    require(isinstance(capture.get("capture_complete"), bool), "capture_complete must be true or false")
+    if case["kind"] == "search":
+        results = capture.get("results")
+        require(isinstance(results, list), "search capture requires results, including an empty list")
+        for index, result in enumerate(results, 1):
+            require(isinstance(result, dict) and result.get("rank") == index, "search results must preserve consecutive ranks starting at 1")
+            require(nonempty(result.get("title")) and valid_url(result.get("url")), "each search result needs title and URL")
+        require(isinstance(capture.get("results_exhausted"), bool), "results_exhausted must be true or false")
+    else:
+        context = capture.get("context")
+        require(isinstance(context, dict), "AI capture requires context")
+        for key in ("fresh_session", "target_in_context"):
+            require(key in context and (context[key] is None or isinstance(context[key], bool)), "context." + key + " must be boolean or null")
+        for key in ("memory", "custom_instructions"):
+            require(context.get(key) in {"off", "on", "unknown", "not_applicable"}, "invalid context." + key)
+        require(isinstance(capture.get("assessment_complete"), bool), "assessment_complete must be true or false")
+        recommendations = capture.get("recommendations")
+        citations = capture.get("citations")
+        ordered = capture.get("recommendations_ordered", True)
+        require(ordered is None or isinstance(ordered, bool), "recommendations_ordered must be boolean or null")
+        require(isinstance(recommendations, list) and isinstance(citations, list), "AI capture requires recommendations and citations lists")
+        for index, item in enumerate(recommendations, 1):
+            require(isinstance(item, dict), "recommendation must be an object")
+            if ordered is True:
+                require(item.get("rank") == index, "ordered recommendations must preserve consecutive ranks starting at 1")
+            require(nonempty(item.get("name")), "recommendation name is required")
+            require(nonempty(item.get("quote")) and item["quote"] in capture["raw_response"], "recommendation quote must occur verbatim in the raw answer")
+            require(item.get("url") is None or valid_url(item.get("url")), "recommendation URL must be HTTP(S) or null")
+        for citation in citations:
+            require(isinstance(citation, dict) and valid_url(citation.get("url")), "citation URL is required")
+            require(nonempty(citation.get("claim")) and nonempty(citation.get("quote")) and citation["quote"] in capture["raw_response"], "citation needs a claim and verbatim answer quote")
+            require(citation.get("support") in SUPPORT, "citation support must be supported, unsupported or unreviewed")
+            if citation["support"] != "unreviewed":
+                require(nonempty(citation.get("source_excerpt")), "reviewed citation needs the source evidence used for the judgment")
+                timestamp(citation.get("checked_at"))
+
+
+def validate_run(run):
+    require(isinstance(run, dict) and run.get("schema_version") == SCHEMA_VERSION, "unsupported run schema")
+    require(nonempty(run.get("run_id")), "run_id is required")
+    validate_suite(run["suite"])
+    for key in ("provider", "model", "surface", "search_mode", "country", "device"):
+        require(nonempty(run.get("method", {}).get(key)), "run.method." + key + " is required")
+    cases = {c["id"]: c for c in run["suite"]["cases"]}
+    require(isinstance(run.get("trials"), list) and bool(run["trials"]), "run.trials is empty")
+    seen = set()
+    for trial in run["trials"]:
+        require(isinstance(trial, dict) and nonempty(trial.get("trial_id")) and trial["trial_id"] not in seen, "trial IDs must be unique")
+        seen.add(trial["trial_id"])
+        require(trial.get("case_id") in cases, "unknown case_id")
+        require(trial.get("status") in STATES, "invalid trial status")
+        if trial["status"] != "unobserved":
+            validate_capture(trial, cases[trial["case_id"]])
+    return run
+
+
+def import_captures(run, captures, base):
+    validate_run(run)
+    result = copy.deepcopy(run)
+    trials = {t["trial_id"]: t for t in result["trials"]}
+    cases = {c["id"]: c for c in result["suite"]["cases"]}
+    for source in captures if isinstance(captures, list) else [captures]:
+        require(isinstance(source, dict), "capture must be an object")
+        capture = copy.deepcopy(source)
+        trial_id = capture.get("trial_id")
+        require(trial_id in trials, "unknown trial_id: " + str(trial_id))
+        trial = trials[trial_id]
+        require(trial["status"] == "unobserved", "trial already captured; keep it and prepare another repeat/run: " + trial_id)
+        for key in ("case_id", "repeat"):
+            require(key not in capture or capture[key] == trial[key], "capture changes the assigned " + key)
+        if "raw_response_file" in capture:
+            require("raw_response" not in capture, "use raw_response or raw_response_file, not both")
+            capture["raw_response"] = (Path(base) / capture.pop("raw_response_file")).read_text(encoding="utf-8")
+        validate_capture(capture, cases[trial["case_id"]])
+        trial.update(capture)
+    validate_run(result)
+    return result
+
+
+def cold_context(context):
+    return (context.get("fresh_session") is True and context.get("target_in_context") is False
+            and context.get("memory") in {"off", "not_applicable"}
+            and context.get("custom_instructions") in {"off", "not_applicable"})
+
+
+def context_class(context, stratum):
+    if stratum == "branded":
+        return "brand_prompt"
+    if context.get("target_in_context") is True:
+        return "target_disclosed"
+    if context.get("fresh_session") is False:
+        return "prior_context"
+    if cold_context(context):
+        return "cold_session"
+    if context.get("memory") == "on" or context.get("custom_instructions") == "on":
+        return "personalized_context"
+    return "context_unknown"
+
+
+def context_group(context, stratum):
+    return context["group"] if nonempty(context.get("group")) else context_class(context, stratum)
+
+
+def trial_score(trial, case, target):
+    row = {"trial_id": trial["trial_id"], "kind": case["kind"], "stratum": case["stratum"],
+           "language": case["language"], "status": trial["status"], "eligibility": trial["status"],
+           "rank": None, "target_recommended": None, "top3": None, "top5": None, "target_cited": None,
+           "supported_citation": None, "brand_mentioned": None,
+           "observed_target_recommended": None, "observed_top3": None, "observed_top5": None, "observed_target_cited": None,
+           "observed_supported_citation": None,
+           "target_citation_counts": None, "observed_target_citation_counts": None,
+           "context_group": context_group(trial.get("context", {}), case["stratum"]),
+           "context_class": context_class(trial.get("context", {}), case["stratum"])}
+    if trial["status"] != "observed":
+        return row
+    if not trial["capture_complete"]:
+        row["eligibility"] = "incomplete_capture"
+        return row
+    if case["kind"] == "search":
+        row["eligibility"] = "eligible"
+        results = trial["results"]
+        row["rank"] = next((r["rank"] for r in results if target_url(r["url"], target)), None)
+        row["inspected_count"] = len(results)
+        for cutoff in (3, 5):
+            if row["rank"] is not None and row["rank"] <= cutoff:
+                row["top" + str(cutoff)] = True
+            elif len(results) >= cutoff or trial["results_exhausted"]:
+                row["top" + str(cutoff)] = False
+        return row
+    row["brand_mentioned"] = target_name(trial["raw_response"], target)
+    if not trial["assessment_complete"]:
+        row["eligibility"] = "unassessed"
+        return row
+    names = {normalized(name) for name in [target["name"]] + target.get("aliases", [])}
+    recommended = next((r for r in trial["recommendations"]
+                        if normalized(r["name"]) in names or target_url(r.get("url"), target)), None)
+    row["recommendations_inspected"] = len(trial["recommendations"])
+    row["recommendations_ordered"] = trial.get("recommendations_ordered", True)
+    row["observed_target_recommended"] = recommended is not None
+    if row["recommendations_ordered"] is True:
+        row["rank"] = recommended["rank"] if recommended is not None else None
+        row["observed_top3"] = row["rank"] is not None and row["rank"] <= 3
+        row["observed_top5"] = row["rank"] is not None and row["rank"] <= 5
+    cited = [c for c in trial["citations"] if target_url(c["url"], target)]
+    row["observed_target_cited"] = bool(cited)
+    row["observed_target_citation_counts"] = {
+        support: sum(c["support"] == support for c in cited)
+        for support in ("supported", "unsupported", "unreviewed")
+    }
+    if any(c["support"] == "supported" for c in cited):
+        row["observed_supported_citation"] = True
+    elif any(c["support"] == "unreviewed" for c in cited):
+        row["observed_supported_citation"] = None
+    else:
+        row["observed_supported_citation"] = False
+    if case["stratum"] != "branded" and not cold_context(trial["context"]):
+        row["eligibility"] = "context_not_cold"
+        return row
+    row["eligibility"] = "eligible"
+    for key in ("target_recommended", "top3", "top5", "target_cited", "supported_citation", "target_citation_counts"):
+        row[key] = row["observed_" + key]
+    return row
+
+
+def ratio(hits, denominator):
+    return {"hits": hits, "denominator": denominator, "rate": hits / denominator if denominator else None}
+
+
+def metric(rows, key):
+    values = [r[key] for r in rows if r[key] is not None]
+    return ratio(sum(values), len(values))
+
+
+def summarize(rows, observed=False):
+    prefix = "observed_" if observed else ""
+    counts = {
+        support: sum((r[prefix + "target_citation_counts"] or {}).get(support, 0) for r in rows)
+        for support in ("supported", "unsupported", "unreviewed")
+    }
+    reviewed = counts["supported"] + counts["unsupported"]
+    metrics = {key: metric(rows, prefix + key) for key in ("target_recommended", "top3", "top5", "target_cited", "supported_citation")}
+    metrics["citation_precision"] = ratio(counts["supported"], reviewed)
+    metrics["citation_review_coverage"] = ratio(reviewed, sum(counts.values()))
+    return {
+        "planned": len(rows),
+        "status_counts": {state: sum(r["status"] == state for r in rows) for state in sorted(STATES)},
+        "eligibility_counts": {state: sum(r["eligibility"] == state for r in rows) for state in sorted({r["eligibility"] for r in rows})},
+        "target_citation_counts": counts,
+        "metrics": metrics
+    }
+
+
+def report(run):
+    validate_run(run)
+    cases = {c["id"]: c for c in run["suite"]["cases"]}
+    rows = [trial_score(t, cases[t["case_id"]], run["suite"]["target"]) for t in run["trials"]]
+    groups = []
+    for kind, stratum, language in sorted({(r["kind"], r["stratum"], r["language"]) for r in rows}):
+        selected = [r for r in rows if (r["kind"], r["stratum"], r["language"]) == (kind, stratum, language)]
+        groups.append({"kind": kind, "stratum": stratum, "language": language, **summarize(selected)})
+    spontaneous = [r for r in rows if r["kind"] == "ai" and r["stratum"] in {"category", "task"}]
+    by_context = []
+    for context, settings, language, stratum in sorted({
+            (r["context_group"], r["context_class"], r["language"], r["stratum"]) for r in spontaneous}):
+        selected = [r for r in spontaneous
+                    if (r["context_group"], r["context_class"], r["language"], r["stratum"])
+                    == (context, settings, language, stratum)]
+        by_context.append({"context_group": context, "context_class": settings,
+                           "language": language, "stratum": stratum, **summarize(selected, observed=True)})
+    return {"run_id": run["run_id"], "suite_id": run["suite"]["suite_id"], "method": run["method"],
+            "spontaneous_recommendation": summarize(spontaneous),
+            "observed_recommendation_by_context": by_context, "groups": groups, "trials": rows}
+
+
+def rate_text(value):
+    if value["denominator"] == 0:
+        return "— (0 valid)"
+    return str(value["hits"]) + "/" + str(value["denominator"]) + " (" + format(100 * value["rate"], ".1f") + "%)"
+
+
+def citation_table(groups, keys):
+    lines = ["| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |",
+             "| --- | --- | --- | --- | --- | --- |"]
+    for group in groups:
+        cells = [" / ".join(group[key] for key in keys)]
+        cells += [rate_text(group["metrics"][key]) for key in
+                  ("target_cited", "supported_citation", "citation_precision", "citation_review_coverage")]
+        cells.append(" / ".join(str(group["target_citation_counts"][key])
+                                for key in ("supported", "unsupported", "unreviewed")))
+        lines.append("| " + " | ".join(cells) + " |")
+    return lines
+
+
+def markdown(reports):
+    lines = ["# Discovery observations", "",
+             "Each run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.",
+             "Recommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recommendation order. Context classes come from session settings; collection labels stay separate.",
+             "Citation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.", ""]
+    for item in reports:
+        method = item["method"]
+        lines += ["## " + item["run_id"], "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
+        spontaneous = item["spontaneous_recommendation"]
+        if item["observed_recommendation_by_context"]:
+            lines += ["### Complete non-brand answers by collection, context, language and stratum", "",
+                      "| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |",
+                      "| --- | --- | --- | ---: | ---: | --- | --- | --- |"]
+            for group in item["observed_recommendation_by_context"]:
+                cells = [group["context_group"] + " / " + group["context_class"], group["language"], group["stratum"]]
+                cells += [str(group["planned"]), str(group["status_counts"]["observed"])]
+                cells += [rate_text(group["metrics"][key]) for key in ("target_recommended", "top3", "top5")]
+                lines.append("| " + " | ".join(cells) + " |")
+            lines += ["", "Citation outcomes for these complete answers:", ""]
+            lines += citation_table(item["observed_recommendation_by_context"], ("context_group", "context_class", "language", "stratum"))
+            lines.append("")
+        lines += ["### Search, branded and strict cold-session observations", "",
+                  "Strict cold-session recommendations: presence " + rate_text(spontaneous["metrics"]["target_recommended"]) + "; top 3 " + rate_text(spontaneous["metrics"]["top3"]) + "; top 5 " + rate_text(spontaneous["metrics"]["top5"]) + ".", "",
+                  "| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |",
+                  "| --- | ---: | ---: | ---: | ---: | --- | --- | --- |"]
+        for group in item["groups"]:
+            counts, metrics = group["status_counts"], group["metrics"]
+            cells = ["/".join(group[k] for k in ("kind", "stratum", "language")), str(group["planned"]),
+                     str(counts["observed"]), str(counts["blocked"]), str(counts["unobserved"])]
+            cells += [rate_text(metrics[key]) for key in ("target_recommended", "top3", "top5")]
+            lines.append("| " + " | ".join(cells) + " |")
+        ai_groups = [group for group in item["groups"] if group["kind"] == "ai"]
+        if ai_groups:
+            lines += ["", "Citation outcomes for the branded and strict cold-session groups:", ""]
+            lines += citation_table(ai_groups, ("kind", "stratum", "language"))
+        lines += ["", "Eligibility: " + "; ".join(
+            "/".join(g[k] for k in ("kind", "stratum", "language")) + " " + json.dumps(g["eligibility_counts"], ensure_ascii=False)
+            for g in item["groups"]) + ".", ""]
+    return "\n".join(lines)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    init = sub.add_parser("prepare", help="freeze a target/suite and create unobserved trials")
+    init.add_argument("--suite", required=True)
+    init.add_argument("--output", required=True)
+    init.add_argument("--prompts", help="write only prompt text with neutral numbered headings")
+    init.add_argument("--run-id", required=True)
+    init.add_argument("--provider", required=True)
+    init.add_argument("--model", default="not exposed")
+    init.add_argument("--surface", required=True)
+    init.add_argument("--search-mode", default="unknown")
+    init.add_argument("--country", default="unknown")
+    init.add_argument("--device", default="unknown")
+    init.add_argument("--repeats", type=int, default=1)
+    init.add_argument("--kind", choices=sorted(KINDS))
+    init.add_argument("--stratum", action="append", choices=sorted(STRATA))
+    init.add_argument("--language", action="append")
+    ingest = sub.add_parser("import", help="import complete raw captures into unused trials")
+    ingest.add_argument("--run", required=True)
+    ingest.add_argument("--capture", required=True)
+    show = sub.add_parser("report", help="compute recommendation, search and citation rates")
+    show.add_argument("runs", nargs="+")
+    show.add_argument("--output")
+    show.add_argument("--markdown")
+    args = parser.parse_args(argv)
+    try:
+        if args.command == "prepare":
+            require(not Path(args.output).exists(), "output already exists; choose a new run path")
+            require(not args.prompts or not Path(args.prompts).exists(), "prompts path already exists")
+            run = prepare(read_json(args.suite), run_id=args.run_id, provider=args.provider, model=args.model,
+                          surface=args.surface, search_mode=args.search_mode, country=args.country, device=args.device,
+                          repeats=args.repeats, kind=args.kind, strata=args.stratum, languages=args.language)
+            if args.prompts:
+                lines = ["# Observation prompts", "", "Use each prompt in its own fresh session. Copy only the prompt body.", ""]
+                for index, case in enumerate(run["suite"]["cases"], 1):
+                    lines += ["## Prompt " + str(index) + " (" + case["language"] + ")", "", case["prompt"], ""]
+                path = Path(args.prompts)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("\n".join(lines), encoding="utf-8")
+            write_json(args.output, run)
+            print("Prepared " + str(len(run["trials"])) + " unobserved trials: " + args.output)
+        elif args.command == "import":
+            captures = read_json(args.capture)
+            result = import_captures(read_json(args.run), captures, Path(args.capture).parent)
+            write_json(args.run, result)
+            print("Imported " + str(len(captures) if isinstance(captures, list) else 1) + " capture(s): " + args.run)
+        else:
+            reports = [report(read_json(path)) for path in args.runs]
+            output = {"schema_version": SCHEMA_VERSION, "runs": reports}
+            if args.output:
+                write_json(args.output, output)
+            if args.markdown:
+                path = Path(args.markdown)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(markdown(reports), encoding="utf-8")
+            if not args.output and not args.markdown:
+                print(json.dumps(output, ensure_ascii=False, indent=2))
+            else:
+                print(markdown(reports))
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        print("error: " + str(exc), file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
