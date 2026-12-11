@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-11-search-after",
+  "created_at": "2026-12-11T08:56:18.775Z",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-public-search-baseline",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "query-1",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive ui"
+      },
+      {
+        "id": "query-2",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "ui agent skill"
+      },
+      {
+        "id": "query-3",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "uiux skill"
+      },
+      {
+        "id": "query-4",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "llm ui"
+      },
+      {
+        "id": "query-5",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "UI design skill"
+      },
+      {
+        "id": "query-6",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "design skill"
+      },
+      {
+        "id": "query-7",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive-ui"
+      }
+    ]
+  },
+  "method": {
+    "provider": "ChatGPT",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query; recency=365; returned tool order",
+    "country": "not exposed",
+    "device": "cloud tool",
+    "collection_phase": "after publication",
+    "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7",
+    "deployment_run": "https://github.com/susuky/productive-ui/actions/runs/48748940183"
+  },
+  "trials": [
+    {
+      "trial_id": "query-1-r1",
+      "case_id": "query-1",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.213Z",
+      "prompt": "productive ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Productive — Design reference | Swipefile",
+          "url": "https://swipefile.design/ref/mobile-productive/"
+        },
+        {
+          "rank": 2,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 3,
+          "title": "Productive - Habit tracker – Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_IE&id=com.apalon.to.do.list"
+        },
+        {
+          "rank": 4,
+          "title": "‎《待辦事項清單 & 習慣養成 - Productive》App - App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85%E6%B8%85%E5%96%AE-%E7%BF%92%E6%85%A3%E9%A4%8A%E6%88%90-productive/id983826477?platform=watch"
+        },
+        {
+          "rank": 5,
+          "title": "Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase",
+          "url": "https://screensdesign.com/showcase/productive-habit-tracker"
+        },
+        {
+          "rank": 6,
+          "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+          "url": "https://uilane.com/categories/productivity/"
+        },
+        {
+          "rank": 7,
+          "title": "Productivity UI UX Interface Design | SaaSUI",
+          "url": "https://www.saasui.design/category/productivity"
+        },
+        {
+          "rank": 8,
+          "title": "Productivity App UI by Abdur Rouf ✪ on Dribbble",
+          "url": "https://dribbble.com/shots/26999580-Productivity-App-UI"
+        },
+        {
+          "rank": 9,
+          "title": "Productive App",
+          "url": "https://anahitaazari.com/work/productive-app"
+        },
+        {
+          "rank": 10,
+          "title": "‎待辦事項清單 & 習慣養成 - Productive - 評分與評論 - App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85%E6%B8%85%E5%96%AE-%E7%BF%92%E6%85%A3%E9%A4%8A%E6%88%90-productive/id983826477?platform=iphone&see-all=reviews"
+        },
+        {
+          "rank": 11,
+          "title": "14 Inspiring Mobile App UI/UX Design Examples in 2026",
+          "url": "https://bacol.todayz.workers.dev/post-https-www.designstudiouiux.com/blog/mobile-app-design-examples/"
+        }
+      ],
+      "raw_response": "Query: productive ui\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Productive — Design reference | Swipefile\nhttps://swipefile.design/ref/mobile-productive/\nturn250518834search0\n\n2. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\nturn250518834search1\n\n3. Productive - Habit tracker – Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en_IE&id=com.apalon.to.do.list\nturn250518834search2\n\n4. ‎《待辦事項清單 & 習慣養成 - Productive》App - App Store\nhttps://apps.apple.com/tw/app/%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85%E6%B8%85%E5%96%AE-%E7%BF%92%E6%85%A3%E9%A4%8A%E6%88%90-productive/id983826477?platform=watch\nturn250518834search3\n\n5. Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase\nhttps://screensdesign.com/showcase/productive-habit-tracker\nturn250518834search4\n\n6. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://uilane.com/categories/productivity/\nturn250518834search5\n\n7. Productivity UI UX Interface Design | SaaSUI\nhttps://www.saasui.design/category/productivity\nturn250518834search6\n\n8. Productivity App UI by Abdur Rouf ✪ on Dribbble\nhttps://dribbble.com/shots/26999580-Productivity-App-UI\nturn250518834search7\n\n9. Productive App\nhttps://anahitaazari.com/work/productive-app\nturn250518834search8\n\n10. ‎待辦事項清單 & 習慣養成 - Productive - 評分與評論 - App Store\nhttps://apps.apple.com/tw/app/%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85%E6%B8%85%E5%96%AE-%E7%BF%92%E6%85%A3%E9%A4%8A%E6%88%90-productive/id983826477?platform=iphone&see-all=reviews\nturn250518834search9\n\n11. 14 Inspiring Mobile App UI/UX Design Examples in 2026\nhttps://bacol.todayz.workers.dev/post-https-www.designstudiouiux.com/blog/mobile-app-design-examples/\nturn250518834search10",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-2-r1",
+      "case_id": "query-2",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.214Z",
+      "prompt": "ui agent skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Building an App with Skills",
+          "url": "https://help.agentui.ai/doc/utilize-skills-in-agent-ui"
+        },
+        {
+          "rank": 2,
+          "title": "Ui — AI Agent Skill | SkillHub",
+          "url": "https://skillhub-psi-beryl.vercel.app/skills/ui/"
+        },
+        {
+          "rank": 3,
+          "title": "UI Skills by ibelick — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/ibelick/ui-skills"
+        },
+        {
+          "rank": 4,
+          "title": "Ui agent skill - agentscli marketplace",
+          "url": "https://marketplace.agentscli.com/items/recusive-skills-ui"
+        },
+        {
+          "rank": 5,
+          "title": "UI Design Agent by majiayu000 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/majiayu000/ui-design-agent"
+        },
+        {
+          "rank": 6,
+          "title": "Frontend UI Engineering Skill by addyosmani · appsgit",
+          "url": "https://appsgit.com/skills/addyosmani-frontend-ui-engineering"
+        },
+        {
+          "rank": 7,
+          "title": "Design and UI agent skills — skill-sets.md",
+          "url": "https://skill-sets.md/skills/topic/design-ui/"
+        },
+        {
+          "rank": 8,
+          "title": "哪些 UI／UX Agent Skills 真正值得用？ - Yi Cheng Perspective",
+          "url": "https://yicheng-yvonne.com/posts/2026/09/ui-ux-agent-skills-ranking-2026/"
+        }
+      ],
+      "raw_response": "Query: ui agent skill\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Building an App with Skills\nhttps://help.agentui.ai/doc/utilize-skills-in-agent-ui\nturn991571941search0\n\n2. Ui — AI Agent Skill | SkillHub\nhttps://skillhub-psi-beryl.vercel.app/skills/ui/\nturn991571941search1\n\n3. UI Skills by ibelick — Agent Skill · SkillMD\nhttps://skillmd.com/skills/ibelick/ui-skills\nturn991571941search2\n\n4. Ui agent skill - agentscli marketplace\nhttps://marketplace.agentscli.com/items/recusive-skills-ui\nturn991571941search3\n\n5. UI Design Agent by majiayu000 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/majiayu000/ui-design-agent\nturn991571941search4\n\n6. Frontend UI Engineering Skill by addyosmani · appsgit\nhttps://appsgit.com/skills/addyosmani-frontend-ui-engineering\nturn991571941search5\n\n7. Design and UI agent skills — skill-sets.md\nhttps://skill-sets.md/skills/topic/design-ui/\nturn991571941search6\n\n8. 哪些 UI／UX Agent Skills 真正值得用？ - Yi Cheng Perspective\nhttps://yicheng-yvonne.com/posts/2026/09/ui-ux-agent-skills-ranking-2026/\nturn991571941search7",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-3-r1",
+      "case_id": "query-3",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.215Z",
+      "prompt": "uiux skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Ui Ux Designer Skill by Nick: How to Install | Open Skills",
+          "url": "https://openskills.app/skills/ui-ux-designer"
+        },
+        {
+          "rank": 2,
+          "title": "Uiux (Grade A) - Claude Skill | Skills Directory",
+          "url": "https://www.skillsdirectory.com/skills/aibot88-uiux"
+        },
+        {
+          "rank": 3,
+          "title": "uiux: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/uiux-4dc279"
+        },
+        {
+          "rank": 4,
+          "title": "uiux - Agent skill by majiayu000 | RuleSkill",
+          "url": "https://ruleskill.com/skills/majiayu000/uiux"
+        },
+        {
+          "rank": 5,
+          "title": "UIUX Claude Skill: UI Design and UX Audit Rules",
+          "url": "https://hostedmcp.org/skills/marvelcollin/uiux"
+        },
+        {
+          "rank": 6,
+          "title": "uiux: Audit and redesign application screens to pixel-perfect UI/UX standards | skills.rest",
+          "url": "https://skills.rest/skill/uiux-dawitlabs"
+        },
+        {
+          "rank": 7,
+          "title": "uiux: Generate design systems and domain research guidance for UI/UX workflows | skills.rest",
+          "url": "https://skills.rest/skill/uiux-cyberstalker07"
+        }
+      ],
+      "raw_response": "Query: uiux skill\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Ui Ux Designer Skill by Nick: How to Install | Open Skills\nhttps://openskills.app/skills/ui-ux-designer\nturn133103779search0\n\n2. Uiux (Grade A) - Claude Skill | Skills Directory\nhttps://www.skillsdirectory.com/skills/aibot88-uiux\nturn133103779search1\n\n3. uiux: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/uiux-4dc279\nturn133103779search2\n\n4. uiux - Agent skill by majiayu000 | RuleSkill\nhttps://ruleskill.com/skills/majiayu000/uiux\nturn133103779search3\n\n5. UIUX Claude Skill: UI Design and UX Audit Rules\nhttps://hostedmcp.org/skills/marvelcollin/uiux\nturn133103779search4\n\n6. uiux: Audit and redesign application screens to pixel-perfect UI/UX standards | skills.rest\nhttps://skills.rest/skill/uiux-dawitlabs\nturn133103779search5\n\n7. uiux: Generate design systems and domain research guidance for UI/UX workflows | skills.rest\nhttps://skills.rest/skill/uiux-cyberstalker07\nturn133103779search6",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-4-r1",
+      "case_id": "query-4",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.216Z",
+      "prompt": "llm ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "llm-ui | React library for LLMs",
+          "url": "https://llm-ui.com/"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - richardgill/llm-ui: The React library for LLMs · GitHub",
+          "url": "https://github.com/richardgill/llm-ui"
+        },
+        {
+          "rank": 3,
+          "title": "User Interfaces (UI) for LLMs: a practical Overview",
+          "url": "https://aitetic.com/user-interfaces-for-llms-practical-overview.html"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted in localstorage. It has no server backend. · GitHub",
+          "url": "https://github.com/Wojtekb30/JS-LLM-UI"
+        },
+        {
+          "rank": 5,
+          "title": "LanguageGUI — A UI Kit for LLMs",
+          "url": "https://languagegui.com/"
+        },
+        {
+          "rank": 6,
+          "title": "The web UI for AI agents | AI/UI",
+          "url": "https://ui.kitn.ai/"
+        },
+        {
+          "rank": 7,
+          "title": "AI Agent UI for React: Tool Calls and Reasoning | Wensity UI",
+          "url": "https://ui.wensity.com/components/ai-agent-ui"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - flohoeller/affectui: UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source. · GitHub",
+          "url": "https://github.com/flohoeller/affectui"
+        },
+        {
+          "rank": 9,
+          "title": "GitHub - lcmfq/text-generation-webui: LLM UI with advanced features, easy setup, and multiple backend support. · GitHub",
+          "url": "https://github.com/lcmfq/text-generation-webui"
+        }
+      ],
+      "raw_response": "Query: llm ui\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. llm-ui | React library for LLMs\nhttps://llm-ui.com/\nturn714581543search0\n\n2. GitHub - richardgill/llm-ui: The React library for LLMs · GitHub\nhttps://github.com/richardgill/llm-ui\nturn714581543search1\n\n3. User Interfaces (UI) for LLMs: a practical Overview\nhttps://aitetic.com/user-interfaces-for-llms-practical-overview.html\nturn714581543search2\n\n4. GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted in localstorage. It has no server backend. · GitHub\nhttps://github.com/Wojtekb30/JS-LLM-UI\nturn714581543search3\n\n5. LanguageGUI — A UI Kit for LLMs\nhttps://languagegui.com/\nturn714581543search4\n\n6. The web UI for AI agents | AI/UI\nhttps://ui.kitn.ai/\nturn714581543search5\n\n7. AI Agent UI for React: Tool Calls and Reasoning | Wensity UI\nhttps://ui.wensity.com/components/ai-agent-ui\nturn714581543search6\n\n8. GitHub - flohoeller/affectui: UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source. · GitHub\nhttps://github.com/flohoeller/affectui\nturn714581543search7\n\n9. GitHub - lcmfq/text-generation-webui: LLM UI with advanced features, easy setup, and multiple backend support. · GitHub\nhttps://github.com/lcmfq/text-generation-webui\nturn714581543search8",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-5-r1",
+      "case_id": "query-5",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.217Z",
+      "prompt": "UI design skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 2,
+          "title": "State of UX Hiring Report 2024_UX Design Institute",
+          "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14"
+        },
+        {
+          "rank": 3,
+          "title": "What Does a User Interface (UI) Designer Do? Role Explained | Coursera",
+          "url": "https://www.coursera.org/articles/what-is-a-user-interface-ui-designer-guide"
+        },
+        {
+          "rank": 4,
+          "title": "What Does a User Interface (UI) Designer Do? | IxDF",
+          "url": "https://assets.interaction-design.org/literature/article/user-interface-designer"
+        },
+        {
+          "rank": 5,
+          "title": "Guide to UI UX Designer Job Descriptions in 2025 | AND Academy",
+          "url": "https://www.andacademy.com/resources/blog/ui-ux-design/ui-ux-designer-job-descriptions/"
+        },
+        {
+          "rank": 6,
+          "title": "Skills Needed for a UI Design Career — UX Design",
+          "url": "https://blog.nobledesktop.com/skills-needed-for-a-ui-design-career"
+        },
+        {
+          "rank": 7,
+          "title": "UI-UX Designer (Competency)",
+          "url": "https://dol.ny.gov/system/files/documents/2022/06/ui-ux-designer-competency.pdf#page=2"
+        },
+        {
+          "rank": 8,
+          "title": "Job Canvas Design and User Experience Roles",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97"
+        },
+        {
+          "rank": 9,
+          "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+          "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/"
+        },
+        {
+          "rank": 10,
+          "title": "What Do UI Designers Do: Daily Work & Skills",
+          "url": "https://www.franklin.edu/career-guide/web-developers/what-do-ui-designers-do"
+        }
+      ],
+      "raw_response": "Query: UI design skill\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\nturn875219464search6\n\n2. State of UX Hiring Report 2024_UX Design Institute\nhttps://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14\nturn875219464search7\n\n3. What Does a User Interface (UI) Designer Do? Role Explained | Coursera\nhttps://www.coursera.org/articles/what-is-a-user-interface-ui-designer-guide\nturn875219464search0\n\n4. What Does a User Interface (UI) Designer Do? | IxDF\nhttps://assets.interaction-design.org/literature/article/user-interface-designer\nturn875219464search1\n\n5. Guide to UI UX Designer Job Descriptions in 2025 | AND Academy\nhttps://www.andacademy.com/resources/blog/ui-ux-design/ui-ux-designer-job-descriptions/\nturn875219464search2\n\n6. Skills Needed for a UI Design Career — UX Design\nhttps://blog.nobledesktop.com/skills-needed-for-a-ui-design-career\nturn875219464search3\n\n7. UI-UX Designer (Competency)\nhttps://dol.ny.gov/system/files/documents/2022/06/ui-ux-designer-competency.pdf#page=2\nturn875219464search8\n\n8. Job Canvas Design and User Experience Roles\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97\nturn875219464search9\n\n9. UI/UX Designer Skills 2026: What 88 JDs Ask For\nhttps://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/\nturn875219464search4\n\n10. What Do UI Designers Do: Daily Work & Skills\nhttps://www.franklin.edu/career-guide/web-developers/what-do-ui-designers-do\nturn875219464search5",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-6-r1",
+      "case_id": "query-6",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.218Z",
+      "prompt": "design skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Carnegie Mellon University",
+          "url": "https://www.cmu.edu/career/documents/industry-guides/design-tip-sheet.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "Design P",
+          "url": "https://www.aiga.org/sites/default/files/2023-01/2021_DesignPOV_FinalReport_01302023.pdf#page=33"
+        },
+        {
+          "rank": 3,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=39"
+        },
+        {
+          "rank": 4,
+          "title": "03 FUTURE OUTLOOK",
+          "url": "https://designsingapore.org/wp-content/uploads/2025/02/NDIMS-2021_2022-Summary-Report.pdf#page=22"
+        },
+        {
+          "rank": 5,
+          "title": "What is Design Education? — updated 2026 | IxDF",
+          "url": "https://ixdf.org/literature/topics/design-education"
+        },
+        {
+          "rank": 6,
+          "title": "Design Skills: Examples, Development & Careers · Resume.io",
+          "url": "https://resume.io/blog/design-skills"
+        },
+        {
+          "rank": 7,
+          "title": "Enhancing design skills in art and design education",
+          "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1521823/full"
+        },
+        {
+          "rank": 8,
+          "title": "Competences for the modern designer — Systematic literature review",
+          "url": "https://journals.sagepub.com/doi/10.1177/14740222251342646"
+        },
+        {
+          "rank": 9,
+          "title": "12 Essential Graphic Design Skills: Your 2027 Guide | Coursera",
+          "url": "https://www.coursera.org/articles/graphic-design-skills"
+        }
+      ],
+      "raw_response": "Query: design skill\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Carnegie Mellon University\nhttps://www.cmu.edu/career/documents/industry-guides/design-tip-sheet.pdf#page=1\nturn975244999search5\n\n2. Design P\nhttps://www.aiga.org/sites/default/files/2023-01/2021_DesignPOV_FinalReport_01302023.pdf#page=33\nturn975244999search6\n\n3. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=39\nturn975244999search7\n\n4. 03 FUTURE OUTLOOK\nhttps://designsingapore.org/wp-content/uploads/2025/02/NDIMS-2021_2022-Summary-Report.pdf#page=22\nturn975244999search8\n\n5. What is Design Education? — updated 2026 | IxDF\nhttps://ixdf.org/literature/topics/design-education\nturn975244999search0\n\n6. Design Skills: Examples, Development & Careers · Resume.io\nhttps://resume.io/blog/design-skills\nturn975244999search1\n\n7. Enhancing design skills in art and design education\nhttps://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1521823/full\nturn975244999search2\n\n8. Competences for the modern designer — Systematic literature review\nhttps://journals.sagepub.com/doi/10.1177/14740222251342646\nturn975244999search3\n\n9. 12 Essential Graphic Design Skills: Your 2027 Guide | Coursera\nhttps://www.coursera.org/articles/graphic-design-skills\nturn975244999search4",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    },
+    {
+      "trial_id": "query-7-r1",
+      "case_id": "query-7",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:55:58.219Z",
+      "prompt": "productive-ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search_after_release"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Productiv",
+          "url": "https://productiv.io/"
+        },
+        {
+          "rank": 2,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 3,
+          "title": "Productiv | Devpost",
+          "url": "https://devpost.com/software/productive-u15zcj"
+        },
+        {
+          "rank": 4,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?content_language=English"
+        },
+        {
+          "rank": 5,
+          "title": "Desktop and Mobile Apps | Productive Help Center",
+          "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps"
+        },
+        {
+          "rank": 6,
+          "title": "Productive Stats, Downloads & Safety Check | Chrome-Stats",
+          "url": "https://chrome-stats.com/d/jhffjmfcjnkpnegdledfpcbjbjldecpp"
+        },
+        {
+          "rank": 7,
+          "title": "Productiv Rolls Out Enhanced UI for Modern Enterprises - Localogy",
+          "url": "https://www.localogy.com/2022/10/productiv-rolls-out-enhanced-ui-for-modern-enterprises/"
+        },
+        {
+          "rank": 8,
+          "title": "EshSub — GitHub Explorer",
+          "url": "https://ghe.derekchia.com/people/EshSub"
+        },
+        {
+          "rank": 9,
+          "title": "Productiv Zoom App Listing Audit: 40/100 | AppRanks",
+          "url": "https://appranks.io/audit/zoom/aqJrTrvDR9aCYUlJhcPv0g"
+        }
+      ],
+      "raw_response": "Query: productive-ui\nTool: system1_search_query; recency: 365 days; response_length: long\nAll returned result titles and URLs, in tool output order:\n1. Productiv\nhttps://productiv.io/\nturn484219080search0\n\n2. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\nturn484219080search1\n\n3. Productiv | Devpost\nhttps://devpost.com/software/productive-u15zcj\nturn484219080search2\n\n4. Agency Management & Professional Services Automation Software\nhttps://productive.io/?content_language=English\nturn484219080search3\n\n5. Desktop and Mobile Apps | Productive Help Center\nhttps://help.productive.io/en/articles/2179640-desktop-and-mobile-apps\nturn484219080search4\n\n6. Productive Stats, Downloads & Safety Check | Chrome-Stats\nhttps://chrome-stats.com/d/jhffjmfcjnkpnegdledfpcbjbjldecpp\nturn484219080search5\n\n7. Productiv Rolls Out Enhanced UI for Modern Enterprises - Localogy\nhttps://www.localogy.com/2022/10/productiv-rolls-out-enhanced-ui-for-modern-enterprises/\nturn484219080search6\n\n8. EshSub — GitHub Explorer\nhttps://ghe.derekchia.com/people/EshSub\nturn484219080search7\n\n9. Productiv Zoom App Listing Audit: 40/100 | AppRanks\nhttps://appranks.io/audit/zoom/aqJrTrvDR9aCYUlJhcPv0g\nturn484219080search8",
+      "capture_notes": "Complete result-list projection after successful public deployment. Publisher snippets are omitted; every returned result title and URL is retained. Position is tool output order, not Google organic rank. Locale and country were not exposed."
+    }
+  ]
+}

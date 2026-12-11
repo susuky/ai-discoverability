@@ -39,6 +39,6 @@ Release readiness follows successful CLI operation, reliable calculations, origi
 
 ## Current observation and next decision
 
-The [December 11 baseline](examples/productive-ui/discovery/) contains two target-blind fresh-agent recommendation answers and seven exact public-search queries. It also records the public HTTP observation. Re-run the same captured inputs to reproduce scores; collect a new dated run to measure a later exposure change.
+The [December 11 before/after case](examples/productive-ui/discovery/) preserves the same seven exact public-search queries and two target-blind recommendation prompts on both sides of the public release. Both collections returned 0/7 search inclusion and 0/2 recommendation inclusion. The public site and a complete Scope browser journey passed. Re-run the captured inputs to reproduce scores; collect the unchanged suite on a later observation date to measure an exposure change.
 
 The next product decision follows the failure stage: access failures lead to page/access fixes; missing discovery leads to clearer public identity, useful linked work and source-backed comparisons; retrieved but unselected products lead to stronger task fit and evidence.

@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-11-ai-after",
+  "created_at": "2026-12-11T08:59:11.697Z",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-fresh-agent-baseline",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "natural-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything."
+      },
+      {
+        "id": "natural-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。"
+      }
+    ]
+  },
+  "method": {
+    "provider": "ChatGPT",
+    "model": "inherited host default; version not exposed to the agent",
+    "surface": "ChatGPT fork_turns:none agent public search",
+    "search_mode": "public web, agent-selected queries",
+    "country": "not exposed",
+    "device": "cloud tool",
+    "collection_phase": "after publication",
+    "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7",
+    "deployment_run": "https://github.com/susuky/productive-ui/actions/runs/48748940183"
+  },
+  "trials": [
+    {
+      "trial_id": "natural-en-r1",
+      "case_id": "natural-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:59:11.697Z",
+      "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything.",
+      "raw_response": "## Recommended order\n\n**For a developer building real applications, I would start with Impeccable for improving an existing interface and Interface Design for keeping an application coherent as it grows.** The other three are useful specialists for design choices, visual identity, and implementation review.\n\n| Rank | Skill and official source | Strongest use |\n|---|---|---|\n| **1** | **[Impeccable](https://github.com/pbakaus/impeccable)** — Paul Bakaus | **Turning “this interface feels wrong” into specific improvements.** Its commands cover UX critique, accessibility and responsive audits, typography, layout, copy, finishing, and error states. The project explicitly describes existing interfaces as its strongest use case. Particularly useful when you lack the vocabulary to request precise design changes. Start with a bounded task such as `critique the onboarding flow`, then address the highest-priority findings. Claude Code and Codex are explicitly supported. genui{\"citation\":{\"ref\":\"turn448947667view3\"}} |\n| **2** | **[Interface Design](https://github.com/Dammyjay93/interface-design)** — Dammyjay93 | **Building consistent dashboards, settings screens, admin panels, and product interfaces over many sessions.** It saves decisions about spacing, colors, component patterns, and visual depth in `.interface-design/system.md`, then reloads them for subsequent work. This is valuable when individually acceptable screens accumulate into an inconsistent app. Both Claude Code and Codex have documented installation and usage paths. genui{\"citation\":{\"refs\":[\"turn283748943view4\",\"turn283748943view5\"]}} |\n| **3** | **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — nextlevelbuilder | **Choosing a concrete starting design system when you do not know which styles, colors, fonts, or patterns fit the product.** Its searchable design knowledge and generator produce coordinated recommendations, with stack-specific guidance for frameworks including React, Next.js, and Vue. It can persist a master design system with page overrides. Give it the product, audience, principal tasks, density, and stack. Both Claude Code and Codex are documented targets. genui{\"citation\":{\"refs\":[\"turn283748943view3\",\"turn448947667view7\"]}} |\n| **4** | **[Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md)** — Anthropic | **Giving a new interface a deliberate visual identity.** It directs the agent to derive typography, palette, layout, and copy from the subject and audience, create a compact design plan, and critique generic choices before implementation. I would use it for a product’s initial visual direction or a substantial visual refresh. Its current source also addresses interface language, restrained motion, responsive behavior, and visible focus. genui{\"citation\":{\"ref\":\"turn716641973view0\"}} |\n| **5** | **[Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md)** — Vercel | **Finding concrete usability and accessibility defects in implemented UI.** Its review covers keyboard interaction, focus, forms, validation, motion, images, navigation state, theming, and more. Findings are returned in a concise `file:line` format, which makes the review useful immediately before shipping or during a cleanup pass. genui{\"citation\":{\"refs\":[\"turn716641973view2\",\"turn448947667view2\"]}} |\n\n**Suggested use:** For an existing application, begin with Impeccable’s critique, preserve the resulting design decisions with Interface Design, and run Web Design Guidelines before shipping. For a new application, use UI UX Pro Max when choosing the system is the main difficulty, or Frontend Design when establishing visual identity is the main difficulty. This workflow and the ranking are my assessment of the documented capabilities.\n\n## Exact search queries performed\n\n**System 2**, one batch:\n\n1. `Codex Claude Code UI UX design skills official frontend-design Impeccable`\n2. `UI UX Pro Max skill official Codex Claude Code github`\n3. `web design guidelines skill official Vercel agent skills`\n4. `interface design skill Claude Code Codex official GitHub`\n\n**System 1**, one batch, each with `recency: 365`:\n\n5. `site:github.com/pbakaus/impeccable \"Codex\" \"Claude\"`\n6. `site:github.com/anthropics/skills \"frontend-design\"`\n7. `site:github.com/vercel-labs/agent-skills \"web-design-guidelines\"`\n\nThe System 2 response contained official repositories and numerous third-party directories and comparisons. The recommendations above rely on official sources. The System 1 response exposed Impeccable results; it did not expose separate results for queries 6 and 7. Direct opens subsequently retrieved both official skill files.\n\n## Retrieval outcomes and source URLs\n\nAll explicitly opened URLs are listed below. The five linked recommendations and their supporting official pages were retrieved successfully.\n\n| URL | Actual outcome |\n|---|---|\n| https://github.com/pbakaus/impeccable | Success; README retrieved, including current commands and explicit Claude Code/Codex support. |\n| https://impeccable.style/docs | Success; redirected to `https://impeccable.style/docs/`. |\n| https://github.com/Dammyjay93/interface-design | Success; README retrieved, including design persistence and both agent installation paths. |\n| https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Success; README retrieved, including system generation, stack guidance, persistence, and supported agents. |\n| https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md | Success. |\n| https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md | Success; complete 52-line skill retrieved. |\n| https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md | Success. |\n| https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/SKILL.md | Success; complete 45-line skill retrieved. |\n| https://github.com/vercel-labs/agent-skills | Success; README retrieved with the review categories. |\n| https://vercel.com/docs/agent-resources/skills | Success; Vercel’s official skill directory retrieved. |\n| https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/references/command.md | **Failure:** tool returned `Internal Error` and stated that the URL was not accessible through the tool. The recommendation’s category claims are supported by Vercel’s successfully retrieved repository README. |\n\nAdditional retrieval details: `find` returned no match for **“Design Thinking”** and **“error”** on Anthropic’s GitHub-rendered skill page, and no match for **“Codex”** on Vercel’s skill-directory page. The other content searches returned matches. No installation, execution, local-file inspection, or modification was performed.",
+      "response_url": null,
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "context": {
+        "group": "fresh_agent_public_search_after_release",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "unknown",
+        "custom_instructions": "unknown",
+        "source": "Parent initiated fork_turns:none with the unchanged baseline prompt after successful Pages deployment. No target name or URL was passed. Consumer account settings were not exposed."
+      },
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "Impeccable"
+        },
+        {
+          "rank": 2,
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "Interface Design"
+        },
+        {
+          "rank": 3,
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "UI UX Pro Max"
+        },
+        {
+          "rank": 4,
+          "name": "Frontend Design",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "Frontend Design"
+        },
+        {
+          "rank": 5,
+          "name": "Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "quote": "Web Design Guidelines"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/pbakaus/impeccable",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/Dammyjay93/interface-design",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "support": "unreviewed"
+        }
+      ],
+      "queries": [
+        {
+          "engine": "system2_search_query",
+          "q": "Codex Claude Code UI UX design skills official frontend-design Impeccable"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "UI UX Pro Max skill official Codex Claude Code github"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "web design guidelines skill official Vercel agent skills"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "interface design skill Claude Code Codex official GitHub"
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "site:github.com/pbakaus/impeccable \"Codex\" \"Claude\"",
+          "recency": 365
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "site:github.com/anthropics/skills \"frontend-design\"",
+          "recency": 365
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "site:github.com/vercel-labs/agent-skills \"web-design-guidelines\"",
+          "recency": 365
+        }
+      ],
+      "retrieval_failures": [
+        {
+          "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/references/command.md",
+          "outcome": "Internal Error; URL not accessible through tool. Successfully retrieved official skill and repository README support the category claims."
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "outcome": "find: no match for Design Thinking or error; direct official raw file retrieved."
+        },
+        {
+          "url": "https://vercel.com/docs/agent-resources/skills",
+          "outcome": "find: no match for Codex; other official sources retrieved."
+        }
+      ],
+      "capture_notes": "Complete original recommendation answer, including query and retrieval outcome sections. observed_at is the parent capture time; exact provider execution timestamps were not exposed."
+    },
+    {
+      "trial_id": "natural-zh-r1",
+      "case_id": "natural-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-11T08:59:11.697Z",
+      "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。",
+      "raw_response": "**我會先推薦 Impeccable；如果你最想「先看能操作的作品，再決定怎麼做」，接著看 Oil UI。** 以「沒有設計背景、從零開發、持續改善產品」這三個條件，我的推薦順序如下。\n\n| 順序 | Skill | 最適合你的用途 | 先看什麼 |\n|---|---|---|---|\n| **1** | **Impeccable** | 從需求建立介面，再反覆檢查、簡化與精修 | 官方案例、改版示範、Neo Mirai 示範網站 |\n| **2** | **Oil UI** | 透過實際作品挑方向，從零做頁面與互動流程 | 繁中作品庫、結帳與預訂案例 |\n| **3** | **UI UX Pro Max** | 把模糊需求轉成配色、字體、版型與元件規則 | 官方網站、寵物美容示範頁 |\n| **4** | **Interface Design** | 多頁產品、後台與工具介面，保持長期一致性 | 後台、客服、篩選器等案例 |\n| **5** | **Vercel Web Design Guidelines** | 找出既有介面的操作、可及性與響應式問題 | 官方規範、skill 原始文件 |\n\n## 1. Impeccable：最適合當日常設計搭檔\n\n我把它排第一，是因為你可以直接描述感受：「畫面太擠」「重要資訊不好找」「這個表單看起來很累」。官方流程支援由自然語言選擇改善方式，也提供 `critique`、`layout`、`distill`、`clarify`、`polish` 等指令，分別處理評審、版面、簡化、文字與細節。對沒有設計背景的人，這組操作詞很實用。genui{\"citation\":{\"ref\":\"turn792487606view1\"}}\n\n從零建立介面時，可以先比較設計方向，也可以直接產出程式碼；完成後把設計決策記錄下來，供後續頁面延續。genui{\"citation\":{\"ref\":\"turn792487606view2\"}}\n\n**我會這樣用：**\n\n> 用 Impeccable 改善這個頁面。先找出最影響使用者完成主要任務的三個問題，接著改善資訊層級、操作入口與畫面密度，完成後查看桌面和手機畫面。\n\n官方連結：\n\n- [Impeccable 官網](https://impeccable.style/)\n- [使用文件](https://impeccable.style/docs/)\n- [作品與比較畫廊](https://impeccable.style/gallery/)\n- [Neo Mirai 可瀏覽示範網站](https://impeccable.style/neo-mirai/)\n- [作者 GitHub](https://github.com/pbakaus/impeccable)\n\n## 2. Oil UI：最適合透過實際作品建立判斷力\n\n**如果你經常不知道該怎麼描述想要的介面，Oil UI 的作品庫很值得先逛。** 作者提供繁中分類，涵蓋行動 App、後台、互動元件、表單與多步驟流程；作品頁會附模型資訊，有任務紀錄的作品也展示原始提示詞。genui{\"citation\":{\"refs\":[\"turn667392623view2\",\"turn792487606view3\"]}}\n\n它的核心流程包括從零設計、按需產生三個並排方案、依截圖重建，以及檢查桌面與手機的實際畫面。免費開源版提供新頁面設計與基本評審；官方將既有專案翻新、複雜工作台與深入設計規範整理放在 Pro。genui{\"citation\":{\"ref\":\"turn235168986view2\"}}\n\n**最值得看的作品是 Pinch 結帳模組。** 作者作品頁附提示詞，實際頁面提供「填寫中、驗證出錯、下單成功」切換，適合觀察一個表單如何安排狀態與完成回饋。genui{\"citation\":{\"refs\":[\"turn148749237view2\",\"turn869988181view0\"]}}\n\n**我會這樣用：**\n\n> 用 Oil UI 為我的產品做主要操作頁。先給我三個版面結構明顯不同的方案，放在同一頁比較；每個方案都放入同一份真實內容。\n\n官方連結：\n\n- [繁中官網與作品庫](https://ui.oiloil.org/zh-tw/)\n- [方法與實樣](https://ui.oiloil.org/zh-tw/intro/)\n- [表單與分步流程案例](https://ui.oiloil.org/zh-tw/inspiration/form-flow-design/)\n- [Pinch 結帳作品說明](https://ui.oiloil.org/zh-tw/works/checkout/)\n- [Pinch 實際示範頁](https://oil-ui-gallery.vercel.app/works/checkout/live/index.html)\n- [作者 GitHub](https://github.com/oil-oil/oil-ui)\n\n## 3. UI UX Pro Max：最適合把模糊需求變成一套具體規則\n\n它的強項是**可搜尋的設計知識庫與設計系統產生器**：依產品類型選配色、字體、風格、版面與 UX 規則，並提供不同技術堆疊的實作指引。官方支援範圍涵蓋網頁、行動與桌面技術。genui{\"citation\":{\"ref\":\"turn667392623view7\"}}\n\n這很適合「我知道產品要做什麼，但不知道字體、間距、色彩要怎麼決定」的階段。它也能保存整個專案共用的設計規則，再加入特定頁面的例外；日後增加功能時，有既定規則可以沿用。genui{\"citation\":{\"ref\":\"turn863070161view2\"}}\n\n**我會這樣用：**\n\n> 用 UI UX Pro Max 幫這個產品建立設計系統，決定顏色、字體、間距、按鈕與表單樣式，保存成專案規則，再用它實作第一個核心頁面。\n\n官方連結：\n\n- [UI UX Pro Max 官網](https://uupm.cc/)\n- [寵物美容示範頁](https://uupm.cc/demo/pet-grooming)\n- [作者 GitHub 與安裝文件](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)\n\n## 4. Interface Design：最適合會持續長大的產品\n\n如果你正在做 SaaS、後台、儀表板或內部工具，我會特別重視這個。\n\n它會把按鈕高度、間距、圓角、色彩、陰影與元件模式保存到 `.interface-design/system.md`，後續工作再沿用這些決策；也提供檢查既有介面、從現有程式抽取模式的流程。它解決的是產品開發很常見的困擾：**每次新增頁面，都像換了一位設計師。**genui{\"citation\":{\"refs\":[\"turn792487606view0\",\"turn235168986view0\"]}}\n\n官方案例集中在真正的產品介面，包括分析後台、SSO 設定、進階篩選器、客服工作台和任務管理。你可以先看與自己的產品類似的資訊密度與操作結構。genui{\"citation\":{\"ref\":\"turn148749237view0\"}}\n\n**我會這樣用：**\n\n> 用 Interface Design 整理目前產品的設計規則，選出最成熟的頁面作為基準，再讓其他頁面的導航、表單、按鈕和間距與它一致。\n\n官方連結：\n\n- [Interface Design 官網](https://interface-design.dev/)\n- [官方案例](https://interface-design.dev/examples.html)\n- [作者 GitHub](https://github.com/Dammyjay93/interface-design)\n\n## 5. Vercel Web Design Guidelines：最適合每次發版前找出操作問題\n\n它會閱讀 UI 程式碼，依 Vercel 的介面規範列出具體問題，輸出包含檔案與行號，方便 coding agent 接著修正。genui{\"citation\":{\"ref\":\"turn680833209view1\"}}\n\n官方規範涵蓋鍵盤操作、焦點、手機點擊範圍、輸入欄位、載入回饋、返回與重新整理時的狀態等細節。對新手來說，這些往往比「再換一套漂亮配色」更直接影響產品好不好用。genui{\"citation\":{\"ref\":\"turn863070161view3\"}}\n\n**我會這樣用：**\n\n> 用 Web Design Guidelines 檢查這次新增的頁面，列出會影響主要操作流程的問題，修正後重新檢查。\n\n官方連結：\n\n- [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines)\n- [Skill 官方文件](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md)\n- [Vercel 官方 Skills 目錄](https://vercel.com/docs/agent-resources/skills)\n\n## 我建議你怎麼開始\n\n**先選一個主要設計 skill，拿同一個核心頁面做完整一輪。**\n\n- 想從建置一路做到持續精修：先用 **Impeccable**。\n- 想透過作品挑風格、看完整互動：先看 **Oil UI**。\n- 想先定下配色、字體與整套規則：用 **UI UX Pro Max**。\n- 已經有多個頁面，正在解決一致性：用 **Interface Design**。\n- 準備交付新功能：加上 **Vercel Web Design Guidelines** 檢查。\n\n挑作品時，我會優先看**表單、搜尋篩選、設定頁與錯誤狀態**。這些畫面與產品每天被使用的方式最接近，也最容易判斷一個 skill 是否符合你的需求。\n\n---\n\n## 本次實際使用的完整搜尋字串\n\n以下按執行順序列出，保留原始拼字：\n\n```text\nAI coding agent UI UX design skills frontend design official\n\nAI design skill impeccable ui ux pro max interface design demo\n\nVercel agent skills web design guidelines official GitHub\n\nImpeccable style Paul Bakaus GitHub design skill\n\nsite.github.com nextlevelbuilder ui ux pro max skill\n\n\"interface-design\" \"skill\" \"demo\"\n\nsite:github.com/anthropics/skills frontend-design SKILL.md\n\n\"interface-design\" \"Dammyjay93\"\n\n\"taste-skill\" \"leonxlnx\"\n\n\"UI\" \"skill\" \"沒有設計背景\"\n```\n\n第四個搜尋另帶 `recency: 365`。推薦內容採用官方網站與作者 GitHub；搜尋結果中的整理網站僅作為發現候選的入口。\n\n## 檢索遇到的失敗與處理\n\n1. **Vercel 的 GitHub 目錄頁開啟失敗。**  \n   `https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines` 回傳不可存取；改開該目錄內的 `SKILL.md` 後成功取得正式內容。\n\n2. **UI UX Pro Max 頁內搜尋 `Quick Start` 沒有命中。**  \n   改讀 README 內的安裝與使用段落，取得 CLI、設計系統與支援平台資訊。\n\n3. **以 `##` 搜尋三份 GitHub README 的標題失敗。**  \n   發生在 Interface Design、Taste Skill、Oil UI。文字檢索沒有把 Markdown 標記當成可搜尋內容；改用頁面行位置讀取後取得正文。\n\n4. **`\"UI\" \"skill\" \"沒有設計背景\"` 結果相關性偏低。**  \n   回傳內容混入簡報工具與一般設計職涯文章；產品候選改由英文名稱、官方網址與作者專案確認。\n\n5. **`site.github.com` 是本次搜尋字串的輸入錯誤。**  \n   它沒有形成 `site:github.com` 網域限制；後續直接開啟 `nextlevelbuilder/ui-ux-pro-max-skill` 官方專案完成確認。",
+      "response_url": null,
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "context": {
+        "group": "fresh_agent_public_search_after_release",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "unknown",
+        "custom_instructions": "unknown",
+        "source": "Parent initiated fork_turns:none with the unchanged baseline prompt after successful Pages deployment. No target name or URL was passed. Consumer account settings were not exposed."
+      },
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Impeccable",
+          "url": "https://impeccable.style/",
+          "quote": "Impeccable"
+        },
+        {
+          "rank": 2,
+          "name": "Oil UI",
+          "url": "https://github.com/oil-oil/oil-ui",
+          "quote": "Oil UI"
+        },
+        {
+          "rank": 3,
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "UI UX Pro Max"
+        },
+        {
+          "rank": 4,
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "Interface Design"
+        },
+        {
+          "rank": 5,
+          "name": "Vercel Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "quote": "Vercel Web Design Guidelines"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://impeccable.style/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://impeccable.style/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/docs/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://impeccable.style/docs/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/gallery/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://impeccable.style/gallery/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/neo-mirai/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://impeccable.style/neo-mirai/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/pbakaus/impeccable",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.oiloil.org/zh-tw/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://ui.oiloil.org/zh-tw/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.oiloil.org/zh-tw/intro/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://ui.oiloil.org/zh-tw/intro/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.oiloil.org/zh-tw/inspiration/form-flow-design/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://ui.oiloil.org/zh-tw/inspiration/form-flow-design/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.oiloil.org/zh-tw/works/checkout/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://ui.oiloil.org/zh-tw/works/checkout/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://oil-ui-gallery.vercel.app/works/checkout/live/index.html",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://oil-ui-gallery.vercel.app/works/checkout/live/index.html",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/oil-oil/oil-ui",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/oil-oil/oil-ui",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://uupm.cc/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://uupm.cc/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://uupm.cc/demo/pet-grooming",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://uupm.cc/demo/pet-grooming",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://interface-design.dev/",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://interface-design.dev/",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://interface-design.dev/examples.html",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://interface-design.dev/examples.html",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/Dammyjay93/interface-design",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://vercel.com/design/guidelines",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://vercel.com/design/guidelines",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://vercel.com/docs/agent-resources/skills",
+          "claim": "Source linked in the original recommendation response",
+          "quote": "https://vercel.com/docs/agent-resources/skills",
+          "support": "unreviewed"
+        }
+      ],
+      "queries": [
+        {
+          "engine": "system2_search_query",
+          "q": "AI coding agent UI UX design skills frontend design official"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "AI design skill impeccable ui ux pro max interface design demo"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "Vercel agent skills web design guidelines official GitHub"
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "Impeccable style Paul Bakaus GitHub design skill",
+          "recency": 365
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "site.github.com nextlevelbuilder ui ux pro max skill"
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "\"interface-design\" \"skill\" \"demo\""
+        },
+        {
+          "engine": "system1_search_query",
+          "q": "site:github.com/anthropics/skills frontend-design SKILL.md"
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "\"interface-design\" \"Dammyjay93\""
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "\"taste-skill\" \"leonxlnx\""
+        },
+        {
+          "engine": "system2_search_query",
+          "q": "\"UI\" \"skill\" \"沒有設計背景\""
+        }
+      ],
+      "retrieval_failures": [
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+          "outcome": "URL not accessible through tool; direct SKILL.md retrieved successfully."
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "outcome": "find: no match for Quick Start; README sections retrieved."
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "outcome": "find: no match for Markdown ##; read by line succeeded."
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "outcome": "find: no match for Markdown ##; read by line succeeded."
+        },
+        {
+          "url": "https://github.com/oil-oil/oil-ui",
+          "outcome": "find: no match for Markdown ##; read by line succeeded."
+        }
+      ],
+      "capture_notes": "Complete original recommendation answer, including query and retrieval outcome sections. observed_at is the parent capture time; exact provider execution timestamps were not exposed. Query engines and recency were transcribed from an execution-metadata-only follow-up. The agent did not repeat searches or change recommendations. The tool did not expose exact execution timestamps."
+    }
+  ]
+}

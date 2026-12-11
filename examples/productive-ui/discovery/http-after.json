@@ -1,0 +1,112 @@
+{
+  "observed_at": "2026-12-11T09:00:16.093Z",
+  "observed_date_timezone": "Asia/Taipei",
+  "target": "https://susuky.github.io/productive-ui/",
+  "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7",
+  "deployment": {
+    "url": "https://github.com/susuky/productive-ui/actions/runs/48748940183",
+    "conclusion": "success"
+  },
+  "changed_url_notification": {
+    "url": "https://github.com/susuky/productive-ui/actions/runs/48749577197",
+    "conclusion": "success",
+    "submitted_urls": 7
+  },
+  "http": [
+    {
+      "path": "",
+      "status": 200,
+      "bytes": 15373
+    },
+    {
+      "path": "work/",
+      "status": 200,
+      "bytes": 21930
+    },
+    {
+      "path": "arena/",
+      "status": 200,
+      "bytes": 39881
+    },
+    {
+      "path": "ui-design-skill/",
+      "status": 200,
+      "bytes": 8275
+    },
+    {
+      "path": "evidence/",
+      "status": 200,
+      "bytes": 9586
+    },
+    {
+      "path": "compare/",
+      "status": 200,
+      "bytes": 6102
+    },
+    {
+      "path": "apps/scope/",
+      "status": 200,
+      "bytes": 3014
+    },
+    {
+      "path": "apps/scope/app.js",
+      "status": 200,
+      "bytes": 26483
+    },
+    {
+      "path": "apps/scope/model.js",
+      "status": 200,
+      "bytes": 6277
+    },
+    {
+      "path": "apps/scope/strings.js",
+      "status": 200,
+      "bytes": 6028
+    },
+    {
+      "path": "apps/scope/styles.css",
+      "status": 200,
+      "bytes": 22295
+    },
+    {
+      "path": "apps/scope/sw.js",
+      "status": 200,
+      "bytes": 991
+    },
+    {
+      "path": "apps/scope/preview.jpg",
+      "status": 200,
+      "bytes": 102382
+    },
+    {
+      "path": "llms.txt",
+      "status": 200,
+      "bytes": 2510
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 2912
+    }
+  ],
+  "sitemap_entries": 30,
+  "arena_skill_entries": 15,
+  "browser_journey": {
+    "status": "passed",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "steps": [
+      "Homepage",
+      "Work search for Scope",
+      "Create a proposal from empty state",
+      "Enter a client and deliverable: quantity 2, unit price 1250",
+      "Reload and retain title and USD 2500 total",
+      "Switch to Traditional Chinese and TWD",
+      "Download JSON and inspect original quantity and unit price"
+    ],
+    "console_errors": [],
+    "page_horizontal_overflow": false
+  }
+}
