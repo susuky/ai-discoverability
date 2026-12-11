@@ -149,7 +149,7 @@ python3 -m unittest discover -s tests -v
 python3 tests/run_fixture_benchmark.py
 ```
 
-測試透過本機 HTTP server 重現具體錯誤。benchmark 會把前後報告與比較結果寫入 examples/fixture-benchmark/。
+提交前在本機執行驗證。benchmark 將新報告寫入不納入 Git 的 `.work/fixture-benchmark/`，保留公開範例原樣。GitHub Actions 僅作手動備援，不隨每次 push 執行。
 
 提交改善時，附上實際錯誤、小型重現案例、修改與證據；服務規則請連結至目前的第一手文件。
 

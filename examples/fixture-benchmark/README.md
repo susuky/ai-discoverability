@@ -24,4 +24,6 @@ python3 -m unittest discover -s tests -v
 python3 tests/run_fixture_benchmark.py
 ```
 
+Fresh reports are written to `.work/fixture-benchmark/`; the original published observations remain here.
+
 The second command starts the local server, runs both audits, and writes fresh reports here. Timestamp and port change between runs.

@@ -151,7 +151,7 @@ python3 -m unittest discover -s tests -v
 python3 tests/run_fixture_benchmark.py
 ```
 
-Tests exercise actual failure cases through a local HTTP server. The benchmark writes the raw before/after reports and comparison into examples/fixture-benchmark/.
+Run these checks locally before committing. The benchmark writes fresh reports to the ignored `.work/fixture-benchmark/` directory; the published example stays unchanged. GitHub Actions is a manual fallback, not a per-push check.
 
 To contribute, supply the observed failure, a small reproduction, the focused change, and the resulting evidence. Keep provider requirements linked to current primary documentation.
 

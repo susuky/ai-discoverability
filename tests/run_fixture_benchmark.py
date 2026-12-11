@@ -6,7 +6,7 @@ from pathlib import Path
 from test_audit import audit, FixtureServer
 
 root = Path(__file__).parents[1]
-out = root / "examples/fixture-benchmark"
+out = root / ".work/fixture-benchmark"
 out.mkdir(parents=True, exist_ok=True)
 with FixtureServer() as site:
     reports = {label: audit.audit(site.origin + f"/{route}/") for label, route in (("before", "before"), ("after", "after"))}
