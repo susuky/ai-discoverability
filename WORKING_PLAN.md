@@ -37,8 +37,12 @@ Record indexing, position, top-three and top-five recommendation rates, citation
 - Across the coordinated two projects, at most seven unfinished WebCodex cards. Continue the existing parent card and finish work before opening another.
 - Public writes are confined to the authorized repositories/site. Third-party submissions, account changes and paid promotion need their own user instruction.
 
-## Current observation and next decision
+## Research coverage and product decisions
 
-The [current case](examples/productive-ui/discovery/) retains the December 11 before/after observations and the December 12 follow-up. GitHub repository search placed the two brand queries at 14 and 20. All five category searches missed the first 30. The web search tool returned no official link in 195 positions across seven queries. Neither the English nor the Traditional Chinese recommendation included Productive UI. Google returned a challenge. Keep each search surface separate and run non-brand prompts outside the target workspace.
+The [joint agreement](https://github.com/susuky/productive-ui/blob/main/WORKING_PLAN.md#5-ai-discoverability) preserves all fourteen literal queries and six ordinary recommendation prompts. Keep the [original bilingual bank](skills/ai-discoverability/evals/productive-ui.json), the [additional intents](skills/ai-discoverability/evals/productive-ui-intents.json) and the [public search baseline](examples/productive-ui/discovery/search-current.json) distinct. The baseline includes the hyphenated brand. Preserve broad queries such as “llm ui” and “design skill” for intent analysis.
 
-The next product decision follows the failure stage: access failures lead to page/access fixes; missing discovery leads to clearer public identity, useful linked work and source-backed comparisons; retrieved but unselected products lead to stronger task fit and evidence.
+Use small independent samples during development and the full bank for release. Include unseen questions and repeated independent sessions. Isolate local installations, project history, memories, private tools, expected answers and author opinions. Keep a contaminated pilot in its own group. A URL match establishes presence. Check the linked page for the reason given before counting a supported claim.
+
+Compare actual recommendations with repositories, directories, rankings, third-party articles and community discussions. Examine which job each source names, what makes it credible and where a reader can operate the example. Use public evidence to repair the weakest step, then try the revised journey in a fresh session. Apply the method to useful Work products in other categories as well.
+
+The [case](examples/productive-ui/discovery/) keeps prior observations and current results in stable files. Retain the original research ambitions in the joint agreement. External rankings and repeat dates have no role in deciding whether the release works.

@@ -60,6 +60,19 @@ python3 "$SKILL_DIR/scripts/evaluate.py" report \
 
 [內建題組](skills/ai-discoverability/evals/productive-ui.json)包含六個搜尋關鍵字，以及中英品牌、類別與自然任務題。複製 JSON 就能更換產品或保留自己的原始提問。可用 `--kind search`、`--stratum category`、`--language en`、`--repeats 3` 選擇固定範圍。比較前後結果時，保持 provider、model、surface 與題目組合相同。
 
+## 找出其他工具獲推薦的原因
+
+[補充題組](skills/ai-discoverability/evals/productive-ui-intents.json)收錄另外七個搜尋詞與六道中英文推薦題。用來源索引從回答追到實際引文，再比對同一網址有沒有出現在搜尋結果。
+
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py sources \
+  examples/productive-ui/discovery/search-intents.json \
+  examples/productive-ui/discovery/recommendation-intents.json \
+  --markdown .work/sources.md --output .work/sources.json
+```
+
+[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。若答案有提供專案網址，優先用網址辨認同名專案。第三方評測文章歸入引用來源。
+
 ## 檢查公開網站
 
 沿用前面的 `SKILL_DIR`，把範例網址換成你的網站。
@@ -76,6 +89,7 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 ## 案例與開發
 
 - [Productive UI 搜尋結果與推薦原文](examples/productive-ui/discovery/)
+- [Scope 離線提案工具的搜尋與推薦案例](examples/scope/)
 - [Productive UI 網站檢查](examples/productive-ui/README.md)
 - [可重跑的 HTTP 前後對照](examples/fixture-benchmark/README.md)
 - [無前文的新手操作](examples/novice-run/cold-20261204/README.md)

@@ -1,6 +1,23 @@
 # Productive UI discovery observations
 
-The target is the [official repository](https://github.com/susuky/productive-ui) or [website](https://susuky.github.io/productive-ui/), including their subpages. Both observation dates used the same seven queries and two five-skill recommendation prompts. The [report](RESULTS.md) keeps each search tool and answering session separate.
+The target is the [official repository](https://github.com/susuky/productive-ui) or [website](https://susuky.github.io/productive-ui/), including their subpages. Both observation dates include the same seven queries and two five-skill recommendation prompts. Additional questions have separate results. The [report](RESULTS.md) keeps each search tool and answering session separate.
+
+## Where people get stuck
+
+A search for the name can turn up a generic design term or an unrelated npm package. Neither [brand answer](recommendation-bank.json) identified the owner, gave a verified installation command or found a project example. The official distribution is the [susuky/productive-ui skill branch](https://github.com/susuky/productive-ui/tree/skill). The [installation page](https://susuky.github.io/productive-ui/install/) names both the source and the command.
+
+| Separate December 12 observations | What the surface returned |
+| --- | --- |
+| [Seven original searches](search-current.json) and [seven additional queries](search-intents.json) | No official URL in 195 and 256 ordered positions respectively. The original six search prompts in the bundled bank are included in the first list. |
+| [Six natural questions](recommendation-intents.json) | No recommendation in four English and two Traditional Chinese answers. UI UX Pro Max appeared in six answers and Impeccable in five. [Trace the citations and source types](SOURCES.md). |
+| [All twelve AI questions in the original bank](recommendation-bank.json) | Both brand lookups failed. None of the six category or four development answers recommended the target. Each nonbrand answer selected both UI UX Pro Max and Impeccable. |
+| [Two independent briefs](recommendation-independent.json) | A fresh reviewer supplied these questions before seeing the evaluation. Impeccable was the single pick for theater costume loans. Mobile Design OS was the pick for a laundry tracking app. |
+
+Each question ran once in a new empty directory outside both projects. The Codex CLI used live web search, inherited gpt-6.3-astra with maximum reasoning, memory off and explicit public-only instructions. The nonbrand prompts omitted the product name and URLs. No local skill reads appeared in these sessions. The English brand session also tried the public GitHub API with a shell command, which failed to resolve the host. These are agent observations with instructions enabled. They do not enter the strict cold-session rate or stand in for consumer ChatGPT.
+
+Five separate setup probes exposed local skill preferences. Three used host defaults and two retried with plugin discovery reduced. Even a blank directory allowed a respondent to inspect installed tools. All five are excluded from the public-web series. Their original personalized answers are held privately. Use a new context and inspect actual tool use before counting a recommendation.
+
+[Scope](../../scope/) applies the method to a proposal editor with its own user, competing products and URLs.
 
 ## December 12, 2026
 
@@ -64,6 +81,10 @@ python3 skills/ai-discoverability/scripts/evaluate.py report \
   examples/productive-ui/discovery/search-current.json \
   examples/productive-ui/discovery/recommendation-current.json \
   examples/productive-ui/discovery/recommendation-project.json \
+  examples/productive-ui/discovery/search-intents.json \
+  examples/productive-ui/discovery/recommendation-intents.json \
+  examples/productive-ui/discovery/recommendation-bank.json \
+  examples/productive-ui/discovery/recommendation-independent.json \
   --markdown examples/productive-ui/discovery/RESULTS.md
 ```
 

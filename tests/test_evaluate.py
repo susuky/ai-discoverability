@@ -163,6 +163,17 @@ class EvaluationBehavior(unittest.TestCase):
         imported = evaluate.import_captures(run(), observation, ROOT)
         self.assertEqual(imported["trials"][1]["citations"][0]["url"], original)
 
+    def test_same_name_different_project_is_not_a_hit(self):
+        other = "https://github.com/another-owner/harbor-kit"
+        observed = answer(raw_response="Try [Harbor Kit](" + other + "), an independent fork.",
+                          recommendations=[{"rank": 1, "name": "Harbor Kit", "url": other, "quote": "Harbor Kit"}],
+                          citations=[])
+        metrics = self.scored(observed)["spontaneous_recommendation"]["metrics"]
+        for metric in ("target_recommended", "top3", "top5"):
+            self.assertEqual(metrics[metric], {"hits": 0, "denominator": 1, "rate": 0})
+        sources = evaluate.sources([evaluate.import_captures(run(), observed, ROOT)])
+        self.assertFalse(sources["runs"][0]["trials"][1]["recommendations"][0]["target"])
+
     def test_unreviewed_target_citation_has_its_own_denominator(self):
         observation = answer()
         observation["citations"][0]["support"] = "unreviewed"
@@ -356,6 +367,112 @@ class EvaluationBehavior(unittest.TestCase):
         rendered = evaluate.markdown([result])
         self.assertIn("public-search-agent / cold_session", rendered)
         self.assertIn("public-search-agent / context_unknown", rendered)
+
+    def test_sources_distinguish_recommendations_links_claims_and_search_positions(self):
+        url = "https://github.com/owner/harbor-kit-fork?view=ui#docs"
+        quote = "Use [Fork | UI] for icons."
+        item = {"name": "Fork | UI", "url": url, "rank": 1, "quote": quote}
+        claim = {"url": url, "claim": "Contains icons", "support": "unreviewed", "quote": quote}
+        reviewed = dict(claim, claim="Supports UI", support="supported", source_excerpt="UI | icons", checked_at=TIME)
+        observation = answer(raw_response=quote, recommendations_ordered=False,
+                             recommendations=[item], citations=[claim, reviewed])
+        observation["context"]["memory"] = "unknown"
+        results = search([{"rank": 1, "title": "A separate section", "url": url + "-2"},
+                          {"rank": 2, "title": "Fork", "url": url},
+                          {"rank": 3, "title": "Harbor Kit", "url": "https://github.com/owner/harbor-kit"}])
+        records = evaluate.import_captures(run(), [observation, results], ROOT)
+        output = evaluate.sources([records])
+        _, ai, _, serp = output["runs"][0]["trials"]
+        self.assertEqual(ai["context_class"], "context_unknown")
+        self.assertEqual(ai["summary"]["citations"], {"count": 2, "unique_urls": 1, "hosts": {"github.com": 2}})
+        self.assertEqual(ai["citations"][1]["source_excerpt"], "UI | icons")
+        self.assertIsNone(ai["recommendations"][0]["rank"])
+        self.assertFalse(ai["recommendations"][0]["target"])
+        self.assertEqual([r["target"] for r in serp["results"]], [False, False, True])
+        self.assertEqual(set(output["repeated_urls"]), {url})
+        self.assertEqual([(r["role"], r["entry"], r.get("rank")) for r in output["repeated_urls"][url]],
+                         [("recommendations", 1, None), ("citations", 1, None), ("citations", 2, None), ("results", 2, 2)])
+        rendered = evaluate.sources_markdown(output)
+        self.assertIn(r"Fork \| UI", rendered)
+        self.assertIn("results[2] #2", rendered)
+        self.assertNotIn("recommendations[1] #", rendered)
+        self.assertEqual(records["trials"][1]["recommendations"], [item])
+
+    def test_sources_exclude_unfinished_trials_and_keep_empty_answers(self):
+        blocked = search([], status="blocked", reason="challenge")
+        captures = [answer("brand"), answer(assessment_complete=False), answer("task", capture_complete=False),
+                    answer(trial_id="category-r2", recommendations=[], citations=[]), blocked]
+        records = evaluate.import_captures(run(repeats=2), captures, ROOT)
+        output = evaluate.sources([records])
+        rows = {row["trial_id"]: row for row in output["runs"][0]["trials"]}
+        self.assertEqual(rows["brand-r1"]["context_class"], "brand_prompt")
+        self.assertTrue(rows["brand-r1"]["recommendations"][0]["target"])
+        self.assertEqual(rows["category-r2"]["summary"]["recommendations"]["count"], 0)
+        self.assertEqual(rows["search-r1"]["reason"], "challenge")
+        for trial_id in ("brand-r2", "category-r1", "task-r1", "search-r1"):
+            self.assertNotIn("summary", rows[trial_id])
+        self.assertEqual(output["repeated_urls"], {})
+        self.assertEqual(output["repeated_names"], {})
+        with self.assertRaisesRegex(ValueError, "distinct run IDs"):
+            evaluate.sources([records, records])
+
+    def test_ranked_prefix_uses_only_covered_cutoffs_and_preserves_unranked_tools(self):
+        items = [{"name": name, "quote": "Use " + name + ".", "rank": i if i <= 3 else None}
+                 for i, name in enumerate(["One", "Two", "Three", "Four", "Five", "Harbor Kit"], 1)]
+        capture = answer(raw_response=" ".join(i["quote"] for i in items), recommendations=items, citations=[],
+                         recommendations_ordered=False, ranked_prefix=3)
+        report = self.scored(capture, kind="ai", strata=["category"])
+        self.assertTrue(report["trials"][0]["target_recommended"])
+        self.assertIsNone(report["trials"][0]["rank"])
+        self.assertFalse(report["trials"][0]["top3"])
+        self.assertIsNone(report["trials"][0]["top5"])
+        self.assertEqual(report["spontaneous_recommendation"]["metrics"]["top5"]["denominator"], 0)
+        for invalid in (0, True, 6, "3"):
+            with self.assertRaisesRegex(ValueError, "ranked_prefix"):
+                self.scored(dict(capture, ranked_prefix=invalid))
+        items[3]["rank"] = 4
+        with self.assertRaisesRegex(ValueError, "omit rank"):
+            self.scored(capture)
+        items[3], items[5] = items[5], items[3]
+        items[3]["rank"], items[4]["rank"], items[5]["rank"] = 4, 5, None
+        capture["ranked_prefix"] = 5
+        metrics = self.scored(capture)["spontaneous_recommendation"]["metrics"]
+        self.assertEqual(metrics["top3"]["hits"], 0)
+        self.assertEqual(metrics["top5"]["hits"], 1)
+
+    def test_sources_cli_separates_surfaces_and_traces_repeated_recommendations(self):
+        base = ROOT / "examples/productive-ui/discovery"
+        result = subprocess.run([sys.executable, SCRIPT, "sources", base / "github-current.json",
+                                 base / "recommendation-current.json", base / "search-current.json",
+                                 base / "search-intents.json", base / "recommendation-intents.json"],
+                                text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        output = json.loads(result.stdout)
+        github, answers, original, supplemental, intents = output["runs"]
+        self.assertNotEqual(github["method"]["surface"], answers["method"]["surface"])
+        self.assertEqual(original["method"]["surface"], supplemental["method"]["surface"])
+        directory = output["repeated_urls"]["https://appsgit.com/skills/addyosmani-frontend-ui-engineering"]
+        self.assertEqual([(r["run_id"], r["rank"]) for r in directory],
+                         [(original["run_id"], 4), (supplemental["run_id"], 8)])
+        self.assertEqual([r["rank"] for r in output["repeated_names"]["shadcn/ui Skill"]], [5, 4])
+        hits = output["repeated_urls"]["https://github.com/plugin87/ux-ui-agent-skills"]
+        self.assertEqual([r["rank"] for r in hits if r["role"] == "results"], [2, 8, 29])
+        self.assertEqual([r["trial_id"] for r in hits if r["role"] == "recommendations"], ["natural-zh-r1"])
+        benchmark = output["repeated_urls"]["https://www.rams.ai/guides/claude-design-skills"]
+        self.assertEqual([(r["role"], r["entry"], r.get("rank")) for r in benchmark],
+                         [("results", 15, 15), ("citations", 11, None)])
+        self.assertEqual([r["rank"] for r in intents["trials"][2]["recommendations"]],
+                         [1, 2, 3, None, None, None, None, None])
+
+    def test_intents_keep_partial_ranks_separate_from_ties_and_target_citations(self):
+        run = evaluate.read_json(ROOT / "examples/productive-ui/discovery/recommendation-intents.json")
+        report = evaluate.report(run)
+        groups = report["observed_recommendation_by_context"]
+        self.assertEqual({group["context_class"] for group in groups}, {"personalized_context"})
+        self.assertEqual({group["language"]: [group["metrics"][key]["denominator"] for key in
+                                              ("target_recommended", "top3", "top5", "citation_precision")]
+                          for group in groups}, {"en": [4, 3, 2, 0], "zh-TW": [2, 0, 0, 0]})
+        self.assertEqual(report["spontaneous_recommendation"]["metrics"]["target_recommended"]["denominator"], 0)
 
     def test_cli_round_trip_embeds_full_raw_file_and_reports(self):
         work = ROOT / ".work"

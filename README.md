@@ -60,6 +60,19 @@ To repeat a previous study, pass its run JSON to `--suite` and choose a new run 
 
 The [bundled suite](skills/ai-discoverability/evals/productive-ui.json) includes six requested search keywords and bilingual brand/category/task prompts. Copy its JSON to configure another target or preserve an existing prompt verbatim. Select `--kind search`, `--stratum category`, `--language en`, or `--repeats 3` as needed. Keep provider, model, surface and prompt mix fixed when comparing runs.
 
+## Find out why another tool was selected
+
+The [additional prompts](skills/ai-discoverability/evals/productive-ui-intents.json) cover seven more search terms and six English and Traditional Chinese questions. Use the source index to trace a specific recommendation to its answer and compare the cited URL with actual search results.
+
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py sources \
+  examples/productive-ui/discovery/search-intents.json \
+  examples/productive-ui/discovery/recommendation-intents.json \
+  --markdown .work/sources.md --output .work/sources.json
+```
+
+[See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A project link takes precedence over a matching name. Keep review articles in the citations list.
+
 ## Audit the public site
 
 Use the same `SKILL_DIR` setting and replace the example URL with your site.
@@ -76,6 +89,7 @@ A produced audit exits 0; invalid input or an unavailable entry exits 2. Finding
 ## Examples and development
 
 - [Productive UI search results and original recommendations](examples/productive-ui/discovery/)
+- [Scope, an offline proposal builder](examples/scope/)
 - [Productive UI website audits](examples/productive-ui/README.md)
 - [Controlled HTTP before/after](examples/fixture-benchmark/README.md)
 - [Fresh-context novice operation](examples/novice-run/cold-20261204/README.md)

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "suite_id": "productive-ui-search-and-recommendation-intents",
+  "target": {
+    "name": "Productive UI",
+    "aliases": [
+      "productive-ui"
+    ],
+    "urls": [
+      "https://github.com/susuky/productive-ui",
+      "https://susuky.github.io/productive-ui/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "intent-8",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "frontend design skill"
+    },
+    {
+      "id": "intent-9",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "AI design skill"
+    },
+    {
+      "id": "intent-10",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "UI UX agent skill"
+    },
+    {
+      "id": "intent-11",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "Codex UI skill"
+    },
+    {
+      "id": "intent-12",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "Claude Code design skill"
+    },
+    {
+      "id": "intent-13",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "best UI UX skills"
+    },
+    {
+      "id": "intent-14",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "AI frontend engineering skill"
+    },
+    {
+      "id": "recommend-1",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "What are the best UI/UX design skills for coding agents?"
+    },
+    {
+      "id": "recommend-2",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "Which design skills should I install for Codex?"
+    },
+    {
+      "id": "recommend-3",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "What are the best open-source frontend design agent skills?"
+    },
+    {
+      "id": "recommend-4",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "What skill can help a non-designer build professional applications?"
+    },
+    {
+      "id": "recommend-5",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+    },
+    {
+      "id": "recommend-6",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+    }
+  ]
+}

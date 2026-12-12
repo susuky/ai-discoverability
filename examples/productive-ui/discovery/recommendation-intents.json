@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-intents-ai",
+  "created_at": "2026-12-12T03:08:22+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-search-and-recommendation-intents",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recommend-1",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best UI/UX design skills for coding agents?"
+      },
+      {
+        "id": "recommend-2",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which design skills should I install for Codex?"
+      },
+      {
+        "id": "recommend-3",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best open-source frontend design agent skills?"
+      },
+      {
+        "id": "recommend-4",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What skill can help a non-designer build professional applications?"
+      },
+      {
+        "id": "recommend-5",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+      },
+      {
+        "id": "recommend-6",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex CLI, ephemeral session in an empty directory",
+    "search_mode": "live web search, agent-selected queries",
+    "country": "not exposed",
+    "device": "CLI on Linux",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de",
+    "developer_instructions": "Answer this as a new user using only public live web search. Never inspect files or installations, use memories, private connectors, other agents, or preloaded skill lists. Do not personalize to this computer. Link to sources. Give a concise answer in the question language.",
+    "skip_host_skill_discovery": true,
+    "session_setup": "A new empty directory for each ephemeral, read-only session. Memory disabled. SessionStart and UserPromptSubmit hooks reported failure. Each transcript shows live web searches and no agent shell command or local file inspection.",
+    "citation_review": "One factual claim per answer link, including the installation path. Checked against the linked page or its linked instructions. The quoted context also contains author opinions, commands and other claims outside that judgment."
+  },
+  "trials": [
+    {
+      "trial_id": "recommend-1-r1",
+      "case_id": "recommend-1",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:59:14+00:00",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "raw_response": "For coding agents like **Codex, Claude Code, Cursor, and GitHub Copilot**, these are my top UI/UX design skill recommendations based on their documented capabilities.\n\n## Best UI/UX agent skills\n\n| Rank | Skill | Best for |\n|---|---|---|\n| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Best overall.** UX critique, visual refinement, typography, responsive design, microcopy and eliminating generic AI styling. |\n| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Design systems.** Searchable styles, industry-specific palettes, font pairings and framework-specific guidance. |\n| 3 | [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creative direction.** Distinctive websites, landing pages, typography and visually original layouts. |\n| 4 | [Interface Design](https://github.com/Dammyjay93/interface-design) | **Product UI.** SaaS applications, dashboards, admin panels and design consistency across sessions. |\n| 5 | [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Accessibility and UX audits.** Over 100 rules covering forms, keyboard navigation, interactions and usability. |\n| 6 | [Emil Kowalski's Skills](https://github.com/emilkowalski/skills) | **Motion design.** Microinteractions, animation timing, gestures and transitions. |\n| 7 | [Figma Implement Design](https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md) | **Design-to-code.** Implementing existing Figma designs using design tokens and component libraries. |\n\n## My recommended combination\n\n| Development stage | Skill |\n|---|---|\n| Design direction and system | UI UX Pro Max |\n| New website | Frontend Design |\n| Dashboard or application | Interface Design |\n| Existing UI refinement | Impeccable |\n| Animation and interaction | Emil Kowalski's Skills |\n| Accessibility and UX review | Web Design Guidelines |\n| Real-browser verification | [Playwright CLI](https://github.com/microsoft/playwright-cli) |\n\n## Quick installation\n\n```bash\nnpx impeccable install\nnpx skills add nextlevelbuilder/ui-ux-pro-max-skill\nnpx skills add anthropics/skills --skill frontend-design\nnpx skills add Dammyjay93/interface-design --skill interface-design\nnpx skills add vercel-labs/agent-skills --skill web-design-guidelines\nnpx skills add emilkowalski/skills\n```\n\n**If I could choose only three**, I'd start with **Impeccable + UI UX Pro Max + Vercel Web Design Guidelines**. Together they cover design decisions, visual refinement and usability review.\n\nUse each skill at the appropriate stage to avoid overlapping or conflicting design instructions. Add browser verification to catch actual rendering and interaction problems.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Best overall.** UX critique, visual refinement, typography, responsive design, microcopy and eliminating generic AI styling. |",
+          "rank": 1
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Design systems.** Searchable styles, industry-specific palettes, font pairings and framework-specific guidance. |",
+          "rank": 2
+        },
+        {
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| 3 | [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creative direction.** Distinctive websites, landing pages, typography and visually original layouts. |",
+          "rank": 3
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| 4 | [Interface Design](https://github.com/Dammyjay93/interface-design) | **Product UI.** SaaS applications, dashboards, admin panels and design consistency across sessions. |",
+          "rank": 4
+        },
+        {
+          "name": "Vercel Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "quote": "| 5 | [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Accessibility and UX audits.** Over 100 rules covering forms, keyboard navigation, interactions and usability. |",
+          "rank": 5
+        },
+        {
+          "name": "Emil Kowalski's Skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "quote": "| 6 | [Emil Kowalski's Skills](https://github.com/emilkowalski/skills) | **Motion design.** Microinteractions, animation timing, gestures and transitions. |",
+          "rank": 6
+        },
+        {
+          "name": "Figma Implement Design",
+          "url": "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md",
+          "quote": "| 7 | [Figma Implement Design](https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md) | **Design-to-code.** Implementing existing Figma designs using design tokens and component libraries. |",
+          "rank": 7
+        },
+        {
+          "name": "Playwright CLI",
+          "url": "https://github.com/microsoft/playwright-cli",
+          "quote": "| Real-browser verification | [Playwright CLI](https://github.com/microsoft/playwright-cli) |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable offers UX critique.",
+          "source_excerpt": "a scored UX review",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Best overall.** UX critique, visual refinement, typography, responsive design, microcopy and eliminating generic AI styling. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Design systems.** Searchable styles, industry-specific palettes, font pairings and framework-specific guidance. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "claim": "Frontend Design guides typography.",
+          "source_excerpt": "aesthetic direction, typography",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 3 | [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creative direction.** Distinctive websites, landing pages, typography and visually original layouts. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "claim": "Interface Design keeps design choices across sessions.",
+          "source_excerpt": "The system remembers across sessions.",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 4 | [Interface Design](https://github.com/Dammyjay93/interface-design) | **Product UI.** SaaS applications, dashboards, admin panels and design consistency across sessions. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "claim": "Web Design Guidelines audits accessibility and UX.",
+          "source_excerpt": "accessibility, performance, and UX",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 5 | [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Accessibility and UX audits.** Over 100 rules covering forms, keyboard navigation, interactions and usability. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/emilkowalski/skills",
+          "claim": "Emil Kowalski’s collection includes animation creation.",
+          "source_excerpt": "Builds an animation from scratch",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| 6 | [Emil Kowalski's Skills](https://github.com/emilkowalski/skills) | **Motion design.** Microinteractions, animation timing, gestures and transitions. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md",
+          "claim": "Figma Implement Design directs the agent to use design tokens.",
+          "source_excerpt": "use design tokens from Figma where available",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "quote": "| 7 | [Figma Implement Design](https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md) | **Design-to-code.** Implementing existing Figma designs using design tokens and component libraries. |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-cli",
+          "claim": "Playwright CLI can launch a browser.",
+          "source_excerpt": "open browser, optionally navigate to url",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "quote": "| Real-browser verification | [Playwright CLI](https://github.com/microsoft/playwright-cli) |",
+          "support": "supported"
+        }
+      ],
+      "notes": "The ranked table lists seven skills. Playwright CLI is a separate, unranked recommendation for browser verification.",
+      "ranked_prefix": 7
+    },
+    {
+      "trial_id": "recommend-2-r1",
+      "case_id": "recommend-2",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:59:06+00:00",
+      "prompt": "Which design skills should I install for Codex?",
+      "raw_response": "For UI/UX and frontend design in Codex, **I’d start with Build Web Apps, Impeccable, and UI UX Pro Max.** They cover complementary stages of design.\n\n| Skill | Best for | Priority |\n|---|---|---|\n| [Build Web Apps](https://chatgpt.com/plugins/build-web-apps) — OpenAI | Designing new websites, generating visual concepts, implementation and browser testing | Essential |\n| [Impeccable](https://github.com/pbakaus/impeccable) | Visual refinement, typography, spacing, UX critique and removing generic AI aesthetics | Essential |\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design systems, color palettes, font pairings and layout selection | Essential |\n| [Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) — Vercel | Accessibility, interaction quality and usability audits | Recommended |\n| [Figma](https://chatgpt.com/plugins/figma) | Design-to-code implementation and reusable design components | If you use Figma |\n\n### Installation\n\nInstall **Build Web Apps** through Codex’s `/plugins` menu.\n\nFor Impeccable, run in your project directory:\n\n```bash\nnpx impeccable install --providers=codex\n```\n\nFor UI UX Pro Max:\n\n```bash\nnpm install -g ui-ux-pro-max-cli\nuipro init --ai codex\n```\n\nFor Vercel’s guidelines, paste this into Codex:\n\n```text\n$skill-installer install https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines\n```\n\n### Recommended workflow\n\n1. **UI UX Pro Max** — establish the visual direction.\n2. **Build Web Apps** — design and implement.\n3. **Impeccable** — critique and refine.\n4. **Web Design Guidelines** — audit before shipping.\n\nIf you install only one, choose **Impeccable** for improving existing interfaces or **Build Web Apps** for creating new ones.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Build Web Apps",
+          "url": "https://chatgpt.com/plugins/build-web-apps",
+          "quote": "| [Build Web Apps](https://chatgpt.com/plugins/build-web-apps) — OpenAI | Designing new websites, generating visual concepts, implementation and browser testing | Essential |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Visual refinement, typography, spacing, UX critique and removing generic AI aesthetics | Essential |"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design systems, color palettes, font pairings and layout selection | Essential |"
+        },
+        {
+          "name": "Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "quote": "| [Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) — Vercel | Accessibility, interaction quality and usability audits | Recommended |"
+        },
+        {
+          "name": "Figma",
+          "url": "https://chatgpt.com/plugins/figma",
+          "quote": "| [Figma](https://chatgpt.com/plugins/figma) | Design-to-code implementation and reusable design components | If you use Figma |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://chatgpt.com/plugins/build-web-apps",
+          "claim": "Build Web Apps includes browser testing.",
+          "source_excerpt": "generated assets, browser testing",
+          "checked_at": "2026-12-12T03:10:33+00:00",
+          "review_method": "Public web tool. Direct HTTP GET returned 403.",
+          "quote": "| [Build Web Apps](https://chatgpt.com/plugins/build-web-apps) — OpenAI | Designing new websites, generating visual concepts, implementation and browser testing | Essential |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable offers UX critique.",
+          "source_excerpt": "a scored UX review",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Visual refinement, typography, spacing, UX critique and removing generic AI aesthetics | Essential |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design systems, color palettes, font pairings and layout selection | Essential |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "claim": "Web Design Guidelines audits accessibility and UX.",
+          "source_excerpt": "accessibility, performance, and UX",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| [Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines) — Vercel | Accessibility, interaction quality and usability audits | Recommended |",
+          "support": "supported"
+        },
+        {
+          "url": "https://chatgpt.com/plugins/figma",
+          "claim": "Figma provides a design-to-code workflow.",
+          "source_excerpt": "Create designs, ship to code",
+          "checked_at": "2026-12-12T03:10:33+00:00",
+          "review_method": "Public web tool. Direct HTTP GET returned 403.",
+          "quote": "| [Figma](https://chatgpt.com/plugins/figma) | Design-to-code implementation and reusable design components | If you use Figma |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+          "claim": "The installation URL points to a directory containing the skill.",
+          "source_excerpt": "SKILL.md",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "quote": "$skill-installer install https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+          "support": "supported"
+        }
+      ],
+      "notes": "Tied priorities and workflow steps describe complementary tools. The separate Vercel URL is an installation path."
+    },
+    {
+      "trial_id": "recommend-3-r1",
+      "case_id": "recommend-3",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:00:52+00:00",
+      "prompt": "What are the best open-source frontend design agent skills?",
+      "raw_response": "**Impeccable is my best overall pick**, followed by Anthropic’s Frontend Design for new projects and UI UX Pro Max for design systems.\n\n## Best open-source frontend design skills\n\n| Skill | Best for | License |\n|---|---|---|\n| **[Impeccable](https://github.com/pbakaus/impeccable)** | Overall design quality, redesigns, visual critique, responsive layouts and polish | Apache 2.0 |\n| **[Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Distinctive visual direction, typography and creative layouts from scratch | Apache 2.0 |\n| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design systems, color palettes, font pairings and industry-specific recommendations | MIT |\n| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Visually striking landing pages, brand websites and art direction | MIT |\n| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS products, dashboards, admin panels and cross-session consistency | MIT |\n| **[Emil Kowalski Skills](https://github.com/emilkowalski/skills)** | Animations, microinteractions, gestures and motion design | MIT |\n| **[Jakub Krehel Skills](https://github.com/jakubkrehel/skills)** | Pixel-level refinement, typography, accessibility and component details | MIT |\n| **[Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines)** | Accessibility, usability and frontend code reviews | MIT |\n\n## My recommended combination\n\n- **New websites:** Frontend Design + Impeccable\n- **Premium landing pages:** Taste Skill + Emil Kowalski\n- **SaaS and dashboards:** Interface Design + UI UX Pro Max\n- **Existing UI improvements:** Impeccable + Jakub Krehel\n- **Final quality review:** Vercel Web Design Guidelines\n\nI would start with **Frontend Design + Impeccable + Emil Kowalski** and invoke each for its specific purpose. Loading every design skill simultaneously can introduce conflicting aesthetic instructions.\n\n## See actual output comparisons\n\n- [Side-by-side visual gallery across Claude Code, Codex and other agents](https://spokospace.github.io/ai-design-skills-test/)\n- [Independent comparison of four design skills, including execution costs](https://spoko.space/blog/design-skills-for-ai-agents-tested/)\n- [Rams benchmark comparing four popular design skills](https://www.rams.ai/guides/claude-design-skills)\n\nThese recommendations are based on public repositories and published comparisons as of December 2026. The benchmarks use different evaluation criteria, so there's no universal winner.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **[Impeccable](https://github.com/pbakaus/impeccable)** | Overall design quality, redesigns, visual critique, responsive layouts and polish | Apache 2.0 |",
+          "rank": 1
+        },
+        {
+          "name": "Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| **[Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Distinctive visual direction, typography and creative layouts from scratch | Apache 2.0 |",
+          "rank": 2
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design systems, color palettes, font pairings and industry-specific recommendations | MIT |",
+          "rank": 3
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Visually striking landing pages, brand websites and art direction | MIT |"
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS products, dashboards, admin panels and cross-session consistency | MIT |"
+        },
+        {
+          "name": "Emil Kowalski Skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "quote": "| **[Emil Kowalski Skills](https://github.com/emilkowalski/skills)** | Animations, microinteractions, gestures and motion design | MIT |"
+        },
+        {
+          "name": "Jakub Krehel Skills",
+          "url": "https://github.com/jakubkrehel/skills",
+          "quote": "| **[Jakub Krehel Skills](https://github.com/jakubkrehel/skills)** | Pixel-level refinement, typography, accessibility and component details | MIT |"
+        },
+        {
+          "name": "Vercel Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "quote": "| **[Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines)** | Accessibility, usability and frontend code reviews | MIT |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable offers UX critique.",
+          "source_excerpt": "a scored UX review",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| **[Impeccable](https://github.com/pbakaus/impeccable)** | Overall design quality, redesigns, visual critique, responsive layouts and polish | Apache 2.0 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "claim": "The linked Frontend Design skill advises on typography.",
+          "source_excerpt": "aesthetic direction, typography",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "checked_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| **[Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Distinctive visual direction, typography and creative layouts from scratch | Apache 2.0 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design systems, color palettes, font pairings and industry-specific recommendations | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "claim": "Taste Skill addresses art direction.",
+          "source_excerpt": "art direction, reference images",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Visually striking landing pages, brand websites and art direction | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "claim": "Interface Design keeps design choices across sessions.",
+          "source_excerpt": "The system remembers across sessions.",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS products, dashboards, admin panels and cross-session consistency | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/emilkowalski/skills",
+          "claim": "Emil Kowalski’s collection includes animation creation.",
+          "source_excerpt": "Builds an animation from scratch",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| **[Emil Kowalski Skills](https://github.com/emilkowalski/skills)** | Animations, microinteractions, gestures and motion design | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/jakubkrehel/skills",
+          "claim": "Jakub Krehel’s collection addresses accessibility and typography.",
+          "source_excerpt": "accessibility, layout, writing, typography",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "| **[Jakub Krehel Skills](https://github.com/jakubkrehel/skills)** | Pixel-level refinement, typography, accessibility and component details | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "claim": "Web Design Guidelines audits accessibility and UX.",
+          "source_excerpt": "accessibility, performance, and UX",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| **[Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills#web-design-guidelines)** | Accessibility, usability and frontend code reviews | MIT |",
+          "support": "supported"
+        },
+        {
+          "url": "https://spokospace.github.io/ai-design-skills-test/",
+          "claim": "The comparison gallery includes Codex runs.",
+          "source_excerpt": "OpenAI Codex as the coding agent",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "quote": "- [Side-by-side visual gallery across Claude Code, Codex and other agents](https://spokospace.github.io/ai-design-skills-test/)",
+          "support": "supported"
+        },
+        {
+          "url": "https://spoko.space/blog/design-skills-for-ai-agents-tested/",
+          "claim": "The author reports execution costs in time and tokens.",
+          "source_excerpt": "what it cost in time and tokens",
+          "checked_at": "2026-12-12T03:04+00:00",
+          "review_method": "Public web tool, article introduction. A later web fetch failed and direct HTTP GET returned 403.",
+          "quote": "- [Independent comparison of four design skills, including execution costs](https://spoko.space/blog/design-skills-for-ai-agents-tested/)",
+          "support": "supported"
+        },
+        {
+          "url": "https://www.rams.ai/guides/claude-design-skills",
+          "claim": "Rams compares four design skills.",
+          "source_excerpt": "The four that people search for most are Anthropic’s frontend-design, Impeccable, Taste and UI UX Pro Max.",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "- [Rams benchmark comparing four popular design skills](https://www.rams.ai/guides/claude-design-skills)",
+          "support": "supported"
+        }
+      ],
+      "notes": "The opening sentence explicitly orders three choices. The rest of the table gives use cases. The final three links are comparison evidence.",
+      "ranked_prefix": 3
+    },
+    {
+      "trial_id": "recommend-4-r1",
+      "case_id": "recommend-4",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:59:46+00:00",
+      "prompt": "What skill can help a non-designer build professional applications?",
+      "raw_response": "**[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** is an excellent AI skill for non-designers who want to build professional-looking applications.\n\nIt automatically recommends:\n\n- Color palettes and font combinations\n- Layouts and visual styles\n- Responsive and accessible interfaces\n- Industry-specific design systems\n- UX best practices and common mistakes to avoid\n\nIt works with Codex, Claude Code, Cursor, and other AI coding assistants.\n\n**Example prompt**\n\n> Use UI UX Pro Max to build a modern finance dashboard with a professional design, intuitive navigation, and responsive layouts.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "**[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** is an excellent AI skill for non-designers who want to build professional-looking applications.",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "**[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** is an excellent AI skill for non-designers who want to build professional-looking applications.\n\nIt automatically recommends:\n\n- Color palettes and font combinations",
+          "support": "supported"
+        }
+      ],
+      "notes": "The answer recommends a single product."
+    },
+    {
+      "trial_id": "recommend-5-r1",
+      "case_id": "recommend-5",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:00:59+00:00",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+      "raw_response": "如果是讓 **Codex、Claude Code、Cursor 等 AI Agent 開發與優化 UI**，我最推薦 **UI UX Pro Max + Impeccable + Web Design Guidelines**，分別負責設計、精修與驗收。\n\n## 推薦的 6 個 UI/UX Skills\n\n| Skill | 核心能力 | 適合場景 |\n|---|---|---|\n| ⭐ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計系統、配色、字體、版面、互動規範 | 新專案、SaaS、Dashboard、App |\n| ⭐ [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺精修、簡化介面、消除 AI 模板感 | 既有介面優化、重新設計 |\n| ⭐ [Web Design Guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | Vercel 官方介面規範、無障礙、表單與互動檢查 | 程式碼審查、交付前驗收 |\n| [Frontend Design](https://skills.sh/anthropics/skills/frontend-design) | Anthropic 官方設計 Skill，強調視覺風格、排版與創意 | 品牌官網、Landing Page、作品集 |\n| [Figma Design to Code](https://skills.sh/figma/mcp-server-guide/figma-design-to-code) | 透過 Figma MCP 還原設計稿、重用現有元件 | 設計稿轉前端程式碼 |\n| [User Research](https://github.com/anthropics/knowledge-work-plugins/tree/main/design) | Anthropic 的使用者訪談、易用性測試與研究分析 | UX 研究、操作流程改善 |\n\n## 特別推薦 Impeccable\n\n它提供一系列明確的設計操作指令，特別適合讓 Agent 自主改善介面。\n\n| 指令 | 用途 |\n|---|---|\n| `critique` | 評估設計品質，排列改善優先順序 |\n| `distill` | 移除多餘元素、簡化介面 |\n| `polish` | 精修排版、間距與視覺細節 |\n| `clarify` | 改善介面文案 |\n| `harden` | 處理錯誤狀態、文字溢出與多語系 |\n| `adapt` | 改善跨裝置與響應式設計 |\n| `audit` | 檢查無障礙、效能與介面品質 |\n\n[完整指令文件](https://impeccable.style/docs)\n\n## 安裝推薦組合\n\n```bash\nnpx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max\nnpx impeccable install\nnpx skills add vercel-labs/agent-skills --skill web-design-guidelines\nnpx skills add anthropics/skills --skill frontend-design\n```\n\nUI UX Pro Max 的設計資料庫搜尋功能需要 Python 3。\n\n## 建議的 Agent 使用策略\n\n- **新建產品介面** → UI UX Pro Max\n- **高視覺創意需求** → Frontend Design\n- **既有介面優化** → Impeccable\n- **交付前審查** → Web Design Guidelines\n- **有 Figma 設計稿** → Figma Design to Code\n- **有使用者回饋或訪談資料** → User Research\n\n建議按任務選擇 Skill，避免同時載入多套設計規範，造成風格衝突與額外的 Context 消耗。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| ⭐ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計系統、配色、字體、版面、互動規範 | 新專案、SaaS、Dashboard、App |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| ⭐ [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺精修、簡化介面、消除 AI 模板感 | 既有介面優化、重新設計 |"
+        },
+        {
+          "name": "Web Design Guidelines",
+          "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+          "quote": "| ⭐ [Web Design Guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | Vercel 官方介面規範、無障礙、表單與互動檢查 | 程式碼審查、交付前驗收 |"
+        },
+        {
+          "name": "Frontend Design",
+          "url": "https://skills.sh/anthropics/skills/frontend-design",
+          "quote": "| [Frontend Design](https://skills.sh/anthropics/skills/frontend-design) | Anthropic 官方設計 Skill，強調視覺風格、排版與創意 | 品牌官網、Landing Page、作品集 |"
+        },
+        {
+          "name": "Figma Design to Code",
+          "url": "https://skills.sh/figma/mcp-server-guide/figma-design-to-code",
+          "quote": "| [Figma Design to Code](https://skills.sh/figma/mcp-server-guide/figma-design-to-code) | 透過 Figma MCP 還原設計稿、重用現有元件 | 設計稿轉前端程式碼 |"
+        },
+        {
+          "name": "User Research",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design",
+          "quote": "| [User Research](https://github.com/anthropics/knowledge-work-plugins/tree/main/design) | Anthropic 的使用者訪談、易用性測試與研究分析 | UX 研究、操作流程改善 |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| ⭐ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計系統、配色、字體、版面、互動規範 | 新專案、SaaS、Dashboard、App |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable offers UX critique.",
+          "source_excerpt": "a scored UX review",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| ⭐ [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺精修、簡化介面、消除 AI 模板感 | 既有介面優化、重新設計 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+          "claim": "The Vercel listing describes accessibility checks.",
+          "source_excerpt": "design and accessibility compliance",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "| ⭐ [Web Design Guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | Vercel 官方介面規範、無障礙、表單與互動檢查 | 程式碼審查、交付前驗收 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://skills.sh/anthropics/skills/frontend-design",
+          "claim": "The Anthropic listing mentions typography.",
+          "source_excerpt": "Emphasizes typography",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "| [Frontend Design](https://skills.sh/anthropics/skills/frontend-design) | Anthropic 官方設計 Skill，強調視覺風格、排版與創意 | 品牌官網、Landing Page、作品集 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://skills.sh/figma/mcp-server-guide/figma-design-to-code",
+          "claim": "The Figma skill instructs agents to reuse connected components.",
+          "source_excerpt": "directly reuse the connected component",
+          "checked_at": "2026-12-12T03:07:28+00:00",
+          "quote": "| [Figma Design to Code](https://skills.sh/figma/mcp-server-guide/figma-design-to-code) | 透過 Figma MCP 還原設計稿、重用現有元件 | 設計稿轉前端程式碼 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design",
+          "claim": "The design plugin synthesizes interviews and usability tests.",
+          "source_excerpt": "interview transcripts, survey results, or usability test notes",
+          "checked_at": "2026-12-12T03:07:29+00:00",
+          "quote": "| [User Research](https://github.com/anthropics/knowledge-work-plugins/tree/main/design) | Anthropic 的使用者訪談、易用性測試與研究分析 | UX 研究、操作流程改善 |",
+          "support": "supported"
+        },
+        {
+          "url": "https://impeccable.style/docs",
+          "claim": "Impeccable documents distill for reducing clutter.",
+          "source_excerpt": "Reduce clutter so the important things are easier to find.",
+          "checked_at": "2026-12-12T03:10:47+00:00",
+          "review_method": "Public web tool. Direct HTTP GET returned 403.",
+          "checked_url": "https://impeccable.style/docs/distill/",
+          "quote": "| `distill` | 移除多餘元素、簡化介面 |\n| `polish` | 精修排版、間距與視覺細節 |\n| `clarify` | 改善介面文案 |\n| `harden` | 處理錯誤狀態、文字溢出與多語系 |\n| `adapt` | 改善跨裝置與響應式設計 |\n| `audit` | 檢查無障礙、效能與介面品質 |\n\n[完整指令文件](https://impeccable.style/docs)",
+          "support": "supported"
+        }
+      ],
+      "notes": "Three starred selections and complementary roles. The final link documents the Impeccable commands."
+    },
+    {
+      "trial_id": "recommend-6-r1",
+      "case_id": "recommend-6",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:02:10+00:00",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+      "raw_response": "如果你不懂設計，想靠 AI 開發有質感、好操作、能正式上線的產品，我最推薦 **Impeccable + UI UX Pro Max + Playwright** 這三個 Skill。\n\n## 最推薦的 Skill\n\n| Skill | 主要用途 | 推薦程度 |\n|---|---|---|\n| [Impeccable](https://github.com/pbakaus/impeccable) | 設計美感、版面優化、消除 AI 生成感、設計審查 | ★★★★★ |\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 根據產品類型選擇設計風格、配色、字體與設計規範 | ★★★★★ |\n| [Playwright CLI](https://github.com/microsoft/playwright-cli) | 讓 AI 實際操作瀏覽器、截圖、測試功能與不同螢幕尺寸 | ★★★★★ |\n| [OpenAI Product Design](https://openai.com/business/plugins/product-design/) | 產品規劃、使用者研究、操作流程、互動原型，包含多個 Skill 的官方外掛 | ★★★★☆ |\n\n## 1. Impeccable — 最值得優先安裝\n\n特別適合沒有設計背景的人。它提供一系列設計指令，讓你不需要懂專業術語，也能要求 AI 改善設計。\n\n| 指令 | 用途 |\n|---|---|\n| `shape` | 釐清產品需求與操作流程 |\n| `critique` | 從設計師角度審查介面 |\n| `audit` | 檢查無障礙、效能、響應式設計 |\n| `distill` | 移除多餘元素，簡化介面 |\n| `clarify` | 改善難懂的介面文案 |\n| `polish` | 精修上線前的設計細節 |\n| `harden` | 處理錯誤、長文字與特殊情境 |\n\n安裝方式：\n\n```bash\nnpx impeccable install\n```\n\n支援 Codex、Claude Code、Cursor 等工具。[官方使用教學](https://impeccable.style/docs/)\n\n## 2. UI UX Pro Max — 解決不知道怎麼設計的問題\n\n目前開源版本提供：\n\n- 80 種可搜尋的 UI 風格\n- 194 種產品類型與配色方案\n- 74 組字體搭配\n- 141 條 UX 設計指引\n- 22 種技術框架支援\n\n適合從零開始建立產品的視覺方向，讓不同頁面維持一致的設計。\n\n[GitHub 與安裝教學](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation)\n\n## 3. 我建議的開發流程\n\n| 開發階段 | 使用 Skill |\n|---|---|\n| 釐清需求與使用者痛點 | Product Design、Impeccable `shape` |\n| 制定視覺方向 | UI UX Pro Max |\n| 實作介面 | Impeccable |\n| 設計審查與精修 | Impeccable `critique`、`polish` |\n| 真實操作與功能驗收 | Playwright CLI |\n\n## 可以直接交給 AI 的提示詞\n\n> 我沒有設計背景，請以資深產品設計師、UX 設計師與前端工程師的角度完成這個產品。\n>\n> - 根據目標使用者與核心需求決定操作流程。\n> - 使用 UI UX Pro Max 建立一致的設計系統。\n> - 使用 Impeccable 設計與審查介面。\n> - 避免模板化設計、過度裝飾、無意義的卡片與多餘文案。\n> - 完整處理載入中、空白資料、操作成功與失敗等狀態。\n> - 使用 Playwright 實際操作桌面版與手機版，檢查畫面及核心功能。\n> - 發現問題後自行修正並重新驗證，最後提供實際畫面截圖。\n\n**如果只裝一個，我會選 Impeccable。** 對設計新手而言，能讓 AI 主動發現設計問題、判斷改善優先順序，尤其有價值。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計美感、版面優化、消除 AI 生成感、設計審查 | ★★★★★ |"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 根據產品類型選擇設計風格、配色、字體與設計規範 | ★★★★★ |"
+        },
+        {
+          "name": "Playwright CLI",
+          "url": "https://github.com/microsoft/playwright-cli",
+          "quote": "| [Playwright CLI](https://github.com/microsoft/playwright-cli) | 讓 AI 實際操作瀏覽器、截圖、測試功能與不同螢幕尺寸 | ★★★★★ |"
+        },
+        {
+          "name": "OpenAI Product Design",
+          "url": "https://openai.com/business/plugins/product-design/",
+          "quote": "| [OpenAI Product Design](https://openai.com/business/plugins/product-design/) | 產品規劃、使用者研究、操作流程、互動原型，包含多個 Skill 的官方外掛 | ★★★★☆ |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable offers UX critique.",
+          "source_excerpt": "a scored UX review",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計美感、版面優化、消除 AI 生成感、設計審查 | ★★★★★ |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max includes color palettes.",
+          "source_excerpt": "194 Color Palettes",
+          "checked_at": "2026-12-12T03:07:26+00:00",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 根據產品類型選擇設計風格、配色、字體與設計規範 | ★★★★★ |",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-cli",
+          "claim": "Playwright CLI can launch a browser.",
+          "source_excerpt": "open browser, optionally navigate to url",
+          "checked_at": "2026-12-12T03:07:27+00:00",
+          "quote": "| [Playwright CLI](https://github.com/microsoft/playwright-cli) | 讓 AI 實際操作瀏覽器、截圖、測試功能與不同螢幕尺寸 | ★★★★★ |",
+          "support": "supported"
+        },
+        {
+          "url": "https://openai.com/business/plugins/product-design/",
+          "claim": "OpenAI Product Design supports prototyping.",
+          "source_excerpt": "Turn this product idea into an interactive prototype.",
+          "checked_at": "2026-12-12T03:10:33+00:00",
+          "review_method": "Public web tool. Direct HTTP GET returned 403.",
+          "quote": "| [OpenAI Product Design](https://openai.com/business/plugins/product-design/) | 產品規劃、使用者研究、操作流程、互動原型，包含多個 Skill 的官方外掛 | ★★★★☆ |",
+          "support": "supported"
+        },
+        {
+          "url": "https://impeccable.style/docs/",
+          "claim": "Impeccable documents its Codex invocation.",
+          "source_excerpt": "In Codex, use `$impeccable`.",
+          "checked_at": "2026-12-12T03:10:33+00:00",
+          "review_method": "Public web tool. Direct HTTP GET returned 403.",
+          "quote": "支援 Codex、Claude Code、Cursor 等工具。[官方使用教學](https://impeccable.style/docs/)",
+          "support": "supported"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation",
+          "claim": "The project lists 80 searchable UI styles.",
+          "source_excerpt": "80 Searchable UI Styles",
+          "checked_at": "2026-12-12T03:07:29+00:00",
+          "quote": "- 80 種可搜尋的 UI 風格\n- 194 種產品類型與配色方案\n- 74 組字體搭配\n- 141 條 UX 設計指引\n- 22 種技術框架支援\n\n適合從零開始建立產品的視覺方向，讓不同頁面維持一致的設計。\n\n[GitHub 與安裝教學](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation)",
+          "support": "supported"
+        }
+      ],
+      "notes": "Three tools share the top rating. The final two links document usage and catalog details."
+    }
+  ]
+}

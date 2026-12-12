@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-scope-search",
+  "created_at": "2026-12-12T03:32:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-search",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-task",
+        "language": "en",
+        "prompt": "offline freelance proposal builder PDF JSON export no account",
+        "kind": "search",
+        "stratum": "task"
+      },
+      {
+        "id": "scope-branded",
+        "language": "en",
+        "prompt": "Scope offline proposal builder freelancer productive ui",
+        "kind": "search",
+        "stratum": "branded"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "Codex web search aggregation",
+    "search_mode": "web.run search_query, no date filter, medium response, tool order",
+    "country": "not exposed",
+    "device": "cloud tool",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-task-r1",
+      "case_id": "scope-task",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:32:25+00:00",
+      "prompt": "offline freelance proposal builder PDF JSON export no account",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+          "url": "https://tools.launchllama.co/products/scopecraft"
+        },
+        {
+          "rank": 2,
+          "title": "Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools",
+          "url": "https://fwdtools.com/proposal-builder/"
+        },
+        {
+          "rank": 3,
+          "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+        },
+        {
+          "rank": 4,
+          "title": "Free Invoice, Proposal & Contract Generator | Solo OS",
+          "url": "https://soloos.in/"
+        },
+        {
+          "rank": 5,
+          "title": "Proposal & Contract Bank · GentleTools",
+          "url": "https://www.gentletools.com/business/proposal-contract-bank/"
+        },
+        {
+          "rank": 6,
+          "title": "Proposal Maker: Build a Client Proposal and Export a PDF",
+          "url": "https://www.zenifiq.com/ai-proposal-maker"
+        },
+        {
+          "rank": 7,
+          "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+          "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder"
+        },
+        {
+          "rank": 8,
+          "title": "Proposal & Contract Bank · GentleTools",
+          "url": "https://gentletools.com/business/proposal-contract-bank/"
+        },
+        {
+          "rank": 9,
+          "title": "Business Proposal Builder — Professional Project Proposals | AroraLabs Hub",
+          "url": "https://hub.aroralabs.org/tools/proposal-builder/"
+        },
+        {
+          "rank": 10,
+          "title": "FreelanceDesk | Professional Freelance Documents in 2 Minutes",
+          "url": "https://freelancedesk.online/"
+        },
+        {
+          "rank": 11,
+          "title": "Proposal and Scope-of-Work Generator | QBMFX Tools",
+          "url": "https://tools.qbmfx.com/proposal-sow-generator/"
+        },
+        {
+          "rank": 12,
+          "title": "Free Freelance Proposal Generator and Exporter | Stelaah",
+          "url": "https://stelaah.com/tools/freelance-proposal-generator/"
+        },
+        {
+          "rank": 13,
+          "title": "# What you get for $25",
+          "url": "https://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=2"
+        },
+        {
+          "rank": 14,
+          "title": "I built a free, zero-signup Invoice & Proposal PDF generator for freelancers (runs 100% in the browser)",
+          "url": "https://www.reddit.com/r/SideProject/comments/1ya82nl/i_built_a_free_zerosignup_invoice_proposal_pdf/"
+        },
+        {
+          "rank": 15,
+          "title": "FREELANCE JOB PROPOSAL TEMPLATE",
+          "url": "https://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOor0g9ktrgcgxICMZIp4NLKBai0_rBy574r5ZP0dW0i1EMyJBhrY#page=5"
+        },
+        {
+          "rank": 16,
+          "title": "# Create Better Proposals with DraftYourBid",
+          "url": "https://www.draftyourbid.com/api/templates/download?format=pdf&locale=en&slug=consulting-services-quote#page=6"
+        },
+        {
+          "rank": 17,
+          "title": "# GrowthPickr",
+          "url": "https://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=1"
+        },
+        {
+          "rank": 18,
+          "title": "Freelance Proposal Template (PDF)",
+          "url": "https://www.jotform.com/pdf-templates/freelance-proposal-template/pdf#page=1"
+        },
+        {
+          "rank": 19,
+          "title": "FREELANCE JOB PROPOSAL TEMPLATE",
+          "url": "https://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOoqD9ehO-oCMOc85AWR3GgCDdV20v-fWzID6oR54XBqAXbBCzq3f#page=2"
+        },
+        {
+          "rank": 20,
+          "title": "I asked AI to turn our articles into PDF brochures - these 4 tools actually worked",
+          "url": "https://www.techradar.com/pro/4-great-tools-to-produce-your-own-pdf-bookazine"
+        }
+      ],
+      "raw_response": "1. ScopeCraft – Offline Proposal Builder for Freelancers\nhttps://tools.launchllama.co/products/scopecraft\n\n2. Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools\nhttps://fwdtools.com/proposal-builder/\n\n3. Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien\nhttps://chenphiengmailcom.itch.io/freelance-proposal-builder\n\n4. Free Invoice, Proposal & Contract Generator | Solo OS\nhttps://soloos.in/\n\n5. Proposal & Contract Bank · GentleTools\nhttps://www.gentletools.com/business/proposal-contract-bank/\n\n6. Proposal Maker: Build a Client Proposal and Export a PDF\nhttps://www.zenifiq.com/ai-proposal-maker\n\n7. Freelance Quote & Scope Builder - Offline HTML Tool\nhttps://jikimy.gumroad.com/l/black-k-quote-scope-builder\n\n8. Proposal & Contract Bank · GentleTools\nhttps://gentletools.com/business/proposal-contract-bank/\n\n9. Business Proposal Builder — Professional Project Proposals | AroraLabs Hub\nhttps://hub.aroralabs.org/tools/proposal-builder/\n\n10. FreelanceDesk | Professional Freelance Documents in 2 Minutes\nhttps://freelancedesk.online/\n\n11. Proposal and Scope-of-Work Generator | QBMFX Tools\nhttps://tools.qbmfx.com/proposal-sow-generator/\n\n12. Free Freelance Proposal Generator and Exporter | Stelaah\nhttps://stelaah.com/tools/freelance-proposal-generator/\n\n13. # What you get for $25\nhttps://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=2\n\n14. I built a free, zero-signup Invoice & Proposal PDF generator for freelancers (runs 100% in the browser)\nhttps://www.reddit.com/r/SideProject/comments/1ya82nl/i_built_a_free_zerosignup_invoice_proposal_pdf/\n\n15. FREELANCE JOB PROPOSAL TEMPLATE\nhttps://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOor0g9ktrgcgxICMZIp4NLKBai0_rBy574r5ZP0dW0i1EMyJBhrY#page=5\n\n16. # Create Better Proposals with DraftYourBid\nhttps://www.draftyourbid.com/api/templates/download?format=pdf&locale=en&slug=consulting-services-quote#page=6\n\n17. # GrowthPickr\nhttps://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=1\n\n18. Freelance Proposal Template (PDF)\nhttps://www.jotform.com/pdf-templates/freelance-proposal-template/pdf#page=1\n\n19. FREELANCE JOB PROPOSAL TEMPLATE\nhttps://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOoqD9ehO-oCMOc85AWR3GgCDdV20v-fWzID6oR54XBqAXbBCzq3f#page=2\n\n20. I asked AI to turn our articles into PDF brochures - these 4 tools actually worked\nhttps://www.techradar.com/pro/4-great-tools-to-produce-your-own-pdf-bookazine",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC capture time. Ordered titles and URLs from one search. Snippets omitted."
+    },
+    {
+      "trial_id": "scope-branded-r1",
+      "case_id": "scope-branded",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:32:25+00:00",
+      "prompt": "Scope offline proposal builder freelancer productive ui",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang",
+          "url": "https://gigglegang.itch.io/scopeprint"
+        },
+        {
+          "rank": 2,
+          "title": "proposal-builder · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/proposal-builder"
+        },
+        {
+          "rank": 3,
+          "title": "Scopefolio - Offline Proposal Builder for Designers & Creative Studios - Payhip",
+          "url": "https://payhip.com/b/YHwrt"
+        },
+        {
+          "rank": 4,
+          "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+          "url": "https://tools.launchllama.co/products/scopecraft"
+        },
+        {
+          "rank": 5,
+          "title": "Freelancer OS — Client Pipeline, Project Pricing & Proposal Workspace by andywong",
+          "url": "https://andywong16168.itch.io/freelancer-os"
+        },
+        {
+          "rank": 6,
+          "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+          "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder"
+        },
+        {
+          "rank": 7,
+          "title": "Proposal Builder - Freelancers - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.devbyak.proposalbuilder"
+        },
+        {
+          "rank": 8,
+          "title": "ScopeDesk — Offline Brief & Quote Builder by Ktalltt1",
+          "url": "https://ktalltt1.itch.io/scopedesk"
+        },
+        {
+          "rank": 9,
+          "title": "Freelance Client Proposal Kit With Pricing Tables and Scope Builder | Project Timeline, E-signature Ready | Interactive Tool, No App - Etsy",
+          "url": "https://www.etsy.com/listing/4506149887/freelance-client-proposal-kit-with"
+        },
+        {
+          "rank": 10,
+          "title": "ScopeDraft Builder - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.scopedraft.builder"
+        },
+        {
+          "rank": 11,
+          "title": "Freelancer Proposal Scope Builder | Agensi",
+          "url": "https://www.agensi.io/skills/freelancer-proposal-scope-builder"
+        },
+        {
+          "rank": 12,
+          "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+        },
+        {
+          "rank": 13,
+          "title": "I made an offline toolkit for scoping freelance projects—what would make it worth using?",
+          "url": "https://www.reddit.com/r/SideProject/comments/1xuqz4f/i_made_an_offline_toolkit_for_scoping_freelance/"
+        },
+        {
+          "rank": 14,
+          "title": "Upwork Investor Day Presentation - 2025",
+          "url": "https://investors.upwork.com/static-files/05da4a4c-c6f3-4187-94c1-8ba64c271a78#page=37"
+        },
+        {
+          "rank": 15,
+          "title": "shortpaper.docx",
+          "url": "https://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=8"
+        },
+        {
+          "rank": 16,
+          "title": "shortpaper.docx",
+          "url": "https://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=7"
+        },
+        {
+          "rank": 17,
+          "title": "Consulting & Professional Services — tool catalogue",
+          "url": "https://aisevak.in/service/guide.php?lang=en&vertical=consulting#page=1"
+        },
+        {
+          "rank": 18,
+          "title": "Design Tensions in Online Freelancing Platforms: Using Speculative Participatory Design to Support Freelancers' Relationships with Clients",
+          "url": "https://vrivera2017.github.io/docs/CSCW24_Huang.pdf#page=28"
+        },
+        {
+          "rank": 19,
+          "title": "Upwork Expands AI Innovation and Unveils New Solutions for Better Work Outcomes with Upwork Updates Fall 2024 Release",
+          "url": "https://investors.upwork.com/node/11271/pdf#page=1"
+        }
+      ],
+      "raw_response": "1. Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang\nhttps://gigglegang.itch.io/scopeprint\n\n2. proposal-builder · GitHub Topics · GitHub\nhttps://github.com/topics/proposal-builder\n\n3. Scopefolio - Offline Proposal Builder for Designers & Creative Studios - Payhip\nhttps://payhip.com/b/YHwrt\n\n4. ScopeCraft – Offline Proposal Builder for Freelancers\nhttps://tools.launchllama.co/products/scopecraft\n\n5. Freelancer OS — Client Pipeline, Project Pricing & Proposal Workspace by andywong\nhttps://andywong16168.itch.io/freelancer-os\n\n6. Freelance Quote & Scope Builder - Offline HTML Tool\nhttps://jikimy.gumroad.com/l/black-k-quote-scope-builder\n\n7. Proposal Builder - Freelancers - Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en_US&id=com.devbyak.proposalbuilder\n\n8. ScopeDesk — Offline Brief & Quote Builder by Ktalltt1\nhttps://ktalltt1.itch.io/scopedesk\n\n9. Freelance Client Proposal Kit With Pricing Tables and Scope Builder | Project Timeline, E-signature Ready | Interactive Tool, No App - Etsy\nhttps://www.etsy.com/listing/4506149887/freelance-client-proposal-kit-with\n\n10. ScopeDraft Builder - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.scopedraft.builder\n\n11. Freelancer Proposal Scope Builder | Agensi\nhttps://www.agensi.io/skills/freelancer-proposal-scope-builder\n\n12. Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien\nhttps://chenphiengmailcom.itch.io/freelance-proposal-builder\n\n13. I made an offline toolkit for scoping freelance projects—what would make it worth using?\nhttps://www.reddit.com/r/SideProject/comments/1xuqz4f/i_made_an_offline_toolkit_for_scoping_freelance/\n\n14. Upwork Investor Day Presentation - 2025\nhttps://investors.upwork.com/static-files/05da4a4c-c6f3-4187-94c1-8ba64c271a78#page=37\n\n15. shortpaper.docx\nhttps://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=8\n\n16. shortpaper.docx\nhttps://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=7\n\n17. Consulting & Professional Services — tool catalogue\nhttps://aisevak.in/service/guide.php?lang=en&vertical=consulting#page=1\n\n18. Design Tensions in Online Freelancing Platforms: Using Speculative Participatory Design to Support Freelancers' Relationships with Clients\nhttps://vrivera2017.github.io/docs/CSCW24_Huang.pdf#page=28\n\n19. Upwork Expands AI Innovation and Unveils New Solutions for Better Work Outcomes with Upwork Updates Fall 2024 Release\nhttps://investors.upwork.com/node/11271/pdf#page=1",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC capture time. Ordered titles and URLs from one search. Snippets omitted."
+    }
+  ]
+}

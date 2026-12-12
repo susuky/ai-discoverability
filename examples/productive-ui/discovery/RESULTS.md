@@ -247,3 +247,149 @@ Citation outcomes for the branded and strict cold-session groups:
 | ai / category / zh-TW | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
 
 Eligibility: ai/category/en {"context_not_cold": 1}; ai/category/zh-TW {"context_not_cold": 1}.
+
+## 2026-12-12-intents-search
+
+OpenAI · not applicable · Codex web search aggregation · web.run search_query, recency=365, long response, tool order · not exposed · cloud tool
+
+| Search query | Group | Inspected | First target rank |
+| --- | --- | ---: | --- |
+| frontend design skill | category | 33 | Absent from captured results |
+| AI design skill | category | 45 | Absent from captured results |
+| UI UX agent skill | category | 19 | Absent from captured results |
+| Codex UI skill | category | 38 | Absent from captured results |
+| Claude Code design skill | category | 46 | Absent from captured results |
+| best UI UX skills | category | 37 | Absent from captured results |
+| AI frontend engineering skill | category | 38 | Absent from captured results |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| search/category/en | 7 | 7 | 0 | 0 | — (0 valid) | 0/7 (0.0%) | 0/7 (0.0%) |
+
+Eligibility: search/category/en {"eligible": 7}.
+
+## 2026-12-12-intents-ai
+
+OpenAI · gpt-6.3-astra · Codex CLI, ephemeral session in an empty directory · live web search, agent-selected queries · not exposed · CLI on Linux
+
+A partially ranked answer contributes only to cutoffs covered by its explicit ranks.
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| public_web_only / personalized_context | en | category | 4 | 4 | 0/4 (0.0%) | 0/3 (0.0%) | 0/2 (0.0%) |
+| public_web_only / personalized_context | zh-TW | category | 2 | 2 | 0/2 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| public_web_only / personalized_context / en / category | 0/4 (0.0%) | 0/4 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| public_web_only / personalized_context / zh-TW / category | 0/2 (0.0%) | 0/2 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/category/en | 4 | 4 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+| ai/category/zh-TW | 2 | 2 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / category / en | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / category / zh-TW | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/category/en {"context_not_cold": 4}; ai/category/zh-TW {"context_not_cold": 2}.
+
+## 2026-12-12-recommendation-bank
+
+OpenAI · gpt-6.3-astra · Codex CLI, ephemeral session in an empty directory · live web search, agent-selected queries · not exposed · CLI on Linux
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| public_web_only / personalized_context | en | category | 3 | 3 | 0/3 (0.0%) | — (0 valid) | — (0 valid) |
+| public_web_only / personalized_context | en | task | 2 | 2 | 0/2 (0.0%) | — (0 valid) | — (0 valid) |
+| public_web_only / personalized_context | zh-TW | category | 3 | 3 | 0/3 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+| public_web_only / personalized_context | zh-TW | task | 2 | 2 | 0/2 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| public_web_only / personalized_context / en / category | 0/3 (0.0%) | 0/3 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| public_web_only / personalized_context / en / task | 0/2 (0.0%) | 0/2 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| public_web_only / personalized_context / zh-TW / category | 0/3 (0.0%) | 0/3 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| public_web_only / personalized_context / zh-TW / task | 0/2 (0.0%) | 0/2 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/branded/en | 1 | 1 | 0 | 0 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |
+| ai/branded/zh-TW | 1 | 1 | 0 | 0 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |
+| ai/category/en | 3 | 3 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+| ai/category/zh-TW | 3 | 3 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+| ai/task/en | 2 | 2 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+| ai/task/zh-TW | 2 | 2 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / branded / en | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / branded / zh-TW | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / category / en | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / category / zh-TW | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / task / en | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / task / zh-TW | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/branded/en {"eligible": 1}; ai/branded/zh-TW {"eligible": 1}; ai/category/en {"context_not_cold": 3}; ai/category/zh-TW {"context_not_cold": 3}; ai/task/en {"context_not_cold": 2}; ai/task/zh-TW {"context_not_cold": 2}.
+
+## 2026-12-12-recommendation-independent
+
+OpenAI · gpt-6.3-astra · Codex CLI, ephemeral session in an empty directory · live web search, agent-selected queries · not exposed · CLI on Linux
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| public_web_only / personalized_context | en | task | 1 | 1 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+| public_web_only / personalized_context | zh-TW | task | 1 | 1 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| public_web_only / personalized_context / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| public_web_only / personalized_context / zh-TW / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/task/en | 1 | 1 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+| ai/task/zh-TW | 1 | 1 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / task / en | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / task / zh-TW | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/task/en {"context_not_cold": 1}; ai/task/zh-TW {"context_not_cold": 1}.

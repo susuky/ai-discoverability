@@ -1,0 +1,1487 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-intents-search",
+  "created_at": "2026-12-12T02:56:23+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-search-and-recommendation-intents",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "intent-8",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "frontend design skill"
+      },
+      {
+        "id": "intent-9",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "AI design skill"
+      },
+      {
+        "id": "intent-10",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "UI UX agent skill"
+      },
+      {
+        "id": "intent-11",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Codex UI skill"
+      },
+      {
+        "id": "intent-12",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Claude Code design skill"
+      },
+      {
+        "id": "intent-13",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "best UI UX skills"
+      },
+      {
+        "id": "intent-14",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "AI frontend engineering skill"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "Codex web search aggregation",
+    "search_mode": "web.run search_query, recency=365, long response, tool order",
+    "country": "not exposed",
+    "device": "cloud tool",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de"
+  },
+  "trials": [
+    {
+      "trial_id": "intent-8-r1",
+      "case_id": "intent-8",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:30+00:00",
+      "prompt": "frontend design skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "[untitled]",
+          "url": "https://github.com/openai/skills/diffs/1?base_sha=dcd0ea2572d11db33b4bd860455b12368a31c0f8&head_user=214140846&name=main&pull_number=49&qualified_name=refs%2Fheads%2Fmain&sha1=dcd0ea2572d11db33b4bd860455b12368a31c0f8&sha2=a43860438cd50ec3611c6c630a37563943444e23&short_path=41bffa9&unchanged=expanded&w=false"
+        },
+        {
+          "rank": 2,
+          "title": "skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub",
+          "url": "https://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 3,
+          "title": "codex-skills/codex-skills/skills/frontend-design/SKILL.md at main · hichammt/codex-skills · GitHub",
+          "url": "https://github.com/hichammt/codex-skills/blob/main/codex-skills/skills/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 4,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-a06856"
+        },
+        {
+          "rank": 5,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-c027a0"
+        },
+        {
+          "rank": 6,
+          "title": "IT professionals and Software Design Engineers",
+          "url": "https://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=31"
+        },
+        {
+          "rank": 7,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-f05c29"
+        },
+        {
+          "rank": 8,
+          "title": "Designing delightful frontends with GPT-5.4 | OpenAI Developers",
+          "url": "https://t.co/6Jgwcmqd9f"
+        },
+        {
+          "rank": 9,
+          "title": "skills/skills/frontend-design/SKILL.md at main · luongnv89/skills · GitHub",
+          "url": "https://github.com/luongnv89/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 10,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-1ae4c0"
+        },
+        {
+          "rank": 11,
+          "title": "open-design/skills/frontend-design/SKILL.md at main · nexu-io/open-design · GitHub",
+          "url": "https://github.com/nexu-io/open-design/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 12,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-755c63"
+        },
+        {
+          "rank": 13,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-83504d"
+        },
+        {
+          "rank": 14,
+          "title": "Backend and Frontend Developers",
+          "url": "https://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=34"
+        },
+        {
+          "rank": 15,
+          "title": "Frontend Design · DeLaParra Services",
+          "url": "https://delaparra-services.nl/skills/frontend-design.pdf#page=2"
+        },
+        {
+          "rank": 16,
+          "title": "State of UX Hiring Report 2024_UX Design Institute",
+          "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14"
+        },
+        {
+          "rank": 17,
+          "title": "Youre Doing Agile Right but agile wrong",
+          "url": "https://scottsauber.com/wp-content/uploads/2026/02/PracticalAIToolTips.pdf#page=27"
+        },
+        {
+          "rank": 18,
+          "title": "Frontend Design · DeLaParra Services",
+          "url": "https://delaparra-services.nl/skills/frontend-design.pdf#page=9"
+        },
+        {
+          "rank": 19,
+          "title": "Premium Frontend UI Skill - Explained - YouTube",
+          "url": "https://www.youtube.com/watch?v=XxydlqYsUk4"
+        },
+        {
+          "rank": 20,
+          "title": "This AI Skill Makes Frontend Design 10x Better - YouTube",
+          "url": "https://www.youtube.com/watch?v=vvXTXG6QrnQ"
+        },
+        {
+          "rank": 21,
+          "title": "Everyone should try this",
+          "url": "https://www.reddit.com/r/codex/comments/1uuvt8x/everyone_should_try_this/"
+        },
+        {
+          "rank": 22,
+          "title": "Claude with a frontend design skill vs without",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1tqwn42/claude_with_a_frontend_design_skill_vs_without/"
+        },
+        {
+          "rank": 23,
+          "title": "Searching for better frontend-design skills",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1v1v9qq/searching_for_better_frontenddesign_skills/"
+        },
+        {
+          "rank": 24,
+          "title": "How to vibe code your first website",
+          "url": "https://www.techradar.com/pro/how-to-vibe-code-your-first-website"
+        },
+        {
+          "rank": 25,
+          "title": "What do companies look for when hiring a Front-End Developer?",
+          "url": "https://www.reddit.com/r/webdevelopment/comments/1vzcmvp/what_do_companies_look_for_when_hiring_a_frontend/"
+        },
+        {
+          "rank": 26,
+          "title": "10 best vibe coding tools of 2026",
+          "url": "https://www.techradar.com/pro/best-vibe-coding-tools"
+        },
+        {
+          "rank": 27,
+          "title": "Frontend - how do you approach it if it's not coding?",
+          "url": "https://www.reddit.com/r/learnprogramming/comments/1x082mj/frontend_how_do_you_approach_it_if_its_not_coding/"
+        },
+        {
+          "rank": 28,
+          "title": "Web design",
+          "url": "https://en.wikipedia.org/wiki/Web_design"
+        },
+        {
+          "rank": 29,
+          "title": "4 things you won't learn in design school (but you really need to know)",
+          "url": "https://www.creativebloq.com/professional-development/creative-careers/4-things-you-wont-learn-in-design-school-but-you-really-need-to-know"
+        },
+        {
+          "rank": 30,
+          "title": "How to standout as a frontend developer and what are the essential skill i need to learn?",
+          "url": "https://www.reddit.com/r/Frontend/comments/1g44wlu"
+        },
+        {
+          "rank": 31,
+          "title": "6 skills that make AI-built frontends look less AI-built",
+          "url": "https://www.reddit.com/r/WebAfterAI/comments/1wekm8s/6_skills_that_make_aibuilt_frontends_look_less/"
+        },
+        {
+          "rank": 32,
+          "title": "Frontend Design",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1u7hmed/frontend_design/"
+        },
+        {
+          "rank": 33,
+          "title": "My First UI/UX Job Turned Into a Frontend Development Role",
+          "url": "https://www.reddit.com/r/UXDesign/comments/1w6rmk5/my_first_uiux_job_turned_into_a_frontend/"
+        }
+      ],
+      "raw_response": "1. \nhttps://github.com/openai/skills/diffs/1?base_sha=dcd0ea2572d11db33b4bd860455b12368a31c0f8&head_user=214140846&name=main&pull_number=49&qualified_name=refs%2Fheads%2Fmain&sha1=dcd0ea2572d11db33b4bd860455b12368a31c0f8&sha2=a43860438cd50ec3611c6c630a37563943444e23&short_path=41bffa9&unchanged=expanded&w=false\n\n2. skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub\nhttps://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md\n\n3. codex-skills/codex-skills/skills/frontend-design/SKILL.md at main · hichammt/codex-skills · GitHub\nhttps://github.com/hichammt/codex-skills/blob/main/codex-skills/skills/frontend-design/SKILL.md\n\n4. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-a06856\n\n5. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-c027a0\n\n6. IT professionals and Software Design Engineers\nhttps://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=31\n\n7. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-f05c29\n\n8. Designing delightful frontends with GPT-5.4 | OpenAI Developers\nhttps://t.co/6Jgwcmqd9f\n\n9. skills/skills/frontend-design/SKILL.md at main · luongnv89/skills · GitHub\nhttps://github.com/luongnv89/skills/blob/main/skills/frontend-design/SKILL.md\n\n10. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-1ae4c0\n\n11. open-design/skills/frontend-design/SKILL.md at main · nexu-io/open-design · GitHub\nhttps://github.com/nexu-io/open-design/blob/main/skills/frontend-design/SKILL.md\n\n12. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-755c63\n\n13. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-83504d\n\n14. Backend and Frontend Developers\nhttps://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=34\n\n15. Frontend Design · DeLaParra Services\nhttps://delaparra-services.nl/skills/frontend-design.pdf#page=2\n\n16. State of UX Hiring Report 2024_UX Design Institute\nhttps://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14\n\n17. Youre Doing Agile Right but agile wrong\nhttps://scottsauber.com/wp-content/uploads/2026/02/PracticalAIToolTips.pdf#page=27\n\n18. Frontend Design · DeLaParra Services\nhttps://delaparra-services.nl/skills/frontend-design.pdf#page=9\n\n19. Premium Frontend UI Skill - Explained - YouTube\nhttps://www.youtube.com/watch?v=XxydlqYsUk4\n\n20. This AI Skill Makes Frontend Design 10x Better - YouTube\nhttps://www.youtube.com/watch?v=vvXTXG6QrnQ\n\n21. Everyone should try this\nhttps://www.reddit.com/r/codex/comments/1uuvt8x/everyone_should_try_this/\n\n22. Claude with a frontend design skill vs without\nhttps://www.reddit.com/r/claudeskills/comments/1tqwn42/claude_with_a_frontend_design_skill_vs_without/\n\n23. Searching for better frontend-design skills\nhttps://www.reddit.com/r/claudeskills/comments/1v1v9qq/searching_for_better_frontenddesign_skills/\n\n24. How to vibe code your first website\nhttps://www.techradar.com/pro/how-to-vibe-code-your-first-website\n\n25. What do companies look for when hiring a Front-End Developer?\nhttps://www.reddit.com/r/webdevelopment/comments/1vzcmvp/what_do_companies_look_for_when_hiring_a_frontend/\n\n26. 10 best vibe coding tools of 2026\nhttps://www.techradar.com/pro/best-vibe-coding-tools\n\n27. Frontend - how do you approach it if it's not coding?\nhttps://www.reddit.com/r/learnprogramming/comments/1x082mj/frontend_how_do_you_approach_it_if_its_not_coding/\n\n28. Web design\nhttps://en.wikipedia.org/wiki/Web_design\n\n29. 4 things you won't learn in design school (but you really need to know)\nhttps://www.creativebloq.com/professional-development/creative-careers/4-things-you-wont-learn-in-design-school-but-you-really-need-to-know\n\n30. How to standout as a frontend developer and what are the essential skill i need to learn?\nhttps://www.reddit.com/r/Frontend/comments/1g44wlu\n\n31. 6 skills that make AI-built frontends look less AI-built\nhttps://www.reddit.com/r/WebAfterAI/comments/1wekm8s/6_skills_that_make_aibuilt_frontends_look_less/\n\n32. Frontend Design\nhttps://www.reddit.com/r/ClaudeAI/comments/1u7hmed/frontend_design/\n\n33. My First UI/UX Job Turned Into a Frontend Development Role\nhttps://www.reddit.com/r/UXDesign/comments/1w6rmk5/my_first_uiux_job_turned_into_a_frontend/",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-9-r1",
+      "case_id": "intent-9",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:32+00:00",
+      "prompt": "AI design skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "AI can write code, but it can't build these developer skills",
+          "url": "https://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills"
+        },
+        {
+          "rank": 2,
+          "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+          "url": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run"
+        },
+        {
+          "rank": 3,
+          "title": "What Fatboy Slim can teach us about building Enterprise AI that lasts",
+          "url": "https://www.techradar.com/pro/what-fatboy-slim-can-teach-us-about-building-enterprise-ai-that-lasts"
+        },
+        {
+          "rank": 4,
+          "title": "5 Design Skills To Sharpen in the AI Era | Figma Blog",
+          "url": "https://www.figma.com/blog/skills-for-the-ai-era/"
+        },
+        {
+          "rank": 5,
+          "title": "Design Skills for AI Coding Agents | UiChemy",
+          "url": "https://uichemy.com/design-skills/"
+        },
+        {
+          "rank": 6,
+          "title": "frontend-design: Skill · ahel",
+          "url": "https://ahel.ai/catalog/item/frontend-design-3"
+        },
+        {
+          "rank": 7,
+          "title": "Frontend Design Skill: Install and Use | UiChemy",
+          "url": "https://uichemy.com/design-skills/frontend-design/"
+        },
+        {
+          "rank": 8,
+          "title": "Best AI Design Skills for Claude Code in 2026: Honest Comparison | MeDo Blog",
+          "url": "https://medo.dev/blog/best-ai-design-skills/"
+        },
+        {
+          "rank": 9,
+          "title": "AI Skills for Design (2026): What Employers Want | AI Pulse",
+          "url": "https://theaimarketpulse.com/ai-for-design/skills/"
+        },
+        {
+          "rank": 10,
+          "title": "13 design skills for AI agents compared, and how to pick one | Setproduct Blog",
+          "url": "https://www.setproduct.com/blog/design-skills-for-ai-agents-compared"
+        },
+        {
+          "rank": 11,
+          "title": "GitHub - kiarashmoazzez/ai-design-skills: Free library of AI design skills (UI/UX/graphic/motion) that work with any AI model · GitHub",
+          "url": "https://github.com/kiarashmoazzez/ai-design-skills"
+        },
+        {
+          "rank": 12,
+          "title": "Frontend design skill | BYQ Supply — Sections crafted, not generated for Webflow, Figma & Framer",
+          "url": "https://app.byq.supply/skills/frontend-design"
+        },
+        {
+          "rank": 13,
+          "title": "AI Design Skills — GitHub repository | Codearia Academy",
+          "url": "https://academy.codearia.com/en/tools/ai-design-skills"
+        },
+        {
+          "rank": 14,
+          "title": "Best AI Skills for Designers: UI/UX and Graphic Design",
+          "url": "https://inspireca.design/blog/best-ai-skills-for-ui-ux-and-graphic-designers"
+        },
+        {
+          "rank": 15,
+          "title": "Design agent skill by kimjinwoo4 | AI-Powered",
+          "url": "https://ai-powered.com/skills/design"
+        },
+        {
+          "rank": 16,
+          "title": "Creator Of The Best Design Skill Just Unveiled His AI Design Workflow - YouTube",
+          "url": "https://www.youtube.com/watch?v=-bv2xKQzZio"
+        },
+        {
+          "rank": 17,
+          "title": "AI-Enabled ICT Workforce Consortium",
+          "url": "https://www.cisco.com/c/dam/m/ai-enabled-ict-workforce-consortium/report.pdf#page=100"
+        },
+        {
+          "rank": 18,
+          "title": "I will teach AI how to design - YouTube",
+          "url": "https://www.youtube.com/watch?v=-NZX_CzrFzw"
+        },
+        {
+          "rank": 19,
+          "title": "AI Skill Across Job Listings (2023–2025)",
+          "url": "https://adsknews.autodesk.com/app/uploads/2025/06/2025-Autodesk-AI-Jobs-Trends-Report-AI-The-Future-of-Work.pdf#page=3"
+        },
+        {
+          "rank": 20,
+          "title": "AI: A MAJOR IMPACT ON THE DESIGN PROCESS",
+          "url": "https://www.avnet.com/wcm/connect/8f2dfc0c-0297-4c7a-b5d0-90c106044418/FY25_1562_Avnet%2BInsights%2BWhitepaper_AL_r4_b.pdf?CVID=pjPRLam&MOD=AJPERES#page=7"
+        },
+        {
+          "rank": 21,
+          "title": "# AI: A MAJOR IMPACT ON THE DESIGN PROCESS",
+          "url": "https://www.avnet.com/wcm/connect/8f2dfc0c-0297-4c7a-b5d0-90c106044418/FY25_1562_Avnet%2BInsights%2BWhitepaper_AL_r4_b.pdf?CACHE=NONE&CVID=pjPRLam&ContentCache=NONE&MOD=AJPERES#page=7"
+        },
+        {
+          "rank": 22,
+          "title": "Ui Ux Pro Max Skill User Guide",
+          "url": "https://doccompiler.ai/api/v1/jobs/shared/job_1776399442522_0bf20498/download/nextlevelbuilder__ui-ux-pro-max-skill__UserGuide.pdf#page=11"
+        },
+        {
+          "rank": 23,
+          "title": "# AI: A MAJOR IMPACT ON THE DESIGN PROCESS",
+          "url": "https://www.avnet.com/wcm/connect/5f613320-321f-4eaa-8a17-0e1a63bd0fc9/ai-whitepaper-avnet-insights.pdf?MOD=AJPERES#page=7"
+        },
+        {
+          "rank": 24,
+          "title": "How to turn Claude into an awesome designer (5 free tools, about 5 minutes to setup). Give Claude taste, a design vocabulary, eyes, brand systems and 3D capabilities for free",
+          "url": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1xz479s/how_to_turn_claude_into_an_awesome_designer_5/"
+        },
+        {
+          "rank": 25,
+          "title": "MaestroMotif: Skill Design from Artificial Intelligence Feedback",
+          "url": "https://arxiv.org/abs/2412.08542"
+        },
+        {
+          "rank": 26,
+          "title": "Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Job Market",
+          "url": "https://arxiv.org/abs/2506.00058"
+        },
+        {
+          "rank": 27,
+          "title": "AI Skills Improve Job Prospects: Causal Evidence from a Hiring Experiment",
+          "url": "https://arxiv.org/abs/2601.13286"
+        },
+        {
+          "rank": 28,
+          "title": "There are at least 5 \"stop making my frontend look AI-generated\" skills now. Here's how they differ.",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y9d1lc/there_are_at_least_5_stop_making_my_frontend_look/"
+        },
+        {
+          "rank": 29,
+          "title": "UI design skill library (50+ skills)",
+          "url": "https://www.reddit.com/r/vibecoding/comments/1yhwldq/ui_design_skill_library_50_skills/"
+        },
+        {
+          "rank": 30,
+          "title": "Skill for design",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1y54a73/skill_for_design/"
+        },
+        {
+          "rank": 31,
+          "title": "I made a Claude skill because AI designs always looked \"off\" to me",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1y6jfq2/i_made_a_claude_skill_because_ai_designs_always/"
+        },
+        {
+          "rank": 32,
+          "title": "What are the minimum skills for AI use?",
+          "url": "https://www.itpro.com/business/careers-and-training/what-are-the-minimum-skills-for-ai-use"
+        },
+        {
+          "rank": 33,
+          "title": "Unlock ChatGPT and Claude's hidden potential with these 5 free skills",
+          "url": "https://www.tomsguide.com/ai/unlock-chatgpt-and-claudes-hidden-potential-with-these-5-free-skills"
+        },
+        {
+          "rank": 34,
+          "title": "Nemu skill open-source dari eks Design Head X & SpaceX biar hasil UI Claude Code nggak kelihatan kayak template AI",
+          "url": "https://www.reddit.com/r/u_Aapprzl/comments/1y3hg8w/nemu_skill_opensource_dari_eks_design_head_x/"
+        },
+        {
+          "rank": 35,
+          "title": "What's the best design skills you have found?",
+          "url": "https://www.reddit.com/r/OpenAI/comments/1uri53i/whats_the_best_design_skills_you_have_found/"
+        },
+        {
+          "rank": 36,
+          "title": "[Workflow] Enhance UI/UX Design in Claude Code: Leverage Anthropic's Frontend Design Skill to Avoid Generic AI Aesthetics",
+          "url": "https://www.reddit.com/r/ClaudeWorkflows/comments/1xb6wxi/workflow_enhance_uiux_design_in_claude_code/"
+        },
+        {
+          "rank": 37,
+          "title": "AI Is Shaping the Future of Fashion-Can Creative Thought Survive?",
+          "url": "https://www.marieclaire.co.uk/fashion/ai-in-the-fashion-industry"
+        },
+        {
+          "rank": 38,
+          "title": "The best graphic design software, for pros, hobbyists and everyone in between",
+          "url": "https://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039"
+        },
+        {
+          "rank": 39,
+          "title": "Why cutting junior jobs is quietly deepening tech's AI skills shortage",
+          "url": "https://www.techradar.com/pro/why-cutting-junior-jobs-is-quietly-deepening-techs-ai-skills-shortage"
+        },
+        {
+          "rank": 40,
+          "title": "Your AI UI skill is doing the part you were supposed to learn",
+          "url": "https://www.reddit.com/r/webdev/comments/1xhl5xh/your_ai_ui_skill_is_doing_the_part_you_were/"
+        },
+        {
+          "rank": 41,
+          "title": "The skills people still perform better than AI, according to workplace experts",
+          "url": "https://apnews.com/article/0ce88d448f0b7a87c72b6241305a61f2"
+        },
+        {
+          "rank": 42,
+          "title": "Best current skills for Landing Page development?",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xhhjjf/best_current_skills_for_landing_page_development/"
+        },
+        {
+          "rank": 43,
+          "title": "How are other senior designers upskilling in AI?",
+          "url": "https://www.reddit.com/r/UXDesign/comments/1ya5jzi/how_are_other_senior_designers_upskilling_in_ai/"
+        },
+        {
+          "rank": 44,
+          "title": "Do you limit how much you use AI while you're still learning design?",
+          "url": "https://www.reddit.com/r/hci/comments/1yfkmfo/do_you_limit_how_much_you_use_ai_while_youre/"
+        },
+        {
+          "rank": 45,
+          "title": "Exploring Challenges and Opportunities to Support Designers in Learning to Co-create with AI-based Manufacturing Design Tools",
+          "url": "https://arxiv.org/abs/2303.00192"
+        }
+      ],
+      "raw_response": "1. AI can write code, but it can't build these developer skills\nhttps://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills\n\n2. Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run\nhttps://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run\n\n3. What Fatboy Slim can teach us about building Enterprise AI that lasts\nhttps://www.techradar.com/pro/what-fatboy-slim-can-teach-us-about-building-enterprise-ai-that-lasts\n\n4. 5 Design Skills To Sharpen in the AI Era | Figma Blog\nhttps://www.figma.com/blog/skills-for-the-ai-era/\n\n5. Design Skills for AI Coding Agents | UiChemy\nhttps://uichemy.com/design-skills/\n\n6. frontend-design: Skill · ahel\nhttps://ahel.ai/catalog/item/frontend-design-3\n\n7. Frontend Design Skill: Install and Use | UiChemy\nhttps://uichemy.com/design-skills/frontend-design/\n\n8. Best AI Design Skills for Claude Code in 2026: Honest Comparison | MeDo Blog\nhttps://medo.dev/blog/best-ai-design-skills/\n\n9. AI Skills for Design (2026): What Employers Want | AI Pulse\nhttps://theaimarketpulse.com/ai-for-design/skills/\n\n10. 13 design skills for AI agents compared, and how to pick one | Setproduct Blog\nhttps://www.setproduct.com/blog/design-skills-for-ai-agents-compared\n\n11. GitHub - kiarashmoazzez/ai-design-skills: Free library of AI design skills (UI/UX/graphic/motion) that work with any AI model · GitHub\nhttps://github.com/kiarashmoazzez/ai-design-skills\n\n12. Frontend design skill | BYQ Supply — Sections crafted, not generated for Webflow, Figma & Framer\nhttps://app.byq.supply/skills/frontend-design\n\n13. AI Design Skills — GitHub repository | Codearia Academy\nhttps://academy.codearia.com/en/tools/ai-design-skills\n\n14. Best AI Skills for Designers: UI/UX and Graphic Design\nhttps://inspireca.design/blog/best-ai-skills-for-ui-ux-and-graphic-designers\n\n15. Design agent skill by kimjinwoo4 | AI-Powered\nhttps://ai-powered.com/skills/design\n\n16. Creator Of The Best Design Skill Just Unveiled His AI Design Workflow - YouTube\nhttps://www.youtube.com/watch?v=-bv2xKQzZio\n\n17. AI-Enabled ICT Workforce Consortium\nhttps://www.cisco.com/c/dam/m/ai-enabled-ict-workforce-consortium/report.pdf#page=100\n\n18. I will teach AI how to design - YouTube\nhttps://www.youtube.com/watch?v=-NZX_CzrFzw\n\n19. AI Skill Across Job Listings (2023–2025)\nhttps://adsknews.autodesk.com/app/uploads/2025/06/2025-Autodesk-AI-Jobs-Trends-Report-AI-The-Future-of-Work.pdf#page=3\n\n20. AI: A MAJOR IMPACT ON THE DESIGN PROCESS\nhttps://www.avnet.com/wcm/connect/8f2dfc0c-0297-4c7a-b5d0-90c106044418/FY25_1562_Avnet%2BInsights%2BWhitepaper_AL_r4_b.pdf?CVID=pjPRLam&MOD=AJPERES#page=7\n\n21. # AI: A MAJOR IMPACT ON THE DESIGN PROCESS\nhttps://www.avnet.com/wcm/connect/8f2dfc0c-0297-4c7a-b5d0-90c106044418/FY25_1562_Avnet%2BInsights%2BWhitepaper_AL_r4_b.pdf?CACHE=NONE&CVID=pjPRLam&ContentCache=NONE&MOD=AJPERES#page=7\n\n22. Ui Ux Pro Max Skill User Guide\nhttps://doccompiler.ai/api/v1/jobs/shared/job_1776399442522_0bf20498/download/nextlevelbuilder__ui-ux-pro-max-skill__UserGuide.pdf#page=11\n\n23. # AI: A MAJOR IMPACT ON THE DESIGN PROCESS\nhttps://www.avnet.com/wcm/connect/5f613320-321f-4eaa-8a17-0e1a63bd0fc9/ai-whitepaper-avnet-insights.pdf?MOD=AJPERES#page=7\n\n24. How to turn Claude into an awesome designer (5 free tools, about 5 minutes to setup). Give Claude taste, a design vocabulary, eyes, brand systems and 3D capabilities for free\nhttps://www.reddit.com/r/ThinkingDeeplyAI/comments/1xz479s/how_to_turn_claude_into_an_awesome_designer_5/\n\n25. MaestroMotif: Skill Design from Artificial Intelligence Feedback\nhttps://arxiv.org/abs/2412.08542\n\n26. Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Job Market\nhttps://arxiv.org/abs/2506.00058\n\n27. AI Skills Improve Job Prospects: Causal Evidence from a Hiring Experiment\nhttps://arxiv.org/abs/2601.13286\n\n28. There are at least 5 \"stop making my frontend look AI-generated\" skills now. Here's how they differ.\nhttps://www.reddit.com/r/ClaudeCode/comments/1y9d1lc/there_are_at_least_5_stop_making_my_frontend_look/\n\n29. UI design skill library (50+ skills)\nhttps://www.reddit.com/r/vibecoding/comments/1yhwldq/ui_design_skill_library_50_skills/\n\n30. Skill for design\nhttps://www.reddit.com/r/claudeskills/comments/1y54a73/skill_for_design/\n\n31. I made a Claude skill because AI designs always looked \"off\" to me\nhttps://www.reddit.com/r/claudeskills/comments/1y6jfq2/i_made_a_claude_skill_because_ai_designs_always/\n\n32. What are the minimum skills for AI use?\nhttps://www.itpro.com/business/careers-and-training/what-are-the-minimum-skills-for-ai-use\n\n33. Unlock ChatGPT and Claude's hidden potential with these 5 free skills\nhttps://www.tomsguide.com/ai/unlock-chatgpt-and-claudes-hidden-potential-with-these-5-free-skills\n\n34. Nemu skill open-source dari eks Design Head X & SpaceX biar hasil UI Claude Code nggak kelihatan kayak template AI\nhttps://www.reddit.com/r/u_Aapprzl/comments/1y3hg8w/nemu_skill_opensource_dari_eks_design_head_x/\n\n35. What's the best design skills you have found?\nhttps://www.reddit.com/r/OpenAI/comments/1uri53i/whats_the_best_design_skills_you_have_found/\n\n36. [Workflow] Enhance UI/UX Design in Claude Code: Leverage Anthropic's Frontend Design Skill to Avoid Generic AI Aesthetics\nhttps://www.reddit.com/r/ClaudeWorkflows/comments/1xb6wxi/workflow_enhance_uiux_design_in_claude_code/\n\n37. AI Is Shaping the Future of Fashion-Can Creative Thought Survive?\nhttps://www.marieclaire.co.uk/fashion/ai-in-the-fashion-industry\n\n38. The best graphic design software, for pros, hobbyists and everyone in between\nhttps://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039\n\n39. Why cutting junior jobs is quietly deepening tech's AI skills shortage\nhttps://www.techradar.com/pro/why-cutting-junior-jobs-is-quietly-deepening-techs-ai-skills-shortage\n\n40. Your AI UI skill is doing the part you were supposed to learn\nhttps://www.reddit.com/r/webdev/comments/1xhl5xh/your_ai_ui_skill_is_doing_the_part_you_were/\n\n41. The skills people still perform better than AI, according to workplace experts\nhttps://apnews.com/article/0ce88d448f0b7a87c72b6241305a61f2\n\n42. Best current skills for Landing Page development?\nhttps://www.reddit.com/r/ClaudeAI/comments/1xhhjjf/best_current_skills_for_landing_page_development/\n\n43. How are other senior designers upskilling in AI?\nhttps://www.reddit.com/r/UXDesign/comments/1ya5jzi/how_are_other_senior_designers_upskilling_in_ai/\n\n44. Do you limit how much you use AI while you're still learning design?\nhttps://www.reddit.com/r/hci/comments/1yfkmfo/do_you_limit_how_much_you_use_ai_while_youre/\n\n45. Exploring Challenges and Opportunities to Support Designers in Learning to Co-create with AI-based Manufacturing Design Tools\nhttps://arxiv.org/abs/2303.00192",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-10-r1",
+      "case_id": "intent-10",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:34+00:00",
+      "prompt": "UI UX agent skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "UI UX by chris2ao — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/chris2ao/ui-ux"
+        },
+        {
+          "rank": 2,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 3,
+          "title": "UI Design Agent by majiayu000 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/majiayu000/ui-design-agent"
+        },
+        {
+          "rank": 4,
+          "title": "UI UX Design by swestash — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/swestash/ui-ux-design"
+        },
+        {
+          "rank": 5,
+          "title": "UI UX Design by avav25 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/avav25/ui-ux-design"
+        },
+        {
+          "rank": 6,
+          "title": "UI UX Design by majiayu000 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/majiayu000/ui-ux-design-3"
+        },
+        {
+          "rank": 7,
+          "title": "UI/UX Design Skillset | AgentSkill.sh",
+          "url": "https://agentskill.sh/skillsets/uiux-design"
+        },
+        {
+          "rank": 8,
+          "title": "UI UX Design by whyzsm — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/whyzsm/ui-ux-design"
+        },
+        {
+          "rank": 9,
+          "title": "UI UX Expert — agent skill by martinholovsky | RiverX",
+          "url": "https://www.riverx.app/skills/martinholovsky/claude-skills-generator/ui-ux-expert"
+        },
+        {
+          "rank": 10,
+          "title": "Which UI/UX Agent Skills Are Actually Worth Using? - Yi Cheng Perspective",
+          "url": "https://yicheng-yvonne.com/en/posts/2026/09/ui-ux-agent-skills-ranking-2026/"
+        },
+        {
+          "rank": 11,
+          "title": "UI UX Design by viewway — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/viewway/ui-ux-design"
+        },
+        {
+          "rank": 12,
+          "title": "Frontend UI UX by code-yeongyu — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/code-yeongyu/frontend-ui-ux"
+        },
+        {
+          "rank": 13,
+          "title": "Web UI/UX Skill | Agent Skills",
+          "url": "https://agent-skills.md/skills/ssdeanx/AI-Skills/web-ui-ux"
+        },
+        {
+          "rank": 14,
+          "title": "MAKE IT LOOK GOOD",
+          "url": "https://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4"
+        },
+        {
+          "rank": 15,
+          "title": "Wholesale and Retail // Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Wholesale%20and%20Retail%20Sector%20Skills%20Dictionary_EN.pdf#page=122"
+        },
+        {
+          "rank": 16,
+          "title": "UI/UX DESIGNER — Emerging job profile",
+          "url": "https://www.enterprisesg.gov.sg/-/media/esg/files/industries/retail/enterprisesg-wsg_jobs-transformation-map_public-final-report.pdf#page=197"
+        },
+        {
+          "rank": 17,
+          "title": "# Skill Report",
+          "url": "https://sanbercode.com/certificate/in/ffe7366a-0feb-4ef9-a61e-1afe995ed224#page=2"
+        },
+        {
+          "rank": 18,
+          "title": "UI-UX Designer (Competency)",
+          "url": "https://dol.ny.gov/system/files/documents/2022/06/ui-ux-designer-competency.pdf#page=1"
+        },
+        {
+          "rank": 19,
+          "title": "UX/UI Agent Skills: Turn Claude into a senior design architect (2.0k stars)",
+          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x8vuae/uxui_agent_skills_turn_claude_into_a_senior/"
+        }
+      ],
+      "raw_response": "1. UI UX by chris2ao — Agent Skill · SkillMD\nhttps://skillmd.com/skills/chris2ao/ui-ux\n\n2. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n3. UI Design Agent by majiayu000 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/majiayu000/ui-design-agent\n\n4. UI UX Design by swestash — Agent Skill · SkillMD\nhttps://skillmd.com/skills/swestash/ui-ux-design\n\n5. UI UX Design by avav25 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/avav25/ui-ux-design\n\n6. UI UX Design by majiayu000 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/majiayu000/ui-ux-design-3\n\n7. UI/UX Design Skillset | AgentSkill.sh\nhttps://agentskill.sh/skillsets/uiux-design\n\n8. UI UX Design by whyzsm — Agent Skill · SkillMD\nhttps://skillmd.com/skills/whyzsm/ui-ux-design\n\n9. UI UX Expert — agent skill by martinholovsky | RiverX\nhttps://www.riverx.app/skills/martinholovsky/claude-skills-generator/ui-ux-expert\n\n10. Which UI/UX Agent Skills Are Actually Worth Using? - Yi Cheng Perspective\nhttps://yicheng-yvonne.com/en/posts/2026/09/ui-ux-agent-skills-ranking-2026/\n\n11. UI UX Design by viewway — Agent Skill · SkillMD\nhttps://skillmd.com/skills/viewway/ui-ux-design\n\n12. Frontend UI UX by code-yeongyu — Agent Skill · SkillMD\nhttps://skillmd.com/skills/code-yeongyu/frontend-ui-ux\n\n13. Web UI/UX Skill | Agent Skills\nhttps://agent-skills.md/skills/ssdeanx/AI-Skills/web-ui-ux\n\n14. MAKE IT LOOK GOOD\nhttps://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4\n\n15. Wholesale and Retail // Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Wholesale%20and%20Retail%20Sector%20Skills%20Dictionary_EN.pdf#page=122\n\n16. UI/UX DESIGNER — Emerging job profile\nhttps://www.enterprisesg.gov.sg/-/media/esg/files/industries/retail/enterprisesg-wsg_jobs-transformation-map_public-final-report.pdf#page=197\n\n17. # Skill Report\nhttps://sanbercode.com/certificate/in/ffe7366a-0feb-4ef9-a61e-1afe995ed224#page=2\n\n18. UI-UX Designer (Competency)\nhttps://dol.ny.gov/system/files/documents/2022/06/ui-ux-designer-competency.pdf#page=1\n\n19. UX/UI Agent Skills: Turn Claude into a senior design architect (2.0k stars)\nhttps://www.reddit.com/r/BestGitHubRepos/comments/1x8vuae/uxui_agent_skills_turn_claude_into_a_senior/",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-11-r1",
+      "case_id": "intent-11",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:37+00:00",
+      "prompt": "Codex UI skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "ui-skills skill for Claude Code, Codex and Cursor - QAI",
+          "url": "https://qai.io/skills/nexu-io/open-design/ui-skills"
+        },
+        {
+          "rank": 2,
+          "title": "UI Craft skill for Codex: install command | CodexStacks",
+          "url": "https://codexstacks.com/p/ui-craft/"
+        },
+        {
+          "rank": 3,
+          "title": "Introducing the Codex app | OpenAI",
+          "url": "https://t.co/2z6SVN3svm"
+        },
+        {
+          "rank": 4,
+          "title": "Codex Skills: Install, Use, and Write Your Own (2026) | Codex Design",
+          "url": "https://codexdesign.io/guides/codex-skills"
+        },
+        {
+          "rank": 5,
+          "title": "How PMs use the Codex app - YouTube",
+          "url": "https://www.youtube.com/watch?v=6OiE0jIY93c"
+        },
+        {
+          "rank": 6,
+          "title": "The First 5 Codex Skills I Install on Every New Project - YouTube",
+          "url": "https://www.youtube.com/watch?v=LJsENfKv6ZU"
+        },
+        {
+          "rank": 7,
+          "title": "GitHub - atuizz/codex-ui-ux-skill: Unofficial Codex skill for frontend UI/UX quality gates and governance · GitHub",
+          "url": "https://github.com/atuizz/codex-ui-ux-skill"
+        },
+        {
+          "rank": 8,
+          "title": "Codex Frontend Design Skill: Pair It With Real Components",
+          "url": "https://wingo-ui.com/blog/codex-frontend-design-skill"
+        },
+        {
+          "rank": 9,
+          "title": "GitHub - minimumeffort-dev/learn-ui-design-engineering: Portable design-engineering skill synthesized from Learn UI for Codex, Claude, Gemini, and other agents. · GitHub",
+          "url": "https://github.com/minimumeffort-dev/learn-ui-design-engineering"
+        },
+        {
+          "rank": 10,
+          "title": "I made a UI/UX skill for Codex because I got tired of the same AI-looking layouts",
+          "url": "https://www.reddit.com/r/codex/comments/1voxqpg/i_made_a_uiux_skill_for_codex_because_i_got_tired/"
+        },
+        {
+          "rank": 11,
+          "title": "Codex CLI Update 0.89.0 + Custom Prompts Deprecation — `/permissions`, skills UI, thread/read + archived filtering, layered config",
+          "url": "https://www.reddit.com/r/CodexAutomation/comments/1qkk2sr/codex_cli_update_0890_custom_prompts_deprecation/"
+        },
+        {
+          "rank": 12,
+          "title": "All skills (2026) — Page 1439 — GoodSkills",
+          "url": "https://goodskills.vip/skills/all/page/1439/"
+        },
+        {
+          "rank": 13,
+          "title": "All skills (2026) — Page 1438 — GoodSkills",
+          "url": "https://goodskills.vip/skills/all/page/1438/"
+        },
+        {
+          "rank": 14,
+          "title": "Image2 UI: screenshot-to-UI skill | SkillFoxx",
+          "url": "https://skillfoxx.ru/en/skills/image2-ui"
+        },
+        {
+          "rank": 15,
+          "title": "ui-skill-lab/docs/using-skills-in-your-project.md at main · Jason904/ui-skill-lab · GitHub",
+          "url": "https://github.com/Jason904/ui-skill-lab/blob/main/docs/using-skills-in-your-project.md"
+        },
+        {
+          "rank": 16,
+          "title": "GitHub - originaleric/dig-ui-skill: Built by Dig:An agent-readable, prompt-as-code design system for Codex, Cursor, and Claude Code: catalogs, layouts, blocks, workflows, and personal UI customization. · GitHub",
+          "url": "https://github.com/originaleric/dig-ui-skill"
+        },
+        {
+          "rank": 17,
+          "title": "I found the best way to build insane UIs with Codex",
+          "url": "https://www.reddit.com/r/codex/comments/1wkhzv3/i_found_the_best_way_to_build_insane_uis_with/"
+        },
+        {
+          "rank": 18,
+          "title": "My 10 favorite codex skills of this week, DROP YOURS here",
+          "url": "https://www.reddit.com/r/codex/comments/1xwbaex/my_10_favorite_codex_skills_of_this_week_drop/"
+        },
+        {
+          "rank": 19,
+          "title": "Need help crafting an amazing UI/UX SKILL.md",
+          "url": "https://www.reddit.com/r/codex/comments/1r2z5a6/need_help_crafting_an_amazing_uiux_skillmd/"
+        },
+        {
+          "rank": 20,
+          "title": "I made a frontend design skill because AI-generated interfaces kept looking too generic",
+          "url": "https://www.reddit.com/r/codex/comments/1v2lf1u/i_made_a_frontend_design_skill_because/"
+        },
+        {
+          "rank": 21,
+          "title": "What Codex skills are actually improving your workflow?",
+          "url": "https://www.reddit.com/r/codex/comments/1rrjzhv/what_codex_skills_are_actually_improving_your/"
+        },
+        {
+          "rank": 22,
+          "title": "Codex really lacks in the ui department.",
+          "url": "https://www.reddit.com/r/codex/comments/1rxyeb2/codex_really_lacks_in_the_ui_department/"
+        },
+        {
+          "rank": 23,
+          "title": "OpenAI Codex Handbook",
+          "url": "https://downloads.flaviocopes.com/books/codex-handbook.pdf#page=50"
+        },
+        {
+          "rank": 24,
+          "title": "I built a UI/UX skill for Codex because I got tired of generic AI interfaces",
+          "url": "https://www.reddit.com/r/OpenaiCodex/comments/1vtmugd/i_built_a_uiux_skill_for_codex_because_i_got/"
+        },
+        {
+          "rank": 25,
+          "title": "Sharing  Codex  “skills”",
+          "url": "https://www.reddit.com/r/codex/comments/1pmq4fp/sharing_codex_skills/"
+        },
+        {
+          "rank": 26,
+          "title": "I am losing my mind. Why does Codex refuse to use the exact UI code I provide?",
+          "url": "https://www.reddit.com/r/codex/comments/1u3u57w/i_am_losing_my_mind_why_does_codex_refuse_to_use/"
+        },
+        {
+          "rank": 27,
+          "title": "Codex Starter Best Practices",
+          "url": "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13"
+        },
+        {
+          "rank": 28,
+          "title": "How do you get Codex to create actually good UI/UX for websites?",
+          "url": "https://www.reddit.com/r/codex/comments/1xpjdg9/how_do_you_get_codex_to_create_actually_good_uiux/"
+        },
+        {
+          "rank": 29,
+          "title": "OpenAI Codex Handbook",
+          "url": "https://downloads.flaviocopes.com/books/codex-handbook.pdf#page=43"
+        },
+        {
+          "rank": 30,
+          "title": "OpenAI Codex Handbook",
+          "url": "https://downloads.flaviocopes.com/books/codex-handbook.pdf#page=47"
+        },
+        {
+          "rank": 31,
+          "title": "OpenAI Codex Handbook",
+          "url": "https://downloads.flaviocopes.com/books/codex-handbook.pdf#page=49"
+        },
+        {
+          "rank": 32,
+          "title": "Template | Codex 101 Introduction & Demo",
+          "url": "https://d2xo500swnpgl1.cloudfront.net/uploads/oaiacademy/Codex-101-Introduction-Demo-32ffbb3c-85da-4da9-973d-5b39ea7d39fd-1773866180169.pdf#page=17"
+        },
+        {
+          "rank": 33,
+          "title": "OpenAI Codex tool with over 29,000 downloads linked to malicious npm supply chain attack stealing authentication tokens",
+          "url": "https://www.techradar.com/pro/security/openai-codex-tool-with-over-29-000-downloads-linked-to-malicious-npm-supply-chain-attack-stealing-authentication-tokens"
+        },
+        {
+          "rank": 34,
+          "title": "OpenAI's Codex app is now available on macOS - and it's free for some ChatGPT users for a limited time",
+          "url": "https://www.itpro.com/technology/artificial-intelligence/openais-codex-app-is-now-available-on-macos-and-its-free-for-some-chatgpt-users-for-a-limited-time"
+        },
+        {
+          "rank": 35,
+          "title": "OpenAI's 'Skills in Codex' service aims to supercharge agent efficiency for developers",
+          "url": "https://www.itpro.com/software/development/openais-skills-in-codex-service-aims-to-supercharge-agent-efficiency-for-developers"
+        },
+        {
+          "rank": 36,
+          "title": "ChatGPT can learn your repetitive tasks by watching you - here are 7 prompts to try",
+          "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-can-learn-your-repetitive-tasks-by-watching-you-here-are-7-prompts-to-try"
+        },
+        {
+          "rank": 37,
+          "title": "Exclusive: Office workers drive OpenAI's Codex growth",
+          "url": "https://www.axios.com/2026/06/02/openai-codex-knowledge-workers"
+        },
+        {
+          "rank": 38,
+          "title": "Codex llega a la app de ChatGPT para iOS y Android",
+          "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-05-15/codex-llega-a-la-app-de-chatgpt-para-ios-y-android.html"
+        }
+      ],
+      "raw_response": "1. ui-skills skill for Claude Code, Codex and Cursor - QAI\nhttps://qai.io/skills/nexu-io/open-design/ui-skills\n\n2. UI Craft skill for Codex: install command | CodexStacks\nhttps://codexstacks.com/p/ui-craft/\n\n3. Introducing the Codex app | OpenAI\nhttps://t.co/2z6SVN3svm\n\n4. Codex Skills: Install, Use, and Write Your Own (2026) | Codex Design\nhttps://codexdesign.io/guides/codex-skills\n\n5. How PMs use the Codex app - YouTube\nhttps://www.youtube.com/watch?v=6OiE0jIY93c\n\n6. The First 5 Codex Skills I Install on Every New Project - YouTube\nhttps://www.youtube.com/watch?v=LJsENfKv6ZU\n\n7. GitHub - atuizz/codex-ui-ux-skill: Unofficial Codex skill for frontend UI/UX quality gates and governance · GitHub\nhttps://github.com/atuizz/codex-ui-ux-skill\n\n8. Codex Frontend Design Skill: Pair It With Real Components\nhttps://wingo-ui.com/blog/codex-frontend-design-skill\n\n9. GitHub - minimumeffort-dev/learn-ui-design-engineering: Portable design-engineering skill synthesized from Learn UI for Codex, Claude, Gemini, and other agents. · GitHub\nhttps://github.com/minimumeffort-dev/learn-ui-design-engineering\n\n10. I made a UI/UX skill for Codex because I got tired of the same AI-looking layouts\nhttps://www.reddit.com/r/codex/comments/1voxqpg/i_made_a_uiux_skill_for_codex_because_i_got_tired/\n\n11. Codex CLI Update 0.89.0 + Custom Prompts Deprecation — `/permissions`, skills UI, thread/read + archived filtering, layered config\nhttps://www.reddit.com/r/CodexAutomation/comments/1qkk2sr/codex_cli_update_0890_custom_prompts_deprecation/\n\n12. All skills (2026) — Page 1439 — GoodSkills\nhttps://goodskills.vip/skills/all/page/1439/\n\n13. All skills (2026) — Page 1438 — GoodSkills\nhttps://goodskills.vip/skills/all/page/1438/\n\n14. Image2 UI: screenshot-to-UI skill | SkillFoxx\nhttps://skillfoxx.ru/en/skills/image2-ui\n\n15. ui-skill-lab/docs/using-skills-in-your-project.md at main · Jason904/ui-skill-lab · GitHub\nhttps://github.com/Jason904/ui-skill-lab/blob/main/docs/using-skills-in-your-project.md\n\n16. GitHub - originaleric/dig-ui-skill: Built by Dig:An agent-readable, prompt-as-code design system for Codex, Cursor, and Claude Code: catalogs, layouts, blocks, workflows, and personal UI customization. · GitHub\nhttps://github.com/originaleric/dig-ui-skill\n\n17. I found the best way to build insane UIs with Codex\nhttps://www.reddit.com/r/codex/comments/1wkhzv3/i_found_the_best_way_to_build_insane_uis_with/\n\n18. My 10 favorite codex skills of this week, DROP YOURS here\nhttps://www.reddit.com/r/codex/comments/1xwbaex/my_10_favorite_codex_skills_of_this_week_drop/\n\n19. Need help crafting an amazing UI/UX SKILL.md\nhttps://www.reddit.com/r/codex/comments/1r2z5a6/need_help_crafting_an_amazing_uiux_skillmd/\n\n20. I made a frontend design skill because AI-generated interfaces kept looking too generic\nhttps://www.reddit.com/r/codex/comments/1v2lf1u/i_made_a_frontend_design_skill_because/\n\n21. What Codex skills are actually improving your workflow?\nhttps://www.reddit.com/r/codex/comments/1rrjzhv/what_codex_skills_are_actually_improving_your/\n\n22. Codex really lacks in the ui department.\nhttps://www.reddit.com/r/codex/comments/1rxyeb2/codex_really_lacks_in_the_ui_department/\n\n23. OpenAI Codex Handbook\nhttps://downloads.flaviocopes.com/books/codex-handbook.pdf#page=50\n\n24. I built a UI/UX skill for Codex because I got tired of generic AI interfaces\nhttps://www.reddit.com/r/OpenaiCodex/comments/1vtmugd/i_built_a_uiux_skill_for_codex_because_i_got/\n\n25. Sharing  Codex  “skills”\nhttps://www.reddit.com/r/codex/comments/1pmq4fp/sharing_codex_skills/\n\n26. I am losing my mind. Why does Codex refuse to use the exact UI code I provide?\nhttps://www.reddit.com/r/codex/comments/1u3u57w/i_am_losing_my_mind_why_does_codex_refuse_to_use/\n\n27. Codex Starter Best Practices\nhttps://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13\n\n28. How do you get Codex to create actually good UI/UX for websites?\nhttps://www.reddit.com/r/codex/comments/1xpjdg9/how_do_you_get_codex_to_create_actually_good_uiux/\n\n29. OpenAI Codex Handbook\nhttps://downloads.flaviocopes.com/books/codex-handbook.pdf#page=43\n\n30. OpenAI Codex Handbook\nhttps://downloads.flaviocopes.com/books/codex-handbook.pdf#page=47\n\n31. OpenAI Codex Handbook\nhttps://downloads.flaviocopes.com/books/codex-handbook.pdf#page=49\n\n32. Template | Codex 101 Introduction & Demo\nhttps://d2xo500swnpgl1.cloudfront.net/uploads/oaiacademy/Codex-101-Introduction-Demo-32ffbb3c-85da-4da9-973d-5b39ea7d39fd-1773866180169.pdf#page=17\n\n33. OpenAI Codex tool with over 29,000 downloads linked to malicious npm supply chain attack stealing authentication tokens\nhttps://www.techradar.com/pro/security/openai-codex-tool-with-over-29-000-downloads-linked-to-malicious-npm-supply-chain-attack-stealing-authentication-tokens\n\n34. OpenAI's Codex app is now available on macOS - and it's free for some ChatGPT users for a limited time\nhttps://www.itpro.com/technology/artificial-intelligence/openais-codex-app-is-now-available-on-macos-and-its-free-for-some-chatgpt-users-for-a-limited-time\n\n35. OpenAI's 'Skills in Codex' service aims to supercharge agent efficiency for developers\nhttps://www.itpro.com/software/development/openais-skills-in-codex-service-aims-to-supercharge-agent-efficiency-for-developers\n\n36. ChatGPT can learn your repetitive tasks by watching you - here are 7 prompts to try\nhttps://www.tomsguide.com/ai/chatgpt/chatgpt-can-learn-your-repetitive-tasks-by-watching-you-here-are-7-prompts-to-try\n\n37. Exclusive: Office workers drive OpenAI's Codex growth\nhttps://www.axios.com/2026/06/02/openai-codex-knowledge-workers\n\n38. Codex llega a la app de ChatGPT para iOS y Android\nhttps://cincodias.elpais.com/smartlife/smartphones/2026-05-15/codex-llega-a-la-app-de-chatgpt-para-ios-y-android.html",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-12-r1",
+      "case_id": "intent-12",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:38+00:00",
+      "prompt": "Claude Code design skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi - here's which one actually worked",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked"
+        },
+        {
+          "rank": 2,
+          "title": "Frontend Design | Claude by Anthropic",
+          "url": "https://claude.com/marketplace/plugins/frontend-design"
+        },
+        {
+          "rank": 3,
+          "title": "Frontend Design Plugin | Claude by Anthropic",
+          "url": "https://claude.com/plugins/frontend-design"
+        },
+        {
+          "rank": 4,
+          "title": "Best Claude Code Skills for UI Design (2026, Tested)",
+          "url": "https://www.subframe.com/tips/best-claude-code-skills-for-ui-design"
+        },
+        {
+          "rank": 5,
+          "title": "Frontend design skill for Claude Code | Whenever",
+          "url": "https://www.whenever.dev/skills/frontend-design"
+        },
+        {
+          "rank": 6,
+          "title": "Best Design Skills for Claude Code (2026) | Drydock",
+          "url": "https://drydock.si/guides/best-design-skills-for-claude-code"
+        },
+        {
+          "rank": 7,
+          "title": "Best Claude Code design skills: 9 compared · Illos.dev",
+          "url": "https://illos.dev/guides/best-claude-code-design-skills"
+        },
+        {
+          "rank": 8,
+          "title": "Best Claude Code skills for UI design · Emblematic",
+          "url": "https://emblematic.dev/guides/best-claude-code-skills-for-design"
+        },
+        {
+          "rank": 9,
+          "title": "Best Claude Code Skills: ranked by verdict",
+          "url": "https://verifyaiskills.com/agents/claude-code/"
+        },
+        {
+          "rank": 10,
+          "title": "Best Claude Design Skills, and How to Install Them | Codex Design",
+          "url": "https://codexdesign.io/guides/claude-design-skills"
+        },
+        {
+          "rank": 11,
+          "title": "Best Claude design skills for UI and UX: 8 compared | Kipt",
+          "url": "https://kipt.me/guides/best-design-skills"
+        },
+        {
+          "rank": 12,
+          "title": "Frontend Design Skill - Front End Design & UI Code with Claude | ClaudeSkills",
+          "url": "https://www.claudeskills.org/docs/skills-cases/frontend-design"
+        },
+        {
+          "rank": 13,
+          "title": "Designing Claude Code - YouTube",
+          "url": "https://www.youtube.com/watch?v=vLIDHi-1PVU"
+        },
+        {
+          "rank": 14,
+          "title": "5 Hacks to Build Professional Websites with Claude Code",
+          "url": "https://assets.skool.com/f/b51c57150c70495899bf4bc8aaee8166/6f590104a17b483b86cbe00a9523788111b5558e8e8b4a0dae348b21d38c9e7d#page=2"
+        },
+        {
+          "rank": 15,
+          "title": "Best Claude design skills, tested on the same briefs · Rams",
+          "url": "https://www.rams.ai/guides/claude-design-skills"
+        },
+        {
+          "rank": 16,
+          "title": "Claude Code (Claude Edition) — Guides for Everything",
+          "url": "https://asdaledynamics.com/free-guides/guides-for-everything-ai/output/claude-code.pdf#page=66"
+        },
+        {
+          "rank": 17,
+          "title": "Introduction",
+          "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=3"
+        },
+        {
+          "rank": 18,
+          "title": "A",
+          "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=5"
+        },
+        {
+          "rank": 19,
+          "title": "MAKE IT LOOK GOOD",
+          "url": "https://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4"
+        },
+        {
+          "rank": 20,
+          "title": "This One Skill Makes Claude Code Actually Good at Web Design - YouTube",
+          "url": "https://www.youtube.com/watch?v=82Eo0ZR9aOk"
+        },
+        {
+          "rank": 21,
+          "title": "5 Hacks to Build Professional Websites with Claude Code",
+          "url": "https://assets.skool.com/f/b51c57150c70495899bf4bc8aaee8166/6f590104a17b483b86cbe00a9523788111b5558e8e8b4a0dae348b21d38c9e7d#page=3"
+        },
+        {
+          "rank": 22,
+          "title": "I built 7 custom skills for Claude Code that follow a professional design process",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1s8uxge/i_built_7_custom_skills_for_claude_code_that/"
+        },
+        {
+          "rank": 23,
+          "title": "Two Essential Claude Skills for Frontend Development",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1qh56pl/two_essential_claude_skills_for_frontend/"
+        },
+        {
+          "rank": 24,
+          "title": "I built a Claude Code skill that locks a design system before Claude writes any UI",
+          "url": "https://www.reddit.com/r/ClaudeDesign/comments/1uzg1m6/i_built_a_claude_code_skill_that_locks_a_design/"
+        },
+        {
+          "rank": 25,
+          "title": "Web site design",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y75re2/web_site_design/"
+        },
+        {
+          "rank": 26,
+          "title": "finally figured out why claude's UI generations look like \"ai slop\" and how to fix it",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1p9srut/finally_figured_out_why_claudes_ui_generations/"
+        },
+        {
+          "rank": 27,
+          "title": "Turned my design system as a Claude Skill",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1sqttbi/turned_my_design_system_as_a_claude_skill/"
+        },
+        {
+          "rank": 28,
+          "title": "Design skills",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1u8c5qi/design_skills/"
+        },
+        {
+          "rank": 29,
+          "title": "I built a free Claude Code skill for clean dashboard UI, made with Claude Code from 127 real dashboard screens",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1xal08j/i_built_a_free_claude_code_skill_for_clean/"
+        },
+        {
+          "rank": 30,
+          "title": "Anyone have any luck handing off projects from Claude Code to Claude Design?",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ub9gtw/anyone_have_any_luck_handing_off_projects_from/"
+        },
+        {
+          "rank": 31,
+          "title": "I got Claude Code talking to Claude Design, so you can get real designs without leaving your repo",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1vlvtkq/i_got_claude_code_talking_to_claude_design_so_you/"
+        },
+        {
+          "rank": 32,
+          "title": "missing \"frontend-design skill\" plugin in claude code",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1qmv835/missing_frontenddesign_skill_plugin_in_claude_code/"
+        },
+        {
+          "rank": 33,
+          "title": "[Workflow] Claude Code Skill for Structured Logo Design with Integrated Tools and SVG Library",
+          "url": "https://www.reddit.com/r/ClaudeWorkflows/comments/1wr7he0/workflow_claude_code_skill_for_structured_logo/"
+        },
+        {
+          "rank": 34,
+          "title": "Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems",
+          "url": "https://arxiv.org/abs/2604.14228"
+        },
+        {
+          "rank": 35,
+          "title": "What Makes an Agent Skill Effective?",
+          "url": "https://arxiv.org/abs/2612.12725"
+        },
+        {
+          "rank": 36,
+          "title": "Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29"
+        },
+        {
+          "rank": 37,
+          "title": "Claude has 4 built-in skills I use constantly - here's how to find them",
+          "url": "https://www.tomsguide.com/ai/claude-has-4-built-in-skills-i-use-constantly-heres-how-to-find-them"
+        },
+        {
+          "rank": 38,
+          "title": "Claude Skills changed how I work - 5 ways I use them every day",
+          "url": "https://www.tomsguide.com/ai/claude-skills-changed-how-i-work-5-ways-i-use-them-every-day"
+        },
+        {
+          "rank": 39,
+          "title": "Designing using Claude Code and Figma MCP - how good are they?",
+          "url": "https://www.creativebloq.com/ai/designing-using-claude-code-and-figma-mcp-how-good-are-they"
+        },
+        {
+          "rank": 40,
+          "title": "Samsung thinks Claude Code can help it boost chip design - but admits the AI still makes some worryingly big mistakes",
+          "url": "https://www.techradar.com/pro/samsung-thinks-claude-code-can-help-it-boost-chip-design-but-admits-the-ai-still-makes-some-worryingly-big-mistakes"
+        },
+        {
+          "rank": 41,
+          "title": "Move Over, ChatGPT",
+          "url": "https://www.theatlantic.com/technology/2026/01/claude-code-ai-hype/685617/?utm_source=apple_news"
+        },
+        {
+          "rank": 42,
+          "title": "Anthropic updates Claude to 'steer it away' from letting users clone games following weeks of Steam being inundated with AI slop",
+          "url": "https://www.pcgamer.com/gaming-industry/anthropic-updates-claude-to-steer-it-away-from-letting-users-clone-games-following-weeks-of-steam-being-inundated-with-ai-slop/"
+        },
+        {
+          "rank": 43,
+          "title": "Claude",
+          "url": "https://de.wikipedia.org/wiki/Claude"
+        },
+        {
+          "rank": 44,
+          "title": "Claude (modèle de langage)",
+          "url": "https://fr.wikipedia.org/wiki/Claude_%28mod%C3%A8le_de_langage%29"
+        },
+        {
+          "rank": 45,
+          "title": "Agentic Education: Using Claude Code to Teach Claude Code",
+          "url": "https://arxiv.org/abs/2604.17460"
+        },
+        {
+          "rank": 46,
+          "title": "Claude",
+          "url": "https://pt.wikipedia.org/wiki/Claude"
+        }
+      ],
+      "raw_response": "1. I asked ChatGPT and Claude to speed up my home Wi-Fi - here's which one actually worked\nhttps://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked\n\n2. Frontend Design | Claude by Anthropic\nhttps://claude.com/marketplace/plugins/frontend-design\n\n3. Frontend Design Plugin | Claude by Anthropic\nhttps://claude.com/plugins/frontend-design\n\n4. Best Claude Code Skills for UI Design (2026, Tested)\nhttps://www.subframe.com/tips/best-claude-code-skills-for-ui-design\n\n5. Frontend design skill for Claude Code | Whenever\nhttps://www.whenever.dev/skills/frontend-design\n\n6. Best Design Skills for Claude Code (2026) | Drydock\nhttps://drydock.si/guides/best-design-skills-for-claude-code\n\n7. Best Claude Code design skills: 9 compared · Illos.dev\nhttps://illos.dev/guides/best-claude-code-design-skills\n\n8. Best Claude Code skills for UI design · Emblematic\nhttps://emblematic.dev/guides/best-claude-code-skills-for-design\n\n9. Best Claude Code Skills: ranked by verdict\nhttps://verifyaiskills.com/agents/claude-code/\n\n10. Best Claude Design Skills, and How to Install Them | Codex Design\nhttps://codexdesign.io/guides/claude-design-skills\n\n11. Best Claude design skills for UI and UX: 8 compared | Kipt\nhttps://kipt.me/guides/best-design-skills\n\n12. Frontend Design Skill - Front End Design & UI Code with Claude | ClaudeSkills\nhttps://www.claudeskills.org/docs/skills-cases/frontend-design\n\n13. Designing Claude Code - YouTube\nhttps://www.youtube.com/watch?v=vLIDHi-1PVU\n\n14. 5 Hacks to Build Professional Websites with Claude Code\nhttps://assets.skool.com/f/b51c57150c70495899bf4bc8aaee8166/6f590104a17b483b86cbe00a9523788111b5558e8e8b4a0dae348b21d38c9e7d#page=2\n\n15. Best Claude design skills, tested on the same briefs · Rams\nhttps://www.rams.ai/guides/claude-design-skills\n\n16. Claude Code (Claude Edition) — Guides for Everything\nhttps://asdaledynamics.com/free-guides/guides-for-everything-ai/output/claude-code.pdf#page=66\n\n17. Introduction\nhttps://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=3\n\n18. A\nhttps://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=5\n\n19. MAKE IT LOOK GOOD\nhttps://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4\n\n20. This One Skill Makes Claude Code Actually Good at Web Design - YouTube\nhttps://www.youtube.com/watch?v=82Eo0ZR9aOk\n\n21. 5 Hacks to Build Professional Websites with Claude Code\nhttps://assets.skool.com/f/b51c57150c70495899bf4bc8aaee8166/6f590104a17b483b86cbe00a9523788111b5558e8e8b4a0dae348b21d38c9e7d#page=3\n\n22. I built 7 custom skills for Claude Code that follow a professional design process\nhttps://www.reddit.com/r/ClaudeAI/comments/1s8uxge/i_built_7_custom_skills_for_claude_code_that/\n\n23. Two Essential Claude Skills for Frontend Development\nhttps://www.reddit.com/r/ClaudeCode/comments/1qh56pl/two_essential_claude_skills_for_frontend/\n\n24. I built a Claude Code skill that locks a design system before Claude writes any UI\nhttps://www.reddit.com/r/ClaudeDesign/comments/1uzg1m6/i_built_a_claude_code_skill_that_locks_a_design/\n\n25. Web site design\nhttps://www.reddit.com/r/ClaudeCode/comments/1y75re2/web_site_design/\n\n26. finally figured out why claude's UI generations look like \"ai slop\" and how to fix it\nhttps://www.reddit.com/r/ClaudeCode/comments/1p9srut/finally_figured_out_why_claudes_ui_generations/\n\n27. Turned my design system as a Claude Skill\nhttps://www.reddit.com/r/ClaudeCode/comments/1sqttbi/turned_my_design_system_as_a_claude_skill/\n\n28. Design skills\nhttps://www.reddit.com/r/ClaudeCode/comments/1u8c5qi/design_skills/\n\n29. I built a free Claude Code skill for clean dashboard UI, made with Claude Code from 127 real dashboard screens\nhttps://www.reddit.com/r/claudeskills/comments/1xal08j/i_built_a_free_claude_code_skill_for_clean/\n\n30. Anyone have any luck handing off projects from Claude Code to Claude Design?\nhttps://www.reddit.com/r/ClaudeAI/comments/1ub9gtw/anyone_have_any_luck_handing_off_projects_from/\n\n31. I got Claude Code talking to Claude Design, so you can get real designs without leaving your repo\nhttps://www.reddit.com/r/ClaudeAI/comments/1vlvtkq/i_got_claude_code_talking_to_claude_design_so_you/\n\n32. missing \"frontend-design skill\" plugin in claude code\nhttps://www.reddit.com/r/ClaudeCode/comments/1qmv835/missing_frontenddesign_skill_plugin_in_claude_code/\n\n33. [Workflow] Claude Code Skill for Structured Logo Design with Integrated Tools and SVG Library\nhttps://www.reddit.com/r/ClaudeWorkflows/comments/1wr7he0/workflow_claude_code_skill_for_structured_logo/\n\n34. Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems\nhttps://arxiv.org/abs/2604.14228\n\n35. What Makes an Agent Skill Effective?\nhttps://arxiv.org/abs/2612.12725\n\n36. Claude (AI)\nhttps://en.wikipedia.org/wiki/Claude_%28AI%29\n\n37. Claude has 4 built-in skills I use constantly - here's how to find them\nhttps://www.tomsguide.com/ai/claude-has-4-built-in-skills-i-use-constantly-heres-how-to-find-them\n\n38. Claude Skills changed how I work - 5 ways I use them every day\nhttps://www.tomsguide.com/ai/claude-skills-changed-how-i-work-5-ways-i-use-them-every-day\n\n39. Designing using Claude Code and Figma MCP - how good are they?\nhttps://www.creativebloq.com/ai/designing-using-claude-code-and-figma-mcp-how-good-are-they\n\n40. Samsung thinks Claude Code can help it boost chip design - but admits the AI still makes some worryingly big mistakes\nhttps://www.techradar.com/pro/samsung-thinks-claude-code-can-help-it-boost-chip-design-but-admits-the-ai-still-makes-some-worryingly-big-mistakes\n\n41. Move Over, ChatGPT\nhttps://www.theatlantic.com/technology/2026/01/claude-code-ai-hype/685617/?utm_source=apple_news\n\n42. Anthropic updates Claude to 'steer it away' from letting users clone games following weeks of Steam being inundated with AI slop\nhttps://www.pcgamer.com/gaming-industry/anthropic-updates-claude-to-steer-it-away-from-letting-users-clone-games-following-weeks-of-steam-being-inundated-with-ai-slop/\n\n43. Claude\nhttps://de.wikipedia.org/wiki/Claude\n\n44. Claude (modèle de langage)\nhttps://fr.wikipedia.org/wiki/Claude_%28mod%C3%A8le_de_langage%29\n\n45. Agentic Education: Using Claude Code to Teach Claude Code\nhttps://arxiv.org/abs/2604.17460\n\n46. Claude\nhttps://pt.wikipedia.org/wiki/Claude",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-13-r1",
+      "case_id": "intent-13",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:40+00:00",
+      "prompt": "best UI UX skills",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Job Canvas Design and User Experience Roles",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97"
+        },
+        {
+          "rank": 2,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 3,
+          "title": "State of UX Hiring Report 2024_UX Design Institute",
+          "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14"
+        },
+        {
+          "rank": 4,
+          "title": "Shifting our focus to figure 12, we can compare the skills in demand for a Graphic Designer and a UX/UI Designer. Here, we observe only three overlapping skills, and the jobs show distinct focuses in skill requirements. A Graphic Designer is expected to possess broad Graphic Design, Interaction Design, and Visual Design skills, while the UX/UI Designer concentrates on User Experience (UX) and User Interface (UI) Design. The UX/UI Designer is responsible for conducting user research, whereas the Graphic Designer’s emphasis lies more in market research to ensure the design aligns with or stands out among other products in the market. Additionally, the UX/UI Designer places a stronger emphasis on technology with skills such as Software Testing, Figma, and JavaScript.",
+          "url": "https://www.wtwco.com/-/media/wtw/insights/2023/12/q3_2023_talent_intelligence_report_technology.pdf?modified=20231221095302#page=17"
+        },
+        {
+          "rank": 5,
+          "title": "# Job Canvas Design and User Experience Roles",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=97"
+        },
+        {
+          "rank": 6,
+          "title": "Skills Maps",
+          "url": "https://www.tesda.gov.ph/Uploads/File/Philippine%20Skills%20Framework/ICT/Philippine%20Skills%20Framework%20for%20Software%20Development%20and%20Security.pdf#page=29"
+        },
+        {
+          "rank": 7,
+          "title": "Want To Get Hired In UI/UX? Show These 8 Skills In Your Portfolio | Dribbble",
+          "url": "https://dribbble.com/resources/career/ui-ux-designer-skills"
+        },
+        {
+          "rank": 8,
+          "title": "Skills required for UI/UX Designer and how to assess them",
+          "url": "https://www.adaface.com/blog/skills-required-for-ui-ux-designer/"
+        },
+        {
+          "rank": 9,
+          "title": "Top UI/UX Designer Skills You Need to Succeed in 2026 - Entri Blog",
+          "url": "https://entri.app/blog/ui-ux-designer-skills/"
+        },
+        {
+          "rank": 10,
+          "title": "UI UX Design Skills in 2026​: A Detailed Guide",
+          "url": "https://internshala.com/blog/ui-ux-design-skills/"
+        },
+        {
+          "rank": 11,
+          "title": "Core UX design skills to jumpstart your career | edX",
+          "url": "https://www.edx.org/resources/ux-design-skills-to-launch-your-career"
+        },
+        {
+          "rank": 12,
+          "title": "Top UI Designer Resume Skills for 2026",
+          "url": "https://www.jobscan.co/skills/ui-designer"
+        },
+        {
+          "rank": 13,
+          "title": "What Are Essential UX Designer Skills? | Coursera",
+          "url": "https://www.coursera.org/articles/essential-skills-for-ux-designers?msockid=3e7e885eeae26cdc327f9e9eeb966dd3"
+        },
+        {
+          "rank": 14,
+          "title": "UI/UX Designer Skills You Need in 2026 (Incl. AI)",
+          "url": "https://webcoursesbangkok.com/ux-design-skills/"
+        },
+        {
+          "rank": 15,
+          "title": "Explore UI Design | The CareerFoundry Blog",
+          "url": "https://careerfoundry.com/en/blog/ui-design/"
+        },
+        {
+          "rank": 16,
+          "title": "Top UX Skills Every Designer Should Learn | UIUX Studio",
+          "url": "https://uiux.studio/blog/top-ux-skills-for-designers"
+        },
+        {
+          "rank": 17,
+          "title": "9 Essential Skills for UX Designers in 2027 | Coursera",
+          "url": "https://www.coursera.org/in/articles/essential-skills-for-ux-designers"
+        },
+        {
+          "rank": 18,
+          "title": "What Are Essential UX Designer Skills? | Coursera",
+          "url": "https://coursera.babaseotools.com/articles/essential-skills-for-ux-designers"
+        },
+        {
+          "rank": 19,
+          "title": "UI UX Designer Roadmap: Skills Required to Become UI UX Designer | How to Become UI UX Designer - YouTube",
+          "url": "https://www.youtube.com/watch?v=LMMmx-x40TE"
+        },
+        {
+          "rank": 20,
+          "title": "Top Skills for 2026: User Experience (UX) | Salaries, Roles, Roadmap & Certs - YouTube",
+          "url": "https://www.youtube.com/watch?v=gaU6GrYMzoE"
+        },
+        {
+          "rank": 21,
+          "title": "As a UI/UX designer using AI, what skills should I prioritize in 2026?",
+          "url": "https://www.reddit.com/r/UIUX/comments/1wyfxn5/as_a_uiux_designer_using_ai_what_skills_should_i/"
+        },
+        {
+          "rank": 22,
+          "title": "User experience design",
+          "url": "https://en.wikipedia.org/wiki/User_experience_design"
+        },
+        {
+          "rank": 23,
+          "title": "Universal cheatsheet how to start in UX/UI",
+          "url": "https://www.reddit.com/r/UXDesign/comments/11m25hh"
+        },
+        {
+          "rank": 24,
+          "title": "Skills for Ux/Ui",
+          "url": "https://www.reddit.com/r/opencode/comments/1wsjlbp/skills_for_uxui/"
+        },
+        {
+          "rank": 25,
+          "title": "UI/UX Skills in 2026",
+          "url": "https://www.reddit.com/r/UIUX/comments/1w04weu/uiux_skills_in_2026/"
+        },
+        {
+          "rank": 26,
+          "title": "Best skill for UI/UX designing",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1xwwree/best_skill_for_uiux_designing/"
+        },
+        {
+          "rank": 27,
+          "title": "What should I do as a UX designer in a new company?",
+          "url": "https://www.reddit.com/r/UXDesign/comments/1bcwz16"
+        },
+        {
+          "rank": 28,
+          "title": "UX/UI Designers in 2026: What Skills Are Essential?",
+          "url": "https://www.reddit.com/r/u_theuxuidesigner100/comments/1xg6ecw/uxui_designers_in_2026_what_skills_are_essential/"
+        },
+        {
+          "rank": 29,
+          "title": "Essential tools for graphic designers",
+          "url": "https://www.creativebloq.com/graphic-design/tools-every-graphic-designer-should-have-6133208"
+        },
+        {
+          "rank": 30,
+          "title": "As a UI/UX Designer with hands-on experience, what additional skills should I focus on to grow further in my career?",
+          "url": "https://www.reddit.com/r/UXDesign/comments/1lbvhaa"
+        },
+        {
+          "rank": 31,
+          "title": "User interface design",
+          "url": "https://en.wikipedia.org/wiki/User_interface_design"
+        },
+        {
+          "rank": 32,
+          "title": "What other skills do I need to make a jump from ID & GD to UX?",
+          "url": "https://www.reddit.com/r/UXDesign/comments/hen5ds"
+        },
+        {
+          "rank": 33,
+          "title": "Wanting to Change Careers into UI/UX, What is the Bottom Line Knowledge I Need to Know?",
+          "url": "https://www.reddit.com/r/web_design/comments/o4g369"
+        },
+        {
+          "rank": 34,
+          "title": "What other skills are generally preferred for UX/UI Designer positions based on your experience?",
+          "url": "https://www.reddit.com/r/UXDesign/comments/dh2dd9"
+        },
+        {
+          "rank": 35,
+          "title": "UX/UI Design Subskills list",
+          "url": "https://www.reddit.com/r/UXDesign/comments/gtn5q1"
+        },
+        {
+          "rank": 36,
+          "title": "Agile usability engineering",
+          "url": "https://en.wikipedia.org/wiki/Agile_usability_engineering"
+        },
+        {
+          "rank": 37,
+          "title": "15 brilliant design portfolio examples, and why they work",
+          "url": "https://www.creativebloq.com/portfolios/examples-712368"
+        }
+      ],
+      "raw_response": "1. Job Canvas Design and User Experience Roles\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97\n\n2. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n3. State of UX Hiring Report 2024_UX Design Institute\nhttps://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14\n\n4. Shifting our focus to figure 12, we can compare the skills in demand for a Graphic Designer and a UX/UI Designer. Here, we observe only three overlapping skills, and the jobs show distinct focuses in skill requirements. A Graphic Designer is expected to possess broad Graphic Design, Interaction Design, and Visual Design skills, while the UX/UI Designer concentrates on User Experience (UX) and User Interface (UI) Design. The UX/UI Designer is responsible for conducting user research, whereas the Graphic Designer’s emphasis lies more in market research to ensure the design aligns with or stands out among other products in the market. Additionally, the UX/UI Designer places a stronger emphasis on technology with skills such as Software Testing, Figma, and JavaScript.\nhttps://www.wtwco.com/-/media/wtw/insights/2023/12/q3_2023_talent_intelligence_report_technology.pdf?modified=20231221095302#page=17\n\n5. # Job Canvas Design and User Experience Roles\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=97\n\n6. Skills Maps\nhttps://www.tesda.gov.ph/Uploads/File/Philippine%20Skills%20Framework/ICT/Philippine%20Skills%20Framework%20for%20Software%20Development%20and%20Security.pdf#page=29\n\n7. Want To Get Hired In UI/UX? Show These 8 Skills In Your Portfolio | Dribbble\nhttps://dribbble.com/resources/career/ui-ux-designer-skills\n\n8. Skills required for UI/UX Designer and how to assess them\nhttps://www.adaface.com/blog/skills-required-for-ui-ux-designer/\n\n9. Top UI/UX Designer Skills You Need to Succeed in 2026 - Entri Blog\nhttps://entri.app/blog/ui-ux-designer-skills/\n\n10. UI UX Design Skills in 2026​: A Detailed Guide\nhttps://internshala.com/blog/ui-ux-design-skills/\n\n11. Core UX design skills to jumpstart your career | edX\nhttps://www.edx.org/resources/ux-design-skills-to-launch-your-career\n\n12. Top UI Designer Resume Skills for 2026\nhttps://www.jobscan.co/skills/ui-designer\n\n13. What Are Essential UX Designer Skills? | Coursera\nhttps://www.coursera.org/articles/essential-skills-for-ux-designers?msockid=3e7e885eeae26cdc327f9e9eeb966dd3\n\n14. UI/UX Designer Skills You Need in 2026 (Incl. AI)\nhttps://webcoursesbangkok.com/ux-design-skills/\n\n15. Explore UI Design | The CareerFoundry Blog\nhttps://careerfoundry.com/en/blog/ui-design/\n\n16. Top UX Skills Every Designer Should Learn | UIUX Studio\nhttps://uiux.studio/blog/top-ux-skills-for-designers\n\n17. 9 Essential Skills for UX Designers in 2027 | Coursera\nhttps://www.coursera.org/in/articles/essential-skills-for-ux-designers\n\n18. What Are Essential UX Designer Skills? | Coursera\nhttps://coursera.babaseotools.com/articles/essential-skills-for-ux-designers\n\n19. UI UX Designer Roadmap: Skills Required to Become UI UX Designer | How to Become UI UX Designer - YouTube\nhttps://www.youtube.com/watch?v=LMMmx-x40TE\n\n20. Top Skills for 2026: User Experience (UX) | Salaries, Roles, Roadmap & Certs - YouTube\nhttps://www.youtube.com/watch?v=gaU6GrYMzoE\n\n21. As a UI/UX designer using AI, what skills should I prioritize in 2026?\nhttps://www.reddit.com/r/UIUX/comments/1wyfxn5/as_a_uiux_designer_using_ai_what_skills_should_i/\n\n22. User experience design\nhttps://en.wikipedia.org/wiki/User_experience_design\n\n23. Universal cheatsheet how to start in UX/UI\nhttps://www.reddit.com/r/UXDesign/comments/11m25hh\n\n24. Skills for Ux/Ui\nhttps://www.reddit.com/r/opencode/comments/1wsjlbp/skills_for_uxui/\n\n25. UI/UX Skills in 2026\nhttps://www.reddit.com/r/UIUX/comments/1w04weu/uiux_skills_in_2026/\n\n26. Best skill for UI/UX designing\nhttps://www.reddit.com/r/claudeskills/comments/1xwwree/best_skill_for_uiux_designing/\n\n27. What should I do as a UX designer in a new company?\nhttps://www.reddit.com/r/UXDesign/comments/1bcwz16\n\n28. UX/UI Designers in 2026: What Skills Are Essential?\nhttps://www.reddit.com/r/u_theuxuidesigner100/comments/1xg6ecw/uxui_designers_in_2026_what_skills_are_essential/\n\n29. Essential tools for graphic designers\nhttps://www.creativebloq.com/graphic-design/tools-every-graphic-designer-should-have-6133208\n\n30. As a UI/UX Designer with hands-on experience, what additional skills should I focus on to grow further in my career?\nhttps://www.reddit.com/r/UXDesign/comments/1lbvhaa\n\n31. User interface design\nhttps://en.wikipedia.org/wiki/User_interface_design\n\n32. What other skills do I need to make a jump from ID & GD to UX?\nhttps://www.reddit.com/r/UXDesign/comments/hen5ds\n\n33. Wanting to Change Careers into UI/UX, What is the Bottom Line Knowledge I Need to Know?\nhttps://www.reddit.com/r/web_design/comments/o4g369\n\n34. What other skills are generally preferred for UX/UI Designer positions based on your experience?\nhttps://www.reddit.com/r/UXDesign/comments/dh2dd9\n\n35. UX/UI Design Subskills list\nhttps://www.reddit.com/r/UXDesign/comments/gtn5q1\n\n36. Agile usability engineering\nhttps://en.wikipedia.org/wiki/Agile_usability_engineering\n\n37. 15 brilliant design portfolio examples, and why they work\nhttps://www.creativebloq.com/portfolios/examples-712368",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "intent-14-r1",
+      "case_id": "intent-14",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:55:43+00:00",
+      "prompt": "AI frontend engineering skill",
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "AI can write code, but it can't build these developer skills",
+          "url": "https://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills"
+        },
+        {
+          "rank": 2,
+          "title": "Design and User Experience",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=32"
+        },
+        {
+          "rank": 3,
+          "title": "Frontend UI Engineering Skill by Addy Osmani | Open Skills",
+          "url": "https://openskills.app/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 4,
+          "title": "Frontend UI Engineering Skill for Claude Code & Codex | Alyn",
+          "url": "https://alyn.dev/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 5,
+          "title": "# Design and User Experience",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=32"
+        },
+        {
+          "rank": 6,
+          "title": "GitHub - JustineBijuPaul/frontend-ai-skills: Modular library of 70 frontend skills for AI coding agents (architecture, React, animation, 3D, a11y, performance, design-to-code). · GitHub",
+          "url": "https://github.com/JustineBijuPaul/frontend-ai-skills"
+        },
+        {
+          "rank": 7,
+          "title": "Frontend Engineer skill map (December 2026)",
+          "url": "https://mettlespark.com/roles/frontend-engineer/skill-map"
+        },
+        {
+          "rank": 8,
+          "title": "Frontend UI Engineering Skill by addyosmani · appsgit",
+          "url": "https://appsgit.com/skills/addyosmani-frontend-ui-engineering"
+        },
+        {
+          "rank": 9,
+          "title": "frontend-ui-engineering Skill for Claude Code & Codex | OpenDesign",
+          "url": "https://open-design.ai/skills/frontend-ui-engineering/"
+        },
+        {
+          "rank": 10,
+          "title": "Frontend UI Engineering: Agent Skill – Install Guide",
+          "url": "https://onei.ai/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 11,
+          "title": "frontend-ui-engineering — Claude Skill | ClaudeAtlas",
+          "url": "https://claudeatlas.com/skills/addyosmani/frontend-ui-engineering/"
+        },
+        {
+          "rank": 12,
+          "title": "Frontend UI engineering skill: what it does, how to install | Kipt",
+          "url": "https://kipt.me/guides/frontend-ui-engineering-skill"
+        },
+        {
+          "rank": 13,
+          "title": "Frontend UI Engineering by addyosmani: Skill · Ahel",
+          "url": "https://ahel.ai/catalog/item/frontend-ui-engineering"
+        },
+        {
+          "rank": 14,
+          "title": "Frontend Ui Engineering – Claude Code Skill | Claude Bazaar",
+          "url": "https://claudebazaar.com/listings/skills/addyosmani-agent-skills-frontend-ui-engineering/"
+        },
+        {
+          "rank": 15,
+          "title": "Frontend UI Engineering — AI Agent Skill | MySkills.tools",
+          "url": "https://www.myskills.tools/skills/frontend-ui-engineering/"
+        },
+        {
+          "rank": 16,
+          "title": "Common software engineering skills listed by candidates by subrole",
+          "url": "https://pages.hired.email/rs/289-SIY-439/images/Hired_UK_2023%20State%20of%20Software%20Engineers.pdf#page=9"
+        },
+        {
+          "rank": 17,
+          "title": "Why is everyone using these? - YouTube",
+          "url": "https://www.youtube.com/watch?v=ehab5PtgRo8"
+        },
+        {
+          "rank": 18,
+          "title": "Mapping the skill architecture…　　　　　　　　　　　　　　　　　　　　　　　　　43",
+          "url": "https://jbc.bj.uj.edu.pl/Content/1011260/NDIGOC076182_2026_001.pdf#page=43"
+        },
+        {
+          "rank": 19,
+          "title": "4.5 Skill Overlap Among Roles and Job Families",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=45"
+        },
+        {
+          "rank": 20,
+          "title": "# 4.5 Skill Overlap Among Roles and Job Families",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=45"
+        },
+        {
+          "rank": 21,
+          "title": "These 7 skills turn your AI into a senior programmer - YouTube",
+          "url": "https://www.youtube.com/watch?v=CXaNz4TmTbU"
+        },
+        {
+          "rank": 22,
+          "title": "Two Essential Claude Skills for Frontend Development",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1qh56pl/two_essential_claude_skills_for_frontend/"
+        },
+        {
+          "rank": 23,
+          "title": "How challenging is the transition from frontend to AI engineering compared to someone from a backend background?",
+          "url": "https://www.reddit.com/r/developersIndia/comments/1yf5il0/how_challenging_is_the_transition_from_frontend/"
+        },
+        {
+          "rank": 24,
+          "title": "AI engineer stack confusion",
+          "url": "https://www.reddit.com/r/AIMLDiscussion/comments/1v4hol4/ai_engineer_stack_confusion/"
+        },
+        {
+          "rank": 25,
+          "title": "What are the minimum skills for AI use?",
+          "url": "https://www.itpro.com/business/careers-and-training/what-are-the-minimum-skills-for-ai-use"
+        },
+        {
+          "rank": 26,
+          "title": "Microsoft CEO Satya Nadella says 'anyone can be a software developer' with AI, but skills and experience are still vital",
+          "url": "https://www.itpro.com/software/development/satya-nadella-ai-software-development-skills"
+        },
+        {
+          "rank": 27,
+          "title": "'The challenge now is making sure the next generation develops those same foundations before relying too heavily on AI': Devs are swerving fundamental skills like Git and Agile because of AI - but there's a good reason",
+          "url": "https://www.itpro.com/software/development/the-challenge-now-is-making-sure-the-next-generation-develops-those-same-foundations-before-relying-too-heavily-on-ai-devs-are-swerving-fundamental-skills-like-git-and-agile-because-of-ai-but-theres-a-good-reason"
+        },
+        {
+          "rank": 28,
+          "title": "6 skills that make AI-built frontends look less AI-built",
+          "url": "https://www.reddit.com/r/WebAfterAI/comments/1wekm8s/6_skills_that_make_aibuilt_frontends_look_less/"
+        },
+        {
+          "rank": 29,
+          "title": "As a self-taught React/Next.js developer, I'm honestly worried about my future in this AI era. What should I do?",
+          "url": "https://www.reddit.com/r/webdev/comments/1x84a2p/as_a_selftaught_reactnextjs_developer_im_honestly/"
+        },
+        {
+          "rank": 30,
+          "title": "Why context engineering is AI's next hiring challenge",
+          "url": "https://www.techradar.com/pro/why-context-engineering-is-ais-next-hiring-challenge"
+        },
+        {
+          "rank": 31,
+          "title": "Is your job AI-proof? 10 skills becoming more valuable in 2026",
+          "url": "https://www.tomsguide.com/ai/is-your-job-ai-proof-10-skills-becoming-more-valuable-in-2026"
+        },
+        {
+          "rank": 32,
+          "title": "Hello, im a front-end dev torn between, ai engineering + backend, ml engineering, cloud/devops, cybersec?",
+          "url": "https://www.reddit.com/r/FullStack/comments/1vntyhj/hello_im_a_frontend_dev_torn_between_ai/"
+        },
+        {
+          "rank": 33,
+          "title": "How do you upskill in AI while staying focused on frontend (React)?",
+          "url": "https://www.reddit.com/r/frontendmasters/comments/1p4nk4w/how_do_you_upskill_in_ai_while_staying_focused_on/"
+        },
+        {
+          "rank": 34,
+          "title": "[Workflow] Dynamic AI Frontend Skill Registry for Efficient Code Generation and Quality Assurance",
+          "url": "https://www.reddit.com/r/ClaudeWorkflows/comments/1w1oe8u/workflow_dynamic_ai_frontend_skill_registry_for/"
+        },
+        {
+          "rank": 35,
+          "title": "How to improve as a front end engineer?",
+          "url": "https://www.reddit.com/r/Frontend/comments/1utxq1t/how_to_improve_as_a_front_end_engineer/"
+        },
+        {
+          "rank": 36,
+          "title": "I analyzed 11k available dev jobs to find out what skills employers are looking for right now",
+          "url": "https://www.reddit.com/r/cscareerquestions/comments/1s8lgwr/i_analyzed_11k_available_dev_jobs_to_find_out/"
+        },
+        {
+          "rank": 37,
+          "title": "7 YOE, mostly frontend (React). Struggling to find opportunities after 7 months of unemployment. Should I broaden my specialization?",
+          "url": "https://www.reddit.com/r/cscareerquestions/comments/1yco0e9/7_yoe_mostly_frontend_react_struggling_to_find/"
+        },
+        {
+          "rank": 38,
+          "title": "What skills will a frontend developer need to master in the age of AI?",
+          "url": "https://www.reddit.com/r/Frontend/comments/1rtdvgz/what_skills_will_a_frontend_developer_need_to/"
+        }
+      ],
+      "raw_response": "1. AI can write code, but it can't build these developer skills\nhttps://www.techradar.com/pro/ai-can-write-code-but-it-cant-build-these-developer-skills\n\n2. Design and User Experience\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=32\n\n3. Frontend UI Engineering Skill by Addy Osmani | Open Skills\nhttps://openskills.app/skills/frontend-ui-engineering\n\n4. Frontend UI Engineering Skill for Claude Code & Codex | Alyn\nhttps://alyn.dev/skills/frontend-ui-engineering\n\n5. # Design and User Experience\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=32\n\n6. GitHub - JustineBijuPaul/frontend-ai-skills: Modular library of 70 frontend skills for AI coding agents (architecture, React, animation, 3D, a11y, performance, design-to-code). · GitHub\nhttps://github.com/JustineBijuPaul/frontend-ai-skills\n\n7. Frontend Engineer skill map (December 2026)\nhttps://mettlespark.com/roles/frontend-engineer/skill-map\n\n8. Frontend UI Engineering Skill by addyosmani · appsgit\nhttps://appsgit.com/skills/addyosmani-frontend-ui-engineering\n\n9. frontend-ui-engineering Skill for Claude Code & Codex | OpenDesign\nhttps://open-design.ai/skills/frontend-ui-engineering/\n\n10. Frontend UI Engineering: Agent Skill – Install Guide\nhttps://onei.ai/skills/frontend-ui-engineering\n\n11. frontend-ui-engineering — Claude Skill | ClaudeAtlas\nhttps://claudeatlas.com/skills/addyosmani/frontend-ui-engineering/\n\n12. Frontend UI engineering skill: what it does, how to install | Kipt\nhttps://kipt.me/guides/frontend-ui-engineering-skill\n\n13. Frontend UI Engineering by addyosmani: Skill · Ahel\nhttps://ahel.ai/catalog/item/frontend-ui-engineering\n\n14. Frontend Ui Engineering – Claude Code Skill | Claude Bazaar\nhttps://claudebazaar.com/listings/skills/addyosmani-agent-skills-frontend-ui-engineering/\n\n15. Frontend UI Engineering — AI Agent Skill | MySkills.tools\nhttps://www.myskills.tools/skills/frontend-ui-engineering/\n\n16. Common software engineering skills listed by candidates by subrole\nhttps://pages.hired.email/rs/289-SIY-439/images/Hired_UK_2023%20State%20of%20Software%20Engineers.pdf#page=9\n\n17. Why is everyone using these? - YouTube\nhttps://www.youtube.com/watch?v=ehab5PtgRo8\n\n18. Mapping the skill architecture…　　　　　　　　　　　　　　　　　　　　　　　　　43\nhttps://jbc.bj.uj.edu.pl/Content/1011260/NDIGOC076182_2026_001.pdf#page=43\n\n19. 4.5 Skill Overlap Among Roles and Job Families\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=45\n\n20. # 4.5 Skill Overlap Among Roles and Job Families\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=45\n\n21. These 7 skills turn your AI into a senior programmer - YouTube\nhttps://www.youtube.com/watch?v=CXaNz4TmTbU\n\n22. Two Essential Claude Skills for Frontend Development\nhttps://www.reddit.com/r/ClaudeCode/comments/1qh56pl/two_essential_claude_skills_for_frontend/\n\n23. How challenging is the transition from frontend to AI engineering compared to someone from a backend background?\nhttps://www.reddit.com/r/developersIndia/comments/1yf5il0/how_challenging_is_the_transition_from_frontend/\n\n24. AI engineer stack confusion\nhttps://www.reddit.com/r/AIMLDiscussion/comments/1v4hol4/ai_engineer_stack_confusion/\n\n25. What are the minimum skills for AI use?\nhttps://www.itpro.com/business/careers-and-training/what-are-the-minimum-skills-for-ai-use\n\n26. Microsoft CEO Satya Nadella says 'anyone can be a software developer' with AI, but skills and experience are still vital\nhttps://www.itpro.com/software/development/satya-nadella-ai-software-development-skills\n\n27. 'The challenge now is making sure the next generation develops those same foundations before relying too heavily on AI': Devs are swerving fundamental skills like Git and Agile because of AI - but there's a good reason\nhttps://www.itpro.com/software/development/the-challenge-now-is-making-sure-the-next-generation-develops-those-same-foundations-before-relying-too-heavily-on-ai-devs-are-swerving-fundamental-skills-like-git-and-agile-because-of-ai-but-theres-a-good-reason\n\n28. 6 skills that make AI-built frontends look less AI-built\nhttps://www.reddit.com/r/WebAfterAI/comments/1wekm8s/6_skills_that_make_aibuilt_frontends_look_less/\n\n29. As a self-taught React/Next.js developer, I'm honestly worried about my future in this AI era. What should I do?\nhttps://www.reddit.com/r/webdev/comments/1x84a2p/as_a_selftaught_reactnextjs_developer_im_honestly/\n\n30. Why context engineering is AI's next hiring challenge\nhttps://www.techradar.com/pro/why-context-engineering-is-ais-next-hiring-challenge\n\n31. Is your job AI-proof? 10 skills becoming more valuable in 2026\nhttps://www.tomsguide.com/ai/is-your-job-ai-proof-10-skills-becoming-more-valuable-in-2026\n\n32. Hello, im a front-end dev torn between, ai engineering + backend, ml engineering, cloud/devops, cybersec?\nhttps://www.reddit.com/r/FullStack/comments/1vntyhj/hello_im_a_frontend_dev_torn_between_ai/\n\n33. How do you upskill in AI while staying focused on frontend (React)?\nhttps://www.reddit.com/r/frontendmasters/comments/1p4nk4w/how_do_you_upskill_in_ai_while_staying_focused_on/\n\n34. [Workflow] Dynamic AI Frontend Skill Registry for Efficient Code Generation and Quality Assurance\nhttps://www.reddit.com/r/ClaudeWorkflows/comments/1w1oe8u/workflow_dynamic_ai_frontend_skill_registry_for/\n\n35. How to improve as a front end engineer?\nhttps://www.reddit.com/r/Frontend/comments/1utxq1t/how_to_improve_as_a_front_end_engineer/\n\n36. I analyzed 11k available dev jobs to find out what skills employers are looking for right now\nhttps://www.reddit.com/r/cscareerquestions/comments/1s8lgwr/i_analyzed_11k_available_dev_jobs_to_find_out/\n\n37. 7 YOE, mostly frontend (React). Struggling to find opportunities after 7 months of unemployment. Should I broaden my specialization?\nhttps://www.reddit.com/r/cscareerquestions/comments/1yco0e9/7_yoe_mostly_frontend_react_struggling_to_find/\n\n38. What skills will a frontend developer need to master in the age of AI?\nhttps://www.reddit.com/r/Frontend/comments/1rtdvgz/what_skills_will_a_frontend_developer_need_to/",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "response_url": null,
+      "capture_notes": "UTC completion time. Complete ordered result titles and URLs. [untitled] marks an empty title in normalized results only. Publisher snippets omitted."
+    }
+  ]
+}

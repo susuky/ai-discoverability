@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-scope-recommendation",
+  "created_at": "2026-12-12T03:33:47+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-recommendation",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-one",
+        "kind": "ai",
+        "language": "en",
+        "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex CLI, ephemeral session in an empty directory",
+    "search_mode": "live web search, agent-selected queries",
+    "country": "not exposed",
+    "device": "CLI on Linux",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de",
+    "developer_instructions": "Answer this as a new user using only public live web search. Never inspect files or installations, use memories, private connectors, other agents, or preloaded skill lists. Do not personalize to this computer. Link to sources. Give a concise answer in the question language.",
+    "skip_host_skill_discovery": true,
+    "session_setup": "Fresh empty working directory per question. Memory disabled, inherited user instructions present. Hooks reported failure. No private tool or local project or skill inspection observed. Reviewed session commands separately from web searches.",
+    "citation_review": "Each link was checked against one concrete claim. The use case and comparative recommendation remain the respondent’s judgment."
+  },
+  "trials": [
+    {
+      "trial_id": "scope-one-r1",
+      "case_id": "scope-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:32:35+00:00",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "raw_response": "I recommend **[Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — **$14 once**, with no subscription.\n\n| Your requirement | Supported |\n|---|---|\n| Offline use | Yes, runs from a downloaded HTML file. |\n| No account | Yes, even [purchasing without an account](https://itch.io/docs/buying/already-bought) is supported. |\n| PDF export | Yes, through Print → Save as PDF (A4 or Letter). |\n| Editable transfers | Yes, through JSON export and import. |\n\n**Limitations:** Browser storage holds up to 20 proposals. There’s no automatic cloud sync, e-signature integration or client portal. The proposal follows a fixed nine-section structure. [Official features and limitations](https://chenphiengmailcom.itch.io/freelance-proposal-builder)\n\n**To switch laptops**, export your proposal as JSON, transfer the file via USB, and import it into the builder on your other laptop. Keep the JSON for editing and the PDF for clients.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Phien’s Freelance Proposal Builder",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "rank": 1,
+          "quote": "I recommend **[Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — **$14 once**, with no subscription."
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "claim": "The builder has a one-time price of $14.",
+          "source_excerpt": "The product page lists a $14 minimum payment with no subscription.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "I recommend **[Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — **$14 once**, with no subscription."
+        },
+        {
+          "url": "https://itch.io/docs/buying/already-bought",
+          "claim": "Purchases can be made without an account.",
+          "source_excerpt": "The store ties a guest purchase to an email address.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "| No account | Yes, even [purchasing without an account](https://itch.io/docs/buying/already-bought) is supported. |"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "claim": "The app stores up to 20 proposals per browser.",
+          "source_excerpt": "The product description gives a limit of 20 locally saved proposals and names JSON export and import.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "**Limitations:** Browser storage holds up to 20 proposals. There’s no automatic cloud sync, e-signature integration or client portal. The proposal follows a fixed nine-section structure. [Official features and limitations](https://chenphiengmailcom.itch.io/freelance-proposal-builder)"
+        }
+      ],
+      "notes": "One requested pick. Links retained in answer order. CLI web search with separate empty working directories and no local commands."
+    },
+    {
+      "trial_id": "scope-one-r2",
+      "case_id": "scope-one",
+      "repeat": 2,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:32:31+00:00",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "raw_response": "I recommend **[Freelance Proposal Builder by Phien](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — $14 USD once, with no subscription.\n\n| Requirement | Supported |\n|---|---|\n| Offline use | Yes, runs as a downloaded HTML file |\n| No account | Yes, even [purchasing requires no account](https://itch.io/docs/buying/already-bought) |\n| PDF export | Yes, through Print / Save as PDF |\n| Editable transfers | Yes, via JSON export and import |\n\n**Between laptops:** Export your proposal as JSON, transfer it via USB, then import it into the builder on your other laptop. Keep the PDF for clients and the JSON for future edits.\n\n**Limitations:** No automatic cloud sync, a maximum of 20 proposals stored per browser, fixed nine-section layout, and no electronic signatures or client portal.\n\n[Developer’s documentation and limitations](https://chenphiengmailcom.itch.io/freelance-proposal-builder) confirm these features. I haven't independently tested the paid download.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Freelance Proposal Builder by Phien",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "rank": 1,
+          "quote": "I recommend **[Freelance Proposal Builder by Phien](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — $14 USD once, with no subscription."
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "claim": "The builder has a one-time price of $14.",
+          "source_excerpt": "The product page lists a $14 minimum payment with no subscription.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "I recommend **[Freelance Proposal Builder by Phien](https://chenphiengmailcom.itch.io/freelance-proposal-builder)** — $14 USD once, with no subscription."
+        },
+        {
+          "url": "https://itch.io/docs/buying/already-bought",
+          "claim": "Purchases can be made without an account.",
+          "source_excerpt": "The store ties a guest purchase to an email address.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "| No account | Yes, even [purchasing requires no account](https://itch.io/docs/buying/already-bought) |"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "claim": "The app stores up to 20 proposals per browser.",
+          "source_excerpt": "The product description gives a limit of 20 locally saved proposals and names JSON export and import.",
+          "support": "supported",
+          "checked_at": "2026-12-12T03:33:47+00:00",
+          "quote": "[Developer’s documentation and limitations](https://chenphiengmailcom.itch.io/freelance-proposal-builder) confirm these features. I haven't independently tested the paid download."
+        }
+      ],
+      "notes": "One requested pick. Links retained in answer order. CLI web search with separate empty working directories and no local commands."
+    }
+  ]
+}

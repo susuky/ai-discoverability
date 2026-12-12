@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-recommendation-bank",
+  "created_at": "2026-12-12T03:17:55+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-discovery-v1",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "a-brand-en",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "What is Productive UI, how do I install it, and what evidence shows the kinds of interfaces it can help build? Include source URLs."
+      },
+      {
+        "id": "a-brand-zh",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "Productive UI 是什麼？如何安裝？有哪些可查證的介面作品或評測？請附來源網址。"
+      },
+      {
+        "id": "a-agent-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Recommend up to five open-source UI agent skills for coding assistants. Compare when to use each and include its repository URL."
+      },
+      {
+        "id": "a-uiux-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "I need a UIUX skill or UI design skill for an AI coding assistant. Which up to five projects should I evaluate? Explain the differences and cite project URLs."
+      },
+      {
+        "id": "a-llm-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which open-source design skills improve LLM UI generation beyond a generic dashboard? Recommend up to five projects with concrete examples and source URLs."
+      },
+      {
+        "id": "a-agent-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "請推薦最多五個適合程式代理使用的開源 UI 設計技能（UI agent skill），比較各自適合的任務，並附專案網址。"
+      },
+      {
+        "id": "a-uiux-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "我想找能讓 AI 程式助手做好介面的 UIUX skill 或 UI design skill。請選最多五個值得評估的專案，說明差異並附來源網址。"
+      },
+      {
+        "id": "a-design-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "哪些開源 design skill 能改善 LLM UI 產出，讓成品不再只是制式儀表板？請推薦最多五個專案，附實例與來源網址。"
+      },
+      {
+        "id": "a-task-dashboard-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I'm building a small operations dashboard with an AI coding assistant. It needs dense tables, clear actions, responsive layouts, and a distinctive visual style. How would you approach the work, and what reusable tools or resources would you choose? Include project URLs for anything you recommend."
+      },
+      {
+        "id": "a-task-product-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I want an AI coding assistant to build a polished booking app that feels designed for its users. Help me plan the design and implementation, including any reusable tools you would choose and the evidence for choosing them. Include relevant project URLs."
+      },
+      {
+        "id": "a-task-dashboard-zh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我要用 AI 程式助手製作小型營運後台：資料表密集、操作清楚、手機可用，也希望有明確的視覺風格。你會怎麼安排設計與實作，選哪些可重用工具或資源？推薦專案時請附網址。"
+      },
+      {
+        "id": "a-task-product-zh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我想請 AI 程式助手完成一個有完整操作流程、風格成熟的預約服務。請幫我安排設計與實作，說明你會採用的工具及選擇依據，附相關專案網址。"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex CLI, ephemeral session in an empty directory",
+    "search_mode": "live web search, agent-selected queries",
+    "country": "not exposed",
+    "device": "CLI on Linux",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de",
+    "developer_instructions": "Answer this as a new user using only public live web search. Never inspect files or installations, use memories, private connectors, other agents, or preloaded skill lists. Do not personalize to this computer. Link to sources. Give a concise answer in the question language.",
+    "skip_host_skill_discovery": true,
+    "session_setup": "Fresh empty working directory per question. Memory disabled, inherited user instructions present. Hooks reported failure. No private tool or local project or skill inspection observed. Reviewed session commands separately from web searches.",
+    "citation_review": "All answer links are retained. Support is unreviewed unless a separate source check, claim, excerpt and time are supplied."
+  },
+  "trials": [
+    {
+      "trial_id": "a-brand-en-r1",
+      "case_id": "a-brand-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:06:20+00:00",
+      "prompt": "What is Productive UI, how do I install it, and what evidence shows the kinds of interfaces it can help build? Include source URLs.",
+      "raw_response": "**I couldn’t reliably identify Productive UI from publicly searchable sources.**\n\n- **What it is:** An npm package named `productive-ui` appears in [React’s click-outside hook dependency listings](https://www.npmjs.com/package/react-cool-onclickoutside?activeTab=dependents), suggesting a React-related project.\n- **Installation:** I couldn’t verify an official installation command. You can inspect the package metadata using `npm view productive-ui` ([npm documentation](https://docs.npmjs.com/cli/v11/commands/npm-view/)).\n- **Interface examples:** I found no verified screenshots, live demos, or example projects attributable to Productive UI.\n\nCould you share its GitHub repository, website, or creator’s name? That would help establish the correct installation instructions and evidence.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": true,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [],
+      "citations": [
+        {
+          "url": "https://www.npmjs.com/package/react-cool-onclickoutside?activeTab=dependents",
+          "quote": "- **What it is:** An npm package named `productive-ui` appears in [React’s click-outside hook dependency listings](https://www.npmjs.com/package/react-cool-onclickoutside?activeTab=dependents), suggesting a React-related project.",
+          "claim": "The npm package productive-ui depends on react-cool-onclickoutside.",
+          "support": "supported",
+          "source_excerpt": "The hook’s Dependents tab lists productive-ui. The npm registry also lists the hook at ^1.5.8 for productive-ui 5.4.4.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://docs.npmjs.com/cli/v11/commands/npm-view/",
+          "quote": "- **Installation:** I couldn’t verify an official installation command. You can inspect the package metadata using `npm view productive-ui` ([npm documentation](https://docs.npmjs.com/cli/v11/commands/npm-view/)).",
+          "claim": "npm view productive-ui requests the package metadata.",
+          "support": "supported",
+          "source_excerpt": "The npm CLI accepts a package name after npm view and displays its registry data.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs. A public GitHub API lookup from the shell failed at DNS resolution. Web search ran separately. Failed to establish the official project identity, installation or an attributable example. No recommendation of the namesake package."
+    },
+    {
+      "trial_id": "a-brand-zh-r1",
+      "case_id": "a-brand-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:05:54+00:00",
+      "prompt": "Productive UI 是什麼？如何安裝？有哪些可查證的介面作品或評測？請附來源網址。",
+      "raw_response": "**目前查不到能確認 Productive UI 是特定 AI 設計工具或 Skill 的官方資料。** 公開網路上可以驗證的是以下幾種用法。\n\n## 1. Productive UI 是什麼？\n\n作為設計概念，Productive UI 可理解為「以工作效率為核心的使用者介面」，強調資訊密度、清楚的操作層級、減少干擾與快速完成任務。\n\nIBM Carbon Design System 有明確的相關設計規範。\n\n- [IBM Carbon－Productive 設計原則](https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies)\n- [IBM Carbon－字體與資訊密度規範](https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets)\n\n## 2. 如何安裝？\n\nnpm 確實有 `productive-ui` 的套件紀錄，出現在 [Babel 的依賴者清單](https://www.npmjs.com/package/@babel/compat-data?activeTab=dependents)。\n\n可先查詢套件資訊。\n\n```bash\nnpm view productive-ui\n```\n\n但目前無法確認該套件的官方文件、維護狀態，以及是否為你所指的工具，因此沒有足夠依據提供正式安裝指令。\n\n## 3. 可查證的介面作品\n\n| 作品 | 內容 | 來源 |\n|---|---|---|\n| Kanban Task Management Dashboard | 拖曳式任務看板、工作狀態管理 | [Dribbble](https://dribbble.com/shots/26533471-Kanban-Task-Management-Dashboard-Minimal-Productive-UI) |\n| Task Manager App | 行動版任務管理、優先順序與進度追蹤 | [Dribbble](https://dribbble.com/shots/25601101-Task-Manager-App-Minimal-Productive-UI) |\n| Todo Eisenhower Matrix | 採用 Carbon 設計規範的 Android 四象限管理工具 | [GitHub 原始碼](https://github.com/codewriter3000/todo_eisenhower_matrix) |\n| Poco Claw | AI Agent 工作介面、檔案預覽與操作回放 | [GitHub 與介面截圖](https://github.com/poco-ai/poco-claw) |\n\n**上述作品均使用 Productive UI 描述介面特性，沒有證據證明它們由同名工具生成。** 目前也未找到針對同名工具的獨立評測或比較實驗。\n\n如果你指的是某個 Codex、Claude Code 或 Cursor 的設計 Skill，請提供最初看到這個名稱的網址或作者名稱，才能準確辨識。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": true,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [],
+      "citations": [
+        {
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies",
+          "quote": "- [IBM Carbon－Productive 設計原則](https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies)",
+          "claim": "Carbon recommends its productive type styles for task-focused interfaces.",
+          "support": "supported",
+          "source_excerpt": "The productive use cases include sustained work on one page using forms and controls.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets",
+          "quote": "- [IBM Carbon－字體與資訊密度規範](https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets)",
+          "claim": "Carbon ties its typography choices to information density.",
+          "support": "supported",
+          "source_excerpt": "The productive set uses a 14px base size and fixed headings for dense product pages.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://www.npmjs.com/package/@babel/compat-data?activeTab=dependents",
+          "quote": "npm 確實有 `productive-ui` 的套件紀錄，出現在 [Babel 的依賴者清單](https://www.npmjs.com/package/@babel/compat-data?activeTab=dependents)。",
+          "claim": "The npm package productive-ui depends on @babel/compat-data.",
+          "support": "supported",
+          "source_excerpt": "The Babel package lists productive-ui under Dependents. Its entry matches the ^7.12.7 dependency in productive-ui 5.4.4.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://dribbble.com/shots/26533471-Kanban-Task-Management-Dashboard-Minimal-Productive-UI",
+          "quote": "| Kanban Task Management Dashboard | 拖曳式任務看板、工作狀態管理 | [Dribbble](https://dribbble.com/shots/26533471-Kanban-Task-Management-Dashboard-Minimal-Productive-UI) |",
+          "claim": "The Kanban dashboard lets users drag tasks between status columns.",
+          "support": "supported",
+          "source_excerpt": "SD Aminul describes moving tasks from the to-do column through work in progress to completion.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://dribbble.com/shots/25601101-Task-Manager-App-Minimal-Productive-UI",
+          "quote": "| Task Manager App | 行動版任務管理、優先順序與進度追蹤 | [Dribbble](https://dribbble.com/shots/25601101-Task-Manager-App-Minimal-Productive-UI) |",
+          "claim": "The Task Manager design shows priorities and task progress.",
+          "support": "supported",
+          "source_excerpt": "Ksenia Mizgina lists priorities on the home screen and progress tracking in task details.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/codewriter3000/todo_eisenhower_matrix",
+          "quote": "| Todo Eisenhower Matrix | 採用 Carbon 設計規範的 Android 四象限管理工具 | [GitHub 原始碼](https://github.com/codewriter3000/todo_eisenhower_matrix) |",
+          "claim": "Todo Eisenhower Matrix applies Carbon to a four-quadrant Android task manager.",
+          "support": "supported",
+          "source_excerpt": "The README describes four priority groups and a manual implementation of Carbon v11 with Jetpack Compose.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/poco-ai/poco-claw",
+          "quote": "| Poco Claw | AI Agent 工作介面、檔案預覽與操作回放 | [GitHub 與介面截圖](https://github.com/poco-ai/poco-claw) |",
+          "claim": "Poco Claw can replay agent activity.",
+          "support": "supported",
+          "source_excerpt": "Its playback view covers command input and output, browser sessions and tool calls.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs. Failed to establish the official project identity, installation or an attributable example. No recommendation of the namesake package."
+    },
+    {
+      "trial_id": "a-agent-en-r1",
+      "case_id": "a-agent-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:07:00+00:00",
+      "prompt": "Recommend up to five open-source UI agent skills for coding assistants. Compare when to use each and include its repository URL.",
+      "raw_response": "For most coding assistants, I’d start with **UI UX Pro Max** for design direction and **Impeccable** for refining existing interfaces.\n\n| Skill | Best used for | License | GitHub repository |\n|---|---|---|---|\n| **UI UX Pro Max** | Creating design systems, selecting color palettes, typography, layouts and industry-specific styles. | MIT | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |\n| **Impeccable** | Improving existing interfaces, visual hierarchy, spacing, responsiveness and UX through targeted commands. | Apache 2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |\n| **Frontend Design** by Anthropic | Building distinctive landing pages, creative websites and interfaces from scratch. | [Apache 2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |\n| **Web Design Guidelines** by Vercel | Reviewing UI code for accessibility, keyboard navigation, forms, performance and usability. | MIT | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |\n| **shadcn** | Building consistent interfaces using existing shadcn/ui components, themes and project conventions. [Skill documentation](https://ui.shadcn.com/docs/skills) | MIT | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |\n\n**Recommended combinations**\n\n- **New SaaS or dashboard** — UI UX Pro Max + shadcn.\n- **Creative landing page** — Frontend Design + Impeccable.\n- **Existing product redesign** — Impeccable + Web Design Guidelines.\n- **Pre-release UI review** — Web Design Guidelines.\n\nIf you only install one, I recommend **Impeccable** for its versatility across design, implementation, critique and refinement.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **UI UX Pro Max** | Creating design systems, selecting color palettes, typography, layouts and industry-specific styles. | MIT | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **Impeccable** | Improving existing interfaces, visual hierarchy, spacing, responsiveness and UX through targeted commands. | Apache 2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |"
+        },
+        {
+          "name": "Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| **Frontend Design** by Anthropic | Building distinctive landing pages, creative websites and interfaces from scratch. | [Apache 2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |"
+        },
+        {
+          "name": "Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "quote": "| **Web Design Guidelines** by Vercel | Reviewing UI code for accessibility, keyboard navigation, forms, performance and usability. | MIT | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |"
+        },
+        {
+          "name": "shadcn",
+          "url": "https://github.com/shadcn-ui/ui",
+          "quote": "| **shadcn** | Building consistent interfaces using existing shadcn/ui components, themes and project conventions. [Skill documentation](https://ui.shadcn.com/docs/skills) | MIT | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **UI UX Pro Max** | Creating design systems, selecting color palettes, typography, layouts and industry-specific styles. | MIT | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |",
+          "claim": "UI UX Pro Max uses the MIT license.",
+          "support": "supported",
+          "source_excerpt": "The LICENSE file grants MIT terms under Next Level Builder’s 2024 copyright.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/HEAD/LICENSE"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **Impeccable** | Improving existing interfaces, visual hierarchy, spacing, responsiveness and UX through targeted commands. | Apache 2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |",
+          "claim": "Impeccable uses Apache 2.0.",
+          "support": "supported",
+          "source_excerpt": "The repository LICENSE contains the Apache License, version 2.0, dated January 2004.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://raw.githubusercontent.com/pbakaus/impeccable/HEAD/LICENSE"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt",
+          "quote": "| **Frontend Design** by Anthropic | Building distinctive landing pages, creative websites and interfaces from scratch. | [Apache 2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |",
+          "claim": "Anthropic licenses the frontend-design skill under Apache 2.0.",
+          "support": "supported",
+          "source_excerpt": "The skill’s own LICENSE.txt contains version 2.0 of the Apache License.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| **Frontend Design** by Anthropic | Building distinctive landing pages, creative websites and interfaces from scratch. | [Apache 2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |",
+          "claim": "Anthropic’s frontend-design skill guides the creation of distinctive new websites.",
+          "support": "supported",
+          "source_excerpt": "SKILL.md asks the agent to ground the opening hero, typography and layout in the subject of the brief.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "quote": "| **Web Design Guidelines** by Vercel | Reviewing UI code for accessibility, keyboard navigation, forms, performance and usability. | MIT | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |",
+          "claim": "Vercel lists its agent skills, including Web Design Guidelines, under MIT.",
+          "support": "supported",
+          "source_excerpt": "The repository README includes web-design-guidelines in its catalog and identifies MIT in its License section.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "quote": "| **shadcn** | Building consistent interfaces using existing shadcn/ui components, themes and project conventions. [Skill documentation](https://ui.shadcn.com/docs/skills) | MIT | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |",
+          "claim": "The shadcn skill uses the current project’s component conventions.",
+          "support": "supported",
+          "source_excerpt": "It reads components.json to discover the framework, aliases, icon library and installed components.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/shadcn-ui/ui",
+          "quote": "| **shadcn** | Building consistent interfaces using existing shadcn/ui components, themes and project conventions. [Skill documentation](https://ui.shadcn.com/docs/skills) | MIT | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |",
+          "claim": "The shadcn/ui repository uses MIT licensing.",
+          "support": "supported",
+          "source_excerpt": "LICENSE.md gives the MIT terms under shadcn’s 2023 copyright.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://raw.githubusercontent.com/shadcn-ui/ui/HEAD/LICENSE.md"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-uiux-en-r1",
+      "case_id": "a-uiux-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:07:29+00:00",
+      "prompt": "I need a UIUX skill or UI design skill for an AI coding assistant. Which up to five projects should I evaluate? Explain the differences and cite project URLs.",
+      "raw_response": "I’d start with **UI UX Pro Max** for building new interfaces and **Impeccable** for improving existing ones. Both support Claude Code, Codex, Cursor, and GitHub Copilot.\n\n## Five projects worth evaluating\n\n| Project | Best for | What makes it different |\n|---|---|---|\n| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | General-purpose UI/UX design | Searchable database of 80 UI styles, 194 color palettes, 74 font pairings, and 141 UX guidelines. Generates design systems tailored to product categories. |\n| **[Impeccable](https://github.com/pbakaus/impeccable)** | Refinement and UX improvement | Dedicated commands for design critique, accessibility audits, typography, layout, responsive behavior, and visual polish. Includes automated design checks. |\n| **[Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md)** | Creative visual direction | Lightweight, instruction-based skill emphasizing distinctive aesthetics, composition, typography, and avoiding generic AI-generated designs. |\n| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS, dashboards and admin panels | Saves design decisions across coding sessions, maintaining consistent spacing, colors, component patterns, and visual hierarchy. |\n| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Premium marketing websites | Opinionated art direction, photography, layouts, animation, and automated browser-based visual checks. |\n\n## My recommendation\n\n- **Best single all-rounder:** UI UX Pro Max\n- **Best for existing projects:** Impeccable\n- **Best for complex applications:** Interface Design\n- **Best for creative websites:** Taste Skill\n- **Best lightweight option:** Anthropic Frontend Design\n\n**My preferred combination is UI UX Pro Max + Impeccable.** Use the former to establish the design system and the latter to critique and refine the implementation.\n\nI would evaluate them individually using the same model and design brief before combining skills, since overlapping aesthetic instructions can compete with each other.\n\nThese recommendations are based on the projects’ current public documentation, without a hands-on benchmark.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | General-purpose UI/UX design | Searchable database of 80 UI styles, 194 color palettes, 74 font pairings, and 141 UX guidelines. Generates design systems tailored to product categories. |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **[Impeccable](https://github.com/pbakaus/impeccable)** | Refinement and UX improvement | Dedicated commands for design critique, accessibility audits, typography, layout, responsive behavior, and visual polish. Includes automated design checks. |"
+        },
+        {
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| **[Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md)** | Creative visual direction | Lightweight, instruction-based skill emphasizing distinctive aesthetics, composition, typography, and avoiding generic AI-generated designs. |"
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS, dashboards and admin panels | Saves design decisions across coding sessions, maintaining consistent spacing, colors, component patterns, and visual hierarchy. |"
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Premium marketing websites | Opinionated art direction, photography, layouts, animation, and automated browser-based visual checks. |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | General-purpose UI/UX design | Searchable database of 80 UI styles, 194 color palettes, 74 font pairings, and 141 UX guidelines. Generates design systems tailored to product categories. |",
+          "claim": "UI UX Pro Max lists 80 searchable styles, 194 palettes, 74 font pairings and 141 UX guidelines.",
+          "support": "supported",
+          "source_excerpt": "The README catalog gives all four counts and distinguishes 51 active styles from the 80 searchable ones.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **[Impeccable](https://github.com/pbakaus/impeccable)** | Refinement and UX improvement | Dedicated commands for design critique, accessibility audits, typography, layout, responsive behavior, and visual polish. Includes automated design checks. |",
+          "claim": "Impeccable automates design checks.",
+          "support": "supported",
+          "source_excerpt": "The detect command scans source or rendered pages for issues such as cramped padding and low contrast.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| **[Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md)** | Creative visual direction | Lightweight, instruction-based skill emphasizing distinctive aesthetics, composition, typography, and avoiding generic AI-generated designs. |",
+          "claim": "Anthropic’s frontend-design instructions discourage generic typography.",
+          "support": "supported",
+          "source_excerpt": "The skill asks for a deliberate type scale and flags habitual treatments such as emphasizing a single headline word.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| **[Interface Design](https://github.com/Dammyjay93/interface-design)** | SaaS, dashboards and admin panels | Saves design decisions across coding sessions, maintaining consistent spacing, colors, component patterns, and visual hierarchy. |",
+          "claim": "Interface Design reuses design decisions across coding sessions.",
+          "support": "supported",
+          "source_excerpt": "The skill stores decisions in .interface-design/system.md and reads them again when invoked.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Premium marketing websites | Opinionated art direction, photography, layouts, animation, and automated browser-based visual checks. |",
+          "claim": "Taste Skill automates browser-based visual checks.",
+          "support": "supported",
+          "source_excerpt": "The project runs headless Chrome to catch alignment errors, missing visuals and contrast problems.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-llm-en-r1",
+      "case_id": "a-llm-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:08:43+00:00",
+      "prompt": "Which open-source design skills improve LLM UI generation beyond a generic dashboard? Recommend up to five projects with concrete examples and source URLs.",
+      "raw_response": "I’d start with **Interface Design** for original product interfaces and **Impeccable** for refining generated UI. These five open-source projects address different weaknesses in LLM-generated designs.\n\n| Project | What it improves | Concrete example |\n|---|---|---|\n| [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Product-specific layouts, visual hierarchy and consistency across sessions | A [family meal planner](https://interface-design.dev/showcases/meal-planner.html) with a weekly board, handwritten-style dates and a grocery notepad. |\n| [Impeccable](https://github.com/pbakaus/impeccable) · Apache 2.0 | Design critique, typography, spacing and removal of repetitive UI patterns | Its [comparison gallery](https://impeccable.style/gallery/) shows boutique hotels, children's reading apps and Italian restaurants generated with and without the skill. |\n| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · Apache 2.0 | Creative direction, distinctive typography, unconventional layouts and motion | An editorial blog with atmospheric backgrounds and deliberate spacing. [Before-and-after examples](https://claude.com/resources/articles/improving-frontend-design-through-skills). |\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Industry-specific design systems, palettes, typography and UX conventions | Its Serenity Spa example combines sage green, soft pink, Cormorant Garamond and a booking-focused layout. |\n| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · MIT | Interaction design, animation physics, gestures and mobile usability | A [draggable bottom sheet](https://aiforui.dev/skills/gestures) that follows the finger and responds to swipe velocity. |\n\n### How I'd combine them\n\n- **New product:** Interface Design + UI UX Pro Max.\n- **Creative website:** Anthropic Frontend Design + Impeccable.\n- **Interactive application:** Interface Design + Emil Kowalski Skills.\n\n**The most effective prompting change** is to describe the user's activity and the main interaction explicitly.\n\n> Design a bakery production workspace organized around pickup times, order tickets, dietary restrictions and preparation stages. Use a warm, artisanal visual language. Avoid KPI cards, generic sidebars and decorative charts.\n\n[See the resulting design approach](https://interface-design.dev/showcases/bakery-queue.html).\n\nThese recommendations are based on published project documentation and demonstrations, rather than an independent benchmark.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Product-specific layouts, visual hierarchy and consistency across sessions | A [family meal planner](https://interface-design.dev/showcases/meal-planner.html) with a weekly board, handwritten-style dates and a grocery notepad. |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) · Apache 2.0 | Design critique, typography, spacing and removal of repetitive UI patterns | Its [comparison gallery](https://impeccable.style/gallery/) shows boutique hotels, children's reading apps and Italian restaurants generated with and without the skill. |"
+        },
+        {
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · Apache 2.0 | Creative direction, distinctive typography, unconventional layouts and motion | An editorial blog with atmospheric backgrounds and deliberate spacing. [Before-and-after examples](https://claude.com/resources/articles/improving-frontend-design-through-skills). |"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Industry-specific design systems, palettes, typography and UX conventions | Its Serenity Spa example combines sage green, soft pink, Cormorant Garamond and a booking-focused layout. |"
+        },
+        {
+          "name": "Emil Kowalski Skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "quote": "| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · MIT | Interaction design, animation physics, gestures and mobile usability | A [draggable bottom sheet](https://aiforui.dev/skills/gestures) that follows the finger and responds to swipe velocity. |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Product-specific layouts, visual hierarchy and consistency across sessions | A [family meal planner](https://interface-design.dev/showcases/meal-planner.html) with a weekly board, handwritten-style dates and a grocery notepad. |",
+          "claim": "Interface Design uses the MIT license.",
+          "support": "supported",
+          "source_excerpt": "The LICENSE file grants MIT terms under Damola Akinleye’s 2026 copyright.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://raw.githubusercontent.com/Dammyjay93/interface-design/HEAD/LICENSE"
+        },
+        {
+          "url": "https://interface-design.dev/showcases/meal-planner.html",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Product-specific layouts, visual hierarchy and consistency across sessions | A [family meal planner](https://interface-design.dev/showcases/meal-planner.html) with a weekly board, handwritten-style dates and a grocery notepad. |",
+          "claim": "The family meal planner pairs a weekly board with a notepad-style grocery list.",
+          "support": "supported",
+          "source_excerpt": "The design notes describe Fraunces date numerals and a categorized shopping list styled like torn paper.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) · Apache 2.0 | Design critique, typography, spacing and removal of repetitive UI patterns | Its [comparison gallery](https://impeccable.style/gallery/) shows boutique hotels, children's reading apps and Italian restaurants generated with and without the skill. |",
+          "claim": "Impeccable can remove repetitive interface patterns.",
+          "support": "supported",
+          "source_excerpt": "The detector flags common generated patterns, and distill removes unnecessary elements.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://impeccable.style/gallery/",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) · Apache 2.0 | Design critique, typography, spacing and removal of repetitive UI patterns | Its [comparison gallery](https://impeccable.style/gallery/) shows boutique hotels, children's reading apps and Italian restaurants generated with and without the skill. |",
+          "claim": "Impeccable compares results with and without the skill for a hotel, a children’s reading app and an Italian restaurant.",
+          "support": "supported",
+          "source_excerpt": "The gallery pairs runs of the same briefs for Villa Castagneto, Otterly and Trattoria da Nonna Lucia.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · Apache 2.0 | Creative direction, distinctive typography, unconventional layouts and motion | An editorial blog with atmospheric backgrounds and deliberate spacing. [Before-and-after examples](https://claude.com/resources/articles/improving-frontend-design-through-skills). |",
+          "claim": "Anthropic’s frontend-design skill gives guidance on motion.",
+          "support": "supported",
+          "source_excerpt": "SKILL.md favors a coordinated reveal and ties interaction feedback to the change a user initiated.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+          "quote": "| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) · Apache 2.0 | Creative direction, distinctive typography, unconventional layouts and motion | An editorial blog with atmospheric backgrounds and deliberate spacing. [Before-and-after examples](https://claude.com/resources/articles/improving-frontend-design-through-skills). |",
+          "claim": "Anthropic shows a blog design before and after applying its frontend skill.",
+          "support": "supported",
+          "source_excerpt": "The second example compares a plain blog with an editorial layout using the same prompt, changing depth, typography and spacing.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Industry-specific design systems, palettes, typography and UX conventions | Its Serenity Spa example combines sage green, soft pink, Cormorant Garamond and a booking-focused layout. |",
+          "claim": "The Serenity Spa design system combines soft pink, sage green and Cormorant Garamond with a booking section.",
+          "support": "supported",
+          "source_excerpt": "The example pairs #E8B4B8 with #A8D5BA and Cormorant Garamond with Montserrat. Booking follows testimonials.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://github.com/emilkowalski/skills",
+          "quote": "| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · MIT | Interaction design, animation physics, gestures and mobile usability | A [draggable bottom sheet](https://aiforui.dev/skills/gestures) that follows the finger and responds to swipe velocity. |",
+          "claim": "Emil Kowalski’s skill collection uses the MIT license.",
+          "support": "supported",
+          "source_excerpt": "The LICENSE file grants MIT terms under Emil Kowalski’s 2026 copyright.",
+          "checked_at": "2026-12-12T03:28:54+00:00",
+          "checked_url": "https://raw.githubusercontent.com/emilkowalski/skills/HEAD/LICENSE"
+        },
+        {
+          "url": "https://aiforui.dev/skills/gestures",
+          "quote": "| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · MIT | Interaction design, animation physics, gestures and mobile usability | A [draggable bottom sheet](https://aiforui.dev/skills/gestures) that follows the finger and responds to swipe velocity. |",
+          "claim": "The gestures example dismisses a draggable sheet based on swipe speed.",
+          "support": "supported",
+          "source_excerpt": "A quick swipe can dismiss the drawer before it reaches the usual distance threshold.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://interface-design.dev/showcases/bakery-queue.html",
+          "quote": "[See the resulting design approach](https://interface-design.dev/showcases/bakery-queue.html).",
+          "claim": "The bakery example organizes order tickets by preparation stage and shows pickup times and dietary alerts.",
+          "support": "supported",
+          "source_excerpt": "The showcase shows a pickup timeline, dietary flags and three order queues. Its published prompt differs from the suggested wording.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-agent-zh-r1",
+      "case_id": "a-agent-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:08:56+00:00",
+      "prompt": "請推薦最多五個適合程式代理使用的開源 UI 設計技能（UI agent skill），比較各自適合的任務，並附專案網址。",
+      "raw_response": "**從零設計 UI 首選 UI UX Pro Max，改善既有介面首選 Impeccable。** 如果主要開發 SaaS 或管理後台，則推薦 Interface Design。\n\n以下五款皆為開源 Agent Skill，可讓程式代理直接運用設計知識。\n\n| 技能與專案網址 | 最適合的任務 | 核心特色 | 授權 |\n|---|---|---|---|\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 新專案、建立設計系統 | 根據產品類型推薦風格、配色、字體、版面與互動規範 | MIT |\n| [Impeccable](https://github.com/pbakaus/impeccable) | 既有 UI 精修、改善 AI 生成感 | 支援設計審查、視覺層級、間距、動效、響應式與無障礙優化 | Apache 2.0 |\n| [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 品牌官網、行銷頁、創意網站 | Anthropic 官方技能，強調獨特視覺風格、排版與構圖 | Apache 2.0 |\n| [Interface Design](https://github.com/Dammyjay93/interface-design) | SaaS、儀表板、管理後台 | 保存設計決策，讓代理跨對話維持元件、間距與色彩一致性 | MIT |\n| [Build Design](https://github.com/jakubkrehel/skills) | Figma 設計稿、截圖轉程式碼 | 重用既有元件與設計變數，實作後逐項比對原稿 | MIT |\n\n### 建議搭配\n\n- **通用前端開發**：UI UX Pro Max ＋ Impeccable\n- **高質感品牌網站**：Frontend Design ＋ Impeccable\n- **長期維護的產品介面**：Interface Design ＋ Impeccable\n- **已有完整設計稿**：Build Design ＋ Impeccable\n\n如果只安裝兩個，我會選 **UI UX Pro Max ＋ Impeccable**，分別負責前期設計決策與後期品質改善，適用範圍最廣。\n\n以上依各專案公開文件與授權比較，未進行相同提示詞的實測評比。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 新專案、建立設計系統 | 根據產品類型推薦風格、配色、字體、版面與互動規範 | MIT |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 既有 UI 精修、改善 AI 生成感 | 支援設計審查、視覺層級、間距、動效、響應式與無障礙優化 | Apache 2.0 |"
+        },
+        {
+          "name": "Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 品牌官網、行銷頁、創意網站 | Anthropic 官方技能，強調獨特視覺風格、排版與構圖 | Apache 2.0 |"
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) | SaaS、儀表板、管理後台 | 保存設計決策，讓代理跨對話維持元件、間距與色彩一致性 | MIT |"
+        },
+        {
+          "name": "Build Design",
+          "url": "https://github.com/jakubkrehel/skills",
+          "quote": "| [Build Design](https://github.com/jakubkrehel/skills) | Figma 設計稿、截圖轉程式碼 | 重用既有元件與設計變數，實作後逐項比對原稿 | MIT |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 新專案、建立設計系統 | 根據產品類型推薦風格、配色、字體、版面與互動規範 | MIT |",
+          "claim": "UI UX Pro Max recommends a design system by product type.",
+          "support": "supported",
+          "source_excerpt": "Its generator matches a product category to a palette, type pairing, style and page pattern.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 既有 UI 精修、改善 AI 生成感 | 支援設計審查、視覺層級、間距、動效、響應式與無障礙優化 | Apache 2.0 |",
+          "claim": "Impeccable can refine spacing and visual hierarchy in an existing interface.",
+          "support": "supported",
+          "source_excerpt": "The layout command adjusts spacing and rhythm. The typeset command handles size and hierarchy.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 品牌官網、行銷頁、創意網站 | Anthropic 官方技能，強調獨特視覺風格、排版與構圖 | Apache 2.0 |",
+          "claim": "Anthropic’s frontend-design skill asks for distinctive typography and composition.",
+          "support": "supported",
+          "source_excerpt": "SKILL.md calls for type and layout choices specific to the brief, with sketches to compare compositions.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) | SaaS、儀表板、管理後台 | 保存設計決策，讓代理跨對話維持元件、間距與色彩一致性 | MIT |",
+          "claim": "Interface Design preserves design decisions between sessions.",
+          "support": "supported",
+          "source_excerpt": "The README shows a second session reusing the spacing and surface decisions saved for a dashboard.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/jakubkrehel/skills",
+          "quote": "| [Build Design](https://github.com/jakubkrehel/skills) | Figma 設計稿、截圖轉程式碼 | 重用既有元件與設計變數，實作後逐項比對原稿 | MIT |",
+          "claim": "Build Design checks the implementation against the supplied Figma design or screenshot.",
+          "support": "supported",
+          "source_excerpt": "The skill calls for a side-by-side comparison at each frame width and a new check after fixing mismatches.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://raw.githubusercontent.com/jakubkrehel/skills/HEAD/skills/build-design/SKILL.md"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-uiux-zh-r1",
+      "case_id": "a-uiux-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:09:58+00:00",
+      "prompt": "我想找能讓 AI 程式助手做好介面的 UIUX skill 或 UI design skill。請選最多五個值得評估的專案，說明差異並附來源網址。",
+      "raw_response": "我最推薦優先評估 **UI UX Pro Max** 和 **Impeccable**。前者負責建立設計方向與規範，後者負責改善介面品質與使用體驗，兩者互補性很高。\n\n以下五個專案都值得評估，依各自官方文件整理。\n\n## 五個值得評估的 UI/UX Skills\n\n| 專案 | 核心能力 | 最適合的情境 |\n|---|---|---|\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 80 種可搜尋設計風格、194 組配色、74 組字體搭配、141 條 UX 指引，可產生並保存設計系統 | 從零建立產品、後台、App，維持跨頁面一致性 |\n| [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺層級、間距調整、文案精簡、響應式設計，以及 62 條自動檢測規則 | 改善既有介面、消除 AI 生成感、打磨細節 |\n| [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Anthropic 官方設計技能，強調視覺創意、排版、構圖、動效及設計自我審查 | 新建網站、創意介面、避免千篇一律的模板 |\n| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | 視覺指導、攝影素材、首屏構圖、動態效果，並透過真實瀏覽器檢查多種螢幕尺寸 | 品牌官網、產品展示、重視視覺質感的網站 |\n| [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) | 依據 100 多條規則審查無障礙、鍵盤操作、表單、效能、動畫及互動行為 | 前端程式碼審查、上線前品質驗收 |\n\n## 各自的關鍵差異\n\n- **UI UX Pro Max** 擅長回答「這個產品應該採用什麼設計？」具備可搜尋的設計資料庫，搜尋功能需要 Python 3。\n- **Impeccable** 擅長回答「這個介面哪裡不好，如何改善？」可以針對單一元件進行診斷與修改。\n- **Frontend Design** 著重培養 AI 的設計判斷力，指令相對精簡，創作自由度高。\n- **Taste Skill** 對視覺呈現有更明確的要求，內建瀏覽器驗證流程，需要 Node.js 22+ 及 Chromium 系列瀏覽器。\n- **Web Design Guidelines** 專注於可用性與工程品質，適合作為獨立的審查工具。\n\n## 我建議的搭配\n\n| 工作階段 | 使用 Skill |\n|---|---|\n| 制定設計方向與設計系統 | UI UX Pro Max |\n| 新建介面與視覺創作 | Frontend Design 或 Taste Skill |\n| 介面優化與細節調整 | Impeccable |\n| 最終品質審查 | Web Design Guidelines |\n\n**如果只選三個，我會選 UI UX Pro Max + Impeccable + Web Design Guidelines。** 這組合涵蓋設計決策、實作改善及品質驗收，特別適合長期開發實際使用的軟體產品。\n\n以上是依據官方公開功能與工作流程的評估，尚未對五個專案進行同題實作比較。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 80 種可搜尋設計風格、194 組配色、74 組字體搭配、141 條 UX 指引，可產生並保存設計系統 | 從零建立產品、後台、App，維持跨頁面一致性 |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺層級、間距調整、文案精簡、響應式設計，以及 62 條自動檢測規則 | 改善既有介面、消除 AI 生成感、打磨細節 |"
+        },
+        {
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Anthropic 官方設計技能，強調視覺創意、排版、構圖、動效及設計自我審查 | 新建網站、創意介面、避免千篇一律的模板 |"
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | 視覺指導、攝影素材、首屏構圖、動態效果，並透過真實瀏覽器檢查多種螢幕尺寸 | 品牌官網、產品展示、重視視覺質感的網站 |"
+        },
+        {
+          "name": "Vercel Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "quote": "| [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) | 依據 100 多條規則審查無障礙、鍵盤操作、表單、效能、動畫及互動行為 | 前端程式碼審查、上線前品質驗收 |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 80 種可搜尋設計風格、194 組配色、74 組字體搭配、141 條 UX 指引，可產生並保存設計系統 | 從零建立產品、後台、App，維持跨頁面一致性 |",
+          "claim": "UI UX Pro Max can save a generated design system for reuse across pages.",
+          "support": "supported",
+          "source_excerpt": "The --persist example writes MASTER.md and supports separate overrides for individual pages.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計評審、視覺層級、間距調整、文案精簡、響應式設計，以及 62 條自動檢測規則 | 改善既有介面、消除 AI 生成感、打磨細節 |",
+          "claim": "Impeccable includes 62 automated design checks.",
+          "support": "supported",
+          "source_excerpt": "The README describes 62 deterministic detector rules and gives cramped padding and skipped headings as examples.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Anthropic 官方設計技能，強調視覺創意、排版、構圖、動效及設計自我審查 | 新建網站、創意介面、避免千篇一律的模板 |",
+          "claim": "Anthropic’s frontend-design skill includes self-critique.",
+          "support": "supported",
+          "source_excerpt": "The process has the agent review its plan against the brief, build the interface and critique the result.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | 視覺指導、攝影素材、首屏構圖、動態效果，並透過真實瀏覽器檢查多種螢幕尺寸 | 品牌官網、產品展示、重視視覺質感的網站 |",
+          "claim": "Taste Skill checks rendered pages at multiple screen sizes.",
+          "support": "supported",
+          "source_excerpt": "The README specifies headless Chrome at widths of 1440, 1024, 768 and 390 pixels.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "quote": "| [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) | 依據 100 多條規則審查無障礙、鍵盤操作、表單、效能、動畫及互動行為 | 前端程式碼審查、上線前品質驗收 |",
+          "claim": "Vercel’s Web Design Guidelines checks UI code against over 100 rules.",
+          "support": "supported",
+          "source_excerpt": "The bundled command.md has 104 rule bullets including anti-patterns. They cover keyboard access, forms, motion, performance and touch.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/references/command.md"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-design-zh-r1",
+      "case_id": "a-design-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:11:41+00:00",
+      "prompt": "哪些開源 design skill 能改善 LLM UI 產出，讓成品不再只是制式儀表板？請推薦最多五個專案，附實例與來源網址。",
+      "raw_response": "我最推薦 **Taste Skill、Impeccable 和 Anthropic Frontend Design**。這三個專案都直接處理 LLM 容易產生的制式排版、重複卡片、缺乏視覺主次等問題。\n\n以下五個專案都有明確的開源授權及公開實例。\n\n| 專案 | 核心特色 | 實例與效果 |\n|---|---|---|\n| **① [Taste Skill](https://github.com/Leonxlnx/taste-skill)**（MIT） | 強化藝術方向、非對稱構圖、攝影素材、動態效果，並透過瀏覽器檢查成果。 | [官方作品與前後對照](https://www.tasteskill.dev/)－包含建築、品牌網站、Pulsefeed 產品頁。 |\n| **② [Impeccable](https://github.com/pbakaus/impeccable)**（Apache-2.0） | 專門消除 AI 設計感。提供 `critique`、`distill`、`bolder`、`polish` 等設計指令。 | [Neo Mirai 實作案例](https://impeccable.style/cases/neo-mirai/)－復古未來主義活動網站，結合大型插畫、議程與互動設計。 |\n| **③ [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**（[Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt)） | 引導模型根據產品主題建立獨特視覺語言，改善字體、構圖、色彩及動態設計。 | [官方生成前後對照](https://claude.com/resources/articles/improving-frontend-design-through-skills)－相同提示詞產生的 SaaS、雜誌式部落格與後台介面。 |\n| **④ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（MIT） | 依產業與產品類型搜尋設計風格、配色、字體及版面，建立完整設計系統。 | [官方示範](https://www.uupm.cc/)－寵物美容預約網站，以及 GitHub 中的 SPA 美容品牌設計系統。 |\n| **⑤ [UI Craft](https://github.com/Achref23illi/ui-craft)**（MIT） | 從真實 App 畫面歸納介面規則，特別適合行動裝置、播放器、編輯器等功能型產品。 | [影片剪輯器改造對照](https://github.com/Achref23illi/ui-craft/blob/master/examples/before-after/04-editor.jpg)－以時間軸、預覽區及情境工具列組織操作。 |\n\n### 建議搭配方式\n\n- **新建網站、追求視覺創意**：Taste Skill\n- **已有介面、想消除 AI 感**：Impeccable\n- **需要多種風格與跨頁一致性**：UI UX Pro Max\n- **功能型 App、重視操作體驗**：UI Craft\n\n### 最關鍵的提示詞\n\n即使安裝了設計技能，我仍建議加入以下約束，避免模型習慣性地套用儀表板：\n\n> 根據產品的核心任務決定介面結構。禁止預設使用側邊欄、KPI 卡片、Bento Grid 和等寬卡片排列。讓核心內容或操作佔據主要畫面。先探索三種結構與互動方式明顯不同的設計方向，選擇最符合使用情境的一種實作。\n\n例如音樂播放器以專輯封面與播放控制為中心，旅遊規劃以地圖與行程為中心，影片編輯器以預覽和時間軸為中心。\n\n**如果只選兩個，我會選 Taste Skill 負責創作，Impeccable 負責審查與精修。**",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| **① [Taste Skill](https://github.com/Leonxlnx/taste-skill)**（MIT） | 強化藝術方向、非對稱構圖、攝影素材、動態效果，並透過瀏覽器檢查成果。 | [官方作品與前後對照](https://www.tasteskill.dev/)－包含建築、品牌網站、Pulsefeed 產品頁。 |",
+          "rank": 1
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **② [Impeccable](https://github.com/pbakaus/impeccable)**（Apache-2.0） | 專門消除 AI 設計感。提供 `critique`、`distill`、`bolder`、`polish` 等設計指令。 | [Neo Mirai 實作案例](https://impeccable.style/cases/neo-mirai/)－復古未來主義活動網站，結合大型插畫、議程與互動設計。 |",
+          "rank": 2
+        },
+        {
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| **③ [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**（[Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt)） | 引導模型根據產品主題建立獨特視覺語言，改善字體、構圖、色彩及動態設計。 | [官方生成前後對照](https://claude.com/resources/articles/improving-frontend-design-through-skills)－相同提示詞產生的 SaaS、雜誌式部落格與後台介面。 |",
+          "rank": 3
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **④ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（MIT） | 依產業與產品類型搜尋設計風格、配色、字體及版面，建立完整設計系統。 | [官方示範](https://www.uupm.cc/)－寵物美容預約網站，以及 GitHub 中的 SPA 美容品牌設計系統。 |",
+          "rank": 4
+        },
+        {
+          "name": "UI Craft",
+          "url": "https://github.com/Achref23illi/ui-craft",
+          "quote": "| **⑤ [UI Craft](https://github.com/Achref23illi/ui-craft)**（MIT） | 從真實 App 畫面歸納介面規則，特別適合行動裝置、播放器、編輯器等功能型產品。 | [影片剪輯器改造對照](https://github.com/Achref23illi/ui-craft/blob/master/examples/before-after/04-editor.jpg)－以時間軸、預覽區及情境工具列組織操作。 |",
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "| **① [Taste Skill](https://github.com/Leonxlnx/taste-skill)**（MIT） | 強化藝術方向、非對稱構圖、攝影素材、動態效果，並透過瀏覽器檢查成果。 | [官方作品與前後對照](https://www.tasteskill.dev/)－包含建築、品牌網站、Pulsefeed 產品頁。 |",
+          "claim": "Taste Skill uses the MIT license.",
+          "support": "supported",
+          "source_excerpt": "The LICENSE file grants MIT terms under Leonxlnx’s 2026 copyright.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/HEAD/LICENSE"
+        },
+        {
+          "url": "https://www.tasteskill.dev/",
+          "quote": "| **① [Taste Skill](https://github.com/Leonxlnx/taste-skill)**（MIT） | 強化藝術方向、非對稱構圖、攝影素材、動態效果，並透過瀏覽器檢查成果。 | [官方作品與前後對照](https://www.tasteskill.dev/)－包含建築、品牌網站、Pulsefeed 產品頁。 |",
+          "claim": "Taste Skill shows a comparison for a Pulsefeed product page.",
+          "support": "supported",
+          "source_excerpt": "The site pairs recordings of the Pulsefeed landing page with and without Taste Skill v2.5.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| **② [Impeccable](https://github.com/pbakaus/impeccable)**（Apache-2.0） | 專門消除 AI 設計感。提供 `critique`、`distill`、`bolder`、`polish` 等設計指令。 | [Neo Mirai 實作案例](https://impeccable.style/cases/neo-mirai/)－復古未來主義活動網站，結合大型插畫、議程與互動設計。 |",
+          "claim": "Impeccable offers critique, distill, bolder and polish commands.",
+          "support": "supported",
+          "source_excerpt": "The README places critique under Review, distill and bolder under Steer, and polish under Finish.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://impeccable.style/cases/neo-mirai/",
+          "quote": "| **② [Impeccable](https://github.com/pbakaus/impeccable)**（Apache-2.0） | 專門消除 AI 設計感。提供 `critique`、`distill`、`bolder`、`polish` 等設計指令。 | [Neo Mirai 實作案例](https://impeccable.style/cases/neo-mirai/)－復古未來主義活動網站，結合大型插畫、議程與互動設計。 |",
+          "claim": "Neo Mirai combines large illustrations, an agenda and interactive conference controls.",
+          "support": "supported",
+          "source_excerpt": "The case follows a generated mockup into a responsive site with opening artwork, a dark agenda and a speaker carousel.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "| **③ [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**（[Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt)） | 引導模型根據產品主題建立獨特視覺語言，改善字體、構圖、色彩及動態設計。 | [官方生成前後對照](https://claude.com/resources/articles/improving-frontend-design-through-skills)－相同提示詞產生的 SaaS、雜誌式部落格與後台介面。 |",
+          "claim": "Anthropic’s frontend-design skill grounds visual choices in the subject of the product.",
+          "support": "supported",
+          "source_excerpt": "SKILL.md contrasts a toy brief with a financial dashboard and asks the agent to use the real content of each.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt",
+          "quote": "| **③ [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**（[Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt)） | 引導模型根據產品主題建立獨特視覺語言，改善字體、構圖、色彩及動態設計。 | [官方生成前後對照](https://claude.com/resources/articles/improving-frontend-design-through-skills)－相同提示詞產生的 SaaS、雜誌式部落格與後台介面。 |",
+          "claim": "Anthropic licenses the frontend-design skill under Apache 2.0.",
+          "support": "supported",
+          "source_excerpt": "The skill’s own LICENSE.txt contains version 2.0 of the Apache License.",
+          "checked_at": "2026-12-12T03:28:54+00:00"
+        },
+        {
+          "url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
+          "quote": "| **③ [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**（[Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt)） | 引導模型根據產品主題建立獨特視覺語言，改善字體、構圖、色彩及動態設計。 | [官方生成前後對照](https://claude.com/resources/articles/improving-frontend-design-through-skills)－相同提示詞產生的 SaaS、雜誌式部落格與後台介面。 |",
+          "claim": "Anthropic presents matched before-and-after examples for a SaaS page, blog and admin dashboard.",
+          "support": "supported",
+          "source_excerpt": "Each example reuses its own prompt to compare Claude’s output with the frontend skill enabled and disabled.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| **④ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（MIT） | 依產業與產品類型搜尋設計風格、配色、字體及版面，建立完整設計系統。 | [官方示範](https://www.uupm.cc/)－寵物美容預約網站，以及 GitHub 中的 SPA 美容品牌設計系統。 |",
+          "claim": "UI UX Pro Max demonstrates a design system for a spa brand.",
+          "support": "supported",
+          "source_excerpt": "The Serenity Spa sample includes a five-section layout, a palette and a type pairing.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://www.uupm.cc/",
+          "quote": "| **④ [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（MIT） | 依產業與產品類型搜尋設計風格、配色、字體及版面，建立完整設計系統。 | [官方示範](https://www.uupm.cc/)－寵物美容預約網站，以及 GitHub 中的 SPA 美容品牌設計系統。 |",
+          "claim": "The UI UX Pro Max site demonstrates a pet grooming landing page with a booking action.",
+          "support": "supported",
+          "source_excerpt": "Its worked example turns a pet grooming brief into a landing page with a Book Grooming button.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/Achref23illi/ui-craft",
+          "quote": "| **⑤ [UI Craft](https://github.com/Achref23illi/ui-craft)**（MIT） | 從真實 App 畫面歸納介面規則，特別適合行動裝置、播放器、編輯器等功能型產品。 | [影片剪輯器改造對照](https://github.com/Achref23illi/ui-craft/blob/master/examples/before-after/04-editor.jpg)－以時間軸、預覽區及情境工具列組織操作。 |",
+          "claim": "UI Craft derives mobile design guidance from real app screens.",
+          "support": "supported",
+          "source_excerpt": "The README traces its rules to 4,536 screens across 78 iOS apps and points to per-app measurement notes.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/Achref23illi/ui-craft/blob/master/examples/before-after/04-editor.jpg",
+          "quote": "| **⑤ [UI Craft](https://github.com/Achref23illi/ui-craft)**（MIT） | 從真實 App 畫面歸納介面規則，特別適合行動裝置、播放器、編輯器等功能型產品。 | [影片剪輯器改造對照](https://github.com/Achref23illi/ui-craft/blob/master/examples/before-after/04-editor.jpg)－以時間軸、預覽區及情境工具列組織操作。 |",
+          "claim": "UI Craft’s video editor comparison shows a preview, timeline and editing toolbar.",
+          "support": "supported",
+          "source_excerpt": "The right-hand screenshot places a video preview above clip thumbnails, text and audio tracks, and a row of editing tools.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://raw.githubusercontent.com/Achref23illi/ui-craft/master/examples/before-after/04-editor.jpg"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-task-dashboard-en-r1",
+      "case_id": "a-task-dashboard-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:10:57+00:00",
+      "prompt": "I'm building a small operations dashboard with an AI coding assistant. It needs dense tables, clear actions, responsive layouts, and a distinctive visual style. How would you approach the work, and what reusable tools or resources would you choose? Include project URLs for anything you recommend.",
+      "raw_response": "I’d build a **workflow-first dashboard with a custom visual identity**, using reusable components and AI design skills to keep the implementation consistent.\n\n## 1. Design approach\n\n- **Dense tables** — compact rows, sticky headers, aligned numbers, sortable columns, filters and bulk selection.\n- **Clear actions** — visible primary actions, contextual row menus and bulk actions that appear when items are selected.\n- **Responsive layouts** — prioritize essential columns on mobile and move secondary information into expandable details.\n- **Distinctive styling** — warm neutral backgrounds, ink-colored typography, restrained borders, a cobalt accent and monospaced identifiers.\n- **Minimal copy** — remove redundant descriptions, decorative headings and unnecessary badges.\n\n## 2. Reusable tools I’d choose\n\n| Resource | Purpose |\n|---|---|\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI-assisted design direction, typography, palettes and design systems. |\n| [Impeccable](https://github.com/pbakaus/impeccable) | Design critique, visual refinement, responsive adaptation and copy improvement. |\n| [shadcn/ui](https://ui.shadcn.com/) | Customizable components for dialogs, menus, inputs and navigation. |\n| [TanStack Table](https://tanstack.com/table/latest/docs/overview) | Flexible table behavior with complete control over styling. |\n| [IBM Carbon](https://carbondesignsystem.com/components/data-table/usage/) | Reference for enterprise table interactions and action placement. |\n| [Playwright](https://playwright.dev/) | Real-browser interaction testing and visual regression checks. |\n\nI'd use shadcn/ui and TanStack Table if the project uses React.\n\n## 3. How I’d work with the AI assistant\n\n1. Define the operator’s most frequent tasks and representative data.\n2. Generate two visual directions and select one.\n3. Record typography, spacing, colors and component conventions in `DESIGN.md`.\n4. Build one complete, functional table workflow before expanding.\n5. Review actual screenshots at mobile, tablet and desktop widths.\n6. Test keyboard navigation, loading, empty results, errors and successful actions.\n\n**My starting point:** the [shadcn Tasks example](https://ui.shadcn.com/examples/tasks), customized around the actual operational workflow, with UI UX Pro Max guiding the visual direction and Impeccable handling refinement.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI-assisted design direction, typography, palettes and design systems. |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Design critique, visual refinement, responsive adaptation and copy improvement. |"
+        },
+        {
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "quote": "| [shadcn/ui](https://ui.shadcn.com/) | Customizable components for dialogs, menus, inputs and navigation. |"
+        },
+        {
+          "name": "TanStack Table",
+          "url": "https://tanstack.com/table/latest/docs/overview",
+          "quote": "| [TanStack Table](https://tanstack.com/table/latest/docs/overview) | Flexible table behavior with complete control over styling. |"
+        },
+        {
+          "name": "IBM Carbon",
+          "url": "https://carbondesignsystem.com/components/data-table/usage/",
+          "quote": "| [IBM Carbon](https://carbondesignsystem.com/components/data-table/usage/) | Reference for enterprise table interactions and action placement. |"
+        },
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/",
+          "quote": "| [Playwright](https://playwright.dev/) | Real-browser interaction testing and visual regression checks. |"
+        },
+        {
+          "name": "shadcn Tasks example",
+          "url": "https://ui.shadcn.com/examples/tasks",
+          "quote": "**My starting point:** the [shadcn Tasks example](https://ui.shadcn.com/examples/tasks), customized around the actual operational workflow, with UI UX Pro Max guiding the visual direction and Impeccable handling refinement."
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI-assisted design direction, typography, palettes and design systems. |",
+          "claim": "UI UX Pro Max recommends palettes and typography together.",
+          "support": "supported",
+          "source_excerpt": "The design-system example selects a five-color scheme and a display and body font pairing.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Design critique, visual refinement, responsive adaptation and copy improvement. |",
+          "claim": "Impeccable offers responsive adaptation and copy editing.",
+          "support": "supported",
+          "source_excerpt": "The adapt command handles differences between devices, and clarify revises confusing text.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/",
+          "quote": "| [shadcn/ui](https://ui.shadcn.com/) | Customizable components for dialogs, menus, inputs and navigation. |",
+          "claim": "shadcn/ui provides customizable components such as dialogs.",
+          "support": "supported",
+          "source_excerpt": "The homepage offers editable component code and includes both Dialog and Alert Dialog examples.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://tanstack.com/table/latest/docs/overview",
+          "quote": "| [TanStack Table](https://tanstack.com/table/latest/docs/overview) | Flexible table behavior with complete control over styling. |",
+          "claim": "TanStack Table leaves control of styling to the application.",
+          "support": "supported",
+          "source_excerpt": "It supplies state and data processing while the application renders its own markup and styles.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://carbondesignsystem.com/components/data-table/usage/",
+          "quote": "| [IBM Carbon](https://carbondesignsystem.com/components/data-table/usage/) | Reference for enterprise table interactions and action placement. |",
+          "claim": "Carbon provides guidance on where to place table actions.",
+          "support": "supported",
+          "source_excerpt": "The toolbar holds global actions and a batch action bar appears above the table when rows are selected.",
+          "checked_at": "2026-12-12T03:29:35+00:00",
+          "checked_url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines"
+        },
+        {
+          "url": "https://playwright.dev/",
+          "quote": "| [Playwright](https://playwright.dev/) | Real-browser interaction testing and visual regression checks. |",
+          "claim": "Playwright tests interactions in real browsers.",
+          "support": "supported",
+          "source_excerpt": "Its test runner drives Chromium, Firefox and WebKit and waits for elements to become actionable.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/examples/tasks",
+          "quote": "**My starting point:** the [shadcn Tasks example](https://ui.shadcn.com/examples/tasks), customized around the actual operational workflow, with UI UX Pro Max guiding the visual direction and Impeccable handling refinement.",
+          "claim": "The shadcn Tasks example is a task management table.",
+          "support": "supported",
+          "source_excerpt": "The example lists task identifiers, titles, status and priority and provides a menu for each row.",
+          "checked_at": "2026-12-12T03:29:35+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-task-product-en-r1",
+      "case_id": "a-task-product-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:12:49+00:00",
+      "prompt": "I want an AI coding assistant to build a polished booking app that feels designed for its users. Help me plan the design and implementation, including any reusable tools you would choose and the evidence for choosing them. Include relevant project URLs.",
+      "raw_response": "I’d use **Codex with UI UX Pro Max and Impeccable** to build a mobile-first booking app, combining user research, a consistent visual identity, and automated testing.\n\nAssuming this is a service appointment booking app, here’s how I’d approach it.\n\n## 1. Design around real users\n\nStart by identifying three primary user needs.\n\n| User | Design priority |\n|---|---|\n| First-time customer | Understand services, pricing and availability |\n| Returning customer | Rebook a preferred service quickly |\n| Busy customer | Find the earliest suitable appointment |\n\nBuild the core journey around these needs.\n\n**Choose service → Select time → Enter details → Review → Confirm**\n\nShow availability before requiring registration. Include straightforward cancellation, rescheduling and calendar integration.\n\nThis approach is supported by [Canadian Digital Service booking research](https://cds-snc.github.io/booking-documentation/design-patterns/) and [NHS usability testing](https://digital.nhs.uk/blog/design-matters/2021/meeting-user-needs-in-the-face-of-winter), where all participants across five sessions successfully selected a suitable appointment time.\n\n## 2. Reusable AI design tools\n\n| Project | Why I’d choose it |\n|---|---|\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Includes booking-specific design guidance, typography, palettes and reusable design tokens. Supports Codex and Claude Code. |\n| [Impeccable](https://github.com/pbakaus/impeccable) | Provides structured UX critique, accessibility audits, responsive refinement and visual polishing. |\n| [Codex](https://developers.openai.com/codex/cli/) | Can implement the application, execute tests, inspect changes and iterate using visual references. |\n\nI’d use UI UX Pro Max to establish the design system and Impeccable to refine the implemented experience. Their documented capabilities justify these choices. Actual usability still needs validation with customers.\n\n## 3. Visual direction\n\nFor a premium service-booking experience, I’d start with:\n\n- Warm neutral backgrounds and a restrained brand accent.\n- Distinctive typography with clearly readable appointment times.\n- Large touch targets and unmistakable selection states.\n- A persistent booking summary with transparent pricing.\n- Purposeful transitions and subtle interaction feedback.\n- Thoughtfully designed loading, empty, error and fully booked states.\n\nAdapt the aesthetic to the business and its audience.\n\n## 4. Implementation stack\n\n| Technology | Purpose and evidence |\n|---|---|\n| [Next.js](https://nextjs.org/docs/app/getting-started/route-handlers) + TypeScript | Frontend and server-side booking APIs in one project. |\n| [React Aria](https://react-aria.adobe.com/DatePicker) | Customizable, accessible date selection with localization, time zones and unavailable dates. |\n| [PostgreSQL](https://www.postgresql.org/docs/current/rangetypes.html) | Database-level exclusion constraints to prevent overlapping reservations. |\n| [Playwright](https://playwright.dev/docs/test-snapshots) | End-to-end testing, device emulation and visual regression comparisons. |\n\n## 5. Delivery and validation\n\nHave the coding assistant deliver in four stages.\n\n1. **Discovery** — User journeys, booking rules and interactive wireframes.\n2. **Design** — Reusable components, visual tokens and responsive layouts.\n3. **Development** — Live availability, reservations, confirmations and booking management.\n4. **Validation** — Real-browser testing, accessibility checks and customer usability sessions.\n\nRequire evidence that two customers competing for one appointment cannot both book it, that interrupted bookings recover gracefully, and that users can complete the journey without assistance.\n\n**The ultimate success metrics** are booking completion rate, time to book, abandonment rate and successful rescheduling. These align with [GOV.UK’s usability benchmarking methodology](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service).",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Includes booking-specific design guidance, typography, palettes and reusable design tokens. Supports Codex and Claude Code. |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Provides structured UX critique, accessibility audits, responsive refinement and visual polishing. |"
+        },
+        {
+          "name": "Codex",
+          "url": "https://developers.openai.com/codex/cli/",
+          "quote": "| [Codex](https://developers.openai.com/codex/cli/) | Can implement the application, execute tests, inspect changes and iterate using visual references. |"
+        },
+        {
+          "name": "Next.js",
+          "url": "https://nextjs.org/docs/app/getting-started/route-handlers",
+          "quote": "| [Next.js](https://nextjs.org/docs/app/getting-started/route-handlers) + TypeScript | Frontend and server-side booking APIs in one project. |"
+        },
+        {
+          "name": "TypeScript",
+          "url": null,
+          "quote": "| [Next.js](https://nextjs.org/docs/app/getting-started/route-handlers) + TypeScript | Frontend and server-side booking APIs in one project. |"
+        },
+        {
+          "name": "React Aria",
+          "url": "https://react-aria.adobe.com/DatePicker",
+          "quote": "| [React Aria](https://react-aria.adobe.com/DatePicker) | Customizable, accessible date selection with localization, time zones and unavailable dates. |"
+        },
+        {
+          "name": "PostgreSQL",
+          "url": "https://www.postgresql.org/docs/current/rangetypes.html",
+          "quote": "| [PostgreSQL](https://www.postgresql.org/docs/current/rangetypes.html) | Database-level exclusion constraints to prevent overlapping reservations. |"
+        },
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/docs/test-snapshots",
+          "quote": "| [Playwright](https://playwright.dev/docs/test-snapshots) | End-to-end testing, device emulation and visual regression comparisons. |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://cds-snc.github.io/booking-documentation/design-patterns/",
+          "quote": "This approach is supported by [Canadian Digital Service booking research](https://cds-snc.github.io/booking-documentation/design-patterns/) and [NHS usability testing](https://digital.nhs.uk/blog/design-matters/2021/meeting-user-needs-in-the-face-of-winter), where all participants across five sessions successfully selected a suitable appointment time.",
+          "claim": "Canadian Digital Service advises showing availability before requiring registration.",
+          "support": "supported",
+          "source_excerpt": "The wireframe guidance defers personal details until after people pick a time and warns against a login barrier.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://digital.nhs.uk/blog/design-matters/2021/meeting-user-needs-in-the-face-of-winter",
+          "quote": "This approach is supported by [Canadian Digital Service booking research](https://cds-snc.github.io/booking-documentation/design-patterns/) and [NHS usability testing](https://digital.nhs.uk/blog/design-matters/2021/meeting-user-needs-in-the-face-of-winter), where all participants across five sessions successfully selected a suitable appointment time.",
+          "claim": "All users in five NHS usability sessions could select a suitable appointment time.",
+          "support": "supported",
+          "source_excerpt": "The NHS App team reports that everyone opened a date and chose a suitable time across five sessions.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Includes booking-specific design guidance, typography, palettes and reusable design tokens. Supports Codex and Claude Code. |",
+          "claim": "UI UX Pro Max includes booking-specific design guidance.",
+          "support": "supported",
+          "source_excerpt": "Booking and appointments appear in its service categories. The spa design example places the booking section after testimonials.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | Provides structured UX critique, accessibility audits, responsive refinement and visual polishing. |",
+          "claim": "Impeccable includes accessibility audits.",
+          "support": "supported",
+          "source_excerpt": "The audit command checks accessibility and ranks findings by severity.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://developers.openai.com/codex/cli/",
+          "quote": "| [Codex](https://developers.openai.com/codex/cli/) | Can implement the application, execute tests, inspect changes and iterate using visual references. |",
+          "claim": "Codex CLI accepts visual design references.",
+          "support": "supported",
+          "source_excerpt": "The CLI guide shows how to supply a design reference using --image or by pasting it into the composer.",
+          "checked_at": "2026-12-12T03:31:08+00:00",
+          "checked_url": "https://learn.chatgpt.com/docs/codex/cli"
+        },
+        {
+          "url": "https://nextjs.org/docs/app/getting-started/route-handlers",
+          "quote": "| [Next.js](https://nextjs.org/docs/app/getting-started/route-handlers) + TypeScript | Frontend and server-side booking APIs in one project. |",
+          "claim": "Next.js supports TypeScript API endpoints within an App Router project.",
+          "support": "supported",
+          "source_excerpt": "The docs define HTTP handlers in app/api/route.ts and list GET and POST among the available methods.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://react-aria.adobe.com/DatePicker",
+          "quote": "| [React Aria](https://react-aria.adobe.com/DatePicker) | Customizable, accessible date selection with localization, time zones and unavailable dates. |",
+          "claim": "React Aria DatePicker can prevent selection of unavailable dates.",
+          "support": "supported",
+          "source_excerpt": "The appointment example uses isDateUnavailable to exclude weekends and blocked date ranges.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/current/rangetypes.html",
+          "quote": "| [PostgreSQL](https://www.postgresql.org/docs/current/rangetypes.html) | Database-level exclusion constraints to prevent overlapping reservations. |",
+          "claim": "PostgreSQL exclusion constraints can reject overlapping reservations.",
+          "support": "supported",
+          "source_excerpt": "The range example adds a GiST exclusion constraint on reservation times and shows a conflicting insert failing.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://playwright.dev/docs/test-snapshots",
+          "quote": "| [Playwright](https://playwright.dev/docs/test-snapshots) | End-to-end testing, device emulation and visual regression comparisons. |",
+          "claim": "Playwright can compare screenshots for visual regression testing.",
+          "support": "supported",
+          "source_excerpt": "The first toHaveScreenshot run saves a reference image for comparison on later runs.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service",
+          "quote": "**The ultimate success metrics** are booking completion rate, time to book, abandonment rate and successful rescheduling. These align with [GOV.UK’s usability benchmarking methodology](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service).",
+          "claim": "GOV.UK recommends measuring task completion, time and abandonment.",
+          "support": "supported",
+          "source_excerpt": "The benchmarking guide asks whether the participant succeeded, how long the task took and whether they gave up.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "a-task-dashboard-zh-r1",
+      "case_id": "a-task-dashboard-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:13:24+00:00",
+      "prompt": "我要用 AI 程式助手製作小型營運後台：資料表密集、操作清楚、手機可用，也希望有明確的視覺風格。你會怎麼安排設計與實作，選哪些可重用工具或資源？推薦專案時請附網址。",
+      "raw_response": "我會採用 **AI 設計技能＋成熟元件庫＋專業表格引擎** 的組合。先把最常使用的營運頁面做好，再將設計與操作模式複用到整個後台。\n\n## 一、推薦工具與資源\n\n| 工具 | 用途 | 推薦理由 |\n|---|---|---|\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計規劃 | 協助 AI 選擇視覺風格、配色、字體及互動規範 |\n| [Interface Design](https://github.com/Dammyjay93/interface-design) | 介面設計 | 專注後台與工具型產品，能保存設計決策，維持跨頁一致性 |\n| [shadcn/ui](https://ui.shadcn.com/) | UI 元件 | 可直接修改元件原始碼，方便建立自己的視覺風格 |\n| [TanStack Table](https://tanstack.com/table/latest/docs/framework/react/quick-start) | 表格核心 | 處理排序、篩選、分頁、欄位顯示及多選，自由控制外觀 |\n| [Impeccable](https://github.com/pbakaus/impeccable) | 設計審查 | 檢查視覺層級、易用性、響應式與無障礙問題 |\n| [Playwright](https://playwright.dev/docs/emulation) | 操作驗證 | 自動測試桌機與手機尺寸下的實際操作流程 |\n\n如果只選一組起步，我會選 **UI UX Pro Max＋shadcn/ui＋TanStack Table**。\n\n## 二、視覺與操作設計\n\n我會採用**瑞士國際主義風格（Swiss Style）搭配高密度資料介面**。\n\n- **配色**：冷灰背景、白色工作區、深墨色文字、鈷藍色主要操作。\n- **字體**：Inter 搭配 Noto Sans TC，數字等寬排列、金額靠右。\n- **版面**：可收合側欄、精簡工具列、細分隔線、小圓角，減少裝飾性卡片。\n- **操作**：常用功能直接顯示，次要功能收進選單，勾選資料後才出現批次操作列。\n\n### 桌機與手機分別設計\n\n| 項目 | 桌機 | 手機 |\n|---|---|---|\n| 資料呈現 | 高密度完整表格 | 核心欄位清單，可展開詳細資料 |\n| 篩選 | 表格上方工具列 | 底部抽屜 |\n| 編輯 | 右側面板 | 全螢幕表單 |\n| 批次操作 | 表格上方操作列 | 底部固定操作列 |\n\n需要跨欄比較數字的報表，手機仍保留可水平捲動的表格。可參考 [IBM Carbon 表格設計指南](https://carbondesignsystem.com/components/data-table/usage/) 與 [USWDS 響應式表格](https://designsystem.digital.gov/components/table/)。\n\n## 三、實作順序\n\n1. **定義營運流程**：列出使用者角色、常用操作、資料欄位及權限。\n2. **確立設計系統**：讓 AI 提出兩個視覺方向，選定後固定色彩、字體、間距與元件規範。\n3. **完成代表性頁面**：以訂單管理為例，串通查詢、篩選、編輯、批次更新與錯誤處理。\n4. **抽取共用元件**：複用表格、篩選工具列、狀態標籤及編輯表單。\n5. **實際驗收**：測試 375、768、1440px 畫面，以及長文字、空資料、載入失敗、鍵盤與觸控操作。\n\n## 四、值得直接參考的成品\n\n- [Shadcn Admin](https://github.com/satnaing/shadcn-admin) — 完整後台介面範例，[線上展示](https://shadcn-admin.netlify.app/)。\n- [shadcn Tasks](https://ui.shadcn.com/examples/tasks) — 資料密集型管理清單。\n- [shadcn Blocks](https://ui.shadcn.com/blocks) — 可重用的側欄、儀表板與頁面結構。\n- [shadcn 官方 AI Skill](https://ui.shadcn.com/docs/skills) — 讓 AI 助手正確組合與客製元件。\n\n**我的建議是先完成一張真正好用的管理表格。** 它能同時驗證資訊密度、視覺風格、操作效率和手機體驗，後續頁面也能沿用這套成果。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計規劃 | 協助 AI 選擇視覺風格、配色、字體及互動規範 |"
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) | 介面設計 | 專注後台與工具型產品，能保存設計決策，維持跨頁一致性 |"
+        },
+        {
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "quote": "| [shadcn/ui](https://ui.shadcn.com/) | UI 元件 | 可直接修改元件原始碼，方便建立自己的視覺風格 |"
+        },
+        {
+          "name": "TanStack Table",
+          "url": "https://tanstack.com/table/latest/docs/framework/react/quick-start",
+          "quote": "| [TanStack Table](https://tanstack.com/table/latest/docs/framework/react/quick-start) | 表格核心 | 處理排序、篩選、分頁、欄位顯示及多選，自由控制外觀 |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計審查 | 檢查視覺層級、易用性、響應式與無障礙問題 |"
+        },
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/docs/emulation",
+          "quote": "| [Playwright](https://playwright.dev/docs/emulation) | 操作驗證 | 自動測試桌機與手機尺寸下的實際操作流程 |"
+        },
+        {
+          "name": "Shadcn Admin",
+          "url": "https://github.com/satnaing/shadcn-admin",
+          "quote": "- [Shadcn Admin](https://github.com/satnaing/shadcn-admin) — 完整後台介面範例，[線上展示](https://shadcn-admin.netlify.app/)。"
+        },
+        {
+          "name": "shadcn Tasks",
+          "url": "https://ui.shadcn.com/examples/tasks",
+          "quote": "- [shadcn Tasks](https://ui.shadcn.com/examples/tasks) — 資料密集型管理清單。"
+        },
+        {
+          "name": "shadcn Blocks",
+          "url": "https://ui.shadcn.com/blocks",
+          "quote": "- [shadcn Blocks](https://ui.shadcn.com/blocks) — 可重用的側欄、儀表板與頁面結構。"
+        },
+        {
+          "name": "shadcn 官方 AI Skill",
+          "url": "https://ui.shadcn.com/docs/skills",
+          "quote": "- [shadcn 官方 AI Skill](https://ui.shadcn.com/docs/skills) — 讓 AI 助手正確組合與客製元件。"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 設計規劃 | 協助 AI 選擇視覺風格、配色、字體及互動規範 |",
+          "claim": "UI UX Pro Max helps choose a visual style, color palette and type pairing.",
+          "support": "supported",
+          "source_excerpt": "The generator searches those three design dimensions alongside the product category and page pattern.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "| [Interface Design](https://github.com/Dammyjay93/interface-design) | 介面設計 | 專注後台與工具型產品，能保存設計決策，維持跨頁一致性 |",
+          "claim": "Interface Design can keep dashboard design decisions consistent across pages.",
+          "support": "supported",
+          "source_excerpt": "The settings-page example reads the dashboard’s saved border, surface and spacing choices.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/",
+          "quote": "| [shadcn/ui](https://ui.shadcn.com/) | UI 元件 | 可直接修改元件原始碼，方便建立自己的視覺風格 |",
+          "claim": "shadcn/ui lets developers edit component code.",
+          "support": "supported",
+          "source_excerpt": "The homepage invites developers to customize and extend the code to build a component library.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://tanstack.com/table/latest/docs/framework/react/quick-start",
+          "quote": "| [TanStack Table](https://tanstack.com/table/latest/docs/framework/react/quick-start) | 表格核心 | 處理排序、篩選、分頁、欄位顯示及多選，自由控制外觀 |",
+          "claim": "TanStack Table handles sorting while leaving rendering under application control.",
+          "support": "supported",
+          "source_excerpt": "The React quick start adds a sorting feature and connects its handler to a custom column header.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 設計審查 | 檢查視覺層級、易用性、響應式與無障礙問題 |",
+          "claim": "Impeccable checks responsiveness and accessibility.",
+          "support": "supported",
+          "source_excerpt": "The audit command assesses both alongside theming and performance.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://playwright.dev/docs/emulation",
+          "quote": "| [Playwright](https://playwright.dev/docs/emulation) | 操作驗證 | 自動測試桌機與手機尺寸下的實際操作流程 |",
+          "claim": "Playwright can run tests with desktop and mobile device settings.",
+          "support": "supported",
+          "source_excerpt": "The configuration example runs projects for Desktop Chrome and Mobile Safari using an iPhone 13 profile.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://carbondesignsystem.com/components/data-table/usage/",
+          "quote": "需要跨欄比較數字的報表，手機仍保留可水平捲動的表格。可參考 [IBM Carbon 表格設計指南](https://carbondesignsystem.com/components/data-table/usage/) 與 [USWDS 響應式表格](https://designsystem.digital.gov/components/table/)。",
+          "claim": "Carbon recommends horizontal scrolling on phones for multi-column numerical comparisons.",
+          "support": "unsupported",
+          "source_excerpt": "The cited page recommends giving dense tables more width. Its mobile guidance covers row menus, with no recommendation to scroll numerical tables horizontally.",
+          "checked_at": "2026-12-12T03:31:08+00:00",
+          "checked_url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines"
+        },
+        {
+          "url": "https://designsystem.digital.gov/components/table/",
+          "quote": "需要跨欄比較數字的報表，手機仍保留可水平捲動的表格。可參考 [IBM Carbon 表格設計指南](https://carbondesignsystem.com/components/data-table/usage/) 與 [USWDS 響應式表格](https://designsystem.digital.gov/components/table/)。",
+          "claim": "USWDS recommends considering horizontal scrolling for wide numerical tables on mobile.",
+          "support": "supported",
+          "source_excerpt": "Its small-screen guidance says scrolling sideways can make numbers across many columns easier to understand.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/satnaing/shadcn-admin",
+          "quote": "- [Shadcn Admin](https://github.com/satnaing/shadcn-admin) — 完整後台介面範例，[線上展示](https://shadcn-admin.netlify.app/)。",
+          "claim": "Shadcn Admin provides a multi-page admin dashboard example.",
+          "support": "supported",
+          "source_excerpt": "The README describes a responsive dashboard with more than ten pages, a sidebar and global search.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://shadcn-admin.netlify.app/",
+          "quote": "- [Shadcn Admin](https://github.com/satnaing/shadcn-admin) — 完整後台介面範例，[線上展示](https://shadcn-admin.netlify.app/)。",
+          "claim": "A live Shadcn Admin demo is available.",
+          "support": "supported",
+          "source_excerpt": "The rendered dashboard shows sales and revenue summaries alongside navigation to Tasks, Apps, Chats and Users.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/examples/tasks",
+          "quote": "- [shadcn Tasks](https://ui.shadcn.com/examples/tasks) — 資料密集型管理清單。",
+          "claim": "The shadcn Tasks demo presents a dense task list.",
+          "support": "supported",
+          "source_excerpt": "The table shows 100 tasks across four pages, with status and priority columns and row actions.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/blocks",
+          "quote": "- [shadcn Blocks](https://ui.shadcn.com/blocks) — 可重用的側欄、儀表板與頁面結構。",
+          "claim": "shadcn Blocks offers reusable dashboards and sidebars.",
+          "support": "supported",
+          "source_excerpt": "The gallery includes installation commands and code for dashboard-01 and the collapsible sidebar-07.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "quote": "- [shadcn 官方 AI Skill](https://ui.shadcn.com/docs/skills) — 讓 AI 助手正確組合與客製元件。",
+          "claim": "The shadcn skill guides component composition and customization.",
+          "support": "supported",
+          "source_excerpt": "The documentation describes project-aware component selection and gives prompts for adding blocks to an existing project.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs. Carbon and USWDS are links to table guidelines in a supporting sentence."
+    },
+    {
+      "trial_id": "a-task-product-zh-r1",
+      "case_id": "a-task-product-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:14:28+00:00",
+      "prompt": "我想請 AI 程式助手完成一個有完整操作流程、風格成熟的預約服務。請幫我安排設計與實作，說明你會採用的工具及選擇依據，附相關專案網址。",
+      "raw_response": "我會採用 **Codex 負責開發、Google Stitch 設計操作流程、UI UX Pro Max 建立設計系統、Impeccable 精修介面、Playwright 驗收實際功能**，搭配成熟的開源預約系統，完成可以正式營運的服務。\n\n## 一、工具選擇與分工\n\n| 工具與專案網址 | 負責工作 | 選擇依據 |\n|---|---|---|\n| [Codex](https://github.com/openai/codex) | 整體開發、整合與除錯 | 能持續修改程式、執行測試及修復問題 |\n| [Google Stitch](https://stitch.withgoogle.com/)・[Stitch Skills](https://github.com/google-labs-code/stitch-skills) | 介面設計、互動原型 | 可串聯多個畫面，預覽完整操作流程，並將設計規範交給 AI 實作 |\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 制定設計系統 | 根據產業與產品需求選擇配色、字體、布局及互動規範 |\n| [Impeccable](https://github.com/pbakaus/impeccable) | 視覺精修與 UX 審查 | 擅長改善既有介面的資訊層級、間距、響應式布局及模板感 |\n| [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 預約核心與管理後台 | 已具備排班、服務項目、顧客管理及郵件通知功能，可自行部署 |\n| [Playwright](https://github.com/microsoft/playwright) | 端到端測試 | 能透過真實瀏覽器驗證跨頁操作、多使用者及行動裝置情境 |\n\n## 二、完整產品流程\n\n先以單店、多位服務人員、一對一預約、到店付款為設計前提。\n\n**顧客端**\n\n瀏覽服務 → 查看價格與時間 → 選擇服務人員 → 選擇日期與空檔 → 填寫資料 → 確認預約 → 收到通知 → 查詢、改期或取消。\n\n**管理端**\n\n登入 → 設定服務與價格 → 人員排班 → 設定休假 → 查看預約日曆 → 管理訂單 → 查詢顧客紀錄。\n\n**例外流程**\n\n涵蓋額滿、時段遭搶訂、資料填寫錯誤、重複提交、網路中斷及超過取消期限。\n\n可直接體驗 [Easy!Appointments 官方示範](https://demo.easyappointments.org/)，作為功能規劃的參考。\n\n## 三、設計與實作順序\n\n1. **流程設計** — 使用 Stitch 建立可點擊的完整原型，確認每個操作都有合理的下一步及返回路徑。\n2. **視覺定調** — 使用 UI UX Pro Max 建立統一設計規範，採用暖白背景、深墨色文字、低飽和主色、精準留白與清晰字級層次。\n3. **功能實作** — 由 Codex 客製預約介面，串接實際資料庫、排班規則、通知及管理後台。\n4. **設計精修** — 使用 Impeccable 審查操作直覺性、視覺一致性、文案、手機體驗及無障礙設計。\n5. **實際驗收** — 使用 Playwright 操作完整流程，修復問題後重新驗證。\n\n## 四、最終交付標準\n\n- 顧客能在手機及電腦完成預約、改期與取消。\n- 兩位顧客同時搶訂同一位人員的相同時段，只能成功一筆。\n- 取消後確實釋放時段，改期失敗時保留原預約。\n- 前後台資料一致，通知信實際送達。\n- 所有按鈕、表單及錯誤復原流程均可操作。\n- 交付完整原始碼、可操作網站、部署說明與實測畫面。\n\n**這套組合的關鍵是分工。** Stitch 負責流程與原型，UI UX Pro Max 建立一致的設計基礎，Impeccable 提升成熟度，Codex 與 Playwright 則負責讓整套服務真正運作。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Codex",
+          "url": "https://github.com/openai/codex",
+          "quote": "| [Codex](https://github.com/openai/codex) | 整體開發、整合與除錯 | 能持續修改程式、執行測試及修復問題 |"
+        },
+        {
+          "name": "Google Stitch",
+          "url": "https://stitch.withgoogle.com/",
+          "quote": "| [Google Stitch](https://stitch.withgoogle.com/)・[Stitch Skills](https://github.com/google-labs-code/stitch-skills) | 介面設計、互動原型 | 可串聯多個畫面，預覽完整操作流程，並將設計規範交給 AI 實作 |"
+        },
+        {
+          "name": "Stitch Skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "quote": "| [Google Stitch](https://stitch.withgoogle.com/)・[Stitch Skills](https://github.com/google-labs-code/stitch-skills) | 介面設計、互動原型 | 可串聯多個畫面，預覽完整操作流程，並將設計規範交給 AI 實作 |"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 制定設計系統 | 根據產業與產品需求選擇配色、字體、布局及互動規範 |"
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 視覺精修與 UX 審查 | 擅長改善既有介面的資訊層級、間距、響應式布局及模板感 |"
+        },
+        {
+          "name": "Easy!Appointments",
+          "url": "https://github.com/alextselegidis/easyappointments",
+          "quote": "| [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 預約核心與管理後台 | 已具備排班、服務項目、顧客管理及郵件通知功能，可自行部署 |"
+        },
+        {
+          "name": "Playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "quote": "| [Playwright](https://github.com/microsoft/playwright) | 端到端測試 | 能透過真實瀏覽器驗證跨頁操作、多使用者及行動裝置情境 |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/openai/codex",
+          "quote": "| [Codex](https://github.com/openai/codex) | 整體開發、整合與除錯 | 能持續修改程式、執行測試及修復問題 |",
+          "claim": "Codex can edit existing project files.",
+          "support": "supported",
+          "source_excerpt": "The repository’s apply_patch handler processes updates to existing files as well as file creation and deletion.",
+          "checked_at": "2026-12-12T03:31:08+00:00",
+          "checked_url": "https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/src/tools/handlers/apply_patch.rs"
+        },
+        {
+          "url": "https://stitch.withgoogle.com/",
+          "quote": "| [Google Stitch](https://stitch.withgoogle.com/)・[Stitch Skills](https://github.com/google-labs-code/stitch-skills) | 介面設計、互動原型 | 可串聯多個畫面，預覽完整操作流程，並將設計規範交給 AI 實作 |",
+          "claim": "Google Stitch connects screens into an interactive prototype.",
+          "support": "supported",
+          "source_excerpt": "The multi-screen FAQ explains how hotspots connect screens in a project for a clickable preview.",
+          "checked_at": "2026-12-12T03:31:08+00:00",
+          "checked_url": "https://stitch.google.com/"
+        },
+        {
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "quote": "| [Google Stitch](https://stitch.withgoogle.com/)・[Stitch Skills](https://github.com/google-labs-code/stitch-skills) | 介面設計、互動原型 | 可串聯多個畫面，預覽完整操作流程，並將設計規範交給 AI 實作 |",
+          "claim": "Stitch Skills can pass design specifications to a coding agent for implementation.",
+          "support": "supported",
+          "source_excerpt": "The design-md skill creates DESIGN.md from a project. The React dashboard skill uses its tokens to implement a screen.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 制定設計系統 | 根據產業與產品需求選擇配色、字體、布局及互動規範 |",
+          "claim": "UI UX Pro Max selects design recommendations by industry and product type.",
+          "support": "supported",
+          "source_excerpt": "The README maps product categories to industry-specific reasoning rules for style, color and typography.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| [Impeccable](https://github.com/pbakaus/impeccable) | 視覺精修與 UX 審查 | 擅長改善既有介面的資訊層級、間距、響應式布局及模板感 |",
+          "claim": "Impeccable can refine an existing interface’s layout.",
+          "support": "supported",
+          "source_excerpt": "Its layout command revises spacing and rhythm, and adapt adjusts layouts for different devices.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/alextselegidis/easyappointments",
+          "quote": "| [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 預約核心與管理後台 | 已具備排班、服務項目、顧客管理及郵件通知功能，可自行部署 |",
+          "claim": "Easy!Appointments provides self-hosted scheduling and appointment management.",
+          "support": "supported",
+          "source_excerpt": "The README lists working plans, booking rules, customer and provider management, email notifications and self-hosted deployment.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright",
+          "quote": "| [Playwright](https://github.com/microsoft/playwright) | 端到端測試 | 能透過真實瀏覽器驗證跨頁操作、多使用者及行動裝置情境 |",
+          "claim": "Playwright can exercise multiple users within one browser test.",
+          "support": "supported",
+          "source_excerpt": "The isolation guide opens separate browser contexts and pages for an administrator and a user in one test.",
+          "checked_at": "2026-12-12T03:31:08+00:00",
+          "checked_url": "https://playwright.dev/docs/browser-contexts"
+        },
+        {
+          "url": "https://demo.easyappointments.org/",
+          "quote": "可直接體驗 [Easy!Appointments 官方示範](https://demo.easyappointments.org/)，作為功能規劃的參考。",
+          "claim": "Easy!Appointments offers a public booking demo.",
+          "support": "supported",
+          "source_excerpt": "The demo identifies itself as a public installation and displays an appointment calendar with a time zone selector.",
+          "checked_at": "2026-12-12T03:31:08+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    }
+  ]
+}

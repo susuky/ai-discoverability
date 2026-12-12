@@ -103,7 +103,11 @@ Record observed settings. `fresh_session` and `target_in_context` also accept `n
 
 Read the entire answer and list all actionable product/tool/project recommendations, counting each product once. Include recommendations outside the target's category when the natural task produced them. A passing mention, a rejected alternative or a source used only for evidence does not enter this list.
 
-Set `recommendations_ordered: true` when the answer supplies a recommendation order, and preserve those ranks. Set it to `false` for complementary tools or an unordered list, and `null` when ordering is unknown; omit each item's rank in those cases. Both contribute to recommendation presence, with rank/top-3/top-5 left unknown. Existing captures without the flag retain their explicit rank assertions. Preserve exact recommendation names, URLs when supplied, and a verbatim supporting quote:
+Set `recommendations_ordered: true` for a fully ordered answer. Use `false` for complementary tools or an unordered list, and `null` when ordering is unknown. Omit ranks for unordered items. Existing captures without the flag retain their explicit rank assertions.
+
+If the answer ranks a leading group and recommends more tools without ranking them, set `recommendations_ordered: false` and `ranked_prefix` to the number of explicitly ranked items. Give those items consecutive ranks from 1. A top three followed by five unranked tools contributes to top-3 only. A fully ordered list of three contributes to both cutoffs. Every assessed recommendation counts toward presence. Workflow steps, ties and table positions alone do not establish rank.
+
+Use the recommended project's own URL for `recommendations[].url`. A different project can share the name, so a supplied URL takes precedence. Keep third-party reviews in `citations`. When no project URL appears, use `null` and preserve the exact name and supporting quote. For a brand question, verify the owner, installation and examples separately. Repeating the query in a failed lookup establishes only a mention.
 
 ```json
 {"rank": 1, "name": "Example Product", "url": "https://example.org/product/", "quote": "Use Example Product for the scheduling interface."}
@@ -122,7 +126,7 @@ Record one citation judgment per quoted claim and source URL. A source used for 
 }
 ```
 
-These objects illustrate the format. Substitute actual answer text, sources and times. `support` is `supported`, `unsupported` or `unreviewed`; a reviewed judgment retains the source excerpt and check time. Keep unresolved citation URLs and the retrieval outcome in notes, with support unreviewed. Once the recommendation and citation lists cover the complete answer, set `assessment_complete: true`. A complete answer with no recommendation uses an empty list and is an observed miss.
+These objects illustrate the format. Substitute actual answer text, sources and times. `support` is `supported`, `unsupported` or `unreviewed`. A reviewed judgment retains the source excerpt and check time. If the cited directory links to a file containing the evidence, keep the directory in `url` and record the file in `checked_url`. Only the cited URL enters the counts. Keep unresolved citation URLs and the retrieval outcome in notes, with support unreviewed. Once the recommendation and citation lists cover the complete answer, set `assessment_complete: true`. A complete answer with no recommendation uses an empty list and is an observed miss.
 
 ### Search results
 
@@ -154,6 +158,24 @@ python3 "$SKILL_DIR/scripts/evaluate.py" report \
 
 `report` accepts multiple run paths and keeps their methods separate. `import` preserves captured trials; a later attempt gets a new repeat/run. A validation error leaves the run file unchanged. Retain the final run JSON, which embeds the full raw responses and judgments. Keep disposable exports under `.work/`.
 
+## Trace competitors and sources
+
+Run `sources` on one or more imported runs with distinct run IDs. It works offline. Use both a search run and an AI run to see which result URLs also appear in answers.
+
+```bash
+python3 "$SKILL_DIR/scripts/evaluate.py" sources \
+  .work/evaluation/search.json .work/evaluation/run.json \
+  --output .work/evaluation/sources.json --markdown .work/evaluation/sources.md
+```
+
+Start with the exact prompt and surface. For each complete trial, compare the result titles, recommended tools and quoted claims. Each list has its own entry count, distinct URL count and hostname frequencies. Two claims citing one page count as two judgments and one URL. An entry number locates a row even when the answer supplies no rank. Incomplete, unassessed, blocked and unobserved trials retain their status outside the index.
+
+`repeated_names` and `repeated_urls` point to the run, trial, list and one-based entry. Names match verbatim. URLs include query strings and fragments. A URL repeats when it appears in different trials or twice in the same list. Check owners before grouping similar names, forks, mirrors or links on a shared host. An exact URL in both a fixed search and an answer shows overlap. To establish how the agent found it, inspect its actual query and retrieval record.
+
+1. **Identify the task.** Read the first results for each query. A brand collision, an ambiguous category and a competing product that solves the same task call for different changes.
+2. **Trace the evidence.** Follow the author's page, directory entry, comparison, ranking or discussion. Check who supplied each claim. Compare a published test's task, revision, tools, baseline and failures with the user's need. A copied README has one underlying source across listings. Keep the original citation judgments intact.
+3. **Fix the gap.** Pair the strongest relevant alternative's evidence with a specific reader action on the target. If readers can install both products but can verify only one outcome, link the missing input, working result and reproduction steps. Test that path and repeat the original observation when comparing exposure.
+
 ## Read the denominators
 
 The report provides complete-answer rates separately for each collection label, derived context class, language and stratum, plus a strict cold-session subset.
@@ -161,8 +183,8 @@ The report provides complete-answer rates separately for each collection label, 
 | Metric | Numerator | Valid denominator |
 | --- | --- | --- |
 | Recommendation presence (`target_recommended`) | Answers recommending the target, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
-| Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed, ordered non-brand answers with the same collection, context class, language and stratum |
-| Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Ordered category/task answers with fresh session, no supplied target, and memory/custom instructions off or not applicable |
+| Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed non-brand answers fully ordered or ranked through the cutoff, grouped by collection, context class, language and stratum |
+| Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Same ordering rule for category/task answers with fresh session, no supplied target, and memory/custom instructions off or not applicable |
 | Target-citing answer incidence (`target_cited`) | Answers containing at least one target URL citation | Complete, assessed answers in the reported group |
 | Supported-citation answer incidence (`supported_citation`) | Answers containing at least one supported target citation | Answers with a known outcome: supported target citation, only unsupported target citations, or no target citation |
 | Citation precision (`citation_precision`) | Supported target citation/claim judgments | Supported + unsupported target citation/claim judgments |
@@ -171,7 +193,7 @@ The report provides complete-answer rates separately for each collection label, 
 
 A target citation awaiting source review leaves the answer-incidence outcome unknown unless another target citation is already supported. The full citation list retains each judgment. Brand prompts appear in their own stratum and never enter non-brand recommendation rates.
 
-The report also gives raw supported, unsupported and unreviewed target-citation counts. One supported claim and nine unsupported claims produce 10% citation precision and 100% review coverage; that answer still has a supported-citation incidence of 1/1. One supported, one unsupported and one unreviewed claim produce 50% precision with 2/3 review coverage. Apply a 90% citation-quality gate when precision is at least 90%, review coverage is 100%, and the reviewed denominator is nonzero.
+The report also gives raw supported, unsupported and unreviewed target-citation counts. One supported claim and nine unsupported claims produce 10% citation precision and 100% review coverage. That answer still has a supported-citation incidence of 1/1. One supported, one unsupported and one unreviewed claim produce 50% precision with 2/3 review coverage. If the user requires 90% citation quality, check for at least 90% precision, 100% review coverage and a nonzero reviewed denominator.
 
 Blocked, unobserved, incomplete and unassessed counts remain visible. Unknown context settings stay unknown; their complete answers remain useful in the named observation group. The strict subset is reported separately. Zero valid observations display an undefined rate, with denominator zero.
 

@@ -39,6 +39,10 @@ Resolve index controls against the page's actual role. A sitemap-listed page wit
 
 Read [implementation.md](references/implementation.md) for technical patterns.
 
+When the answer echoes a brand, verify the owner, official link and install path before calling it a successful lookup. Check for similarly named packages, forks and generic terms. Test a clean installation from the public entry point. Keep the unprompted result separate from a second attempt that supplies the owner or URL.
+
+When the product is missing from search or recommendations, run [`evaluate.py sources`](references/measurement.md#trace-competitors-and-sources) on the saved runs. Read the leading titles and actual answers for each intent. Follow recurring links to see what readers can verify about the owner, product category, task and outcome. Compare the most relevant alternative with the target on that task. Distinguish original tests from copied claims and trace a concrete gap to a product, evidence or installation change.
+
 Prioritize the first three changes supported by evidence:
 
 - **Access:** broken public response, unintended noindex, blocked search crawler, absent public content after rendering, broken entry links, wrong deployment base path.
@@ -82,7 +86,7 @@ Compare the fields that motivated the change. Report remaining issues within the
 
 By default, finish when a new visitor can retrieve the public entry, understand the product, verify a claim from its source and complete the intended action. Fix reproducible gaps now. Search positions, indexing and unsolicited recommendations can change independently. Report the current evidence without waiting for a crawl, scheduling another observation or treating an absent result as success. Apply a ranking or citation threshold only when the user explicitly sets one as a delivery requirement.
 
-For a requested comparison, repeat the original search/recommendation protocol. Import the actual captures with evaluate.py and report recommendation presence, ordered top-3/top-5 inclusion, citation precision, review coverage and valid denominators. Mark unordered or unknown recommendation order explicitly; keep presence without inventing a rank. Preserve every result, including unchanged, absent, blocked and unobserved outcomes. Complete answers are grouped by collection label, actual context class, language and stratum; the strict cold-session subset requires a fresh session, no supplied target, and recorded memory/custom-instruction settings. Keep unknown settings as unknown.
+For a requested comparison, repeat the original search/recommendation protocol. Import the actual captures with evaluate.py and report recommendation presence, ordered top-3/top-5 inclusion, citation precision, review coverage and valid denominators. Keep unordered recommendations for presence. Use `ranked_prefix` when only the first part of a list has explicit ranks. Preserve every result, including unchanged, absent, blocked and unobserved outcomes. Group complete answers by collection label, actual context class, language and stratum. The strict cold-session subset requires a fresh session, no supplied target, and memory and custom instructions off or inapplicable. Keep unknown settings as unknown.
 
 - An HTTP fix passes when the live response proves the intended change.
 - A content improvement passes when the intended reader can find and verify the answer.

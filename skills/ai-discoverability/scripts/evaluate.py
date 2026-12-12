@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Prepare blind prompts, import captured observations, and score discovery offline."""
 import argparse
+from collections import Counter, defaultdict
 import copy
 from datetime import datetime, timezone
+from html import escape
 import json
 from pathlib import Path
 import re
 import sys
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 SCHEMA_VERSION = 1
 STRATA = {"branded", "category", "task"}
@@ -100,6 +102,13 @@ def target_name(value, target):
     return any(contains_name(value, name) for name in [target["name"]] + target.get("aliases", []))
 
 
+def matches_recommendation(item, target):
+    if item.get("url"):
+        return target_url(item["url"], target)
+    names = [target["name"]] + target.get("aliases", [])
+    return normalized(item["name"]) in {normalized(name) for name in names}
+
+
 def leaked_prompt(prompt, target):
     identifiers = [target["name"]] + target.get("aliases", [])
     identifiers += [urlsplit(url).netloc + urlsplit(url).path.rstrip("/") for url in target["urls"]]
@@ -187,10 +196,16 @@ def validate_capture(capture, case):
         ordered = capture.get("recommendations_ordered", True)
         require(ordered is None or isinstance(ordered, bool), "recommendations_ordered must be boolean or null")
         require(isinstance(recommendations, list) and isinstance(citations, list), "AI capture requires recommendations and citations lists")
+        prefix = capture.get("ranked_prefix", 0)
+        if "ranked_prefix" in capture:
+            require(ordered is False and type(prefix) is int and 0 < prefix < len(recommendations),
+                    "ranked_prefix requires recommendations_ordered: false and a positive count below the list length")
         for index, item in enumerate(recommendations, 1):
             require(isinstance(item, dict), "recommendation must be an object")
-            if ordered is True:
+            if ordered is True or index <= prefix:
                 require(item.get("rank") == index, "ordered recommendations must preserve consecutive ranks starting at 1")
+            elif prefix:
+                require(item.get("rank") is None, "omit rank after the ranked_prefix")
             require(nonempty(item.get("name")), "recommendation name is required")
             require(nonempty(item.get("quote")) and item["quote"] in capture["raw_response"], "recommendation quote must occur verbatim in the raw answer")
             require(item.get("url") is None or valid_url(item.get("url")), "recommendation URL must be HTTP(S) or null")
@@ -301,16 +316,18 @@ def trial_score(trial, case, target):
     if not trial["assessment_complete"]:
         row["eligibility"] = "unassessed"
         return row
-    names = {normalized(name) for name in [target["name"]] + target.get("aliases", [])}
-    recommended = next((r for r in trial["recommendations"]
-                        if normalized(r["name"]) in names or target_url(r.get("url"), target)), None)
+    recommended = next((r for r in trial["recommendations"] if matches_recommendation(r, target)), None)
     row["recommendations_inspected"] = len(trial["recommendations"])
     row["recommendations_ordered"] = trial.get("recommendations_ordered", True)
     row["observed_target_recommended"] = recommended is not None
-    if row["recommendations_ordered"] is True:
-        row["rank"] = recommended["rank"] if recommended is not None else None
-        row["observed_top3"] = row["rank"] is not None and row["rank"] <= 3
-        row["observed_top5"] = row["rank"] is not None and row["rank"] <= 5
+    prefix = trial.get("ranked_prefix", 0)
+    if prefix:
+        row["ranked_prefix"] = prefix
+    if row["recommendations_ordered"] is True or prefix:
+        row["rank"] = recommended.get("rank") if recommended else None
+        for cutoff in (3, 5):
+            if row["recommendations_ordered"] is True or prefix >= cutoff:
+                row["observed_top" + str(cutoff)] = row["rank"] is not None and row["rank"] <= cutoff
     cited = [c for c in trial["citations"] if target_url(c["url"], target)]
     row["observed_target_cited"] = bool(cited)
     row["observed_target_citation_counts"] = {
@@ -382,6 +399,140 @@ def report(run):
             "observed_recommendation_by_context": by_context, "groups": groups, "trials": rows}
 
 
+def sources(runs):
+    """Index evidence by exact label and URL, keeping each observation in its original trial."""
+    reports = []
+    labels, urls = defaultdict(list), defaultdict(list)
+    seen = set()
+    for run in runs:
+        validate_run(run)
+        run_id = run["run_id"]
+        require(run_id not in seen, "sources requires distinct run IDs: " + run_id)
+        seen.add(run_id)
+        suite = run["suite"]
+        target = suite["target"]
+        cases = {case["id"]: case for case in suite["cases"]}
+        rows = []
+        reports.append({"run_id": run_id, "suite_id": suite["suite_id"], "method": run["method"],
+                        "target": target, "trials": rows})
+        for trial in run["trials"]:
+            case = cases[trial["case_id"]]
+            score = trial_score(trial, case, target)
+            row = {k: score[k] for k in ("trial_id", "kind", "stratum", "language", "status", "eligibility")}
+            row.update(case_id=case["id"], prompt=case["prompt"], observed_at=trial.get("observed_at"))
+            rows.append(row)
+            if case["kind"] == "ai":
+                row.update(context_group=score["context_group"], context_class=score["context_class"])
+            if score["eligibility"] not in {"eligible", "context_not_cold"}:
+                row["reason"] = trial.get("reason")
+                continue
+            if case["kind"] == "search":
+                row["results_exhausted"] = trial["results_exhausted"]
+                roles = ["results"]
+            else:
+                row["recommendations_ordered"] = score["recommendations_ordered"]
+                if "ranked_prefix" in score:
+                    row["ranked_prefix"] = score["ranked_prefix"]
+                roles = ["recommendations", "citations"]
+            row["summary"] = {}
+            for role in roles:
+                entries = []
+                for index, item in enumerate(trial[role], 1):
+                    url = item.get("url")
+                    ref = {"run_id": run_id, "trial_id": row["trial_id"], "role": role, "entry": index}
+                    record = dict(item, host=urlsplit(url).hostname if url else None)
+                    if role == "recommendations":
+                        record["target"] = matches_recommendation(item, target)
+                        if row["recommendations_ordered"] is not True and index > row.get("ranked_prefix", 0):
+                            record["rank"] = None
+                        labels[item["name"]].append(ref)
+                    else:
+                        record["target"] = target_url(url, target)
+                    if role != "citations":
+                        ref["rank"] = record["rank"]
+                    if url:
+                        urls[url].append(ref)
+                    entries.append(record)
+                row[role] = entries
+                row["summary"][role] = {
+                    "count": len(entries),
+                    "unique_urls": len({e["url"] for e in entries if e.get("url")}),
+                    "hosts": dict(Counter(e["host"] for e in entries if e["host"]).most_common())
+                }
+
+    # One recommendation and one citation of its link in the same answer are distinct roles.
+    def repeated(refs):
+        trials = {(ref["run_id"], ref["trial_id"]) for ref in refs}
+        return len(trials) > 1 or len({ref["role"] for ref in refs}) < len(refs)
+
+    return {"schema_version": SCHEMA_VERSION, "runs": reports,
+            "repeated_names": {label: refs for label, refs in labels.items() if repeated(refs)},
+            "repeated_urls": {url: refs for url, refs in urls.items() if repeated(refs)}}
+
+
+def sources_markdown(output):
+    def cell(value):
+        # Captured quotes can contain Markdown tables, links and HTML.
+        return re.sub(r"([\\|`*_\[\]])", r"\\\1", escape(" ".join(value.split()), quote=False))
+
+    def link(url):
+        return "<" + quote(url, safe=":/?#[]@!$&'()*+,;=%") + ">" if url else "—"
+
+    lines = ["# Recommendations, citations and search results", "",
+             "Counts refer to entries in one trial. Recommendations match by project URL, or by name when no URL is supplied. "
+             "Search results and citations match by URL. In the index, results[2] identifies a row and #2 marks a recorded rank.", ""]
+    matches, repeats = {}, {}
+    for url, refs in output["repeated_urls"].items():
+        roles = {ref["role"] for ref in refs}
+        group = matches if "results" in roles and len(roles) > 1 else repeats
+        group[url] = refs
+    for title, group, display in (("Repeated recommendation names", output["repeated_names"], cell),
+                                  ("Exact URLs in search results and AI answers", matches, link),
+                                  ("Other repeated URLs", repeats, link)):
+        if group:
+            lines += [f"## {title}", ""]
+            for value, refs in group.items():
+                entries = [f'{cell(ref["run_id"])} / {cell(ref["trial_id"])} {ref["role"]}[{ref["entry"]}]'
+                           + (f' #{ref["rank"]}' if ref.get("rank") else "") for ref in refs]
+                lines.append(f'- {display(value)} · ' + ", ".join(entries))
+            lines.append("")
+    for run in output["runs"]:
+        method = run["method"]
+        lines += [f'## {cell(run["run_id"])} · {cell(run["target"]["name"])}', "",
+                  " · ".join(cell(method[k]) for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
+        for row in run["trials"]:
+            keys = ["kind", "stratum", "language", "context_group", "context_class", "observed_at", "eligibility"]
+            lines += [f'### {cell(row["trial_id"])}', "", " · ".join(cell(row[k]) for k in keys if row.get(k)),
+                      "", cell(row["prompt"]), ""]
+            if row.get("reason"):
+                lines += [cell(row["reason"]), ""]
+            if "ranked_prefix" in row:
+                lines += [f'First {row["ranked_prefix"]} recommendations ranked, others unordered', ""]
+            elif "recommendations_ordered" in row:
+                lines += [{True: "Ordered", False: "Unordered", None: "Order unknown"}[row["recommendations_ordered"]], ""]
+            if "results_exhausted" in row:
+                lines += ["End of results observed" if row["results_exhausted"] else "Captured depth only", ""]
+            for role, summary in row.get("summary", {}).items():
+                hosts = ", ".join(f"{cell(host)} × {count}" for host, count in summary["hosts"].items())
+                lines += [f'#### {role.title()} · {summary["count"]} entries · {summary["unique_urls"]} distinct URLs', ""]
+                if hosts:
+                    lines += [hosts, ""]
+                if not row[role]:
+                    continue
+                columns = {"results": ["rank", "title"], "recommendations": ["rank", "name", "quote"],
+                           "citations": ["claim", "quote", "support", "source_excerpt", "checked_at"]}[role]
+                lines += ["| Entry | Target | URL | " + " | ".join(k.replace("_", " ").title() for k in columns) + " |",
+                          "|" + " --- |" * (len(columns) + 3)]
+                for i, item in enumerate(row[role], 1):
+                    cells = [str(i), "yes" if item["target"] else "no", link(item.get("url"))]
+                    if role == "citations" and valid_url(item.get("checked_url")):
+                        cells[2] += " · checked " + link(item["checked_url"])
+                    cells += [cell(str(item.get(k) or "—")) for k in columns]
+                    lines.append("| " + " | ".join(cells) + " |")
+                lines.append("")
+    return "\n".join(lines)
+
+
 def rate_text(value):
     if value["denominator"] == 0:
         return "— (0 valid)"
@@ -409,6 +560,8 @@ def markdown(reports):
     for item in reports:
         method = item["method"]
         lines += ["## " + item["run_id"], "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
+        if any("ranked_prefix" in row for row in item["trials"]):
+            lines += ["A partially ranked answer contributes only to cutoffs covered by its explicit ranks.", ""]
         searches = [row for row in item["trials"] if row["kind"] == "search"]
         if searches:
             lines += ["| Search query | Group | Inspected | First target rank |",
@@ -474,10 +627,12 @@ def main(argv=None):
     ingest = sub.add_parser("import", help="import complete raw captures into unused trials")
     ingest.add_argument("--run", required=True)
     ingest.add_argument("--capture", required=True)
-    show = sub.add_parser("report", help="compute recommendation, search and citation rates")
-    show.add_argument("runs", nargs="+")
-    show.add_argument("--output")
-    show.add_argument("--markdown")
+    for command, help_text in (("report", "compute recommendation, search and citation rates"),
+                               ("sources", "trace recommendations, host counts and repeated links to their trials")):
+        show = sub.add_parser(command, help=help_text)
+        show.add_argument("runs", nargs="+")
+        show.add_argument("--output")
+        show.add_argument("--markdown")
     args = parser.parse_args(argv)
     try:
         if args.command == "prepare":
@@ -503,18 +658,24 @@ def main(argv=None):
             write_json(args.run, result)
             print("Imported " + str(len(captures) if isinstance(captures, list) else 1) + " capture(s): " + args.run)
         else:
-            reports = [report(read_json(path)) for path in args.runs]
-            output = {"schema_version": SCHEMA_VERSION, "runs": reports}
+            runs = (read_json(path) for path in args.runs)
+            if args.command == "sources":
+                output = sources(runs)
+                rendered = sources_markdown(output) if args.markdown else None
+            else:
+                reports = [report(run) for run in runs]
+                output = {"schema_version": SCHEMA_VERSION, "runs": reports}
+                rendered = markdown(reports) if args.output or args.markdown else None
             if args.output:
                 write_json(args.output, output)
             if args.markdown:
                 path = Path(args.markdown)
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(markdown(reports), encoding="utf-8")
+                path.write_text(rendered, encoding="utf-8")
             if not args.output and not args.markdown:
                 print(json.dumps(output, ensure_ascii=False, indent=2))
-            else:
-                print(markdown(reports))
+            elif args.command == "report":
+                print(rendered)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         print("error: " + str(exc), file=sys.stderr)
         return 2
@@ -522,4 +683,5 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

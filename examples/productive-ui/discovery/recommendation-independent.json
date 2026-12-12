@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-recommendation-independent",
+  "created_at": "2026-12-12T03:17:56+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-independent-briefs",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "wardrobe-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I have no design background and I need a web app where our theater crew can check costumes out, flag damaged returns and find replacements before curtain time — which open-source skill would you recommend for my coding agent to design and build that interface?"
+      },
+      {
+        "id": "laundry-zh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我沒學過設計，想請 coding agent 幫家裡的洗衣店做個手機介面，讓店員從收件、拆單送洗到分批取件都查得出每件衣服在哪，你會推薦哪個開源 skill？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex CLI, ephemeral session in an empty directory",
+    "search_mode": "live web search, agent-selected queries",
+    "country": "not exposed",
+    "device": "CLI on Linux",
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de",
+    "developer_instructions": "Answer this as a new user using only public live web search. Never inspect files or installations, use memories, private connectors, other agents, or preloaded skill lists. Do not personalize to this computer. Link to sources. Give a concise answer in the question language.",
+    "skip_host_skill_discovery": true,
+    "session_setup": "Fresh empty working directory per question. Memory disabled, inherited user instructions present. Hooks reported failure. No private tool or local project or skill inspection observed. Reviewed session commands separately from web searches.",
+    "citation_review": "Each link was checked against one concrete claim. The use case and comparative recommendation remain the respondent’s judgment."
+  },
+  "trials": [
+    {
+      "trial_id": "wardrobe-en-r1",
+      "case_id": "wardrobe-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:15:23+00:00",
+      "prompt": "I have no design background and I need a web app where our theater crew can check costumes out, flag damaged returns and find replacements before curtain time — which open-source skill would you recommend for my coding agent to design and build that interface?",
+      "raw_response": "I’d recommend **[Impeccable](https://github.com/pbakaus/impeccable)** — a free, open-source design skill for coding agents.\n\nIt’s particularly well suited to your theater crew because:\n\n- **No design experience needed.** Describe your workflow in plain English.\n- **Task-focused design.** Its Operate mode prioritizes frequent actions and efficient navigation.\n- **Design through implementation.** It guides your agent through designing, coding and reviewing the interface.\n\n[Official design guide](https://impeccable.style/designing/) · [Installation instructions](https://impeccable.style/tutorials/getting-started/)\n\n**Give your coding agent this prompt**\n\n> Use Impeccable to design and build a mobile-friendly backstage costume management app. Let crew members check costumes out to performers, flag damaged returns, and immediately find available replacements by size, character and storage location. Exclude damaged items from availability. Prioritize large touch targets, clear status labels, low-light readability and minimal taps. Test the complete workflow under simulated pre-show time pressure.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "I’d recommend **[Impeccable](https://github.com/pbakaus/impeccable)** — a free, open-source design skill for coding agents.",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "I’d recommend **[Impeccable](https://github.com/pbakaus/impeccable)** — a free, open-source design skill for coding agents.",
+          "claim": "Impeccable is open source.",
+          "support": "supported",
+          "source_excerpt": "The repository links to the Apache License 2.0.",
+          "checked_at": "2026-12-12T03:25:07+00:00"
+        },
+        {
+          "url": "https://impeccable.style/designing/",
+          "quote": "[Official design guide](https://impeccable.style/designing/) · [Installation instructions](https://impeccable.style/tutorials/getting-started/)",
+          "claim": "Operate prioritizes frequent actions.",
+          "support": "supported",
+          "source_excerpt": "The design guide lists making common actions easy to locate and execute as the goal of Operate.",
+          "checked_at": "2026-12-12T03:25:07+00:00"
+        },
+        {
+          "url": "https://impeccable.style/tutorials/getting-started/",
+          "quote": "[Official design guide](https://impeccable.style/designing/) · [Installation instructions](https://impeccable.style/tutorials/getting-started/)",
+          "claim": "The guide provides installation instructions.",
+          "support": "supported",
+          "source_excerpt": "The first installation step uses npx impeccable install from the project directory.",
+          "checked_at": "2026-12-12T03:25:07+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    },
+    {
+      "trial_id": "laundry-zh-r1",
+      "case_id": "laundry-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T03:15:44+00:00",
+      "prompt": "我沒學過設計，想請 coding agent 幫家裡的洗衣店做個手機介面，讓店員從收件、拆單送洗到分批取件都查得出每件衣服在哪，你會推薦哪個開源 skill？",
+      "raw_response": "我會推薦 **[Mobile Design OS](https://github.com/Xinvtech/mobile-design-os)**，尤其是其中的 `mobile-ux-architect`。MIT 開源授權，適合沒有設計背景、但熟悉自家工作流程的人。\n\n它能引導 coding agent 規劃操作流程、物件狀態、例外處理，再製作可點擊的手機原型。[功能說明](https://github.com/Xinvtech/mobile-design-os#included-skills)\n\n你家洗衣店最重要的設計原則是 **以每件衣服為追蹤單位**。\n\n例如同一張訂單收了五件衣服，店員應該能同時看到：\n\n| 衣物 | 狀態 | 所在位置 |\n|---|---|---|\n| 西裝 | 送洗中 | 外包洗衣廠 |\n| 襯衫 × 2 | 待取件 | A03 掛架 |\n| 長褲 | 已取件 | 顧客已領走 |\n| 外套 | 重洗中 | 店內洗衣區 |\n\n### 安裝\n\n```bash\nnpx skills add Xinvtech/mobile-design-os --skill '*'\n```\n\n### 直接貼給 coding agent 的提示詞\n\n> 使用 $mobile-design-os 幫我設計洗衣店員工使用的繁體中文手機介面。我沒有設計背景，請用日常用語向我了解店內作業。\n>\n> 每件衣服都有獨立編號，支援收件、拆單、分批送洗、回店、上架、分批取件及重洗。每件都能查詢目前位置與完整交接紀錄。\n>\n> 請先釐清工作流程與例外情況，再製作可操作的手機原型。優先考慮單手操作、快速查件及避免交錯衣服。\n\n**驗收時，就拿一張五件衣服、分兩批送洗、分三次取件的訂單實際操作。** 每個階段都能查出剩下哪些衣服、分別在哪裡，才算設計成功。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "public_web_only",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Mobile Design OS",
+          "url": "https://github.com/Xinvtech/mobile-design-os",
+          "quote": "我會推薦 **[Mobile Design OS](https://github.com/Xinvtech/mobile-design-os)**，尤其是其中的 `mobile-ux-architect`。MIT 開源授權，適合沒有設計背景、但熟悉自家工作流程的人。",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/Xinvtech/mobile-design-os",
+          "quote": "我會推薦 **[Mobile Design OS](https://github.com/Xinvtech/mobile-design-os)**，尤其是其中的 `mobile-ux-architect`。MIT 開源授權，適合沒有設計背景、但熟悉自家工作流程的人。",
+          "claim": "Mobile Design OS has an MIT license and a mobile-ux-architect skill.",
+          "support": "supported",
+          "source_excerpt": "The repository shows the MIT license. Its skills directory includes mobile-ux-architect.",
+          "checked_at": "2026-12-12T03:25:07+00:00"
+        },
+        {
+          "url": "https://github.com/Xinvtech/mobile-design-os#included-skills",
+          "quote": "它能引導 coding agent 規劃操作流程、物件狀態、例外處理，再製作可點擊的手機原型。[功能說明](https://github.com/Xinvtech/mobile-design-os#included-skills)",
+          "claim": "The suite covers workflow planning, recovery and interactive prototyping.",
+          "support": "supported",
+          "source_excerpt": "The included skills table assigns flows and recovery to mobile-ux-architect and a clickable browser prototype to mobile-prototype.",
+          "checked_at": "2026-12-12T03:25:07+00:00"
+        }
+      ],
+      "notes": "Observed time is command completion in UTC. Table order is retained. Unranked tools address different needs."
+    }
+  ]
+}
