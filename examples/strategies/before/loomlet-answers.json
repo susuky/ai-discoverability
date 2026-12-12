@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-answers-joint-before",
+  "created_at": "2026-12-12T15:41:55+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-one-r1",
+      "case_id": "loomlet-one",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "observed_at": "2026-12-12T15:49:47.910Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/727c6cf675d9235f",
+      "mode_picker": "Open mode picker, currently Auto",
+      "raw_response": "Gemini said\n\nFor a phone-based tool that handles bead loom pattern drawing, color bead counts, and row tracking, Bead Pattern Maker (the web app at beadpatternmaker.com) covers all three requirements directly in a mobile browser.\n   \nbeadpatternmaker.com\n\nHow It Fits Your Workflow\n\nPattern drawing & repeats: Supports a Loom straight-grid layout alongside peyote, brick, and square stitches.\n You can draw on a touch-friendly canvas with repeat, select, move, mirror, rotate, and row/column tools, or convert an image into a pattern.\n\nBead counts by color: Shows a bead list with the count per color and estimated tubes, using palettes such as Miyuki Delica (11/0 and 15/0), Miyuki Round Seed (11/0 and 8/0), and Toho Round Seed (11/0), or custom palettes of beads you own.\n\nRow memory while weaving: Includes a phone-oriented reader that displays one row at a time with counts, color codes, and direction, lets you tap runs to tick them off, and reopens at the row where you stopped.\n\nbeadpatternmaker.com\n+ 3\nPlan Limits to Keep in Mind\n\nThe free plan includes the pattern editor, photo conversion, autosave, and up to 3 saved patterns, while the full pattern reader (beyond a 3-row preview), PDF word charts, printing, mirror drawing, and bead symbols require a Premium subscription ($5/month or $50/year).\n   \nbeadpatternmaker.com\n\nWant me to compare mobile apps with row tracking too?\nYes",
+      "inline_links": [
+        {
+          "url": "https://beadpatternmaker.com/",
+          "name": "beadpatternmaker.com"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Peyote%20(2%2Ddrop%20to%209%2Ddrop)%2C%20brick%2C%20loom%20and,tick%20runs%20and%20reopens%20at%20your%20row."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from beadpatternmaker.com, beadpatternmaker.com, beadpatternmaker.com, and others. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Peyote%20(2%2Ddrop%20to%209%2Ddrop)%2C%20brick%2C%20loom%20and,tick%20runs%20and%20reopens%20at%20your%20row.",
+            "https://beadpatternmaker.com/#:~:text=Still%20have%20a%20question%3F%20*%20Is%20Bead,*%20Which%20beads%20can%20I%20design%20with%3F",
+            "https://beadpatternmaker.com/#:~:text=PDF%2C%20printing%2C%20the%20full%20reader%2C%20mirror%20drawing,own.%20*%20What%20is%20a%20word%20chart%3F",
+            "https://beadpatternmaker.com/#:~:text=Zoom%20in%20and%20each%20bead%20gets%20a,drops%2C%20the%20editor%20tells%20you%20and%20retries.",
+            "https://beadpatternmaker.com/#:~:text=A%20reader%20that%20never%20loses%20your%20row.,each%20row%20read%20aloud.%20*%20Your%20way."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Still%20have%20a%20question%3F%20*%20Is%20Bead,*%20Which%20beads%20can%20I%20design%20with%3F",
+            "https://beadpatternmaker.com/#:~:text=Peyote%20(2%2Ddrop%20to%209%2Ddrop)%2C%20brick%2C%20loom%20and,tick%20runs%20and%20reopens%20at%20your%20row.",
+            "https://beadpatternmaker.com/#:~:text=Still%20have%20a%20question%3F%20*%20Is%20Bead,*%20Which%20beads%20can%20I%20design%20with%3F",
+            "https://beadpatternmaker.com/#:~:text=PDF%2C%20printing%2C%20the%20full%20reader%2C%20mirror%20drawing,own.%20*%20What%20is%20a%20word%20chart%3F",
+            "https://beadpatternmaker.com/#:~:text=Zoom%20in%20and%20each%20bead%20gets%20a,drops%2C%20the%20editor%20tells%20you%20and%20retries.",
+            "https://beadpatternmaker.com/#:~:text=A%20reader%20that%20never%20loses%20your%20row.,each%20row%20read%20aloud.%20*%20Your%20way."
+          ]
+        }
+      ],
+      "notes": "Three source panels displayed 1, 4 and 1 citations. The browser retained previous source links when expanding the list. The recorded panel snapshots contain 1, 5 and 6 links, all to the same document. Reviewed once.",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Bead Pattern Maker",
+          "url": "https://beadpatternmaker.com/",
+          "quote": "Bead Pattern Maker",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://beadpatternmaker.com/",
+          "quote": "reopens at the row where you stopped",
+          "claim": "reopens at the row where you stopped",
+          "support": "supported",
+          "source_excerpt": "The product page describes resuming at the previous row and retaining checked runs.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        }
+      ]
+    }
+  ]
+}

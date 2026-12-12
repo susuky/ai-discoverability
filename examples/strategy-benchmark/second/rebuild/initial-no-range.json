@@ -1,0 +1,196 @@
+{
+  "at": "2026-12-12T18:37:34.141Z",
+  "results": [
+    {
+      "run": "s01",
+      "job": "area-studio",
+      "guidance": "Trapezoid Why average the parallel sides? Turn both lower corners into the gaps at the top, then measure the new width. Try the trapezoid → Question PDFSolution PDF",
+      "modeAfterFirstCut": "Move",
+      "message": "Move B into the dashed outline. Drag or use the arrows.",
+      "piecesAfterNextTwoTaps": 2,
+      "piecesAfterChoosingCutAndRepeating": 3
+    },
+    {
+      "run": "s08",
+      "job": "area-studio",
+      "guidance": "Trapezoid Connect area to the average of two bases. Which width between 4 and 8 lets both corners fit? Try it Question PDF Solution PDF Two cuts and two half turns Cut from (3, 4) to (3, 6). Choose Cut again, then cut from (9, 4) to (9, 6). Turn each corner 180° and slide it two squares up and one inward. The new width is (4 + 8) ÷ 2 = 6, giving 6 × 4 = 24 square units.",
+      "modeAfterFirstCut": "Move",
+      "message": "Move B into the dashed outline. Drag or use the arrows.",
+      "piecesAfterNextTwoTaps": 2,
+      "piecesAfterChoosingCutAndRepeating": 3
+    },
+    {
+      "run": "s02",
+      "job": "area-studio",
+      "guidance": "Trapezoid Compare parallel sides. How does the rectangle’s width relate to the two base lengths? Try trapezoid → Worksheet PDF Worked solution PDF",
+      "modeAfterFirstCut": "Move",
+      "message": "Move B into the dashed outline. Drag or use the arrows.",
+      "piecesAfterNextTwoTaps": 2,
+      "piecesAfterChoosingCutAndRepeating": 3
+    },
+    {
+      "run": "s03",
+      "job": "fairshare",
+      "before": {
+        "totals": [
+          "$13.87",
+          "$12.88",
+          "$13.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nSubtotal\n$14.90\nDiscount\n$3.00 × $14.90 ÷ $43.50\n−$1.03\nOwes\n$13.87",
+        "help": [
+          "Worked examples",
+          "Service fee JSON",
+          "CSV"
+        ]
+      },
+      "after": {
+        "totals": [
+          "$15.88",
+          "$14.87",
+          "$15.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nService charge · 1/3\n$2.00\nSubtotal\n$16.90\nDiscount\n$3.00 × $16.90 ÷ $49.50\n−$1.02\nOwes\n$15.88",
+        "help": [
+          "Worked examples",
+          "Service fee JSON",
+          "CSV"
+        ]
+      },
+      "discountInstructions": "Apply as\nUSD amount\nPercentage (%)\nDiscount\n\nEach diner gets a discount in proportion to their subtotal, including shared costs. Enter 0 to remove it."
+    },
+    {
+      "run": "s06",
+      "job": "fairshare",
+      "before": {
+        "totals": [
+          "$13.87",
+          "$12.88",
+          "$13.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nSubtotal\n$14.90\nDiscount\n−$1.03\nOwes\n$13.87",
+        "help": [
+          "read the calculation"
+        ]
+      },
+      "after": {
+        "totals": [
+          "$15.88",
+          "$14.87",
+          "$15.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nService charge · 1/3\n$2.00\nSubtotal\n$16.90\nDiscount\n−$1.02\nOwes\n$15.88",
+        "help": [
+          "read the calculation"
+        ]
+      },
+      "discountInstructions": "Apply as\nUSD amount\nPercentage (%)\nDiscount\n\nSplit across all items and fees in proportion to each diner’s subtotal. Enter 0 to remove."
+    },
+    {
+      "run": "s07",
+      "job": "fairshare",
+      "before": {
+        "totals": [
+          "$13.87",
+          "$12.88",
+          "$13.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nSubtotal\n$14.90\nDiscount\n−$1.03\nOwes\n$13.87",
+        "help": [
+          "Check a worked example"
+        ]
+      },
+      "after": {
+        "totals": [
+          "$15.88",
+          "$14.87",
+          "$15.75"
+        ],
+        "jo": "Crispy duck · 2/3\n$12.63\nSesame cake · 1/3\n$2.27\nService charge · 1/3\n$2.00\nSubtotal\n$16.90\nDiscount\n−$1.02\nOwes\n$15.88",
+        "help": [
+          "Check a worked example"
+        ]
+      },
+      "discountInstructions": "Apply as\nUSD amount\nPercentage (%)\nDiscount\n\nSplit by each diner’s subtotal, including fees. Enter 0 to remove the discount."
+    },
+    {
+      "run": "s05",
+      "job": "subtitle-studio",
+      "downloaded": "02\n00:00:03.200 --> 00:00:05.700\n聽到第二聲。\nA higher note follows.",
+      "at315": [
+        {
+          "label": "Edited · 中文 + English",
+          "mode": "disabled",
+          "active": []
+        },
+        {
+          "label": "Original · English",
+          "mode": "showing",
+          "active": []
+        },
+        {
+          "label": "Your export",
+          "mode": "showing",
+          "active": []
+        }
+      ],
+      "at325": [
+        {
+          "label": "Edited · 中文 + English",
+          "mode": "disabled",
+          "active": []
+        },
+        {
+          "label": "Original · English",
+          "mode": "showing",
+          "active": []
+        },
+        {
+          "label": "Your export",
+          "mode": "showing",
+          "active": []
+        }
+      ]
+    },
+    {
+      "run": "s09",
+      "job": "subtitle-studio",
+      "downloaded": "02\n00:00:03.200 --> 00:00:05.700\n聽到第二聲。\nA higher note follows.",
+      "at315": [
+        {
+          "label": "Original",
+          "mode": "disabled",
+          "active": []
+        },
+        {
+          "label": "Edited · English and Chinese",
+          "mode": "showing",
+          "active": []
+        },
+        {
+          "label": "Sundown-timed.vtt",
+          "mode": "showing",
+          "active": []
+        }
+      ],
+      "at325": [
+        {
+          "label": "Original",
+          "mode": "disabled",
+          "active": []
+        },
+        {
+          "label": "Edited · English and Chinese",
+          "mode": "showing",
+          "active": []
+        },
+        {
+          "label": "Sundown-timed.vtt",
+          "mode": "showing",
+          "active": []
+        }
+      ]
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

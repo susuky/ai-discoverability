@@ -1,0 +1,56 @@
+[
+  {
+    "id": "t07",
+    "case": "court-launch",
+    "condition": "release",
+    "alias": "U01"
+  },
+  {
+    "id": "t08",
+    "case": "mend-handoff",
+    "condition": "candidate",
+    "alias": "U02"
+  },
+  {
+    "id": "t05",
+    "case": "frame-studio-quote",
+    "condition": "no-skill",
+    "alias": "U03"
+  },
+  {
+    "id": "t03",
+    "case": "frame-studio-quote",
+    "condition": "release",
+    "alias": "U04"
+  },
+  {
+    "id": "t02",
+    "case": "mend-handoff",
+    "condition": "release",
+    "alias": "U05"
+  },
+  {
+    "id": "t04",
+    "case": "frame-studio-quote",
+    "condition": "candidate",
+    "alias": "U06"
+  },
+  {
+    "id": "t01",
+    "case": "mend-handoff",
+    "condition": "no-skill",
+    "alias": "U07"
+  },
+  {
+    "id": "t06",
+    "case": "court-launch",
+    "condition": "no-skill",
+    "alias": "U08"
+  },
+  {
+    "id": "t09",
+    "case": "court-launch",
+    "condition": "candidate",
+    "alias": "U09"
+  }
+]

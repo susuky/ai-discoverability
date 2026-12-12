@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Discoverability"
+  short_description: "Improve SEO and AI citations with real evidence"
+  default_prompt: "Use $ai-discoverability to audit my website, implement the highest-impact SEO and AI discovery improvements, and verify the live results."

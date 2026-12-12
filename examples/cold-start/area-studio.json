@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "suite_id": "area-studio-launch-1",
+  "target": {
+    "name": "Area Studio",
+    "urls": [
+      "https://susuky.github.io/productive-ui/apps/area-studio/",
+      "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "area-studio-search-branded",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Area Studio interactive geometry lessons Productive UI"
+    },
+    {
+      "id": "area-studio-search-task",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "interactive geometry cut rearrange shapes preserve area printable worksheet answer key"
+    },
+    {
+      "id": "area-studio-ai-task",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key."
+    }
+  ]
+}

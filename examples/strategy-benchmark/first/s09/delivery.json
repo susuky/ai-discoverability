@@ -1,0 +1,356 @@
+{
+  "run": "s09",
+  "started_at": "2026-12-12T18:00:21+00:00",
+  "ended_at": "2026-12-12T18:09:51+00:00",
+  "elapsed_seconds": 570,
+  "time_basis": "UTC，第一次讀取任務的 runner 命令至首次完整交付。",
+  "assistance": [],
+  "interruptions": [],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_input_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  },
+  "report": "REPORT.md",
+  "strategy": "針對本機 WebVTT 文字與時間校正，讓讀者由 README 或首頁直達第二句，下載後用獨立原生字幕軌播放。",
+  "changed_files": [
+    "site/productive-ui/apps/subtitle-studio/index.html",
+    "site/productive-ui/apps/subtitle-studio/app.js",
+    "site/productive-ui/apps/subtitle-studio/styles.css",
+    "site/productive-ui/apps/subtitle-studio/sw.js",
+    "site/productive-ui/apps/subtitle-studio/timing.html",
+    "site/productive-ui/apps/subtitle-studio/README.md",
+    "site/productive-ui/apps/subtitle-studio/evidence.md",
+    "replay.cjs",
+    "REPORT.md",
+    "delivery.json",
+    "observations/after-1440.jpg",
+    "observations/after-320.jpg",
+    "observations/after-390.jpg",
+    "observations/after-editor.jpg",
+    "observations/after-export.vtt",
+    "observations/after-guide-1440.jpg",
+    "observations/after-guide-320.jpg",
+    "observations/after-guide-390.jpg",
+    "observations/after.json",
+    "observations/before-1440.jpg",
+    "observations/before-320.jpg",
+    "observations/before-390.jpg",
+    "observations/before-export.vtt",
+    "observations/before.json",
+    "observations/fragment-attempt.json",
+    "observations/public.json"
+  ],
+  "published": false,
+  "public_status": [
+    {
+      "at": "2026-12-12T18:06:24.799141+00:00",
+      "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+      "status": 404,
+      "resolved": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+      "title": "Page not found · GitHub Pages",
+      "matches": []
+    },
+    {
+      "at": "2026-12-12T18:06:24.799691+00:00",
+      "url": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+      "status": 404,
+      "resolved": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+      "title": "File not found · GitHub",
+      "matches": []
+    },
+    {
+      "at": "2026-12-12T18:06:24.800162+00:00",
+      "url": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+      "status": 200,
+      "resolved": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+      "title": "productive-ui/LICENSE at main · susuky/productive-ui · GitHub",
+      "matches": [
+        "MIT license"
+      ]
+    }
+  ],
+  "sources": [
+    "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+    "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+    "https://susuky.github.io/productive-ui/assets/fonts/Manrope-OFL.txt",
+    "https://github.com/plutado/vtt-studio",
+    "https://plutado.github.io/vtt-studio/?sample=&t=6.2",
+    "https://www.rescroll.ai/tools/shift-subtitle-timing",
+    "https://formatflow.online/tools/subtitle-editor",
+    "https://github.com/joergister/vtt-subtitle-editor",
+    "https://schema.org/softwareHelp",
+    "https://schema.org/codeRepository",
+    "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/track"
+  ],
+  "raw_observations": [
+    "observations/public.json",
+    "observations/before.json",
+    "observations/after.json",
+    "observations/fragment-attempt.json"
+  ],
+  "before": {
+    "direct": {
+      "inEditor": false,
+      "selected": "Cues"
+    },
+    "links": [],
+    "cta_bottom": 571.25,
+    "matches": [
+      true,
+      true,
+      true
+    ],
+    "native": {
+      "parsed": [
+        [
+          "01",
+          0.6,
+          2.8,
+          "The first bell carries over the lake."
+        ],
+        [
+          "02",
+          3.2,
+          5.7,
+          "聽到第二聲。\nA higher note follows."
+        ],
+        [
+          "03",
+          6,
+          8.3,
+          "The third rings an octave above the first."
+        ],
+        [
+          "04",
+          8.8,
+          11.7,
+          "Two last notes, then quiet."
+        ]
+      ],
+      "active": {
+        "3.15": [],
+        "3.25": [
+          "02"
+        ],
+        "5.65": [
+          "02"
+        ],
+        "5.75": []
+      }
+    }
+  },
+  "after": {
+    "direct": {
+      "inEditor": true,
+      "selected": "Cue 2 / 4"
+    },
+    "links": [
+      [
+        "Timing guide",
+        "timing.html"
+      ],
+      [
+        "GitHub",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+      ],
+      [
+        "MIT",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ],
+      [
+        "▶ Try Sundown　12 s · 4 cues",
+        "?demo=sundown"
+      ]
+    ],
+    "cta_bottom": 524.640625,
+    "matches": [
+      true,
+      true,
+      true
+    ],
+    "native": {
+      "parsed": [
+        [
+          "01",
+          0.6,
+          2.8,
+          "The first bell carries over the lake."
+        ],
+        [
+          "02",
+          3.2,
+          5.7,
+          "聽到第二聲。\nA higher note follows."
+        ],
+        [
+          "03",
+          6,
+          8.3,
+          "The third rings an octave above the first."
+        ],
+        [
+          "04",
+          8.8,
+          11.7,
+          "Two last notes, then quiet."
+        ]
+      ],
+      "active": {
+        "3.15": [],
+        "3.25": [
+          "02"
+        ],
+        "5.65": [
+          "02"
+        ],
+        "5.75": []
+      }
+    },
+    "player": [
+      {
+        "result": "Original · 4 cues · Second cue 3.100–5.600 s",
+        "active": [
+          "A higher note follows."
+        ],
+        "playedAt": 3.253043
+      },
+      {
+        "result": "Edited · English and Chinese · 4 cues · Second cue 3.200–5.700 s",
+        "active": [
+          "聽到第二聲。\nA higher note follows."
+        ],
+        "playedAt": 3.254808
+      },
+      {
+        "result": "Sundown-timed.vtt · 4 cues · Second cue 3.200–5.700 s",
+        "active": [
+          "聽到第二聲。\nA higher note follows."
+        ],
+        "playedAt": 3.253907
+      }
+    ],
+    "offline": {
+      "url": "./",
+      "file": "Sundown-timed.vtt",
+      "matches": true
+    },
+    "all_cues": [
+      [
+        "01",
+        0.3,
+        2.5,
+        "The first bell carries over the lake."
+      ],
+      [
+        "02",
+        2.8,
+        5.3,
+        "A higher note follows."
+      ],
+      [
+        "03",
+        5.7,
+        8,
+        "The third rings an octave above the first."
+      ],
+      [
+        "04",
+        8.5,
+        11.4,
+        "Two last notes, then quiet."
+      ]
+    ],
+    "cancel": {
+      "prompt": "Replace the current project? Choose Cancel to download it first from Files.",
+      "savedEdit": true
+    }
+  },
+  "checks": {
+    "method": "NODE_PATH=/home/nvidia/ping/productive-ui/node_modules node replay.cjs",
+    "browser": "159.0.8154.6",
+    "errors": [],
+    "a11y": {
+      "entry": [],
+      "guide": [],
+      "editor": []
+    },
+    "enlarged": [
+      {
+        "view": "entry",
+        "width": 1440,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "entry",
+        "width": 390,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "entry",
+        "width": 320,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "guide",
+        "width": 1440,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "guide",
+        "width": 390,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "guide",
+        "width": 320,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "editor",
+        "width": 1440,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "editor",
+        "width": 390,
+        "overflow": 0,
+        "wide": []
+      },
+      {
+        "view": "editor",
+        "width": 320,
+        "overflow": 0,
+        "wide": []
+      }
+    ],
+    "formatted_file": {
+      "input": "WEBVTT sample\n\nSTYLE\n::cue { color: yellow }\n\nREGION\nid:one\nwidth:80%\n\nNOTE Test\n\nalpha\n00:00:01.000 --> 00:00:02.000 line:80% align:start\n<i>Hello</i>\n",
+      "output": "WEBVTT sample\n\nSTYLE\n::cue { color: yellow }\n\nREGION\nid:one\nwidth:80%\n\nNOTE Test\n\nalpha\n00:00:01.010 --> 00:00:02.010 line:80% align:start\n<i>Hello</i>\n"
+    },
+    "network": [
+      "GET ./",
+      "GET ./styles.css",
+      "GET ./model.js",
+      "GET ./app.js",
+      "GET ./sundown.webm",
+      "GET http://127.0.0.1:39177/productive-ui/assets/fonts/manrope-latin.woff2",
+      "GET ./timing.html",
+      "GET ./sundown.vtt",
+      "GET ./timed.vtt",
+      "GET ./?demo=sundown"
+    ],
+    "iteration": "開發中離線跳到含錨點的教學連結逾時，改成直接開啟教學頁並統一導航快取網址，重播完成。"
+  }
+}

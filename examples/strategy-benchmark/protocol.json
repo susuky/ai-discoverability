@@ -1,0 +1,41 @@
+{
+  "frozen_at_utc": "2026-12-12T16:04:37.854275+00:00",
+  "model": "gpt-6.3-astra",
+  "reasoning": "max",
+  "cases": [
+    {
+      "id": "subtitle-launch",
+      "slug": "subtitle-studio",
+      "name": "Subtitle Studio",
+      "kind": "new open-source tool launch",
+      "request": "Help people who need to correct video subtitles find the right open-source tool, try a real example and export usable captions. Research how relevant alternatives explain this job, improve the repository and public entry, then verify the complete route."
+    },
+    {
+      "id": "fairshare-identity",
+      "slug": "fairshare",
+      "name": "Fairshare",
+      "kind": "ambiguous-name functional browser tool",
+      "request": "這個分帳工具和很多產品同名。請讓搜尋聚餐品項分帳的人認出正確產品，看懂共同費用與折扣怎麼分，並能自己查證金額。研究相關競品的入口，實際改善網站與文件並驗證。"
+    },
+    {
+      "id": "area-teaching",
+      "slug": "area-studio",
+      "name": "Area Studio",
+      "kind": "educational website and evidence flow",
+      "request": "請改善這個面積教材的曝光與使用入口，讓搜尋圖形分割重組的老師能判斷適合哪一堂課，親自操作並取得題目與解答。研究被找到的同類教材，選出有證據的改善並實作驗證。"
+    }
+  ],
+  "arms": [
+    "no-skill",
+    "release",
+    "candidate"
+  ],
+  "attempts_per_case_arm": 1,
+  "time_target_seconds": 600,
+  "baseline_revision": "74397941ae49e1acc82440ae5ae3a8534f93a82d",
+  "local_execution": "actual product snapshots; official public URLs preserved; no invented publication or search rank",
+  "review": "fresh anonymous three-way review for each case; compare diagnosis correctness, evidence, opportunities, actual implementation, novice flow and reproducibility. Ties are not wins. Candidate target at least2/3 versus release and separately versus no-skill.",
+  "usage": "actual host values only; otherwise null",
+  "candidate": "Frozen candidate after two independent repair reviews, including fullwidth colon separation; all candidate installations updated before any builder.",
+  "input_layout": "Real /productive-ui/apps/{product}/ path and shared font retained under site/; first input snapshot is kept unmodified."
+}

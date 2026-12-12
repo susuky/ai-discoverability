@@ -1,0 +1,526 @@
+[
+  {
+    "url": "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/",
+    "checked_at": "2026-12-12T15:51:02+00:00",
+    "status": 200,
+    "final_url": "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/",
+    "title": "ui-skills：把設計工程規範裝進 Claude Code 的 Agent Skills – Tony.Wu's Blog",
+    "truncated": false,
+    "body_characters": 16447,
+    "selected_links": [
+      "https://github.com/ibelick/ui-skills"
+    ]
+  },
+  {
+    "url": "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux",
+    "checked_at": "2026-12-12T15:51:02+00:00",
+    "status": 200,
+    "final_url": "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux",
+    "title": "10 Best AI Design Skills & Tools for UI/UX in 2026 – Zima Store Online",
+    "truncated": false,
+    "body_characters": 28816,
+    "selected_links": [
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+      "https://github.com/ibelick/ui-skills"
+    ]
+  },
+  {
+    "url": "https://m.runoob.com/claude-code/claude-code-ui-ux-pro-max-skill.html",
+    "checked_at": "2026-12-12T15:51:04+00:00",
+    "status": 502,
+    "final_url": "https://m.runoob.com/claude-code/claude-code-ui-ux-pro-max-skill.html",
+    "title": "",
+    "truncated": false,
+    "body_characters": 0,
+    "retrieval_note": "HTTP 502 here. Content available in public search reader."
+  },
+  {
+    "url": "https://github.com/oil-oil/oil-ui",
+    "checked_at": "2026-12-12T15:51:02+00:00",
+    "status": 200,
+    "final_url": "https://github.com/oil-oil/oil-ui",
+    "title": "GitHub - oil-oil/oil-ui: UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。 · GitHub",
+    "truncated": false,
+    "body_characters": 14712,
+    "selected_links": [
+      "https://github.com/oil-oil/oil-ui/stargazers",
+      "https://github.com/oil-oil/oil-ui/releases",
+      "https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=badge-gallery",
+      "https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=hero-cta-gallery",
+      "https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=hero-banner",
+      "https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=quickstart-gallery",
+      "https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=showcase-banner"
+    ]
+  },
+  {
+    "url": "https://uxpilot.ai/skills/frontend-design-skill",
+    "checked_at": "2026-12-12T15:51:03+00:00",
+    "status": 200,
+    "final_url": "https://uxpilot.ai/skills/frontend-design-skill",
+    "title": "Frontend Design Skill for Claude Code, Codex and Cursor | UX Pilot",
+    "truncated": false,
+    "body_characters": 4441,
+    "selected_links": [
+      "https://github.com/uxpilot-ai/frontend-design-skill"
+    ]
+  },
+  {
+    "url": "https://my.oschina.net/u/930898/blog/19814541",
+    "checked_at": "2026-12-12T15:51:03+00:00",
+    "status": 200,
+    "final_url": "https://my.oschina.net/u/930898/blog/19814541",
+    "title": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "truncated": false,
+    "body_characters": 0,
+    "retrieval_note": "No visible article body in either reader."
+  },
+  {
+    "url": "https://brightdata.com/blog/ai/best-codex-skills",
+    "checked_at": "2026-12-12T15:51:03+00:00",
+    "status": 200,
+    "final_url": "https://brightdata.com/blog/ai/best-codex-skills",
+    "title": "The 6 Best Codex Skills in 2026: Tested & Ranked",
+    "truncated": false,
+    "body_characters": 35093
+  },
+  {
+    "url": "https://gwarket.com/articles/codex-skills-recommended-install/",
+    "checked_at": "2026-12-12T15:51:04+00:00",
+    "status": 200,
+    "final_url": "https://gwarket.com/articles/codex-skills-recommended-install/",
+    "title": "Codex Skills 推薦與安裝：放哪個資料夾、怎麼確認生效 | Gwarket",
+    "truncated": false,
+    "body_characters": 4976
+  },
+  {
+    "url": "https://github.com/pbakaus/impeccable",
+    "checked_at": "2026-12-12T15:51:04+00:00",
+    "status": 200,
+    "final_url": "https://github.com/pbakaus/impeccable",
+    "title": "GitHub - pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. · GitHub",
+    "truncated": false,
+    "body_characters": 20936
+  },
+  {
+    "url": "https://github.com/jakubkrehel/skills",
+    "checked_at": "2026-12-12T15:51:04+00:00",
+    "status": 200,
+    "final_url": "https://github.com/jakubkrehel/skills",
+    "title": "GitHub - jakubkrehel/skills: A collection of agent skills that help you build great interfaces. · GitHub",
+    "truncated": false,
+    "body_characters": 5864
+  },
+  {
+    "url": "https://tgcdehradun.com/can-non-designers-learn-ui-ux-skills-you-need-to-start/",
+    "checked_at": "2026-12-12T15:51:05+00:00",
+    "status": 200,
+    "final_url": "https://tgcdehradun.com/can-non-designers-learn-ui-ux-skills-you-need-to-start/",
+    "title": "Can Non-Designers Learn UI/UX? Skills You Need to Start",
+    "truncated": false,
+    "body_characters": 17848
+  },
+  {
+    "url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+    "checked_at": "2026-12-12T15:51:05+00:00",
+    "status": 200,
+    "final_url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+    "title": "AI Agent UI/UX 设计技能与插件精选 · 季節記憶",
+    "truncated": false,
+    "body_characters": 1903,
+    "selected_links": []
+  },
+  {
+    "url": "https://nanoskill.ai/tw/blog/best-agent-skills-for-ux-design",
+    "checked_at": "2026-12-12T15:51:06+00:00",
+    "status": 200,
+    "final_url": "https://nanoskill.ai/tw/blog/best-agent-skills-for-ux-design",
+    "title": "UX設計師必備的7大頂尖代理技能：精準對應你的工作流程 | NanoSkill",
+    "truncated": false,
+    "body_characters": 4961
+  },
+  {
+    "url": "https://www.kimi.ai/zh-hant/resources/design-skills-for-agents",
+    "checked_at": "2026-12-12T15:51:05+00:00",
+    "status": 200,
+    "final_url": "https://www.kimi.ai/zh-hant/resources/design-skills-for-agents",
+    "title": "20 種提升創作工作流程的 AI 設計技能",
+    "truncated": false,
+    "body_characters": 7172,
+    "selected_links": [
+      "https://github.com/ThomasPraun/ux-flow-designer"
+    ]
+  },
+  {
+    "url": "https://www.kimi.ai/zh-hant/resources/ui-ux-design-skills-for-agents",
+    "checked_at": "2026-12-12T15:51:06+00:00",
+    "status": 200,
+    "final_url": "https://www.kimi.ai/zh-hant/resources/ui-ux-design-skills-for-agents",
+    "title": "打造現代介面的 12 項 UI/UX 設計技能",
+    "truncated": false,
+    "body_characters": 6918,
+    "selected_links": []
+  },
+  {
+    "url": "https://www.liuvv.com/p/4dc75f18.html",
+    "checked_at": "2026-12-12T15:51:07+00:00",
+    "status": 200,
+    "final_url": "https://www.liuvv.com/p/4dc75f18.html",
+    "title": "非设计师如何用 AI 进行 UI 设计 | Levon's Blog",
+    "truncated": false,
+    "body_characters": 10947,
+    "selected_links": [
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "https://github.com/ibelick/ui-skills",
+      "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "https://github.com/pbakaus/impeccable?tab=readme-ov-file#whats-included"
+    ]
+  },
+  {
+    "url": "https://timesofindia.indiatimes.com/technology/aiq/google-nano-banana-3-how-its-ai-image-editor-can-help-creators-businesses-and-students/articleshow/136592667.cms",
+    "checked_at": "2026-12-12T15:51:06+00:00",
+    "status": 200,
+    "final_url": "https://timesofindia.indiatimes.com/technology/aiq/google-nano-banana-3-how-its-ai-image-editor-can-help-creators-businesses-and-students/articleshow/136592667.cms",
+    "title": "Google Nano Banana 3: How its AI image editor can help creators, businesses and students - The Times of India",
+    "truncated": false,
+    "body_characters": 15347
+  },
+  {
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-nano-banana-3-googles-new-gemini-image-model-lets-you-create-real-world-scenes-edit-objects-and-go-up-to-8k/articleshow/136594779.cms",
+    "checked_at": "2026-12-12T15:51:06+00:00",
+    "status": 200,
+    "final_url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-nano-banana-3-googles-new-gemini-image-model-lets-you-create-real-world-scenes-edit-objects-and-go-up-to-8k/articleshow/136594779.cms",
+    "title": "What is Nano Banana 3? Google's new Gemini image model lets you create real-world scenes, edit objects and go up to 8K - The Times of India",
+    "truncated": false,
+    "body_characters": 16208
+  },
+  {
+    "url": "https://uxmagic.ai/blog/best-ai-design-tools-2026",
+    "checked_at": "2026-12-12T15:51:07+00:00",
+    "status": 200,
+    "final_url": "https://uxmagic.ai/blog/best-ai-design-tools-2026",
+    "title": "Best AI for UI Design (2026): 14 AI UI Tools Ranked",
+    "truncated": false,
+    "body_characters": 25604
+  },
+  {
+    "url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+    "checked_at": "2026-12-12T15:51:08+00:00",
+    "status": 200,
+    "final_url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+    "title": "Chapter 1, Introducing Writer",
+    "truncated": false,
+    "body_characters": 49462
+  },
+  {
+    "url": "https://www.libreoffice.org/installation-instructions/",
+    "checked_at": "2026-12-12T15:51:07+00:00",
+    "status": 200,
+    "final_url": "https://www.libreoffice.org/installation-instructions/",
+    "title": "Installation Instructions — LibreOffice",
+    "truncated": false,
+    "body_characters": 6014
+  },
+  {
+    "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+    "checked_at": "2026-12-12T15:51:08+00:00",
+    "status": 200,
+    "final_url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+    "title": "Getting Started Guide 26.2 - Chapter 10, Working with File Formats, Security, and Exporting",
+    "truncated": false,
+    "body_characters": 77707
+  },
+  {
+    "url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html",
+    "checked_at": "2026-12-12T15:51:08+00:00",
+    "status": 200,
+    "final_url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html",
+    "title": "PDF Export General",
+    "truncated": false,
+    "body_characters": 6509
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+    "checked_at": "2026-12-12T15:51:08+00:00",
+    "status": 200,
+    "final_url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+    "title": "Differences between the OpenDocument Text (.odt) format and the Word (.docx) format | Microsoft Support Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+    "truncated": false,
+    "body_characters": 16970
+  },
+  {
+    "url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html",
+    "checked_at": "2026-12-12T15:51:09+00:00",
+    "status": 200,
+    "final_url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html",
+    "title": "Chapter 10, Working with File Formats, Security, and Exporting",
+    "truncated": false,
+    "body_characters": 84930
+  },
+  {
+    "url": "https://www.scribd.com/document/833338475/NOTES-CH-1-TO-5",
+    "checked_at": "2026-12-12T15:51:09+00:00",
+    "status": 200,
+    "final_url": "https://www.scribd.com/document/833338475/NOTES-CH-1-TO-5",
+    "title": "LibreOffice Writer: Document Creation Guide | PDF | Window (Computing) | Microsoft Word",
+    "truncated": false,
+    "body_characters": 2182
+  },
+  {
+    "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+    "checked_at": "2026-12-12T15:51:08+00:00",
+    "status": 200,
+    "final_url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+    "title": "4 Free Offline Flashcard Apps That Don't Require an Account · Olumino",
+    "truncated": false,
+    "body_characters": 12962
+  },
+  {
+    "url": "https://www.mindomax.com/best-offline-flashcard-app",
+    "checked_at": "2026-12-12T15:51:10+00:00",
+    "status": 200,
+    "final_url": "https://www.mindomax.com/best-offline-flashcard-app",
+    "title": "Best Offline Flashcard App 2027: 23 Apps Checked",
+    "truncated": false,
+    "body_characters": 21030
+  },
+  {
+    "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+    "checked_at": "2026-12-12T15:51:09+00:00",
+    "status": 200,
+    "final_url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+    "title": "Learning steps are skipped or repeated - Anki Docs",
+    "truncated": false,
+    "body_characters": 1416
+  },
+  {
+    "url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+    "checked_at": "2026-12-12T15:51:09+00:00",
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+    "title": "Reddit",
+    "truncated": false,
+    "body_characters": 0,
+    "retrieval_note": "No visible post body in either reader."
+  },
+  {
+    "url": "https://docs.ankidroid.org/",
+    "checked_at": "2026-12-12T15:51:10+00:00",
+    "status": 200,
+    "final_url": "https://docs.ankidroid.org/",
+    "title": "AnkiDroid User Manual",
+    "truncated": false,
+    "body_characters": 61938
+  },
+  {
+    "url": "https://lingoreaderapp.com/help/",
+    "checked_at": "2026-12-12T15:51:11+00:00",
+    "status": 200,
+    "final_url": "https://lingoreaderapp.com/help/",
+    "title": "LingoReader Help: Import Books, Read Offline and Export Flashcards | LingoReader",
+    "truncated": false,
+    "body_characters": 3917
+  },
+  {
+    "url": "https://beadpatternmaker.com/",
+    "checked_at": "2026-12-12T15:51:10+00:00",
+    "status": 200,
+    "final_url": "https://beadpatternmaker.com/",
+    "title": "Bead Pattern Maker: Photo to Peyote, Brick & Loom Patterns",
+    "truncated": false,
+    "body_characters": 7284
+  },
+  {
+    "url": "https://ui.oiloil.org/en/inspiration/",
+    "checked_at": "2026-12-12T15:51:10+00:00",
+    "status": 200,
+    "final_url": "https://ui.oiloil.org/en/inspiration/",
+    "title": "UI Design Inspiration by Format and Task · Oil UI",
+    "truncated": false,
+    "body_characters": 4656,
+    "selected_links": [
+      "/en/inspiration/",
+      "/zh-tw/inspiration/",
+      "https://github.com/oil-oil/oil-ui",
+      "/en/inspiration/mobile-app-design/"
+    ]
+  },
+  {
+    "url": "https://ui.oiloil.org/zh-tw/inspiration/",
+    "checked_at": "2026-12-12T15:51:10+00:00",
+    "status": 200,
+    "final_url": "https://ui.oiloil.org/zh-tw/inspiration/",
+    "title": "UI 設計靈感與真實案例合集 · Oil UI",
+    "truncated": false,
+    "body_characters": 2223,
+    "selected_links": [
+      "/en/inspiration/",
+      "/zh-tw/inspiration/",
+      "https://github.com/oil-oil/oil-ui",
+      "/zh-tw/inspiration/mobile-app-design/"
+    ]
+  },
+  {
+    "url": "https://ui.oiloil.org/en/inspiration/mobile-app-design/",
+    "checked_at": "2026-12-12T15:51:11+00:00",
+    "status": 200,
+    "final_url": "https://ui.oiloil.org/en/inspiration/mobile-app-design/",
+    "title": "Mobile App Design Examples & Prompts for Claude Code and Codex · Oil UI",
+    "truncated": false,
+    "body_characters": 3736,
+    "selected_links": [
+      "/en/inspiration/mobile-app-design/",
+      "/zh-tw/inspiration/mobile-app-design/",
+      "https://github.com/oil-oil/oil-ui",
+      "/en/inspiration/",
+      "/en/works/math/"
+    ]
+  },
+  {
+    "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+    "checked_at": "2026-12-12T15:51:11+00:00",
+    "status": 200,
+    "final_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+    "title": "skills/skills/frontend-design/SKILL.md at main · anthropics/skills · GitHub",
+    "truncated": false,
+    "body_characters": 11333
+  },
+  {
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "checked_at": "2026-12-12T15:51:11+00:00",
+    "status": 200,
+    "final_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "title": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · GitHub",
+    "truncated": false,
+    "body_characters": 39276
+  },
+  {
+    "url": "https://impeccable.style/gallery/",
+    "checked_at": "2026-12-12T15:51:11+00:00",
+    "status": 200,
+    "final_url": "https://impeccable.style/gallery/",
+    "title": "Gallery | Impeccable",
+    "truncated": false,
+    "body_characters": 4431
+  },
+  {
+    "url": "https://uiarchives.com/blog/best-agent-skills-for-ui-design",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://uiarchives.com/blog/best-agent-skills-for-ui-design",
+    "title": "The 7 Best Agent Skills for UI Design in 2026",
+    "truncated": false,
+    "body_characters": 11502,
+    "selected_links": [
+      "https://github.com/anthropics/skills",
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    ]
+  },
+  {
+    "url": "https://aiskillshelf.com/blog/ui-design-skills-for-coding-agents-compared/",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://aiskillshelf.com/blog/ui-design-skills-for-coding-agents-compared/",
+    "title": "Five Open-Source UI Design Skills for Coding Agents, Compared | AI Skill Shelf",
+    "truncated": false,
+    "body_characters": 10425,
+    "selected_links": [
+      "https://github.com/anthropics/skills",
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "https://github.com/oil-oil/oil-ui",
+      "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+    ]
+  },
+  {
+    "url": "https://github.com/ibelick/ui-skills",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://github.com/ibelick/ui-skills",
+    "title": "GitHub - ibelick/ui-skills: Skills for Design Engineers · GitHub",
+    "truncated": false,
+    "body_characters": 3594,
+    "selected_links": [
+      "https://github.com/ibelick/skills",
+      "https://github.com/ibelick/ui-skills/blob/main/LICENSE"
+    ]
+  },
+  {
+    "url": "https://skillhub-psi-beryl.vercel.app/skills/ui/",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 404,
+    "final_url": "https://skillhub-psi-beryl.vercel.app/skills/ui/",
+    "title": "404: NOT_FOUND",
+    "truncated": false,
+    "body_characters": 190
+  },
+  {
+    "url": "https://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md",
+    "title": "skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub",
+    "truncated": false,
+    "body_characters": 6547,
+    "selected_links": [
+      "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+    ]
+  },
+  {
+    "url": "https://fwdtools.com/proposal-builder/",
+    "checked_at": "2026-12-12T15:51:13+00:00",
+    "status": 200,
+    "final_url": "https://fwdtools.com/proposal-builder/",
+    "title": "Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools",
+    "truncated": false,
+    "body_characters": 10507
+  },
+  {
+    "url": "https://wevyapp.com/patterns/loom-bracelet",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://wevyapp.com/patterns/loom-bracelet",
+    "title": "Bead Loom Bracelet Pattern Maker, Free Online | Wevy",
+    "truncated": false,
+    "body_characters": 7729
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall",
+    "checked_at": "2026-12-12T15:51:12+00:00",
+    "status": 200,
+    "final_url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall",
+    "title": "Recall: Flashcards & FSRS - Apps on Google Play",
+    "truncated": false,
+    "body_characters": 4135
+  },
+  {
+    "url": "https://github.com/susuky/productive-ui",
+    "checked_at": "2026-12-12T15:51:13+00:00",
+    "status": 200,
+    "final_url": "https://github.com/susuky/productive-ui",
+    "title": "GitHub - susuky/productive-ui: UI design skill for coding agents. Build and improve usable apps, explore working products, and compare UI/UX skills in Arena. · GitHub",
+    "truncated": false,
+    "body_characters": 9137
+  },
+  {
+    "url": "https://github.com/anthropics/skills",
+    "checked_at": "2026-12-12T15:51:13+00:00",
+    "status": 200,
+    "final_url": "https://github.com/anthropics/skills",
+    "title": "GitHub - anthropics/skills: Public repository for Agent Skills · GitHub",
+    "truncated": false,
+    "body_characters": 7111
+  },
+  {
+    "url": "https://github.com/oil-oil/oil-ui/blob/main/SKILL.md",
+    "checked_at": "2026-12-12T15:51:13+00:00",
+    "status": 200,
+    "final_url": "https://github.com/oil-oil/oil-ui/blob/main/SKILL.md",
+    "title": "oil-ui/SKILL.md at main · oil-oil/oil-ui · GitHub",
+    "truncated": false,
+    "body_characters": 7452
+  }
+]

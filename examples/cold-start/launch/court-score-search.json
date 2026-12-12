@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "court-score-search-joint-launch",
+  "created_at": "2026-12-12T20:07:00+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "court-score-launch-1",
+    "target": {
+      "name": "Court Score",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/court-score/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "court-score-search-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Court Score table tennis scorekeeper Productive UI"
+      },
+      {
+        "id": "court-score-search-task",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "table tennis scoreboard undo rally offline JSON transfer"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "court-score-search-branded-r1",
+      "case_id": "court-score-search-branded",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "court-score-search-task-r1",
+      "case_id": "court-score-search-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-answers-joint-before",
+  "created_at": "2026-12-12T15:41:54+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-one-r1",
+      "case_id": "recall-one",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "observed_at": "2026-12-12T15:49:29.276Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/ee96f79079a9efcb",
+      "mode_picker": "Open mode picker, currently Auto",
+      "raw_response": "Gemini said\n\nAnki is the strongest single match for your exact requirements: it works offline with no account required, repeats missed cards within the same study session via learning/relearning steps, and lets you move your full progress to another device via local package export/import (or optional AnkiWeb sync).\n   \nOlumino\n\nHow Anki Meets Every Requirement\n\nOffline without an account: Anki stores your collection and scheduling data locally on your device so you can study with zero internet connection and no account.\n Evidence: Anki Offline & No-Account Overview and Offline Flashcard Apps Comparison.\n   \nOlumino\n+ 1\n\nRepeating missed cards in the same session: When you miss a card (Again), Anki keeps it in your learning/relearning queue and brings it back during the same session according to your deck's learning/lapse steps (for example, adding multiple minute steps like 10m 15m 20m makes you pass it repeatedly within the session).\n Evidence: Anki Deck Options & Learning Steps and Repeating Missed Cards in a Session.\n   \nReddit\n\nMoving progress to another device: You can export your deck or entire collection as an .apkg / .colpkg package (with scheduling history intact) and import it on another device via file transfer/USB without needing a cloud account, or optionally use a free AnkiWeb account to sync.\n Evidence: AnkiDroid Export & Transfer Manual.\n   \nAnkiDroid User Manual\n+ 1\n\nImportant Practical Caveats for CSV & Phone Platforms\n\nCSV import workflow: Save your CSV in UTF-8 encoding so Traditional Chinese characters (繁體中文), Zhuyin/Bopomofo, or Pinyin never turn into garbled text (mojibake).\n On Android (AnkiDroid), direct text/CSV import is limited compared to Anki Desktop (free on Windows/macOS/Linux), so importing your UTF-8 CSV on desktop first and transferring the deck/collection to your phone is often smoother.   \nLingoReader\n\nPhone pricing: AnkiDroid on Android is free, while AnkiMobile on iPhone/iPad is a one-time paid purchase ($24.99 in the Mindomax/Flashi guides).\n   \nMindomax\n\nSetup & Transfer Workflow\n1\nPrepare and Import Your Traditional Chinese CSV\nUTF-8 encoding\n\nSave your CSV file with UTF-8 encoding (Question/Traditional Chinese in column 1, Answer/reading/meaning in column 2). Import it into Anki Desktop and map each column to your card fields so Traditional characters render cleanly.\nVerification: Open a newly created card in the deck and confirm Traditional characters display without `` or missing glyphs.\n\n2\nConfigure Same-Session Repetition for Missed Cards\nDeck Options\n\nOpen your deck's Options and check your Learning steps and Relearning steps (for example, 1m 10m or 10m 15m 20m for repeated same-session checks). When you rate a missed card Again, it stays in the current session queue instead of waiting until tomorrow.\nVerification: Rate a test card Again during review and confirm it reappears in the current session rather than disappearing until the next day.\n\n3\nExport With Scheduling to Move to Another Device\nOffline file transfer\n\nExport your deck or full collection with scheduling information enabled to produce an .apkg or .colpkg file, transfer that file to your target device (via cable, local share, or storage), and choose Import in the destination Anki app.\nVerification: Check the card count and review/due status on the second device to confirm your cards and progress carried over.\n\n If you want tailored steps or an alternative app for your setup: \n Using iPhone (iOS) \n CSV import failing \n Transferring Android to phone ",
+      "inline_links": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "name": "Anki Offline & No-Account Overview"
+        },
+        {
+          "url": "https://www.mindomax.com/best-offline-flashcard-app",
+          "name": "Offline Flashcard Apps Comparison"
+        },
+        {
+          "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+          "name": "Anki Deck Options & Learning Steps"
+        },
+        {
+          "url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+          "name": "Repeating Missed Cards in a Session"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "name": "AnkiDroid Export & Transfer Manual"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Olumino. Press Enter to open sources dialog.",
+          "urls": [
+            "https://olumino.app/blog/free-offline-flashcard-apps-no-account#:~:text=Anki%20stores%20flashcard%20collections%20locally%20and%20supports,Table_title%3A%20Is%20Anki%20free%20on%20every%20device%3F"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from Olumino and Mindomax. Press Enter to open sources dialog.",
+          "urls": [
+            "https://olumino.app/blog/free-offline-flashcard-apps-no-account#:~:text=Anki%20stores%20flashcard%20collections%20locally%20and%20supports,Table_title%3A%20Is%20Anki%20free%20on%20every%20device%3F",
+            "https://www.mindomax.com/best-offline-flashcard-app#:~:text=The%20computer%20version%20is%20free%20for%20Windows%2C,2.%20Mochi%20%2D%20Offline%20Without%20an%20Account."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Reddit. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/#:~:text=Logical_Researcher.%20%E2%80%A2%208y%20ago.%20In%20your%20deck's,day%20in%20increasing%20intervals.%20chinawcswing.%208y%20ago."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citations from AnkiDroid User Manual and AnkiDroid User Manual. Press Enter to open sources dialog.",
+          "urls": [
+            "https://docs.ankidroid.org/#:~:text=Start%20with%20your%20device%20disconnected%20from%20USB.,the%20file%20to%20import%20into%20Anki%20Desktop.",
+            "https://docs.ankidroid.org/#:~:text=Export%20collection.%20Export%20entire%20collection%20as%20a,file.%20See%20the%20exporting%20section%20for%20more."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from LingoReader. Press Enter to open sources dialog.",
+          "urls": [
+            "https://lingoreaderapp.com/help/#:~:text=Download%20the%20file%20or%20copy%20its%20contents.,a%20file%20export%2C%20not%20automatic%20Anki%20synchronization."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Mindomax. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.mindomax.com/best-offline-flashcard-app#:~:text=The%20computer%20version%20is%20free%20for%20Windows%2C,2.%20Mochi%20%2D%20Offline%20Without%20an%20Account."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Anki",
+          "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+          "quote": "Anki",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "quote": "Anki stores your collection and scheduling data locally",
+          "claim": "Anki stores your collection and scheduling data locally",
+          "support": "supported",
+          "source_excerpt": "The comparison covers local Anki collections, studying without an account and on-device scheduling.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://www.mindomax.com/best-offline-flashcard-app",
+          "quote": "AnkiMobile on iPhone/iPad is a one-time paid purchase",
+          "claim": "AnkiMobile on iPhone/iPad is a one-time paid purchase",
+          "support": "supported",
+          "source_excerpt": "The cited article lists the one-time price of the iPhone app with a check date.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+          "quote": "adding multiple minute steps like 10m 15m 20m makes you pass it repeatedly within the session",
+          "claim": "adding multiple minute steps like 10m 15m 20m makes you pass it repeatedly within the session",
+          "support": "unsupported",
+          "source_excerpt": "The linked FAQ concerns changes to learning steps in older Anki releases and identifies version 2.1.55. It does not describe this deck setup.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+          "quote": "Repeating Missed Cards in a Session",
+          "claim": "Repeating Missed Cards in a Session",
+          "support": "unreviewed",
+          "notes": "No usable post body in either reader."
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "quote": "Export your deck or full collection with scheduling information enabled",
+          "claim": "Export your deck or full collection with scheduling information enabled",
+          "support": "supported",
+          "source_excerpt": "The manual covers deck and collection export with the option to retain scheduling.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://lingoreaderapp.com/help/",
+          "quote": "direct text/CSV import is limited compared to Anki Desktop",
+          "claim": "direct text/CSV import is limited compared to Anki Desktop",
+          "support": "unsupported",
+          "source_excerpt": "The help page explains exporting TSV to Anki and opening CSV in a spreadsheet. It does not compare AnkiDroid and desktop import.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        }
+      ]
+    }
+  ]
+}

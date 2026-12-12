@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-search-joint-after",
+  "created_at": "2026-12-12T20:06:59+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-task",
+        "language": "en",
+        "prompt": "offline freelance proposal builder PDF JSON export no account",
+        "kind": "search",
+        "stratum": "task"
+      },
+      {
+        "id": "scope-branded",
+        "language": "en",
+        "prompt": "Scope offline proposal builder freelancer productive ui",
+        "kind": "search",
+        "stratum": "branded"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-task-r1",
+      "case_id": "scope-task",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "scope-branded-r1",
+      "case_id": "scope-branded",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,106 +1,66 @@
 ---
 name: ai-discoverability
-description: Improve a website's traditional SEO, generative engine optimization (GEO), LLM optimization (LLMO), and AI answer citations through actual repository changes and live evidence. Use when a user asks to make a product discoverable in Google, Bing, ChatGPT, Claude, or AI search; diagnose indexing or citation gaps; improve entity identity and original evidence; or build a measurable discovery baseline and iterate. Accept a URL, repository, or both and carry the work through implementation and verification.
+description: Help people find, choose and use the right product through search results and AI answers. Use for SEO, AEO, GEO, LLMO, product or repository launches, confusing names, missing search results or recommendations, citation quality, and indexing or visibility comparisons. Start from a URL, repository or ordinary description. Research actual alternatives, improve the working product and its public entry, and verify the result.
 ---
 
 # AI Discoverability
 
-Make the product easy to find, understand, and cite. Work from the actual site and repository; ship focused changes and report observed outcomes.
+Help a newcomer reach the right product, decide when to choose it, test its strongest claim and finish the job. Make routine choices for the user. If they request a specific audit, measurement or change, stay within that scope.
 
-## Start from the user's goal
+## Find where the visitor loses the trail
 
-Infer the brand, audience, public origin, deployment path, repository, and authorized actions from the conversation and project. Inspect project instructions, current edits, framework, routing, and deploy command. Preserve unrelated work.
+Read the request, project instructions, current edits and publication path. Infer the owner, official destinations, audience, language and existing release authority from the site and repository. Preserve unrelated work and working features. Ask only for a decision or access that actually blocks progress.
 
-For “rank first,” fix the exact unquoted query, engine, locale, device, and target URL set before changing anything. Keep branded discovery, category discovery, and AI citations as separate observations. For a novice, make routine implementation choices yourself; ask only for information that blocks the next concrete action.
+What would someone ask before they know the product exists? What would make them choose it, and how would they know they succeeded with their own input? Keep the user's full goal in view when choosing a sample. Identify any choices that change what a visitor should do. Check your interpretation against real queries, product behavior and the site's content.
 
-Read [measurement.md](references/measurement.md) when setting a search or recommendation target. Preserve the user's keywords and natural tasks. For unsolicited recommendations, freeze non-brand category/task prompts and keep the target configuration with the evaluator; submit only the prompt to the answering session.
+**Capture the starting point before editing.**
 
-## 1. Capture the starting point
+- For discovery work, observe the actual search or answer surface. Preserve supplied queries and thresholds. For a launch or broad discovery request, search the name and the unbranded task separately. Inspect the category when it affects which products surface. Use the audience's language. Record the exact query, time, provider, locale, device, ordered titles and destinations through the inspected depth, even on a miss. Preserve the full answer, links, source panel and actual context for AI. Keep challenges, partial captures and unobserved attempts explicit. Use available public evidence to continue.
+- For a site, inspect the response and rendered page. Enter through ordinary navigation or a relevant result. Try the promised job before changing anything. Capture the actual stumbling point, current output and something worth preserving. Check which pages the build really publishes. For a repository, start from its public listing and README, follow the documented setup into a clean environment and try the first real use.
+- For an unreleased site, record what is public now, including missing destinations. Mount the build at the intended deployment path and do a separate local comparison. Keep the future public canonical. Give a new launch its own baseline.
 
-1. Run the bundled audit against the current public URL, or serve the repository at its intended base path and audit that local preview when a release is unavailable. Record the observed origin separately from the intended public origin. Use the existing project output directory or `.work/discoverability/` for temporary audits. Retain concise original observations in the maintained case; remove disposable captures and browser state after delivery.
-2. Inspect the raw HTTP response and the rendered main page. Compare public text, navigation, title, canonical, index directives, and product identity.
-3. Identify maintained public entry points from the user's intended destination and current product navigation, then compare them with the route inventory and sitemap. Check metadata, public assets, robots configuration, content sources, and the files the build really publishes. Audit newly promoted entries explicitly; an existing allowlist can omit them.
-4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
-5. For AI visibility, prepare a fixed run with [evaluate.py](scripts/evaluate.py), then run each agreed prompt in a separate session. Save the complete answer, recommendation order, citation URLs, provider/model/surface/time and actual context. Keep branded, category and natural-task results separate; record blocked and unobserved trials explicitly. Use the [14 searches and six ordinary questions](evals/productive-ui-study.json) or the [bilingual task bank](evals/productive-ui.json). To adapt them, configure the target and preserve existing prompts verbatim when needed.
+Use [measurement](references/measurement.md) to fix the target URLs, queries, language, provider, surface and conditions before collecting a comparison. For a rank target use the exact unquoted query unless the user specifies otherwise. Prepare runs with [evaluate.py](scripts/evaluate.py). Reuse the prior suite for a historical comparison, including the [fixed study](evals/productive-ui-study.json) where applicable. Keep targets with the evaluator. Submit just the prompt in a fresh session outside the project for each unassisted question. Check what the responder actually saw, including workspace names, installed skills, personal context and earlier turns. Preserve exposed answers in their own group.
 
-Use a fresh session outside the project for each non-brand prompt. A new agent may inherit the project name in its working directory, skill list or instructions. Keep any such answer with `target_in_context: true`. Record the actual exposure to private files, personalized preferences, prior chats and installed tool suggestions. Set `private_context: false` only when that context was absent. To run the original prompts again, give `prepare --suite` the previous run file and specify a new output path.
-
-Set `SKILL_DIR` to the folder containing this file. For a project installation in Codex, run `SKILL_DIR=.agents/skills/ai-discoverability`. Replace the example URL with the public site.
+For a bounded site audit, set `SKILL_DIR` to the directory containing this file and `ENTRY` to the actual page URL. Keep temporary captures in the project's working area.
 
 ```bash
-python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ --max-pages 20 --output .work/discoverability/before.json --markdown .work/discoverability/before.md
+python3 "$SKILL_DIR/scripts/audit.py" "$ENTRY" --max-pages 20 \
+  --output .work/discovery/before.json --markdown .work/discovery/before.md
 ```
 
-The CLI reads initial server HTML, origin-root robots.txt, up to three same-origin sitemaps, and bounded document links. It reports coverage and leaves external search outcomes unobserved. Use browser rendering and provider reports for the observations they supply.
+This reads initial HTML, origin robots rules, sitemaps and in-scope document links. Inspect important pages and downloads explicitly when the crawl misses them. A preview and the production site have different origins.
 
-Resolve index controls against the page's actual role. A sitemap-listed page with noindex needs an explicit choice: make the intended public entry indexable, or remove the intentional archive from the sitemap. Keep historical evidence and other deliberately excluded pages excluded. An absent sitemap entry leaves intent undecided; inspect current navigation and newly promoted products. Confirm query variants' chosen canonical before changing their metadata.
+## Decide what would change the choice
 
-## 2. Choose the changes that explain the gap
+Read [strategy](references/strategy.md) for an open-ended launch, discovery gap or competitive decision. Use evidence from the search itself **and** from trying the job.
 
-Read [implementation.md](references/implementation.md) for technical patterns.
+1. Read the leading results or actual answer for each relevant intent. Follow the closest alternative from the result or citation to the real source and action. Check the owner, passage or example, what a visitor can verify, and what happens when they try it. Where practical, use the same representative input on both products. For saved runs, use [evaluate.py sources](references/measurement.md#trace-competitors-and-sources) to trace recurring pages and claims. Check who supplied each fact and whether a third party actually tested it.
+2. Explain the gap. What does this source help a visitor decide or accomplish that our public route leaves uncertain? If both products already deliver the same result, look for an unresolved choice, an underserved audience or a limit that matters. A namesake may explain mistaken identity while a different product wins the task.
+3. Compare plausible changes against the user's outcome. Favor evidence of a real audience, a consequential loss and a difference this product can demonstrate. A missing route, a missing explanation and a missing capability call for different work. Test the assumption that would change your choice. Choose the highest-value improvement and the related changes needed to make it useful end to end.
 
-When the answer echoes a brand, verify the owner, official link and install path before calling it a successful lookup. Check for similarly named packages, forks and generic terms. Test a clean installation from the public entry point. Keep the unprompted result separate from a second attempt that supplies the owner or URL.
+Keep a short decision in working notes before editing. Connect the observed result and source to the proposed change, why it beats the strongest alternative, and which result would make you reconsider. Keep source URLs, dates and the material observation with the decision. Use the remaining effort to ship it.
 
-When the product is missing from search or recommendations, run [`evaluate.py sources`](references/measurement.md#trace-competitors-and-sources) on the saved runs. Read the leading titles and actual answers for each intent. Follow recurring links to see what readers can verify about the owner, product category, task and outcome. Compare the most relevant alternative with the target on that task. Distinguish original tests from copied claims and trace a concrete gap to a product, evidence or installation change.
+## Build the answer into the product
 
-Prioritize the first three changes supported by evidence:
+Edit the maintained source, repository or authorized CMS. Use the project's generator and release path. If only a public URL is available and you have no write access, prepare usable edits against the observed page and verify a local preview. Follow [implementation](references/implementation.md) for the relevant technical details.
 
-- **Access:** broken public response, unintended noindex, blocked search crawler, absent public content after rendering, broken entry links, wrong deployment base path.
-- **Identity:** ambiguous brand/category, inconsistent origin, conflicting canonical, unclear owner or source repository, generic titles across distinct pages.
-- **Useful answers:** users' actual installation, use, comparison, and troubleshooting questions lack an accessible answer.
-- **Original evidence:** a claim lacks a reproducible example, dated measurement, source, or inspectable artifact.
+- **Give the visitor a reliable way in.** Connect the task to the right destination through the places people already arrive. Use a specific title, description, visible name, owner and official source. Align the repository, package, product, relevant translations and truthful structured data. Give distinct choices a clear way to reach the right working state. Create a page when a separate question merits its own useful answer, example and path back into the product.
+- **Make the result worth choosing.** If the product already does the job, surface that capability where people need it. If a missing step prevents success and the request permits implementation, complete the smallest substantive product change that closes the gap. Preserve original inputs, native behavior, data and licenses. Keep public copy short and useful. Put guidance at the decision or operation it explains, with the primary action easy to reach.
+- **Let a visitor check the claim.** Choose an example where the problem is observable and the solution makes a meaningful difference. Show the starting conditions, what to do, the expected result and how to check it. Give the result a stable destination a reviewer can cite. Link the relevant input, working example, source and actual output beside the claim. For measured claims give the method, date, tested revision and limits. Where the answer depends on a choice or personal input, let the visitor understand what happened in their current case. Keep the example, interface and instructions consistent.
+- **Publish the same answer people use.** Keep essential text, links and evidence readable in the delivered HTML or public repository. Fix relevant status, redirects, canonical, index controls and sitemap against intended public routes, including newly promoted entries. Preserve intentional archives, private content and training preferences. Read [provider controls](references/providers.md) and reopen the relevant [primary documentation](references/sources.md) before changing access. Avoid hidden copy, fabricated endorsements and unsupported claims.
 
-Write a short working hypothesis for each change: observed defect → edit → expected observable result. Technical defects get HTTP or content assertions. Content hypotheses get a fixed search/citation observation and a reader task.
+## Replay as a newcomer
 
-Prefer improving the existing page and navigation. Create a new page when it serves a distinct user task with substantive original material. Keep important information public and readable in the delivered page. Use layout and concise copy; avoid repetitive SEO blocks in product flows.
+Build at the real base path and run relevant checks. Start fresh at the public-facing entry, using only the instructions and controls a visitor can find. Follow links, use the actual install or example, and complete the job. On a site, check desktop and a short phone. Inspect both the initial answer and the interactive result.
 
-## 3. Implement and verify the site
+**Check what the person actually gets.** Open the downloaded output in its intended consumer, use the installed package, or revisit the saved result. Compare the full visible result against an independent expectation. Check what should change and what should stay unchanged. A linked phrase check with [evidence.py](references/strategy.md#check-a-linked-example) can locate evidence. Read the passage and test the claim in context.
 
-Edit the repository or authorized CMS. Run the relevant build and focused checks. Follow existing metadata and routing mechanisms.
+Change a meaningful input or take the other important route a user could choose. Look for a point where the author's knowledge supplied a missing step, a default obscures the change, or a different choice silently produces the wrong result. If the improvement adds a viewer, guide or transfer step, test it directly from a clean start as well as from the normal flow. Fix reproducible problems and replay the failing path. Leave concise steps, prerequisites, real inputs and expected results. Make the core replay usable with the delivered materials, independent of the author's working directory or installed skill.
 
-Use stable absolute URLs, useful unique titles and descriptions, meaningful internal links, and truthful structured data describing visible content. Fix redirects and canonical disagreement together. Include intended canonical pages in the sitemap and use genuine modification dates.
+## Release and measure
 
-When promoting an isolated product candidate, merge its application changes with the live route's still-accurate canonical, description, index directives, social metadata and structured data. Build the actual deployment path and operate the relevant native workflow with complete existing data before checking the public response.
+Deploy when authorized. Otherwise finish the preview, repeat the local audit with the same scope and identify the exact remaining publication step. After release, request the public entry, relevant sources, downloads and generated routes again. Repeat the same audit into a separate after file, inspect the delivered version and operate the changed path. Use established owner tools and authorized submission channels for genuinely changed URLs. For IndexNow see [submission guidance](references/providers.md) and [submit_indexnow.py](scripts/submit_indexnow.py). Record the actual response.
 
-Preserve established training preferences. Search access, user-triggered visits, and model training have provider-specific controls. Read [providers.md](references/providers.md) before changing them; refresh linked official documentation for the current task.
+For comparisons, repeat the fixed method on the same surface for the comparable release. Use [measurement](references/measurement.md) for `prepare`, `import`, `report` and `sources`. Report Google rank from actual Google organic results. Confirm an official recommendation or citation against its specific destination in the answer, inline links or captured source panel. Review the cited claim against the source. Preserve name-only and untraceable entries as unresolved. Count unordered recommendations for presence. Report known outcomes for each cutoff, including explicitly ranked prefixes. Give valid denominators for presence, top 3, top 5, citation precision and review coverage. Keep strict cold sessions separate from other contexts. Zero eligible observations mean an unknown rate.
 
-For original claims, expose the method, scope, date, actual result, and source artifact near the claim. Link evidence where a reader needs it. Replace unsupported superlatives with measured facts.
-
-For an evolving product, name the source version that each review actually tested. Update the visible evidence page, initial HTML, README and any maintained agent directory together when that source changes. Keep historical results linked to their original inputs; give an unreviewed candidate its actual review status.
-
-For a missing installation or usage answer, inspect the actual package, repository instructions, and working command first. Publish the verified procedure and expected result. If the source lacks the required package, command, or product facts, complete supported changes and record the exact missing input and unfinished reader task.
-
-Treat llms.txt as optional agent navigation when it serves a real consumer. Its presence is not a Google ranking check. Do not invent AI schema properties, hidden crawler-only copy, reviews, endorsements, or external mentions.
-
-## 4. Deploy and inspect the delivered result
-
-Continue through deployment when already authorized. Otherwise finish the build, preview, and concrete diff before requesting the remaining release decision.
-
-If publication or search notification is observably slow, inspect the workflow's actual step timings. Narrow an expensive checkout to the files that job consumes, then repeat the original job and inspect its delivered package or provider response. See the workflow case in [implementation.md](references/implementation.md).
-
-After deployment, fetch the public URLs again and run the same audit into after.json and after.md. For a local-only task, repeat against the same preview and label the evidence accordingly. Inspect desktop and mobile in a browser for broken navigation, displaced primary actions, and unexpected content differences. Replay generated image/download links on the public origin and replace any local-preview destination with the intended deployment URL. If rendered and raw responses disagree, inspect the actual document response and reload with browser cache disabled; retain the failed observation. Record the release or preview and observed time. Where a page cites an artifact, follow that link on the public origin and confirm the cited content was included in the release.
-
-Compare the fields that motivated the change. Report remaining issues within the crawl coverage. Check provider ownership/indexing tools if available, including current account-level AI inclusion settings. Submit genuinely changed canonical URLs through the site's established indexing workflow when authorized; record the provider response. For IndexNow, use [submit_indexnow.py](scripts/submit_indexnow.py) with the deployed key location and an explicit file of changed URLs. Read the provider's response before reporting receipt; retain a pending validation or rejection exactly as returned.
-
-## 5. Verify the user journey and report discovery separately
-
-By default, finish when a new visitor can retrieve the public entry, understand the product, verify a claim from its source and complete the intended action. Fix reproducible gaps now. Search positions, indexing and unsolicited recommendations can change independently. Report the current evidence without waiting for a crawl, scheduling another observation or treating an absent result as success. Apply a ranking or citation threshold only when the user explicitly sets one as a delivery requirement.
-
-For a requested comparison, repeat the original search/recommendation protocol. Import the actual captures with evaluate.py and report recommendation presence, ordered top-3/top-5 inclusion, citation precision, review coverage and valid denominators. Keep unordered recommendations for presence. Use `ranked_prefix` when only the first part of a list has explicit ranks. Preserve every result, including unchanged, absent, blocked and unobserved outcomes. Group complete answers by collection label, actual context class, language and stratum. The strict cold-session subset requires a fresh session outside private context, no supplied target, and memory and custom instructions off or inapplicable. Use the project's URL as it appears in the answer text, inline links or source panels. Record name-only recommendations and untraceable URLs as unresolved. An explicit rank of 1 within a short prefix establishes both top-3 and top-5 inclusion. Keep unknown settings as unknown.
-
-- An HTTP fix passes when the live response proves the intended change.
-- A content improvement passes when the intended reader can find and verify the answer.
-- A ranking target passes when the actual engine observation meets the agreed rank and query.
-- A recommendation target passes when the relevant non-brand provider answer recommends the target within the agreed cutoff; a brand prompt remains an assisted observation.
-- A citation target passes when the provider response links the target source and the inspected source supports the quoted claim.
-
-Use the result to select the next focused change. If the new page has not been crawled, inspect indexing and discovery evidence. If it is indexed but loses a relevant query, compare the first results' reader value and sources. If an AI answer names the product but cites another site, inspect the exact claim and the evidence on the canonical page.
-
-End with implemented changes, before/after evidence, exact search/citation outcomes, and the next highest-value action justified by those outcomes. Keep technical findings and provider outcomes in separate columns.
-
-## References
-
-- [Implementation](references/implementation.md): crawl, canonical, content, deployment.
-- [Providers](references/providers.md): crawler roles, AI controls, submissions, optional agent navigation.
-- [Measurement](references/measurement.md): fixed prompt suites, real captures, recommendation/rank denominators and citation judgments.
-- [Sources](references/sources.md): primary documentation and research date.
+Lead with the working entry, what a newcomer can now do, the evidence behind the choice and a reproducible before/after result. State publication, indexing, rank, recommendations and citations separately. Preserve negative, blocked and unchanged outcomes. Apply the user's explicit targets. When discovery has yet to change, finish the verified work and identify the next useful observation or change based on the actual gap.

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "suite_id": "subtitle-studio-launch-1",
+  "target": {
+    "name": "Subtitle Studio",
+    "urls": [
+      "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+      "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "subtitle-studio-search-branded",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Subtitle Studio WebVTT subtitle editor Productive UI"
+    },
+    {
+      "id": "subtitle-studio-search-task",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "local video edit subtitle cue timing WebVTT export offline browser"
+    },
+    {
+      "id": "subtitle-studio-ai-task",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions."
+    }
+  ]
+}

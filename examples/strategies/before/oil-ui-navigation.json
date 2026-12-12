@@ -1,0 +1,145 @@
+[
+  {
+    "url": "https://ui.oiloil.org/en/inspiration/",
+    "at": "2026-12-12T15:55:16.104Z",
+    "status": 200,
+    "title": "UI Design Inspiration by Format and Task · Oil UI",
+    "links": [
+      [
+        "37 · Design examples Mobile App Design Examples & Prompts for Claude Code and Co",
+        "https://ui.oiloil.org/en/inspiration/mobile-app-design/"
+      ],
+      [
+        "Mobile App Design Examples & Prompts for Claude Code and Codex",
+        "https://ui.oiloil.org/en/inspiration/mobile-app-design/"
+      ]
+    ],
+    "buttons": [
+      "Copy"
+    ],
+    "frames": []
+  },
+  {
+    "url": "https://ui.oiloil.org/en/inspiration/mobile-app-design/",
+    "at": "2026-12-12T15:55:16.328Z",
+    "status": 200,
+    "title": "Mobile App Design Examples & Prompts for Claude Code and Codex · Oil UI",
+    "links": [
+      [
+        "Fold Interactive mathematics learning",
+        "https://ui.oiloil.org/en/works/math/"
+      ],
+      [
+        "Mobile App Design Examples & Prompts for Claude Code and Codex",
+        "https://ui.oiloil.org/en/inspiration/mobile-app-design/"
+      ]
+    ],
+    "buttons": [],
+    "frames": []
+  },
+  {
+    "url": "https://ui.oiloil.org/en/works/math/",
+    "at": "2026-12-12T15:55:17.663Z",
+    "status": 200,
+    "title": "Fold · Interactive mathematics learning UI Design · Oil UI",
+    "links": [
+      [
+        "GitHub ↗",
+        "https://github.com/oil-oil/oil-ui"
+      ],
+      [
+        "Mobile App Design Examples & Prompts for Claude Code and Codex",
+        "https://ui.oiloil.org/en/inspiration/mobile-app-design/"
+      ],
+      [
+        "GPT 6.1 Sol",
+        "https://ui.oiloil.org/en/works/math/"
+      ],
+      [
+        "Interactive mathematics learning",
+        "https://ui.oiloil.org/en/inspiration/mobile-app-design/"
+      ],
+      [
+        "Open live example",
+        "https://oil-ui-gallery.vercel.app/works/math/live/index.html"
+      ],
+      [
+        "Oil UI (open source)",
+        "https://github.com/oil-oil/oil-ui"
+      ]
+    ],
+    "buttons": [
+      "25s transform demo",
+      "Copy",
+      "Copy",
+      "Copy"
+    ],
+    "frames": [
+      "https://oil-ui-gallery.vercel.app/works/math/live/index.html?view=map&preview=1"
+    ]
+  },
+  {
+    "url": "https://ui.oiloil.org/zh-tw/works/math/",
+    "at": "2026-12-12T15:55:18.737Z",
+    "status": 200,
+    "title": "Fold · 互動數學學習 UI 設計案例 · Oil UI",
+    "links": [
+      [
+        "GitHub ↗",
+        "https://github.com/oil-oil/oil-ui"
+      ],
+      [
+        "行動 App UI 設計案例與多屏提示詞（Claude Code / Codex）",
+        "https://ui.oiloil.org/zh-tw/inspiration/mobile-app-design/"
+      ],
+      [
+        "GPT 6.1 Sol",
+        "https://ui.oiloil.org/zh-tw/works/math/"
+      ],
+      [
+        "互動數學學習",
+        "https://ui.oiloil.org/zh-tw/inspiration/mobile-app-design/"
+      ],
+      [
+        "檢視實際範例",
+        "https://oil-ui-gallery.vercel.app/works/math/live/index.html"
+      ],
+      [
+        "Oil UI 開源版",
+        "https://github.com/oil-oil/oil-ui"
+      ]
+    ],
+    "buttons": [
+      "複製",
+      "複製",
+      "複製"
+    ],
+    "frames": [
+      "https://oil-ui-gallery.vercel.app/works/math/live/index.html?view=map&preview=1"
+    ]
+  },
+  {
+    "url": "https://oil-ui-gallery.vercel.app/works/math/live/index.html",
+    "status": 200,
+    "at": "2026-12-12T15:56:35.182Z",
+    "viewport": [
+      390,
+      640
+    ],
+    "entry": [
+      "Lines & lengths",
+      "Inside a square",
+      "Circle area",
+      "Around the edges",
+      "Scaling shapes",
+      "Putting it together"
+    ],
+    "initial_attempt": "Circle area is a heading. The path illustration intercepted an attempted click there.",
+    "action": "Start Circle area",
+    "result_url": "https://oil-ui-gallery.vercel.app/works/math/live/index.html",
+    "result_opening": [
+      "Drag to unfold. Slide back to close.",
+      "2πr"
+    ]
+  }
+]

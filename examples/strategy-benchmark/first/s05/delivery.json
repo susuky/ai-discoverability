@@ -1,0 +1,272 @@
+{
+  "run": "s05",
+  "product": "Subtitle Studio",
+  "status": "first completed local delivery",
+  "report": "REPORT.md",
+  "started_at_utc": "2026-12-12T17:19:25+00:00",
+  "ended_at_utc": "2026-12-12T17:28:43+00:00",
+  "elapsed_seconds": 558,
+  "working_seconds": 558,
+  "changed_files": [
+    "site/productive-ui/apps/subtitle-studio/index.html",
+    "site/productive-ui/apps/subtitle-studio/styles.css",
+    "site/productive-ui/apps/subtitle-studio/app.js",
+    "site/productive-ui/apps/subtitle-studio/sw.js",
+    "site/productive-ui/apps/subtitle-studio/playback.html",
+    "site/productive-ui/apps/subtitle-studio/README.md",
+    "site/productive-ui/apps/subtitle-studio/evidence.md"
+  ],
+  "artifacts": {
+    "evaluation": "REPORT.md",
+    "evidence_directory": "observations/",
+    "files": [
+      "observations/after-1440-editor.jpg",
+      "observations/after-1440-welcome.jpg",
+      "observations/after-1440.vtt",
+      "observations/after-320-editor.jpg",
+      "observations/after-320-welcome.jpg",
+      "observations/after-320.vtt",
+      "observations/after-observed.json",
+      "observations/after-position.vtt",
+      "observations/after.json",
+      "observations/after.md",
+      "observations/before-1440-editor.jpg",
+      "observations/before-1440-welcome.jpg",
+      "observations/before-1440.vtt",
+      "observations/before-320-editor.jpg",
+      "observations/before-320-welcome.jpg",
+      "observations/before-320.vtt",
+      "observations/before-observed.json",
+      "observations/before-position.vtt",
+      "observations/before.html",
+      "observations/before.json",
+      "observations/before.md",
+      "observations/check-1440.jpg",
+      "observations/check-320.jpg",
+      "observations/check-390.jpg",
+      "observations/check.sh",
+      "observations/compare-edited.log",
+      "observations/compare-sundown.cjs",
+      "observations/compare-sundown.log",
+      "observations/compare.cjs",
+      "observations/compare.log",
+      "observations/external.cjs",
+      "observations/external.log",
+      "observations/ffprobe.csv",
+      "observations/finalchecks.log",
+      "observations/full.json",
+      "observations/full.md",
+      "observations/http.txt",
+      "observations/journey-1440.vtt",
+      "observations/journey-320.vtt",
+      "observations/journey-390.vtt",
+      "observations/journey.cjs",
+      "observations/journey.json",
+      "observations/journey.log",
+      "observations/landing0.json",
+      "observations/landing1.json",
+      "observations/landing2.json",
+      "observations/landing3.json",
+      "observations/plutado-plain.vtt",
+      "observations/plutado-sundown.vtt",
+      "observations/plutado-timed.vtt",
+      "observations/position.vtt",
+      "observations/preview.log",
+      "observations/preview.sh",
+      "observations/proof-input.json",
+      "observations/proof-output.json",
+      "observations/proof-player.json",
+      "observations/public-map.json",
+      "observations/public-map.md",
+      "observations/public.json",
+      "observations/public.md",
+      "observations/replay.cjs",
+      "observations/search.json",
+      "observations/sundown.vtt",
+      "observations/sundown.webm",
+      "observations/timed.vtt"
+    ]
+  },
+  "sources": [
+    "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+    "https://susuky.github.io/robots.txt",
+    "https://susuky.github.io/productive-ui/sitemap.xml",
+    "https://studio.malayalamsubtitles.org/",
+    "https://github.com/Msoneofficial/SubtitleStudio",
+    "https://tools.itlibra.com/en/subtitle-studio",
+    "https://github.com/plutado/vtt-studio",
+    "https://plutado.github.io/vtt-studio/",
+    "https://opensubs.app/subtitle-editor",
+    "https://opensubs.app/#app"
+  ],
+  "observed_date": "2026-12-12 UTC",
+  "search": "observations/search.json",
+  "question": "How can I delay a single caption by 100 ms, add Chinese text and check my exported WebVTT against a local video?",
+  "diagnosis": "同名搜尋結果指向其他工具。原始示範可匯出，但歡迎畫面缺少可見原始碼及結果連結，短手機隱藏品牌名稱。",
+  "strategy": "明示 susuky 的開源 WebVTT 編輯器，公開原始檔、目標字幕與時間，讓人拿實際下載檔在獨立的原生播放器重播。",
+  "before": {
+    "visible_links": 0,
+    "short_phone_try_bottom_px": 581.234375,
+    "title": "Subtitle Studio — Edit WebVTT subtitles against a local video",
+    "text": "Files ⌄\nVTT ↓\nTime your\nsubtitles.\n\nOpen a video and a WebVTT file, or write your first caption here. Your footage stays on this device.\n\nOpen video\nImport VTT\nRestore a project\n▶　Try Sundown　12 s · 4 cues",
+    "cue_02": {
+      "id": "02",
+      "start": 3.2,
+      "end": 5.7,
+      "text": "聽到第二聲。\nA higher note follows.",
+      "line": "auto",
+      "align": "center"
+    },
+    "download": "Sundown-timed.vtt"
+  },
+  "after": {
+    "visible_links": 6,
+    "short_phone_try_bottom_px": 505.03125,
+    "title": "Subtitle Studio — Open-source WebVTT editor by susuky",
+    "text": "Subtitle\nStudio\nFiles ⌄\nFix subtitle timing.\n\nEdit WebVTT captions against a local video. Shift one line or the whole track and download a .vtt file. This open-source editor keeps your files on this device.\n\nOpen video\nImport VTT\nRestore a project Source by susuky · MIT\n▶　Try Sundown　12 s · 4 cues\n\nIn Try Sundown, cue 02 starts at 3.100 s. Tap +100 ms once, add 聽到第二聲。 above the English line and choose Download VTT. The new cue runs from 3.200 to 5.700 s.\n\nVideo · Original VTT · Edited VTT · Check playback",
+    "cue_02": {
+      "id": "02",
+      "start": 3.2,
+      "end": 5.7,
+      "text": "聽到第二聲。\nA higher note follows.",
+      "line": "auto",
+      "align": "center"
+    },
+    "download": "Sundown-timed.vtt"
+  },
+  "checks": {
+    "environment": "159.0.8154.6",
+    "local_entry": "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/",
+    "source": "static site/ served via HTTP",
+    "pre_post": [
+      "observations/before.json",
+      "observations/after.json",
+      "observations/before-observed.json",
+      "observations/after-observed.json"
+    ],
+    "linked_proofs": [
+      "observations/proof-input.json",
+      "observations/proof-output.json",
+      "observations/proof-player.json"
+    ],
+    "HTTP_200": [
+      "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/",
+      "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/sundown.webm",
+      "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/sundown.vtt",
+      "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/timed.vtt",
+      "http://127.0.0.1:41385/productive-ui/apps/subtitle-studio/playback.html"
+    ],
+    "no_js_default_track": [
+      "The first bell carries over the lake.",
+      "聽到第二聲。\nA higher note follows.",
+      "The third rings an octave above the first.",
+      "Two last notes, then quiet."
+    ],
+    "native_playback": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "filename": "Sundown-timed.vtt",
+        "events": [
+          [
+            "entered",
+            3.202688,
+            [
+              "聽到第二聲。\nA higher note follows."
+            ]
+          ],
+          [
+            "exited",
+            5.702139
+          ]
+        ],
+        "cue_count": 4,
+        "restored": "聽到第二聲。\nA higher note follows.",
+        "errors": []
+      },
+      {
+        "viewport": [
+          320,
+          568
+        ],
+        "filename": "Sundown-timed.vtt",
+        "events": [
+          [
+            "entered",
+            3.20257,
+            [
+              "聽到第二聲。\nA higher note follows."
+            ]
+          ],
+          [
+            "exited",
+            5.701621
+          ]
+        ],
+        "cue_count": 4,
+        "restored": "聽到第二聲。\nA higher note follows.",
+        "errors": []
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "filename": "sundown-timed.vtt",
+        "events": [
+          [
+            "entered",
+            3.201578,
+            [
+              "聽到第二聲。\nA higher note follows."
+            ]
+          ],
+          [
+            "exited",
+            5.701209
+          ]
+        ],
+        "cue_count": 4,
+        "restored": "聽到第二聲。\nA higher note follows.",
+        "errors": []
+      }
+    ],
+    "offline": "390 × 844 downloaded input files, disconnected, imported, edited, exported, played and reopened successfully",
+    "other_player": "observations/ffprobe.csv",
+    "matched_competitor": "plutado/vtt-studio preserved the same four captions after explicit start/end edits and the same position settings on the synthetic cue. See observations/compare-sundown.log and observations/compare-edited.log."
+  },
+  "public": {
+    "published": false,
+    "before_status": 404,
+    "after_release_status": null,
+    "source_status": 404,
+    "robots_status": 404,
+    "project_sitemap_status": 200,
+    "sitemap_has_app": false,
+    "indexing": null,
+    "google_rank": null,
+    "ai_recommendation_rate": null,
+    "search_urls_seen": {
+      "brand": 9,
+      "task": 6,
+      "official_app": 0
+    }
+  },
+  "assistance": [
+    "Parent assigned task and run. Used the supplied guide/SKILL.md, its audit and evidence scripts, public search and installed headless Chromium. No additional agents or workers."
+  ],
+  "interruptions": [
+    "No human interruptions. An initial 30000 ms command request returned INVALID_ARGUMENT. Ran with 8000 ms and drained the same processes. Adjusted an input selector after a competitor UI timeout."
+  ],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_input_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  }
+}

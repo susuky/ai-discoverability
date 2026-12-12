@@ -1,0 +1,49 @@
+[
+  {
+    "full_name": "susuky/productive-ui",
+    "description": "UI design skill for coding agents. Build and improve usable apps, explore working products, and compare UI/UX skills in Arena.",
+    "homepage": "https://susuky.github.io/productive-ui/",
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "anti-slop",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design-engineering",
+      "design-skill",
+      "design-systems",
+      "llm-ui",
+      "playwright",
+      "productivity",
+      "ui-agent",
+      "ui-design",
+      "ui-ux",
+      "uiux-skill"
+    ],
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T13:42:32Z",
+    "updated_at": "2026-12-12T09:50:05Z",
+    "size": 7019511,
+    "observedAt": "2026-12-12T17:22:03.200437+00:00"
+  },
+  {
+    "full_name": "susuky/ai-discoverability",
+    "description": "Measure how public search and AI recommendations find your product. Offline evaluation, technical SEO audits, original answers, and citation evidence.",
+    "homepage": null,
+    "topics": [
+      "agent-skills",
+      "ai-evaluation",
+      "ai-search",
+      "discoverability",
+      "geo",
+      "llmo",
+      "seo"
+    ],
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:44:33Z",
+    "updated_at": "2026-12-11T08:49:29Z",
+    "size": 2056,
+    "observedAt": "2026-12-12T17:22:03.859821+00:00"
+  }
+]

@@ -1,8 +1,8 @@
 # AI Discoverability
 
-Measure whether people and AI find and recommend your product. Use the observations to improve the existing website and repository.
+Help a new visitor find the right product, check its claims and finish a useful task. Diagnose a discovery gap, trace competing recommendations, make the supported website or repository change, and verify the result.
 
-[繁體中文](README.zh-TW.md) · [Skill](skills/ai-discoverability/SKILL.md) · [Measurement guide](skills/ai-discoverability/references/measurement.md) · [Primary sources](skills/ai-discoverability/references/sources.md)
+[繁體中文](README.zh-TW.md) · [Skill](skills/ai-discoverability/SKILL.md) · [Strategy guide](skills/ai-discoverability/references/strategy.md) · [Measurement guide](skills/ai-discoverability/references/measurement.md) · [Primary sources](skills/ai-discoverability/references/sources.md)
 
 ## Use the skill
 
@@ -17,6 +17,22 @@ Ask your coding agent:
 > Use $ai-discoverability on https://example.com and this repository. Check how people find the product. Fix the gaps you can demonstrate, then use the live site to verify a claim and complete the main task.
 
 The skill checks the live product and reports search results and AI recommendations separately. For a before-and-after comparison, ask it to repeat the original prompts.
+
+## Turn a discovery problem into a working improvement
+
+Ask for the outcome in ordinary language:
+
+> My tool works, but people looking for this task keep choosing other products. Find where they lose the trail, inspect the sources behind the alternatives, and fix the entry and example so a new user can finish the task.
+
+The skill follows the public entry, operates the product, separates brand and task searches, and traces a relevant recommendation to the page that supports it. It then changes the specific route, wording, sample or product behavior that caused the problem. The [strategy guide](skills/ai-discoverability/references/strategy.md) covers new launches, ambiguous names, multiple languages and competing products.
+
+For a linked sample, the standalone evidence command checks the claim text, source link and expected passage in the source. It makes ordinary HTTP requests and requires Python 3.10+.
+
+```bash
+python3 .agents/skills/ai-discoverability/scripts/evidence.py https://susuky.github.io/productive-ui/apps/recall/ --claim 'two French flashcards' --source french.csv --evidence 'le sentier,小徑'
+```
+
+Open the returned source and run the example to complete the review. Keep the actual input, output and reader journey alongside the claim.
 
 ## Measure recommendations
 
@@ -65,7 +81,7 @@ The [bundled suite](skills/ai-discoverability/evals/productive-ui.json) includes
 The [additional prompts](skills/ai-discoverability/evals/productive-ui-intents.json) cover seven more search terms and six English and Traditional Chinese questions. Use the source index to trace a specific recommendation to its answer and compare the cited URL with actual search results.
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py sources \
+python3 "$SKILL_DIR/scripts/evaluate.py" sources \
   examples/productive-ui/discovery/search-intents.json \
   examples/productive-ui/discovery/recommendation-intents.json \
   --markdown .work/sources.md --output .work/sources.json
@@ -85,6 +101,14 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 Repeat the same command after publication with `after.json` and `after.md`. The audit records initial HTML, HTTP responses, robots rules, Google/Bing index controls, canonicals, links, sitemap coverage and JSON-LD. Use `--sitemap URL` for a project's explicit sitemap and `--max-pages 1` for an individual entry. Use a browser to operate the rendered product.
 
 A produced audit exits 0; invalid input or an unavailable entry exits 2. Findings and crawl coverage remain in the report. Search ranks and AI recommendations come from the separately captured provider observations.
+
+## Research you can replay
+
+The [first strategy comparison](examples/strategy-benchmark/README.md) preserved nine independent improvements across three unfamiliar products. The candidate was preferred in **0 of 3 comparisons against the release** and **1 of 3 against no skill**. Original sites, operated outputs, source checks and anonymous judgments remain available. The [second strategy study](examples/strategy-benchmark/second/) used three different products: the revised candidate won **2 of 3 anonymous comparisons against the release and 2 of 3 against no skill**, with all three functional gates passed. The tested instructions now ship in the skill; the Court Score loss and every first submission remain available.
+
+The [four-product strategy study](examples/strategies/README.md) follows real search results and recommendation sources through to working examples. Its [evaluator cases](examples/strategies/evaluator/README.md) preserve the original inputs, previous output and corrected denominators. Each [new product launch](examples/cold-start/README.md) has a separate fixed question set and observable first result.
+
+Three fresh reviewers also supplied unseen English and Traditional Chinese citation cases. [Replay the original failures, repaired outputs and independent HTTP checks](examples/independent-review/urls-and-evidence/).
 
 ## Examples and development
 

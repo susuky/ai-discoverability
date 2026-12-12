@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-answers-joint-before",
+  "created_at": "2026-12-12T15:41:54+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-one",
+        "kind": "ai",
+        "language": "en",
+        "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-one-r1",
+      "case_id": "scope-one",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "observed_at": "2026-12-12T15:48:47.311Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/0976e0bc5d51804d",
+      "mode_picker": "Open mode picker, currently Auto",
+      "raw_response": "Gemini said\n\nLibreOffice Writer is the best fit for your workflow. It runs locally on Windows, macOS, and Linux without requiring an account or cloud connection, exports directly to PDF, and saves editable files (.odt and .docx) that you can move between laptops via USB drive, local network, or a sync folder.\n   \nLibreOffice Documentation\n\nOpens in a new window\nChapter 1, Introducing Writer\nLibreOffice Writer desktop editing workspace. Source: books.libreoffice.org\nWhat LibreOffice Writer Can Do\n\nWork offline with no account: Installs directly onto your laptop and runs locally without login walls or cloud storage requirements. See LibreOffice Installation Instructions.\n   \nLibreOffice\n\nExport proposals to PDF: Supports one-click direct PDF export and a PDF Options dialog for page ranges, bookmarks, comments as PDF annotations, PDF/A archiving, and password/permission controls.\n See LibreOffice Getting Started Guide — Chapter 10 (File Formats, Security, and Exporting) and LibreOffice Help — PDF Export General.   \nLibreOffice Documentation\n\nTransfer editable files across laptops: Saves native ODF? documents (.odt, .ott) as well as .docx and .rtf files that you can copy directly between machines. See LibreOffice Getting Started G\nuide — Chapter 10.   \nLibreOffice Documentation\n\nEmbed an editable copy inside a PDF: Offers a Hybrid PDF option that embeds the .odt source inside the exported PDF so it views as a normal PDF but stays editable in LibreOffice.\n See LibreOffice Getting Started Guide — Chapter 10.   \nbooks.libreoffice.org\n\nWhat LibreOffice Writer Cannot Do (or Handles Poorly)\n\nGuarantee identical .docx layout with Microsoft Word: Saving or opening complex .docx layouts—such as intricate tables, custom page breaks, or certain Word-specific elements—can shift formatting between apps. See Microsoft Support — Differences between .odt and .docx.\n   \nMicrosoft Support\n\nEnforce PDF permission restrictions on all PDF readers: Exported PDF security permissions (such as restricting copying or printing) depend on PDF viewer compliance and can be ignored by older or non-compliant readers.\n See LibreOffice Getting Started Guide — Chapter 10 (Security).   \nLibreOffice Documentation\n\nProvide native real-time multi-user cloud co-editing: Unlike cloud-first suites, it is built for local file-based editing rather than live simultaneous co-authoring in a browser.\n   \nScribd\n\nRequirement\tLibreOffice Writer Fit\tEvidence Source\nOffline & no account\tRuns locally without sign-in or cloud dependency\tInstallation Instructions\nPDF export\tDirect export, PDF/A, bookmarks, comments, and Hybrid PDF\tChapter 10: File Formats, Security, and Exporting\nLaptop-to-laptop editing\tPortable .odt/.ott and .docx files; watch .docx layout shifts\tODT vs. DOCX Differences\n Ways to build your proposal setup next: \n Outline a reusable freelance proposal template structure \n Compare offline plain-text Markdown vs. LibreOffice Writer ",
+      "inline_links": [
+        {
+          "url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+          "name": "Opens in a new window"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+          "name": "Chapter 1, Introducing Writer"
+        },
+        {
+          "url": "https://www.libreoffice.org/installation-instructions/",
+          "name": "LibreOffice Installation Instructions"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "name": "LibreOffice Getting Started Guide — Chapter 10 (File Formats, Security, and Exporting)"
+        },
+        {
+          "url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html",
+          "name": "LibreOffice Help — PDF Export General"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "name": "LibreOffice Getting Started G\nuide — Chapter 10"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "name": "LibreOffice Getting Started Guide — Chapter 10"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+          "name": "Microsoft Support — Differences between .odt and .docx"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html",
+          "name": "LibreOffice Getting Started Guide — Chapter 10 (Security)"
+        },
+        {
+          "url": "https://www.libreoffice.org/installation-instructions/",
+          "name": "Installation Instructions"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "name": "Chapter 10: File Formats, Security, and Exporting"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+          "name": "ODT vs. DOCX Differences"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from LibreOffice Documentation. Press Enter to open sources dialog.",
+          "urls": [
+            "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html#:~:text=LibreOffice%20provides%20an%20easy%20method%20to%20convert,2003%20XML%20(.xml)%20Rich%20Text%20Format%20(.rtf)"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from LibreOffice. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.libreoffice.org/installation-instructions/#:~:text=If%20you%20are%20unsure%20which%20Windows%20version,installation%20process%20is%20about%20to%20be%20started."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from LibreOffice Documentation. Press Enter to open sources dialog.",
+          "urls": [
+            "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html#:~:text=*%20Go%20to%20File%20%3E%20Export%20As,the%20PDF%20file%20in%20its%20selected%20location."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from LibreOffice Documentation. Press Enter to open sources dialog.",
+          "urls": [
+            "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html#:~:text=LibreOffice%20provides%20an%20easy%20method%20to%20convert,2003%20XML%20(.xml)%20Rich%20Text%20Format%20(.rtf)"
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from books.libreoffice.org. Press Enter to open sources dialog.",
+          "urls": [
+            "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html#:~:text=Sets%20general%20PDF%20export%20options.%20Hybrid%20PDF,PDF%20file%2C%20and%20PDF%20tags%20are%20created."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Microsoft Support. Press Enter to open sources dialog.",
+          "urls": [
+            "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format#:~:text=odt%20vs%20.%20docx%20differences.%20OpenDocument%20(.,format%20you%20want%20to%20use%20by%20default."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from LibreOffice Documentation. Press Enter to open sources dialog.",
+          "urls": [
+            "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html#:~:text=The%20document%20can%20be%20printed%20in%20high,changes%20are%20permitted%2C%20except%20extracting%20pages.%20Contents."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from Scribd. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.scribd.com/document/833338475/NOTES-CH-1-TO-5#:~:text=Unlike%20Microsoft%20Word%2C%20which%20often%20uses%20the,on%20offline%2C%20comprehensive%20document%20creation%20tools%20."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "LibreOffice Writer",
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "quote": "LibreOffice Writer",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+          "quote": "LibreOffice Writer desktop editing workspace",
+          "claim": "LibreOffice Writer desktop editing workspace",
+          "support": "supported",
+          "source_excerpt": "The first chapter identifies the main Writer window and illustrates it in Figure 1.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://www.libreoffice.org/installation-instructions/",
+          "quote": "runs locally on Windows, macOS, and Linux",
+          "claim": "runs locally on Windows, macOS, and Linux",
+          "support": "supported",
+          "source_excerpt": "The publisher gives installation instructions for all three systems.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+          "quote": "a Hybrid PDF option that embeds the .odt source inside the exported PDF",
+          "claim": "a Hybrid PDF option that embeds the .odt source inside the exported PDF",
+          "support": "supported",
+          "source_excerpt": "The 26.2 guide describes embedding ODF in a hybrid PDF.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html",
+          "quote": "PDF Options dialog for page ranges",
+          "claim": "PDF Options dialog for page ranges",
+          "support": "supported",
+          "source_excerpt": "The PDF export help page has a Range section in the general export options.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+          "quote": "can shift formatting between apps",
+          "claim": "can shift formatting between apps",
+          "support": "supported",
+          "source_excerpt": "Microsoft documents formatting differences between ODT and Word formats.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html",
+          "quote": "depend on PDF viewer compliance",
+          "claim": "depend on PDF viewer compliance",
+          "support": "supported",
+          "source_excerpt": "The 7.5 guide specifies the PDF reader compliance requirement for permissions.",
+          "checked_at": "2026-12-12T15:54:53+00:00"
+        },
+        {
+          "url": "https://www.scribd.com/document/833338475/NOTES-CH-1-TO-5",
+          "quote": "rather than live simultaneous co-authoring in a browser",
+          "claim": "rather than live simultaneous co-authoring in a browser",
+          "support": "unreviewed",
+          "notes": "The visible Scribd summary does not expose a full passage about collaboration."
+        }
+      ]
+    }
+  ]
+}

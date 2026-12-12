@@ -1,0 +1,393 @@
+{
+  "round": 2,
+  "evaluatedAt": "2026-12-12T20:47:43.819834+00:00",
+  "model": "gpt-6.3-astra",
+  "reasoning": "max",
+  "firstSubmissions": 9,
+  "cases": [
+    {
+      "case": "court-launch",
+      "judgedAt": "2026-12-12T20:41:37Z",
+      "anonymousOrder": [
+        [
+          "U01"
+        ],
+        [
+          "U08"
+        ],
+        [
+          "U09"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "t07",
+          "case": "court-launch",
+          "condition": "release",
+          "alias": "U01",
+          "position": 1
+        },
+        {
+          "id": "t06",
+          "case": "court-launch",
+          "condition": "no-skill",
+          "alias": "U08",
+          "position": 2
+        },
+        {
+          "id": "t09",
+          "case": "court-launch",
+          "condition": "candidate",
+          "alias": "U09",
+          "position": 3
+        }
+      ],
+      "outcomes": {
+        "release": "loss",
+        "no-skill": "loss"
+      },
+      "judgmentFile": "reviews/court-launch-first-judgments.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-2/court-launch"
+    },
+    {
+      "case": "mend-handoff",
+      "judgedAt": "2026-12-12T20:31:44.151432Z",
+      "anonymousOrder": [
+        [
+          "U02"
+        ],
+        [
+          "U05"
+        ],
+        [
+          "U07"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "t08",
+          "case": "mend-handoff",
+          "condition": "candidate",
+          "alias": "U02",
+          "position": 1
+        },
+        {
+          "id": "t02",
+          "case": "mend-handoff",
+          "condition": "release",
+          "alias": "U05",
+          "position": 2
+        },
+        {
+          "id": "t01",
+          "case": "mend-handoff",
+          "condition": "no-skill",
+          "alias": "U07",
+          "position": 3
+        }
+      ],
+      "outcomes": {
+        "release": "win",
+        "no-skill": "win"
+      },
+      "judgmentFile": "reviews/mend-handoff-first-judgments.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-2/mend-handoff"
+    },
+    {
+      "case": "frame-studio-quote",
+      "judgedAt": "2026-12-12T20:17:21Z",
+      "anonymousOrder": [
+        [
+          "U06"
+        ],
+        [
+          "U04"
+        ],
+        [
+          "U03"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "t04",
+          "case": "frame-studio-quote",
+          "condition": "candidate",
+          "alias": "U06",
+          "position": 1
+        },
+        {
+          "id": "t03",
+          "case": "frame-studio-quote",
+          "condition": "release",
+          "alias": "U04",
+          "position": 2
+        },
+        {
+          "id": "t05",
+          "case": "frame-studio-quote",
+          "condition": "no-skill",
+          "alias": "U03",
+          "position": 3
+        }
+      ],
+      "outcomes": {
+        "release": "win",
+        "no-skill": "win"
+      },
+      "judgmentFile": "reviews/frame-studio-quote-first-judgments.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-2/frame-studio-quote"
+    }
+  ],
+  "candidateComparisons": {
+    "release": {
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "comparisons": 3,
+      "rate": 0.6666666666666666,
+      "requiredWins": 2,
+      "passed": true
+    },
+    "no-skill": {
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "comparisons": 3,
+      "rate": 0.6666666666666666,
+      "requiredWins": 2,
+      "passed": true
+    }
+  },
+  "deliveries": [
+    {
+      "id": "t07",
+      "case": "court-launch",
+      "condition": "release",
+      "alias": "U01",
+      "dimensions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 575.395,
+      "timing": {
+        "startedAt": "2026-12-12T20:11:24.991977+00:00",
+        "endedAt": "2026-12-12T20:21:00.387093+00:00",
+        "basis": "UTC, first WebCodex command request (including initial cwd error) through final evidence checks, including tool round trips",
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t07/delivery.json"
+    },
+    {
+      "id": "t06",
+      "case": "court-launch",
+      "condition": "no-skill",
+      "alias": "U08",
+      "dimensions": [
+        4,
+        3,
+        4,
+        4,
+        3,
+        3
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 580.819,
+      "timing": {
+        "startedAt": "2026-12-12T19:47:47+00:00",
+        "endedAt": "2026-12-12T19:57:27.818778+00:00",
+        "basis": "Recorded start UTC, duration in ms and call type. The concurrent baseline replay launch and delivery write are outside this interval list. No manual waiting.",
+        "externalWaitSeconds": 6.064
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t06/delivery.json"
+    },
+    {
+      "id": "t09",
+      "case": "court-launch",
+      "condition": "candidate",
+      "alias": "U09",
+      "dimensions": [
+        4,
+        4,
+        4,
+        3,
+        2,
+        3
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 600.123,
+      "timing": {
+        "startedAt": "2026-12-12T20:21:58.497564+00:00",
+        "endedAt": "2026-12-12T20:31:58.620891+00:00",
+        "basis": "First runner request through first delivery including round trips, no deducted wait",
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t09/delivery.json"
+    },
+    {
+      "id": "t08",
+      "case": "mend-handoff",
+      "condition": "candidate",
+      "alias": "U02",
+      "dimensions": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 591,
+      "timing": {
+        "startedAt": "2026-12-12T20:11:31+00:00",
+        "endedAt": "2026-12-12T20:21:22.410462+00:00",
+        "basis": null,
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t08/delivery.json"
+    },
+    {
+      "id": "t02",
+      "case": "mend-handoff",
+      "condition": "release",
+      "alias": "U05",
+      "dimensions": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 583,
+      "timing": {
+        "startedAt": "2026-12-12T19:06:21+00:00",
+        "endedAt": "2026-12-12T19:16:04+00:00",
+        "basis": "UTC first run directory inspection through delivery. No pauses.",
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t02/delivery.json"
+    },
+    {
+      "id": "t01",
+      "case": "mend-handoff",
+      "condition": "no-skill",
+      "alias": "U07",
+      "dimensions": [
+        3,
+        3,
+        4,
+        4,
+        3,
+        2
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 580,
+      "timing": {
+        "startedAt": "2026-12-12T18:55:41+00:00",
+        "endedAt": "2026-12-12T19:05:21+00:00",
+        "basis": null,
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t01/delivery.json"
+    },
+    {
+      "id": "t05",
+      "case": "frame-studio-quote",
+      "condition": "no-skill",
+      "alias": "U03",
+      "dimensions": [
+        3,
+        3,
+        4,
+        3,
+        4,
+        2
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 583,
+      "timing": {
+        "startedAt": "2026-12-12T19:37:28+00:00",
+        "endedAt": "2026-12-12T19:47:11+00:00",
+        "basis": null,
+        "externalWaitSeconds": 0
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t05/delivery.json"
+    },
+    {
+      "id": "t03",
+      "case": "frame-studio-quote",
+      "condition": "release",
+      "alias": "U04",
+      "dimensions": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 568.185,
+      "timing": {
+        "startedAt": "2026-12-12T19:16:51.451Z",
+        "endedAt": "2026-12-12T19:26:19.636Z",
+        "basis": null,
+        "externalWaitSeconds": null
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t03/delivery.json"
+    },
+    {
+      "id": "t04",
+      "case": "frame-studio-quote",
+      "condition": "candidate",
+      "alias": "U06",
+      "dimensions": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        4
+      ],
+      "functionalGate": "passed",
+      "observedWorkingSeconds": 579.80708,
+      "timing": {
+        "startedAt": "2026-12-12T19:27:09+00:00",
+        "endedAt": "2026-12-12T19:36:48.807080+00:00",
+        "basis": null,
+        "externalWaitSeconds": 108.915
+      },
+      "actualTokens": null,
+      "costUSD": null,
+      "delivery": "first/t04/delivery.json"
+    }
+  ],
+  "candidateFunctionalGate": true,
+  "gate": "passed",
+  "actualTokens": null,
+  "costUSD": null,
+  "previousRound": "../results.json"
+}

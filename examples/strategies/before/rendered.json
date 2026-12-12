@@ -1,0 +1,1094 @@
+[
+  {
+    "url": "https://susuky.github.io/productive-ui/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:49.781Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Make it\nfeel right."
+    ],
+    "title": "Productive UI — UI Design Skill for Coding Agents",
+    "canonical": "https://susuky.github.io/productive-ui/",
+    "overflow": 0,
+    "opening": "Skip to content\nProductive\nUI\nWorkspace\nThe work\nArena\nGitHub\n\nUI design skill for Codex, Claude Code and Cursor.\n\nMake it\nfeel right.\n\n3 → 7\ncomplete conversations visible\nRecorded inbox · See the change ↘\n\nRecall\nAtlas\nKanso\nNotes\nStudy offline with Recall\nnpx skills add \"susuky/productive-ui#skill\" --skill productive-ui\nCopy\nNEW FROM ONE BRIEF\nAfterimage\n\nMake a day of design on film.\n\nEVERY INTERACTION, FINISHED\nRelease queue\n\nFrom blocked to ready.\n\n71kg\nBEFORE & AFTER\nTraining Atlas\n\nThe full picture, at a glance.\n\nBUI",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/#main"
+      ],
+      [
+        "Productive UI",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "Workspace",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+      ],
+      [
+        "The work",
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      [
+        "Arena",
+        "https://susuky.github.io/productive-ui/arena/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/susuky/productive-ui"
+      ],
+      [
+        "3 → 7 complete conversations visible Recorded inbox · See the change ↘",
+        "https://susuky.github.io/productive-ui/#compare-title"
+      ],
+      [
+        "Study offline with Recall",
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      [
+        "NEW FROM ONE BRIEF Afterimage Make a day of design on film.",
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      [
+        "EVERY INTERACTION, FINISHED Release queue From blocked to ready.",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "71kg BEFORE & AFTER Training Atlas The full picture, at a glance.",
+        "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after"
+      ],
+      [
+        "Open the workspace",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+      ],
+      [
+        "1440 × 900 sample inbox · measured results",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/"
+      ],
+      [
+        "Reproduce the test",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/"
+      ],
+      [
+        "See the Squoosh study",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Squoosh + one good idea.",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Kanso Stay with the writing.",
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      [
+        "Training Atlas Know where you are. Take the next set.",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      [
+        "MEND Keep the repair café moving.",
+        "https://susuky.github.io/productive-ui/apps/mend/"
+      ],
+      [
+        "Markword",
+        "https://susuky.github.io/productive-ui/cases/?case=markword"
+      ],
+      [
+        "Course Hub",
+        "https://susuky.github.io/productive-ui/cases/?case=coursehub"
+      ],
+      [
+        "System Design",
+        "https://susuky.github.io/productive-ui/cases/?case=system-design&view=desktop"
+      ],
+      [
+        "DSA",
+        "https://susuky.github.io/productive-ui/cases/?case=dsa&view=desktop"
+      ],
+      [
+        "All seven studies",
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      [
+        "Productive UI",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "How it works",
+        "https://susuky.github.io/productive-ui/ui-design-skill/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Compare skills",
+        "https://susuky.github.io/productive-ui/compare/"
+      ],
+      [
+        "About",
+        "https://susuky.github.io/productive-ui/about/"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "Influences",
+        "https://github.com/susuky/productive-ui/blob/main/docs/sources.md"
+      ],
+      [
+        "繁體中文",
+        "https://github.com/susuky/productive-ui/blob/main/README.zh-TW.md"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/work/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:50.614Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "The work."
+    ],
+    "title": "Working UI Examples — Productive UI",
+    "canonical": "https://susuky.github.io/productive-ui/work/",
+    "overflow": 0,
+    "opening": "Skip to content\nproductive\nui\nThe work\nGet the skill\n↗\nGitHub\nThe work.\nAll 20\nUse now\nCase studies\nWorkspaces\nShops\nCreative\nTools\n\n20 projects\n\nLoomlet\nOpen app\n↗\n\nDraw a bead loom bracelet, count colors and follow the rows offline.\n\nSource\nScope\nOpen app\n↗\n\nPrice optional work, print a client PDF and keep the proposal editable.\n\nSource\nRecall\nOpen app\n↗\n\nImport CSV flashcards and review offline with spaced repetition.\n\nSource\n回甘 · Coffee Notes\nOpen app\n↗\n\nKeep tasting notes, recipes and your next good cup.\n\nSource\nMargin\n",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/work/#main"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "The work",
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      [
+        "Get the skill ↗",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/susuky/productive-ui"
+      ],
+      [
+        "Loomlet Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/fieldwork/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      [
+        "Scope Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/scope/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ],
+      [
+        "Recall Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ],
+      [
+        "回甘 · Coffee Notes Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/coffee-notes/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/coffee-notes"
+      ],
+      [
+        "Margin Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/margin/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/margin/"
+      ],
+      [
+        "Morrow Press Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/morrow-press/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/morrow-press/"
+      ],
+      [
+        "留白 Frame Studio Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/frame-studio/"
+      ],
+      [
+        "Afterimage Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/festival/"
+      ],
+      [
+        "慢日 MANRI Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-photography/"
+      ],
+      [
+        "Stillwork Open app ↗",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/demo/"
+      ],
+      [
+        "Training Atlas View case ↗",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      [
+        "Evidence",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/training-atlas"
+      ],
+      [
+        "Kanso View case ↗",
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      [
+        "Evidence",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/kanso"
+      ],
+      [
+        "頁邊 Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-bookshop/refinement-18/"
+      ],
+      [
+        "借物所 Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/borrowed-workshop/candidate-v2/"
+      ],
+      [
+        "MEND Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/mend/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/mend/"
+      ],
+      [
+        "Release queue Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/release-queue/"
+      ],
+      [
+        "Squoosh View case ↗",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/"
+      ],
+      [
+        "Cue Desk Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/cue-desk/"
+      ],
+      [
+        "履修所 Shoe Bench Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/shoe-bench/"
+      ],
+      [
+        "銀鹽 Silver Room View case ↗",
+        "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/examples/silver-room"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "Get the skill",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Arena",
+        "https://susuky.github.io/productive-ui/arena/"
+      ],
+      [
+        "Local apps",
+        "https://github.com/susuky/productive-ui/blob/main/examples/README.md"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/install/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:51.543Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Install Productive UI"
+    ],
+    "title": "Install Productive UI — Codex, Claude Code and Cursor",
+    "canonical": "https://susuky.github.io/productive-ui/install/",
+    "overflow": 0,
+    "opening": "Skip to content\nproductive\nui\nInstall\nSource\nInstall Productive UI\n\nOpen a terminal in your project folder, paste this command and choose your coding agent. The Skills CLI downloads the UI/UX design skill from susuky/productive-ui on GitHub.\n\nnpx skills add \"susuky/productive-ui#skill\" --skill productive-ui\nCopy\n\nNode.js 22.20 or later · Codex · Claude Code · Cursor\n\nStart with one sentence.\n\nOpen the project in your coding agent and send one of these requests in its chat.\n\nBuild something new\nUse $productive-ui to build a s",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/install/#main"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui"
+      ],
+      [
+        "susuky/productive-ui",
+        "https://github.com/susuky/productive-ui/tree/skill"
+      ],
+      [
+        "Skills CLI",
+        "https://github.com/vercel-labs/skills"
+      ],
+      [
+        "skills/productive-ui directory",
+        "https://github.com/susuky/productive-ui/tree/main/skills/productive-ui"
+      ],
+      [
+        "complete guide",
+        "https://github.com/susuky/productive-ui/blob/main/docs/guide.md"
+      ],
+      [
+        "Release queue",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "original brief",
+        "https://github.com/susuky/productive-ui/blob/main/arena/tasks/queue/TASK.md"
+      ],
+      [
+        "same-task comparison",
+        "https://susuky.github.io/productive-ui/arena/?view=results&run=queue-v08-productive-ui-1"
+      ],
+      [
+        "Explore the working products",
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      [
+        "Read the evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "About",
+        "https://susuky.github.io/productive-ui/about/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "Sitemap",
+        "https://susuky.github.io/productive-ui/sitemap.xml"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/scope/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:52.693Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Price a client proposal"
+    ],
+    "title": "Scope — Offline proposal builder for freelancers",
+    "canonical": "https://susuky.github.io/productive-ui/apps/scope/",
+    "overflow": 0,
+    "opening": "Skip to proposal\nScope\nProposals\n0\nLanguage\nEnglish\n繁體中文\nPrice a client proposal\n\nGroup your deliverables, price optional work and print a PDF. Your proposals stay in this browser.\n\nCreate a proposal\nImport JSON\n\nProject proposal\n\nTry an example\nMorrow Coffee\nDirection & design\n2,100.00\nWebsite development\n2,400.00\nSeasonal landing page\nOptional\n450.00\nProposal total\nUSD 4,500.00",
+    "links": [
+      [
+        "Skip to proposal",
+        "https://susuky.github.io/productive-ui/apps/scope/#app"
+      ],
+      [
+        "",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ],
+      [
+        "",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ],
+      [
+        "",
+        "https://susuky.github.io/productive-ui/work/"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:53.565Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Daily flashcards"
+    ],
+    "title": "Recall by Productive UI — Offline flashcards with spaced repetition",
+    "canonical": "https://susuky.github.io/productive-ui/apps/recall/",
+    "overflow": 0,
+    "opening": "Skip to cards\nRecall\nBackup\nEnglish\nDaily flashcards\n\nReview offline. Missed cards come back this round.\n\nCreate a deck\nImport CSV\nTry sample decks\nImport backup",
+    "links": [
+      [
+        "Skip to cards",
+        "https://susuky.github.io/productive-ui/apps/recall/#study"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:54.924Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Desert bloom"
+    ],
+    "title": "Desert bloom · Design · Loomlet",
+    "canonical": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "overflow": 0,
+    "opening": "Loomlet\nPatterns\nNew\nExport\nDesert bloom\nWeave\nBead colors\n990 beads\nA\nPorcelain\n280\nbeads\nB\nJuniper\n120\nbeads\nC\nSea glass\n120\nbeads\nD\nPoppy\n105\nbeads\nE\nMarigold\n80\nbeads\nF\nInk\n285\nbeads\nOne repeat\nSymbols\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\nFull bracelet\n5 repeats · 90 rows\nRow 1 of 90\nRow 1 of 90",
+    "links": []
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:56.197Z",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "h1": [
+      "Release queue"
+    ],
+    "title": "Release Queue — Productive UI",
+    "canonical": "https://susuky.github.io/productive-ui/apps/release-queue/",
+    "overflow": 0,
+    "opening": "Release queue\nExport CSV\nAll active8\nBlocked3\nReady5\nArchived0\nSearch releases, services, owners\n/\nID\nRelease / service\nRelease notes\nStatus\nOwner\n\n8 releases\n\nREL-107\nBilling worker retry\nBilling\nRetry queue stalls after an expired lease.\nBlocked\nNora\nAlex\nMina\nREL-105\nImage cache eviction\nMedia\nOld image variants remain in the cache.\nBlocked\nNora\nAlex\nMina\nREL-103\nWarehouse reconciliation\nInventory\nReconcile returned orders and available stock.\nBlocked\nNora\nAlex\nMina\nREL-108\nSearch index rebuild\nSearch\nRefresh the public p",
+    "links": []
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:57.265Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Make it\nfeel right."
+    ],
+    "title": "Productive UI — UI Design Skill for Coding Agents",
+    "canonical": "https://susuky.github.io/productive-ui/",
+    "overflow": 0,
+    "opening": "Skip to content\nProductive\nUI\nThe work\nInstall\n\nUI design skill for Codex, Claude Code and Cursor.\n\nMake it\nfeel right.\n\n3 → 7\ncomplete conversations visible\nRecorded inbox · See the change ↘\n\nRecall\nAtlas\nKanso\nNotes\nStudy offline with Recall\nnpx skills add \"susuky/productive-ui#skill\" --skill productive-ui\nCopy\nNEW FROM ONE BRIEF\nAfterimage\n\nMake a day of design on film.\n\nEVERY INTERACTION, FINISHED\nRelease queue\n\nFrom blocked to ready.\n\n71kg\nBEFORE & AFTER\nTraining Atlas\n\nThe full picture, at a glance.\n\nBUILT TO BE USED\nB",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/#main"
+      ],
+      [
+        "Productive UI",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "The work",
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      [
+        "3 → 7 complete conversations visible Recorded inbox · See the change ↘",
+        "https://susuky.github.io/productive-ui/#compare-title"
+      ],
+      [
+        "Study offline with Recall",
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      [
+        "NEW FROM ONE BRIEF Afterimage Make a day of design on film.",
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      [
+        "EVERY INTERACTION, FINISHED Release queue From blocked to ready.",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "71kg BEFORE & AFTER Training Atlas The full picture, at a glance.",
+        "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after"
+      ],
+      [
+        "Open the workspace",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+      ],
+      [
+        "1440 × 900 sample inbox · measured results",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/"
+      ],
+      [
+        "Reproduce the test",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/"
+      ],
+      [
+        "See the Squoosh study",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Squoosh + one good idea.",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Kanso Stay with the writing.",
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      [
+        "Training Atlas Know where you are. Take the next set.",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      [
+        "MEND Keep the repair café moving.",
+        "https://susuky.github.io/productive-ui/apps/mend/"
+      ],
+      [
+        "Markword",
+        "https://susuky.github.io/productive-ui/cases/?case=markword"
+      ],
+      [
+        "Course Hub",
+        "https://susuky.github.io/productive-ui/cases/?case=coursehub"
+      ],
+      [
+        "System Design",
+        "https://susuky.github.io/productive-ui/cases/?case=system-design&view=desktop"
+      ],
+      [
+        "DSA",
+        "https://susuky.github.io/productive-ui/cases/?case=dsa&view=desktop"
+      ],
+      [
+        "All seven studies",
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      [
+        "Productive UI",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "How it works",
+        "https://susuky.github.io/productive-ui/ui-design-skill/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Compare skills",
+        "https://susuky.github.io/productive-ui/compare/"
+      ],
+      [
+        "About",
+        "https://susuky.github.io/productive-ui/about/"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "Influences",
+        "https://github.com/susuky/productive-ui/blob/main/docs/sources.md"
+      ],
+      [
+        "繁體中文",
+        "https://github.com/susuky/productive-ui/blob/main/README.zh-TW.md"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/work/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:57.511Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "The work."
+    ],
+    "title": "Working UI Examples — Productive UI",
+    "canonical": "https://susuky.github.io/productive-ui/work/",
+    "overflow": 0,
+    "opening": "Skip to content\nproductive\nui\nGet the skill\n↗\nThe work.\nAll projects\nUse now\nCase studies\nWorkspaces\nShops\nCreative\nTools\n\n20 projects\n\nLoomlet\nOpen app\n↗\n\nDraw a bead loom bracelet, count colors and follow the rows offline.\n\nSource\nScope\nOpen app\n↗\n\nPrice optional work, print a client PDF and keep the proposal editable.\n\nSource\nRecall\nOpen app\n↗\n\nImport CSV flashcards and review offline with spaced repetition.\n\nSource\n回甘 · Coffee Notes\nOpen app\n↗\n\nKeep tasting notes, recipes and your next good cup.\n\nSource\nMargin\nOpen app\n↗",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/work/#main"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "Get the skill ↗",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Loomlet Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/fieldwork/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      [
+        "Scope Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/scope/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ],
+      [
+        "Recall Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ],
+      [
+        "回甘 · Coffee Notes Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/coffee-notes/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/coffee-notes"
+      ],
+      [
+        "Margin Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/margin/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/margin/"
+      ],
+      [
+        "Morrow Press Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/morrow-press/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/morrow-press/"
+      ],
+      [
+        "留白 Frame Studio Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/frame-studio/"
+      ],
+      [
+        "Afterimage Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/festival/"
+      ],
+      [
+        "慢日 MANRI Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-photography/"
+      ],
+      [
+        "Stillwork Open app ↗",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/demo/"
+      ],
+      [
+        "Training Atlas View case ↗",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      [
+        "Evidence",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/training-atlas"
+      ],
+      [
+        "Kanso View case ↗",
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      [
+        "Evidence",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/kanso"
+      ],
+      [
+        "頁邊 Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-bookshop/refinement-18/"
+      ],
+      [
+        "借物所 Open app ↗",
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/borrowed-workshop/candidate-v2/"
+      ],
+      [
+        "MEND Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/mend/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/mend/"
+      ],
+      [
+        "Release queue Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/release-queue/"
+      ],
+      [
+        "Squoosh View case ↗",
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/"
+      ],
+      [
+        "Cue Desk Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/cue-desk/"
+      ],
+      [
+        "履修所 Shoe Bench Open app ↗",
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/shoe-bench/"
+      ],
+      [
+        "銀鹽 Silver Room View case ↗",
+        "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui/tree/main/examples/silver-room"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "Get the skill",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Arena",
+        "https://susuky.github.io/productive-ui/arena/"
+      ],
+      [
+        "Local apps",
+        "https://github.com/susuky/productive-ui/blob/main/examples/README.md"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/install/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:58.068Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Install Productive UI"
+    ],
+    "title": "Install Productive UI — Codex, Claude Code and Cursor",
+    "canonical": "https://susuky.github.io/productive-ui/install/",
+    "overflow": 0,
+    "opening": "Skip to content\nproductive\nui\nInstall\nSource\nInstall Productive UI\n\nOpen a terminal in your project folder, paste this command and choose your coding agent. The Skills CLI downloads the UI/UX design skill from susuky/productive-ui on GitHub.\n\nnpx skills add \"susuky/productive-ui#skill\" --skill productive-ui\nCopy\n\nNode.js 22.20 or later · Codex · Claude Code · Cursor\n\nStart with one sentence.\n\nOpen the project in your coding agent and send one of these requests in its chat.\n\nBuild something new\nUse $productive-ui to build a s",
+    "links": [
+      [
+        "Skip to content",
+        "https://susuky.github.io/productive-ui/install/#main"
+      ],
+      [
+        "productive ui",
+        "https://susuky.github.io/productive-ui/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Source",
+        "https://github.com/susuky/productive-ui"
+      ],
+      [
+        "susuky/productive-ui",
+        "https://github.com/susuky/productive-ui/tree/skill"
+      ],
+      [
+        "Skills CLI",
+        "https://github.com/vercel-labs/skills"
+      ],
+      [
+        "skills/productive-ui directory",
+        "https://github.com/susuky/productive-ui/tree/main/skills/productive-ui"
+      ],
+      [
+        "complete guide",
+        "https://github.com/susuky/productive-ui/blob/main/docs/guide.md"
+      ],
+      [
+        "Release queue",
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      [
+        "original brief",
+        "https://github.com/susuky/productive-ui/blob/main/arena/tasks/queue/TASK.md"
+      ],
+      [
+        "same-task comparison",
+        "https://susuky.github.io/productive-ui/arena/?view=results&run=queue-v08-productive-ui-1"
+      ],
+      [
+        "Explore the working products",
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      [
+        "Read the evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "susuky",
+        "https://github.com/susuky"
+      ],
+      [
+        "About",
+        "https://susuky.github.io/productive-ui/about/"
+      ],
+      [
+        "Install",
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      [
+        "Evidence",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ],
+      [
+        "Sitemap",
+        "https://susuky.github.io/productive-ui/sitemap.xml"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/scope/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:58.362Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Price a client proposal"
+    ],
+    "title": "Scope — Offline proposal builder for freelancers",
+    "canonical": "https://susuky.github.io/productive-ui/apps/scope/",
+    "overflow": 0,
+    "opening": "Skip to proposal\nScope\n0\nLanguage\nEnglish\n繁體中文\nPrice a client proposal\n\nGroup your deliverables, price optional work and print a PDF. Your proposals stay in this browser.\n\nCreate a proposal\nImport JSON\n\nProject proposal\n\nTry an example\nMorrow Coffee\nDirection & design\n2,100.00\nWebsite development\n2,400.00\nSeasonal landing page\nOptional\n450.00\nProposal total\nUSD 4,500.00",
+    "links": [
+      [
+        "Skip to proposal",
+        "https://susuky.github.io/productive-ui/apps/scope/#app"
+      ],
+      [
+        "",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ],
+      [
+        "",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ],
+      [
+        "",
+        "https://susuky.github.io/productive-ui/work/"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:58.594Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Daily flashcards"
+    ],
+    "title": "Recall by Productive UI — Offline flashcards with spaced repetition",
+    "canonical": "https://susuky.github.io/productive-ui/apps/recall/",
+    "overflow": 0,
+    "opening": "Skip to cards\nRecall\nDaily flashcards\n\nReview offline. Missed cards come back this round.\n\nCreate a deck\nImport CSV\nTry sample decks\nImport backup",
+    "links": [
+      [
+        "Skip to cards",
+        "https://susuky.github.io/productive-ui/apps/recall/#study"
+      ]
+    ]
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:59.085Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Desert bloom"
+    ],
+    "title": "Desert bloom · Design · Loomlet",
+    "canonical": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "overflow": 0,
+    "opening": "Loomlet\nPatterns\nNew\nExport\nDesert bloom\nWeave\nD · Poppy\n990 beads\nA\nPorcelain\n280\nbeads\nB\nJuniper\n120\nbeads\nC\nSea glass\n120\nbeads\nD\nPoppy\n105\nbeads\nE\nMarigold\n80\nbeads\nF\nInk\n285\nbeads\nOne repeat\nSymbols\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\nFull bracelet\n5 repeats · 90 rows\nRow 1 of 90\nRow 1 of 90",
+    "links": []
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+    "status": 200,
+    "observed_at": "2026-12-12T15:46:59.453Z",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "h1": [
+      "Release queue"
+    ],
+    "title": "Release Queue — Productive UI",
+    "canonical": "https://susuky.github.io/productive-ui/apps/release-queue/",
+    "overflow": 0,
+    "opening": "Release queue\nCSV\nAll active8\nBlocked3\nReady5\nArchived0\nSearch releases, services, owners\n\n8 releases\n\nBilling worker retry\nREL-107 · Billing\nBlocked\nNora\nAlex\nMina\nImage cache eviction\nREL-105 · Media\nBlocked\nNora\nAlex\nMina\nWarehouse reconciliation\nREL-103 · Inventory\nBlocked\nNora\nAlex\nMina\nSearch index rebuild\nREL-108 · Search\nReady\nNora\nAlex\nMina\nMobile session refresh\nREL-106 · Identity\nReady\nNora\nAlex\nMina\nAudit event export\nREL-104 · Admin\nReady\nNora\nAlex\nMina\nNotification batching\nREL-102 · Messaging\nReady\nNora\nAlex\nM",
+    "links": []
+  }
+]

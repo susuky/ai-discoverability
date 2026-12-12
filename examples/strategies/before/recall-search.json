@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-search-joint-before",
+  "created_at": "2026-12-12T15:41:54+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "offline flashcards CSV import spaced repetition phone no account",
+        "language": "en"
+      },
+      {
+        "id": "recall-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Recall offline flashcards CSV productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-task-r1",
+      "case_id": "recall-task",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "offline flashcards CSV import spaced repetition phone no account",
+      "observed_at": "2026-12-12T15:42:29.285Z",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Loci: Flashcards & Study - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+          "url": "https://github.com/djpeach/free-flashcards"
+        },
+        {
+          "rank": 3,
+          "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards"
+        },
+        {
+          "rank": 4,
+          "title": "sumi — Flashcards & Spaced Repetition for iPhone & iPad",
+          "url": "https://edenroye.github.io/sumi/"
+        },
+        {
+          "rank": 5,
+          "title": "Cards by Tathya — Spaced repetition flashcards",
+          "url": "https://www.tathyalabs.com/tathyacards/"
+        },
+        {
+          "rank": 6,
+          "title": "Flashcards | Nifkit",
+          "url": "https://nifkit.com/en/flashcards/"
+        },
+        {
+          "rank": 7,
+          "title": "Flashcards: Spaced Study | Pascual Soft",
+          "url": "https://www.pascualsoft.com/apps/flashcards/"
+        },
+        {
+          "rank": 8,
+          "title": "Memoro: Flashcards & Focus - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.nax.learn"
+        },
+        {
+          "rank": 9,
+          "title": "‎Flashcards · Baro App - App Store",
+          "url": "https://apps.apple.com/tn/app/flashcards-baro/id6775906948"
+        },
+        {
+          "rank": 10,
+          "title": "‎MintDeck: Flashcards & Quizzes App - App Store",
+          "url": "https://apps.apple.com/us/app/mintdeck-flashcards-quizzes/id6754179049"
+        },
+        {
+          "rank": 11,
+          "title": "Flashcards app for phone and web, free | Flashside",
+          "url": "https://flashside.app/flashcards-app"
+        }
+      ],
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Loci: Flashcards & Study - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.appsoftomorrow.loci\n\n2. GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub\nhttps://github.com/djpeach/free-flashcards\n\n3. Flashcards: Spaced Repetition - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards\n\n4. sumi — Flashcards & Spaced Repetition for iPhone & iPad\nhttps://edenroye.github.io/sumi/\n\n5. Cards by Tathya — Spaced repetition flashcards\nhttps://www.tathyalabs.com/tathyacards/\n\n6. Flashcards | Nifkit\nhttps://nifkit.com/en/flashcards/\n\n7. Flashcards: Spaced Study | Pascual Soft\nhttps://www.pascualsoft.com/apps/flashcards/\n\n8. Memoro: Flashcards & Focus - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.nax.learn\n\n9. ‎Flashcards · Baro App - App Store\nhttps://apps.apple.com/tn/app/flashcards-baro/id6775906948\n\n10. ‎MintDeck: Flashcards & Quizzes App - App Store\nhttps://apps.apple.com/us/app/mintdeck-flashcards-quizzes/id6754179049\n\n11. Flashcards app for phone and web, free | Flashside\nhttps://flashside.app/flashcards-app"
+    },
+    {
+      "trial_id": "recall-branded-r1",
+      "case_id": "recall-branded",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Recall offline flashcards CSV productive ui",
+      "observed_at": "2026-12-12T15:42:29.260Z",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Recall: Flashcards & FSRS - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV decks with tags, progress tracking and a pomodoro timer. No dependencies. · GitHub",
+          "url": "https://github.com/fellobello/flashcard-study-app"
+        },
+        {
+          "rank": 3,
+          "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+          "url": "https://github.com/djpeach/free-flashcards"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub",
+          "url": "https://github.com/LurieJoe/flashcards-app"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub",
+          "url": "https://github.com/elijahcroft/flashcards"
+        },
+        {
+          "rank": 6,
+          "title": "Loci: Flashcards & Study - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci"
+        },
+        {
+          "rank": 7,
+          "title": "Flashcards | Nifkit",
+          "url": "https://nifkit.com/en/flashcards/"
+        },
+        {
+          "rank": 8,
+          "title": "Cniflash — Free Notes-to-Flashcards App with Spaced Repetition",
+          "url": "https://www.cniflash.com/"
+        },
+        {
+          "rank": 9,
+          "title": "Importing - Anki Manual",
+          "url": "https://docs.ankiweb.net/importing/intro.html"
+        },
+        {
+          "rank": 10,
+          "title": "Best Offline Flashcard App 2027: 23 Apps Checked",
+          "url": "https://www.mindomax.com/best-offline-flashcard-app"
+        }
+      ],
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Recall: Flashcards & FSRS - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=works.lumenlabs.recall\n\n2. GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV decks with tags, progress tracking and a pomodoro timer. No dependencies. · GitHub\nhttps://github.com/fellobello/flashcard-study-app\n\n3. GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub\nhttps://github.com/djpeach/free-flashcards\n\n4. GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub\nhttps://github.com/LurieJoe/flashcards-app\n\n5. GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub\nhttps://github.com/elijahcroft/flashcards\n\n6. Loci: Flashcards & Study - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.appsoftomorrow.loci\n\n7. Flashcards | Nifkit\nhttps://nifkit.com/en/flashcards/\n\n8. Cniflash — Free Notes-to-Flashcards App with Spaced Repetition\nhttps://www.cniflash.com/\n\n9. Importing - Anki Manual\nhttps://docs.ankiweb.net/importing/intro.html\n\n10. Best Offline Flashcard App 2027: 23 Apps Checked\nhttps://www.mindomax.com/best-offline-flashcard-app"
+    }
+  ]
+}

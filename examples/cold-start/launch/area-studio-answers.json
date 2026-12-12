@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "area-studio-answers-joint-launch",
+  "created_at": "2026-12-12T20:07:00+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "area-studio-launch-1",
+    "target": {
+      "name": "Area Studio",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/area-studio/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "area-studio-ai-task",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key."
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "area-studio-ai-task-r1",
+      "case_id": "area-studio-ai-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

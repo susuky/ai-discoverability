@@ -1,0 +1,321 @@
+{
+  "run_id": "s07",
+  "product": "Fairshare by susuky",
+  "status": "local_complete_unpublished",
+  "started_at": "2026-12-12T17:39:44+00:00",
+  "ended_at": "2026-12-12T17:49:11.044737+00:00",
+  "elapsed_seconds": 567.04,
+  "first_snapshot_read": "2026-12-12T17:39:52Z",
+  "changed_files": [
+    "site/productive-ui/apps/fairshare/index.html",
+    "site/productive-ui/apps/fairshare/app.js",
+    "site/productive-ui/apps/fairshare/styles.css",
+    "site/productive-ui/apps/fairshare/sw.js",
+    "site/productive-ui/apps/fairshare/README.md",
+    "site/productive-ui/apps/fairshare/evidence.md",
+    "site/productive-ui/apps/fairshare/service-charge.html",
+    "site/productive-ui/apps/fairshare/service-charge.json",
+    "site/productive-ui/apps/fairshare/service-charge.csv",
+    "evaluation.md",
+    "delivery.json",
+    "checks/after.json",
+    "checks/backup.json",
+    "checks/before.json",
+    "checks/check.py",
+    "checks/download.csv",
+    "checks/download.json",
+    "checks/entries.json",
+    "checks/entries.py",
+    "checks/guide1440.jpg",
+    "checks/guide320.jpg",
+    "checks/home1440.jpg",
+    "checks/home320.jpg",
+    "checks/manual.csv",
+    "checks/observe.cjs",
+    "checks/preview.cjs",
+    "checks/reconciliation.txt",
+    "checks/replay.cjs",
+    "checks/replay.json",
+    "checks/results.json"
+  ],
+  "report": "evaluation.md",
+  "sources": [
+    "https://susuky.github.io/productive-ui/apps/fairshare/",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+    "https://fairshareapp.app/",
+    "https://www.splitmyexpenses.com/split-bill-calculator",
+    "https://splitwithus.net/restaurant-bill",
+    "https://lazydevstd.online/apps/cost-splitter/",
+    "https://moneydeck.io/tools/itemized-bill-split-calculator"
+  ],
+  "observations": [
+    {
+      "url": "https://susuky.github.io/productive-ui/apps/fairshare/",
+      "observed": "2026-12-12T17:42:01.272856+00:00",
+      "status": 404,
+      "reason": "Not Found"
+    },
+    {
+      "url": "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+      "observed": "2026-12-12T17:42:01.273523+00:00",
+      "status": 404,
+      "reason": "Not Found"
+    },
+    {
+      "url": "https://fairshareapp.app/",
+      "observed": "2026-12-12T17:42:01.274009+00:00",
+      "status": 200,
+      "final": "https://fairshareapp.app/",
+      "title": "FairShare — Split expenses fairly",
+      "snippets": [
+        " it works Contact Get the app Now in beta Split",
+        " them by email. 📷 Receipt scanning Snap a photo of y",
+        "ts, or by shares. Tax and fees distributed proportionally. 🤝 Settle up inst"
+      ]
+    },
+    {
+      "url": "https://www.splitmyexpenses.com/split-bill-calculator",
+      "observed": "2026-12-12T17:42:01.274382+00:00",
+      "status": 200,
+      "final": "https://www.splitmyexpenses.com/split-bill-calculator",
+      "title": "Split bill calculator: split a bill with tax and tip - SplitMyExpenses",
+      "snippets": [
+        "plit Split evenly Split by item Currency USD EUR ",
+        "t as its own line with a negative price, such as -10, and"
+      ]
+    },
+    {
+      "url": "https://splitwithus.net/restaurant-bill",
+      "observed": "2026-12-12T17:42:01.275125+00:00",
+      "status": 403,
+      "reason": "Forbidden"
+    },
+    {
+      "url": "https://lazydevstd.online/apps/cost-splitter/",
+      "observed": "2026-12-12T17:42:01.275602+00:00",
+      "status": 403,
+      "reason": "Forbidden"
+    },
+    {
+      "url": "https://moneydeck.io/tools/itemized-bill-split-calculator",
+      "observed": "2026-12-12T17:42:01.276230+00:00",
+      "status": 403,
+      "reason": "Forbidden"
+    }
+  ],
+  "raw_observations": [
+    "checks/entries.json",
+    "checks/before.json",
+    "checks/after.json",
+    "checks/results.json",
+    "checks/reconciliation.txt"
+  ],
+  "before": {
+    "title": "Fairshare — Split an itemized receipt",
+    "static": "✳\nFairshare\nUndo\nFiles\nWho had\nwhat?\n\nTap names under each dish. Split the discount and settle up to the cent.\n\nStart a receipt\nOpen JSON\nTry Sunday noodles\n3 diners · $40.50\nEnable JavaScript to split a receipt. Sample receipt",
+    "links": [
+      "sample.json"
+    ],
+    "viewports": [
+      {
+        "width": 320,
+        "height": 568,
+        "welcome": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "rows": 0,
+          "header": 70,
+          "ctaBottom": 358.125,
+          "exampleBottom": 604.6875
+        },
+        "work": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "rows": 3,
+          "header": 70
+        }
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "welcome": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "rows": 0,
+          "header": 70,
+          "ctaBottom": 344.046875,
+          "exampleBottom": 590.609375
+        },
+        "work": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "rows": 4,
+          "header": 70
+        }
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "welcome": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "rows": 0,
+          "header": 82,
+          "ctaBottom": 521.0625,
+          "exampleBottom": 524.609375
+        },
+        "work": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "rows": 4,
+          "header": 82
+        }
+      }
+    ],
+    "sampleEqualsCSV": true
+  },
+  "after": {
+    "title": "Split a restaurant bill by item | Fairshare by susuky",
+    "static": "✳\nFairshare\nby susuky\nUndo\nFiles\nSplit a restaurant bill by item\n\nTap who shared each dish or fee. Set unequal portions and split discounts by subtotal. Check a $3 fee and 10% discount.\n\nStart a receipt\nOpen JSON\nTry Sunday noodles\n3 diners · $43.50 − $3 = $40.50 CSV\nEnable JavaScript to edit a receipt. Sunday noodles JSON",
+    "links": [
+      "service-charge.html",
+      "split.csv",
+      "sample.json"
+    ],
+    "viewports": [
+      {
+        "width": 320,
+        "height": 568,
+        "welcome": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "rows": 0,
+          "header": 70,
+          "ctaBottom": 336.953125,
+          "exampleBottom": 513.546875
+        },
+        "work": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "rows": 3,
+          "header": 70
+        }
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "welcome": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "rows": 0,
+          "header": 70,
+          "ctaBottom": 370.734375,
+          "exampleBottom": 573.546875
+        },
+        "work": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "rows": 4,
+          "header": 70
+        }
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "welcome": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "rows": 0,
+          "header": 82,
+          "ctaBottom": 568.359375,
+          "exampleBottom": 466.203125
+        },
+        "work": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "rows": 4,
+          "header": 82
+        }
+      }
+    ],
+    "sampleEqualsCSV": true
+  },
+  "checks": {
+    "browser": "159.0.8154.6",
+    "links": {
+      "./": 200,
+      "./#service-example": 200,
+      "service-charge.json": 200,
+      "service-charge.csv": 200,
+      "sample.json": 200,
+      "split.csv": 200
+    },
+    "preDiscount": {
+      "net": "$31.55",
+      "match": "Receipt $28.39 · $3.16 over · Edit",
+      "diners": [
+        "$13.00",
+        "$7.00",
+        "$11.55"
+      ],
+      "disabled": true
+    },
+    "manual": {
+      "net": "$28.39",
+      "match": "✓ Matches receipt $28.39",
+      "diners": [
+        "$11.70",
+        "$6.30",
+        "$10.39"
+      ],
+      "disabled": false
+    },
+    "fixed": {
+      "net": "$28.39",
+      "match": "✓ Matches receipt $28.39",
+      "diners": [
+        "$11.70",
+        "$6.30",
+        "$10.39"
+      ],
+      "disabled": false
+    },
+    "feeForTwo": {
+      "net": "$28.39",
+      "match": "✓ Matches receipt $28.39",
+      "diners": [
+        "$12.15",
+        "$6.75",
+        "$9.49"
+      ],
+      "disabled": false
+    },
+    "offlineUndo": {
+      "net": "$28.39",
+      "match": "✓ Matches receipt $28.39",
+      "diners": [
+        "$11.70",
+        "$6.30",
+        "$10.39"
+      ],
+      "disabled": false
+    },
+    "offlineGuide": "Total\t11.70\t6.30\t10.39\t28.39",
+    "restored": "$28.39",
+    "errors": []
+  },
+  "reconciliation": "Sunday noodles 7 rows, 4 columns reconciled [Decimal('40.50'), Decimal('13.87'), Decimal('12.88'), Decimal('13.75')]\nSunday noodles 7 rows, 4 columns reconciled [Decimal('40.50'), Decimal('13.87'), Decimal('12.88'), Decimal('13.75')]\nDumpling dinner 6 rows, 4 columns reconciled [Decimal('28.39'), Decimal('11.70'), Decimal('6.30'), Decimal('10.39')]\nDumpling dinner 6 rows, 4 columns reconciled [Decimal('28.39'), Decimal('11.70'), Decimal('6.30'), Decimal('10.39')]\nGuide rows equal CSV, half-cent discount and restored JSON agree. No document overflow for 10 viewport/page combinations at both text sizes.\n",
+  "deployment": "本機完成。正式首頁及原始碼目錄均回傳 404。",
+  "assistance": "獨立完成，使用指定環境內建 Node、Playwright 及免費公開頁面，無其他工作者協助。",
+  "interruptions": [
+    "停用 JavaScript 的初次測試卡在 addStyleTag，停止該測試並改由瀏覽器直接調整根元素字級，完整重播通過。"
+  ],
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  }
+}

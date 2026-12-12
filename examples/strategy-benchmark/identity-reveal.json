@@ -1,0 +1,60 @@
+{
+  "revealedAt": "2026-12-12T18:35:11.045546+00:00",
+  "afterAllFirstJudgments": true,
+  "mapping": [
+    {
+      "id": "s09",
+      "case": "subtitle-launch",
+      "condition": "no-skill",
+      "alias": "P01"
+    },
+    {
+      "id": "s07",
+      "case": "fairshare-identity",
+      "condition": "no-skill",
+      "alias": "P02"
+    },
+    {
+      "id": "s01",
+      "case": "area-teaching",
+      "condition": "candidate",
+      "alias": "P03"
+    },
+    {
+      "id": "s06",
+      "case": "fairshare-identity",
+      "condition": "candidate",
+      "alias": "P04"
+    },
+    {
+      "id": "s05",
+      "case": "subtitle-launch",
+      "condition": "candidate",
+      "alias": "P05"
+    },
+    {
+      "id": "s03",
+      "case": "fairshare-identity",
+      "condition": "release",
+      "alias": "P06"
+    },
+    {
+      "id": "s04",
+      "case": "subtitle-launch",
+      "condition": "release",
+      "alias": "P07"
+    },
+    {
+      "id": "s08",
+      "case": "area-teaching",
+      "condition": "release",
+      "alias": "P08"
+    },
+    {
+      "id": "s02",
+      "case": "area-teaching",
+      "condition": "no-skill",
+      "alias": "P09"
+    }
+  ]
+}

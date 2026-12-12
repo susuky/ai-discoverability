@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "fairshare-answers-joint-launch",
+  "created_at": "2026-12-12T20:07:00+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "fairshare-launch-1",
+    "target": {
+      "name": "Fairshare",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fairshare/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "fairshare-ai-task",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example."
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "fairshare-ai-task-r1",
+      "case_id": "fairshare-ai-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

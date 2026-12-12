@@ -1,0 +1,43 @@
+{
+  "input_frozen_at_utc": "2026-12-12T18:38:39.722159+00:00",
+  "candidate_frozen_at_utc": "2026-12-12T18:45:47.360384+00:00",
+  "model": "gpt-6.3-astra",
+  "reasoning": "max",
+  "cases": [
+    {
+      "id": "court-launch",
+      "name": "Court Score",
+      "path": "apps/court-score",
+      "kind": "new open-source browser tool",
+      "request": "Help table-tennis volunteers find this new scorekeeper, decide whether it handles a real match and try it on a phone; research relevant alternatives, improve the public entry and source documentation, then verify the complete scoring and handoff route."
+    },
+    {
+      "id": "mend-handoff",
+      "name": "MEND",
+      "path": "apps/mend",
+      "kind": "existing public scheduling tool",
+      "request": "請讓修理咖啡館的主辦人找到這份排程工具，看懂如何處理志工撞期與交班，實際研究同類工具並改善公開入口，讓第一次使用的人能完成排程並在另一部手機接續工作。"
+    },
+    {
+      "id": "frame-studio-quote",
+      "name": "留白 Frame Studio",
+      "path": "studies/frame-studio",
+      "kind": "specialist quoting website",
+      "request": "請改善這個裱框報價工具的產品曝光：研究被找到的同類工具，讓有裱框需求的訪客知道它適合處理哪些工作，能親自試算、取得報價並交接可編輯的案件，實作後走完整個流程。"
+    }
+  ],
+  "arms": [
+    "no-skill",
+    "release",
+    "candidate"
+  ],
+  "attempts_per_case_arm": 1,
+  "time_target_seconds": 600,
+  "baseline_revision": "74397941ae49e1acc82440ae5ae3a8534f93a82d",
+  "previous_cohort": "../results.json",
+  "reason": "Initial candidate lost 0/3 to release and won 1/3 against no skill. New candidate is evaluated on three different products, with new independent builders and reviewers.",
+  "review": "Anonymous original-task evaluation on equal input, sizes and states. Preserve first judgments before reading author reports; record subsequent source verification separately. Candidate must win at least two of three comparisons against release and separately no-skill. Ties count in denominator. Core functionality and original data must remain correct.",
+  "usage": "Host actual values only; unavailable values null.",
+  "publication": "Only local frozen snapshots are edited. All observed public statuses retained. No third-party submissions.",
+  "candidate_source": ".work/joint-iteration/candidate-strategy-v2"
+}

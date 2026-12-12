@@ -1,0 +1,141 @@
+{
+  "round": 1,
+  "evaluatedAt": "2026-12-12T18:40:53.547126+00:00",
+  "model": "gpt-6.3-astra",
+  "reasoning": "max",
+  "firstSubmissions": 9,
+  "cases": [
+    {
+      "case": "fairshare-identity",
+      "anonymousOrder": [
+        [
+          "P06"
+        ],
+        [
+          "P04"
+        ],
+        [
+          "P02"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "s03",
+          "alias": "P06",
+          "condition": "release",
+          "position": 1
+        },
+        {
+          "id": "s06",
+          "alias": "P04",
+          "condition": "candidate",
+          "position": 2
+        },
+        {
+          "id": "s07",
+          "alias": "P02",
+          "condition": "no-skill",
+          "position": 3
+        }
+      ],
+      "judgmentFile": "https://github.com/susuky/productive-ui/blob/main/research/discoverability/strategy-round-1/fairshare-identity/review/first-judgments.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-1/fairshare-identity"
+    },
+    {
+      "case": "area-teaching",
+      "anonymousOrder": [
+        [
+          "P08"
+        ],
+        [
+          "P09"
+        ],
+        [
+          "P03"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "s08",
+          "alias": "P08",
+          "condition": "release",
+          "position": 1
+        },
+        {
+          "id": "s02",
+          "alias": "P09",
+          "condition": "no-skill",
+          "position": 2
+        },
+        {
+          "id": "s01",
+          "alias": "P03",
+          "condition": "candidate",
+          "position": 3
+        }
+      ],
+      "judgmentFile": "examples/strategy-benchmark/reviews/area-teaching-final-assessment.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-1/area-teaching"
+    },
+    {
+      "case": "subtitle-launch",
+      "anonymousOrder": [
+        [
+          "P07"
+        ],
+        [
+          "P01"
+        ],
+        [
+          "P05"
+        ]
+      ],
+      "rankedConditions": [
+        {
+          "id": "s04",
+          "alias": "P07",
+          "condition": "release",
+          "position": 1
+        },
+        {
+          "id": "s09",
+          "alias": "P01",
+          "condition": "no-skill",
+          "position": 2
+        },
+        {
+          "id": "s05",
+          "alias": "P05",
+          "condition": "candidate",
+          "position": 3
+        }
+      ],
+      "judgmentFile": "examples/strategy-benchmark/reviews/subtitle-launch-final-assessment.json",
+      "rawReview": "https://github.com/susuky/productive-ui/tree/main/research/discoverability/strategy-round-1/subtitle-launch"
+    }
+  ],
+  "candidateComparisons": {
+    "release": {
+      "wins": 0,
+      "ties": 0,
+      "losses": 3,
+      "comparisons": 3,
+      "rate": 0.0,
+      "requiredWins": 2,
+      "passed": false
+    },
+    "no-skill": {
+      "wins": 1,
+      "ties": 0,
+      "losses": 2,
+      "comparisons": 3,
+      "rate": 0.3333333333333333,
+      "requiredWins": 2,
+      "passed": false
+    }
+  },
+  "gate": "unmet",
+  "actualTokens": null,
+  "costUSD": null,
+  "nextRound": "second/protocol.json"
+}

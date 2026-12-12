@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-search-joint-after",
+  "created_at": "2026-12-12T20:06:59+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+        "language": "en"
+      },
+      {
+        "id": "loomlet-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Loomlet bead loom patterns productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-task-r1",
+      "case_id": "loomlet-task",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "loomlet-branded-r1",
+      "case_id": "loomlet-branded",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

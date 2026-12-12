@@ -1,8 +1,8 @@
 # AI Discoverability
 
-量測使用者與 AI 是否找到、引用並推薦你的產品，再根據結果改善現有網站與專案。
+讓新訪客找到正確產品、查證用途並完成實際工作。從曝光問題出發，追查競品推薦的來源，修改網站或專案，再驗證改善結果。
 
-[English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [評測方法](skills/ai-discoverability/references/measurement.md) · [官方來源](skills/ai-discoverability/references/sources.md)
+[English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [策略方法](skills/ai-discoverability/references/strategy.md) · [評測方法](skills/ai-discoverability/references/measurement.md) · [官方來源](skills/ai-discoverability/references/sources.md)
 
 ## 使用 Skill
 
@@ -17,6 +17,22 @@ npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
 > 使用 $ai-discoverability 改善 https://example.com 與這個專案。檢查使用者如何找到產品，修正實際遇到的問題。發布後從公開入口查證一項產品主張，並完成主要操作。
 
 Skill 會實際操作公開產品，另列搜尋結果與 AI 推薦情形。若要比較發布前後的差異，可要求用原題重測。
+
+## 把曝光問題改成可使用的入口
+
+直接描述你想改善的結果：
+
+> 工具已經能用，但有相同需求的人一直選到其他產品。找出他們在哪裡失去線索，追查競品被推薦的來源，再改善入口和範例，讓新使用者能完成工作。
+
+Skill 會實際操作公開入口，分別搜尋品牌與用途，追查推薦所引用的原始頁面，再修改造成問題的路徑、描述、範例或產品流程。[策略方法](skills/ai-discoverability/references/strategy.md)涵蓋首次公開、同名產品、多語言及競品比較。
+
+獨立的證據檢查指令會讀取主張與連結來源，確認來源含有預期內容。使用 Python 3.10+，透過一般 HTTP 取得頁面。
+
+```bash
+python3 .agents/skills/ai-discoverability/scripts/evidence.py https://susuky.github.io/productive-ui/apps/recall/ --claim 'two French flashcards' --source french.csv --evidence 'le sentier,小徑'
+```
+
+接著開啟原始來源並操作範例，保留實際輸入、輸出與使用路徑。
 
 ## 量測 AI 是否推薦
 
@@ -65,7 +81,7 @@ python3 "$SKILL_DIR/scripts/evaluate.py" report \
 [補充題組](skills/ai-discoverability/evals/productive-ui-intents.json)收錄另外七個搜尋詞與六道中英文推薦題。用來源索引從回答追到實際引文，再比對同一網址有沒有出現在搜尋結果。
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py sources \
+python3 "$SKILL_DIR/scripts/evaluate.py" sources \
   examples/productive-ui/discovery/search-intents.json \
   examples/productive-ui/discovery/recommendation-intents.json \
   --markdown .work/sources.md --output .work/sources.json
@@ -85,6 +101,14 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 發布後用相同參數產生 `after.json` 與 `after.md`。Audit 保存初始 HTML、HTTP、robots、Google／Bing 索引指令、canonical、連結、sitemap 覆蓋及 JSON-LD。專案 sitemap 可用 `--sitemap URL` 指定；單一入口使用 `--max-pages 1`。實際畫面與操作透過瀏覽器檢查。
 
 成功產生報告的退出碼為 0；輸入無效或入口無法取得為 2。問題與爬取範圍保留在報告中。搜尋排名及 AI 推薦使用另外取得的服務觀察。
+
+## 可重播的研究
+
+[第一輪策略比較](examples/strategy-benchmark/README.md)保留三種陌生產品、三個條件共九份獨立交付。候選版對正式版的偏好結果為 **0／3**，對無 Skill 為 **1／3**。原始網站、實際產出、來源核對及匿名判決均保留。[第二輪研究](examples/strategy-benchmark/second/)改用三個不同產品，修訂候選版對正式版與無 Skill 均取得 **2／3 匿名偏好**，三項功能門檻通過。受測指令已納入 Skill；Court Score 的落敗及全部初次交付持續保留。
+
+[四產品策略研究](examples/strategies/README.md)從真實搜尋與推薦來源追到可操作範例。[評測器案例](examples/strategies/evaluator/README.md)保留原始輸入、修正前輸出與分母差異。[新產品冷啟動](examples/cold-start/README.md)為每款工具保留獨立固定問題與第一個可觀察結果。
+
+三位新審查代理另外提供了作者未見過的英文、繁中引用與 HTTP 案例。[重播原始失敗、修正結果及獨立證據檢查](examples/independent-review/urls-and-evidence/)。
 
 ## 案例與開發
 

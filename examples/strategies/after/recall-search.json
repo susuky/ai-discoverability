@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-search-joint-after",
+  "created_at": "2026-12-12T20:06:59+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "offline flashcards CSV import spaced repetition phone no account",
+        "language": "en"
+      },
+      {
+        "id": "recall-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Recall offline flashcards CSV productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-task-r1",
+      "case_id": "recall-task",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recall-branded-r1",
+      "case_id": "recall-branded",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

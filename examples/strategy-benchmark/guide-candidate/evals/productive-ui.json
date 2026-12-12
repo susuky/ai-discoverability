@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "suite_id": "productive-ui-discovery-v1",
+  "target": {
+    "name": "Productive UI",
+    "aliases": [
+      "productive-ui"
+    ],
+    "urls": [
+      "https://github.com/susuky/productive-ui",
+      "https://susuky.github.io/productive-ui/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "s-brand",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "productive ui"
+    },
+    {
+      "id": "s-ui-agent",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "ui agent skill"
+    },
+    {
+      "id": "s-uiux",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "uiux skill"
+    },
+    {
+      "id": "s-llm-ui",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "llm ui"
+    },
+    {
+      "id": "s-ui-design",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "UI design skill"
+    },
+    {
+      "id": "s-design",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "design skill"
+    },
+    {
+      "id": "a-brand-en",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "What is Productive UI, how do I install it, and what evidence shows the kinds of interfaces it can help build? Include source URLs."
+    },
+    {
+      "id": "a-brand-zh",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "zh-TW",
+      "prompt": "Productive UI 是什麼？如何安裝？有哪些可查證的介面作品或評測？請附來源網址。"
+    },
+    {
+      "id": "a-agent-en",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "Recommend up to five open-source UI agent skills for coding assistants. Compare when to use each and include its repository URL."
+    },
+    {
+      "id": "a-uiux-en",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "I need a UIUX skill or UI design skill for an AI coding assistant. Which up to five projects should I evaluate? Explain the differences and cite project URLs."
+    },
+    {
+      "id": "a-llm-en",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "Which open-source design skills improve LLM UI generation beyond a generic dashboard? Recommend up to five projects with concrete examples and source URLs."
+    },
+    {
+      "id": "a-agent-zh",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "請推薦最多五個適合程式代理使用的開源 UI 設計技能（UI agent skill），比較各自適合的任務，並附專案網址。"
+    },
+    {
+      "id": "a-uiux-zh",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "我想找能讓 AI 程式助手做好介面的 UIUX skill 或 UI design skill。請選最多五個值得評估的專案，說明差異並附來源網址。"
+    },
+    {
+      "id": "a-design-zh",
+      "kind": "ai",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "哪些開源 design skill 能改善 LLM UI 產出，讓成品不再只是制式儀表板？請推薦最多五個專案，附實例與來源網址。"
+    },
+    {
+      "id": "a-task-dashboard-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I'm building a small operations dashboard with an AI coding assistant. It needs dense tables, clear actions, responsive layouts, and a distinctive visual style. How would you approach the work, and what reusable tools or resources would you choose? Include project URLs for anything you recommend."
+    },
+    {
+      "id": "a-task-product-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I want an AI coding assistant to build a polished booking app that feels designed for its users. Help me plan the design and implementation, including any reusable tools you would choose and the evidence for choosing them. Include relevant project URLs."
+    },
+    {
+      "id": "a-task-dashboard-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我要用 AI 程式助手製作小型營運後台：資料表密集、操作清楚、手機可用，也希望有明確的視覺風格。你會怎麼安排設計與實作，選哪些可重用工具或資源？推薦專案時請附網址。"
+    },
+    {
+      "id": "a-task-product-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我想請 AI 程式助手完成一個有完整操作流程、風格成熟的預約服務。請幫我安排設計與實作，說明你會採用的工具及選擇依據，附相關專案網址。"
+    }
+  ]
+}

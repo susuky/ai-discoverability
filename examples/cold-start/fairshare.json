@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "suite_id": "fairshare-launch-1",
+  "target": {
+    "name": "Fairshare",
+    "urls": [
+      "https://susuky.github.io/productive-ui/apps/fairshare/",
+      "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "fairshare-search-branded",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Fairshare itemized bill splitter Productive UI"
+    },
+    {
+      "id": "fairshare-search-task",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "split itemized bill shared items discount exact cents no account"
+    },
+    {
+      "id": "fairshare-ai-task",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example."
+    }
+  ]
+}

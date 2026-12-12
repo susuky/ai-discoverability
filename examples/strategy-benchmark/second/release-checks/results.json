@@ -1,0 +1,40 @@
+[
+  {
+    "check": "unit",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "startedAt": "2026-12-12T20:44:47.700344+00:00",
+    "endedAt": "2026-12-12T20:45:02.361915+00:00",
+    "exitCode": 0,
+    "log": "unit.log"
+  },
+  {
+    "check": "fixtures",
+    "command": [
+      "python3",
+      "tests/run_fixture_benchmark.py"
+    ],
+    "startedAt": "2026-12-12T20:45:02.362174+00:00",
+    "endedAt": "2026-12-12T20:45:03.023252+00:00",
+    "exitCode": 0,
+    "log": "fixtures.log"
+  },
+  {
+    "check": "historical",
+    "command": [
+      "python3",
+      "examples/independent-review/recheck/replay.py"
+    ],
+    "startedAt": "2026-12-12T20:45:03.023697+00:00",
+    "endedAt": "2026-12-12T20:45:05.004931+00:00",
+    "exitCode": 0,
+    "log": "historical.log"
+  }
+]

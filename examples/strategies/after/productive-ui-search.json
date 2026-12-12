@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "run_id": "productive-ui-search-joint-after",
+  "created_at": "2026-12-12T20:06:59+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-14-search-6-recommendation",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "query-1",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive ui"
+      },
+      {
+        "id": "query-2",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "ui agent skill"
+      },
+      {
+        "id": "query-3",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "uiux skill"
+      },
+      {
+        "id": "query-4",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "llm ui"
+      },
+      {
+        "id": "query-5",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "UI design skill"
+      },
+      {
+        "id": "query-6",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "design skill"
+      },
+      {
+        "id": "query-7",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive-ui"
+      },
+      {
+        "id": "intent-8",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "frontend design skill"
+      },
+      {
+        "id": "intent-9",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "AI design skill"
+      },
+      {
+        "id": "intent-10",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "UI UX agent skill"
+      },
+      {
+        "id": "intent-11",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Codex UI skill"
+      },
+      {
+        "id": "intent-12",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Claude Code design skill"
+      },
+      {
+        "id": "intent-13",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "best UI UX skills"
+      },
+      {
+        "id": "intent-14",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "AI frontend engineering skill"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "query-1-r1",
+      "case_id": "query-1",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-2-r1",
+      "case_id": "query-2",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-3-r1",
+      "case_id": "query-3",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-4-r1",
+      "case_id": "query-4",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-5-r1",
+      "case_id": "query-5",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-6-r1",
+      "case_id": "query-6",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "query-7-r1",
+      "case_id": "query-7",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-8-r1",
+      "case_id": "intent-8",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-9-r1",
+      "case_id": "intent-9",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-10-r1",
+      "case_id": "intent-10",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-11-r1",
+      "case_id": "intent-11",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-12-r1",
+      "case_id": "intent-12",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-13-r1",
+      "case_id": "intent-13",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "intent-14-r1",
+      "case_id": "intent-14",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

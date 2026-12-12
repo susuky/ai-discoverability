@@ -1,0 +1,127 @@
+{
+  "run_id": "s02",
+  "started_at": "2026-12-12T16:49:09.800000+00:00",
+  "ended_at": "2026-12-12T16:58:48.287950+00:00",
+  "elapsed_seconds": 578.488,
+  "working_seconds": 578.488,
+  "timing_basis": "UTC runner from first workspace read to first completed delivery",
+  "assistance": [],
+  "interruptions": [],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_input_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  },
+  "changed_files": [
+    "site/productive-ui/apps/area-studio/README.md",
+    "site/productive-ui/apps/area-studio/evidence.md",
+    "site/productive-ui/apps/area-studio/index.html",
+    "site/productive-ui/apps/area-studio/styles.css",
+    "site/productive-ui/apps/area-studio/app.js",
+    "site/productive-ui/apps/area-studio/sw.js",
+    "site/productive-ui/apps/area-studio/lessons.jpg",
+    "site/productive-ui/apps/area-studio/triangle-question.pdf",
+    "site/productive-ui/apps/area-studio/triangle-solution.pdf",
+    "site/productive-ui/apps/area-studio/trapezoid-question.pdf",
+    "site/productive-ui/apps/area-studio/trapezoid-solution.pdf"
+  ],
+  "artifacts": [
+    "REPORT.md",
+    "delivery.json",
+    "checks/after.txt",
+    "checks/before.txt",
+    "checks/competing.cjs",
+    "checks/competing.txt",
+    "checks/competitor-pdf.txt",
+    "checks/grid-1366.jpg",
+    "checks/grid-320.jpg",
+    "checks/grid-390.jpg",
+    "checks/inspect.cjs",
+    "checks/layout.cjs",
+    "checks/layout.txt",
+    "checks/lessons-1366.jpg",
+    "checks/lessons-320.jpg",
+    "checks/lessons-390.jpg",
+    "checks/print-1366.jpg",
+    "checks/print-320.jpg",
+    "checks/print-390.jpg",
+    "checks/print.cjs",
+    "checks/print.txt",
+    "checks/public.py",
+    "checks/public.txt",
+    "checks/replay.cjs",
+    "checks/replay.txt",
+    "checks/serve.cjs",
+    "checks/standard.txt"
+  ],
+  "sources": [
+    "https://susuky.github.io/productive-ui/apps/area-studio/",
+    "https://susuky.github.io/productive-ui/apps/area-studio/question.pdf",
+    "https://susuky.github.io/productive-ui/apps/area-studio/solution.pdf",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio",
+    "https://access.openupresources.org/curricula/our6-8math/en/grade-6/unit-1/lesson-2/index.html",
+    "https://class.interactivelessons.nl/worksheets/cut-and-move",
+    "https://www.geogebra.org/m/fMApUVFs",
+    "https://www.geogebra.org/m/gnnnh5hp",
+    "https://teach.peabody.kids/area-shapes",
+    "https://www.doe.mass.edu/frameworks/search/Map.aspx?ST_CODE=Mathematics.6.G.A.01&a=1",
+    "https://class.interactivelessons.nl/worksheet/cut-and-move.pdf?v=28f7d0dac9"
+  ],
+  "observed_date": "2026-12-12",
+  "search_queries": [
+    "cut and rearrange shapes area parallelogram interactive grade 6 teacher worksheet answers",
+    "decompose and rearrange triangles trapezoids area interactive lesson grade 6 shape cut rearrange",
+    "area of a parallelogram cut and rearrange interactive GeoGebra classroom activity worksheet",
+    "cut and rearrange shapes area interactive virtual manipulative grade 6",
+    "\"Area Studio\" \"susuky\" area cut and rearrange shapes grade 6",
+    "site:susuky.github.io/productive-ui/apps/area-studio/"
+  ],
+  "report": "REPORT.md",
+  "strategy": "六年級分割重組課程區、三個可分享的選題入口與各自獨立的學生題本和教師解答，保留原操作頁。",
+  "before": {
+    "visible_pdf_links": 0,
+    "nojs_pdf_links": 2,
+    "triangle_url": "Parallelogram",
+    "lesson_fit": false
+  },
+  "after": {
+    "visible_pdf_links": 6,
+    "nojs_pdf_links": 6,
+    "triangle_url": "Triangle",
+    "lesson_fit": "Grade 6, 6.G.A.1, proposed 15 minutes",
+    "local_areas": [
+      35,
+      24,
+      24
+    ],
+    "offline_pdfs": 6,
+    "widths": 11
+  },
+  "checks": [
+    "node checks/inspect.cjs",
+    "node checks/print.cjs",
+    "node checks/layout.cjs",
+    "node checks/replay.cjs",
+    "node checks/competing.cjs",
+    "python3 checks/public.py"
+  ],
+  "observations": {
+    "layout": "{\"width\":1366,\"total\":1366,\"board\":[203.75,698.140625],\"header\":71.1875,\"nav\":[13.59375,13.59375],\"lessons\":628.4375,\"overflow\":[]}\n{\"width\":1024,\"total\":1024,\"board\":[199.171875,643.4375],\"header\":71.1875,\"nav\":[13.59375,13.59375],\"lessons\":672.4375,\"overflow\":[]}\n{\"width\":768,\"total\":768,\"board\":[199.15625,735.46875],\"header\":80.78125,\"nav\":[18.390625,18.390625],\"lessons\":970.046875,\"overflow\":[]}\n{\"width\":609,\"total\":609,\"board\":[199.15625,645.140625],\"header\":80.78125,\"nav\":[18.390625,18.390625],\"lessons\":1066.046875,\"overflow\":[]}\n{\"width\":450,\"total\":450,\"board\":[178.5625,507.703125],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1168.75,\"overflow\":[]}\n{\"width\":414,\"total\":414,\"board\":[178.5625,481.234375],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1240.75,\"overflow\":[]}\n{\"width\":470,\"total\":470,\"board\":[178.5625,522.390625],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1144.75,\"overflow\":[]}\n{\"width\":377,\"total\":377,\"board\":[178.5625,454.046875],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1288.75,\"overflow\":[]}\n{\"width\":390,\"total\":390,\"board\":[178.5625,463.59375],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1240.75,\"overflow\":[]}\n{\"width\":375,\"total\":375,\"board\":[178.5625,452.578125],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1288.75,\"overflow\":[]}\n{\"width\":320,\"total\":320,\"board\":[178.5625,412.15625],\"header\":64.78125,\"nav\":[10.390625,10.390625],\"lessons\":1384.75,\"overflow\":[]}\n",
+    "replay": "2026-12-12T16:56:02.821Z Chromium 159.0.8154.6\nhttps://susuky.github.io/productive-ui/apps/area-studio/ Grade 6 6.G.A.1\nparallelogram opened ?shape=parallelogram scroll 0\nquestion.pdf 200 application/pdf 75853\nsolution.pdf 200 application/pdf 86150\ncut A\n27.5\nB\n7.5\nmoves Cut (4, 2) to (4, 7)Move B 7 right result Rectangle complete · 7 × 5 = 35 square units\n34 too small, 35 correct, student print detail, reload, reset + undo OK\ntriangle opened ?shape=triangle scroll 0\ntriangle-question.pdf 200 application/pdf 74659\ntriangle-solution.pdf 200 application/pdf 90513\ncut A\n18\nB\n6\nmoves Cut (2, 5) to (6, 5)Turn B by 180°Move B 4 right, 3 down result Rectangle complete · 8 × 3 = 24 square units\n23 too small, 24 correct, student print detail, reload, reset + undo OK\ntrapezoid opened ?shape=trapezoid scroll 0\ntrapezoid-question.pdf 200 application/pdf 74961\ntrapezoid-solution.pdf 200 application/pdf 85465\ncut A\n22\nB\n1\nC\n1\nmoves Cut (3, 4) to (3, 6)Cut (9, 4) to (9, 6)Turn B by 180°Move B 1 upMove B 1 upMove B 1 rightTurn C by 180°Move C 1 upMove C 1 upMove C 1 left result Rectangle complete · 6 × 4 = 24 square units\n23 too small, 24 correct, student print detail, reload, reset + undo OK\noffline trapezoid, PDF responses [\n  [ 200, 'application/pdf' ],\n  [ 200, 'application/pdf' ],\n  [ 200, 'application/pdf' ],\n  [ 200, 'application/pdf' ],\n  [ 200, 'application/pdf' ],\n  [ 200, 'application/pdf' ]\n]\n320×568 touch Rectangle complete · 7 × 5 = 35 square units\nNo JS 6 PDFs and no inactive buttons. Runtime / HTTP errors []\n",
+    "print": "site/productive-ui/apps/area-studio/question.pdf 1 Parallelogram · Question Area Studio / Each grid square measures one square unit. Name ______________________________ Date ______________ Make a rectangle Draw a cut or several cuts. Move or turn every piece to fill the dashed outline. Show where the pieces go. Find the original area and explain why it stays the same. 0 0 2 4 6 1 2 3 4 5 6 7 8 9 Area __________ square units Explain your reasoning. A 8 10 12\nsite/productive-ui/apps/area-studio/solution.pdf 1 Parallelogram · Worked solution Area Studio / Each grid square measures one square unit. 0 1 2 3 4 5 6 7 8 9 0 2 4 6 8 A 10 12 0 1 2 3 4 5 6 7 8 9 0 2 4 6 8 A 10 12 B 1. Cut straight down from (4, 2) to (4, 7). 2. Slide the left triangle 7 squares right. Its sloping edge meets the other sloping edge. 7 × 5 = 35 square units The base stays 7 units long. The perpendicular height is 5 units. The sloping side is longer than the height. The pieces cover the entire rectangle. Every part appears once, with no overlap or gap. The original shape has the same area.\nsite/productive-ui/apps/area-studio/triangle-question.pdf 1 Triangle · Question Area Studio / Each grid square measures one square unit. Name ______________________________ Date ______________ Make a rectangle Draw a cut or several cuts. Move or turn every piece to fill the dashed outline. Show where the pieces go. Find the original area and explain why it stays the same. 0 0 2 4 6 1 2 3 4 5 6 A 7 8 9 Area __________ square units Explain your reasoning. 8 10 12\nsite/productive-ui/apps/area-studio/triangle-solution.pdf 1 Triangle · Worked solution Area Studio / Each grid square measures one square unit. 0 1 2 3 4 5 6 7 8 9 0 2 4 6 8 A 10 12 0 1 2 3 4 5 6 7 8 9 0 2 4 6 A 8 10 12 B 1. Cut across halfway up the triangle, from (2, 5) to (6, 5). 2. Turn the top triangle 180°. Move it 4 squares right and 3 down. 8 × 3 = 24 square units The 8-unit base stays the same. Folding the height into two equal parts makes a rectangle 3 units high. Its area is half of 8 × 6. The pieces cover the entire rectangle. Every part appears once, with no overlap or gap. The original shape has the same area.\nsite/productive-ui/apps/area-studio/trapezoid-question.pdf 1 Trapezoid · Question Area Studio / Each grid square measures one square unit. Name ______________________________ Date ______________ Make a rectangle Draw a cut or several cuts. Move or turn every piece to fill the dashed outline. Show where the pieces go. Find the original area and explain why it stays the same. 0 0 2 4 6 1 2 3 4 5 6 7 8 9 Area __________ square units Explain your reasoning. A 8 10 12\nsite/productive-ui/apps/area-studio/trapezoid-solution.pdf 1 Trapezoid · Worked solution Area Studio / Each grid square measures one square unit. 0 1 2 3 4 5 6 7 8 9 0 2 4 6 8 A 10 12 0 1 2 3 4 5 6 7 8 9 0 2 4 6 8 10 12 A 1. Cut from (3, 4) to (3, 6), then from (9, 4) to (9, 6). 2. Turn both small triangles 180°. Slide each 2 squares up and 1 toward the center. 6 × 4 = 24 square units The two parallel sides measure 4 and 8 units. Their average is 6. The pieces fill a rectangle 6 units wide and 4 high. The pieces cover the entire rectangle. Every part appears once, with no overlap or gap. The original shape has the same area.\n",
+    "competitor-pdf": "2026-12-12T16:57:17.149419+00:00 https://class.interactivelessons.nl/worksheet/cut-and-move.pdf?v=28f7d0dac9 200 application/pdf\n['Pages:           7']\nPages with headings referring to answer keys or teachers [(6, ['Teacher notes']), (7, ['Answers'])]\n",
+    "standard": "                                <span id=\"lblStandard\"><font color=\"#000000\">  <b>[6.G.A.1]</b> - Find the area of right triangles, other triangles, special quadrilaterals, and polygons by composing into rectangles or decomposing into triangles and other shapes; apply these techniques in the context of solving real-world and mathematical problems.</font></span>\nhttps://www.doe.mass.edu/frameworks/search/Map.aspx?ST_CODE=Mathematics.6.G.A.01&a=1 status 200\n",
+    "public": "2026-12-12T16:51:19.426924+00:00 https://susuky.github.io/productive-ui/apps/area-studio/ 404 https://susuky.github.io/productive-ui/apps/area-studio/ text/html; charset=utf-8\n2026-12-12T16:51:19.666137+00:00 https://susuky.github.io/productive-ui/apps/area-studio/question.pdf 404 https://susuky.github.io/productive-ui/apps/area-studio/question.pdf text/html; charset=utf-8\n2026-12-12T16:51:19.756008+00:00 https://susuky.github.io/productive-ui/apps/area-studio/solution.pdf 404 https://susuky.github.io/productive-ui/apps/area-studio/solution.pdf text/html; charset=utf-8\n2026-12-12T16:51:19.943263+00:00 https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio 404 https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio text/html; charset=utf-8\n2026-12-12T16:51:20.037719+00:00 https://access.openupresources.org/curricula/our6-8math/en/grade-6/unit-1/lesson-2/index.html 403 https://access.openupresources.org/curricula/our6-8math/en/grade-6/unit-1/lesson-2/index.html text/html; charset=UTF-8\n2026-12-12T16:51:21.190480+00:00 https://class.interactivelessons.nl/worksheets/cut-and-move 200 https://class.interactivelessons.nl/worksheets/cut-and-move text/html; charset=UTF-8 Parallelograms: cut, move, base × height What students do In the pack School years More worksheets ['Download the free PDF', 'Open the related application']\n2026-12-12T16:51:20.907135+00:00 https://www.geogebra.org/m/fMApUVFs 200 https://www.geogebra.org/m/fMApUVFs text/html; charset=utf-8 Area of Parallelogram by dissection New Resources Discover Resources Discover Topics []\n2026-12-12T16:51:20.591899+00:00 https://www.geogebra.org/m/gnnnh5hp 200 https://www.geogebra.org/m/gnnnh5hp text/html; charset=utf-8 Finding and Matching Parallelogram Areas Finding and Matching Parallelogram Areas Explore more ['Student Link', 'Student Link']\n2026-12-12T16:51:20.411680+00:00 https://teach.peabody.kids/area-shapes 200 https://teach.peabody.kids/area-shapes text/html; charset=utf-8 My day At home Collections Everything else Area of shapes: cut and move v0.1.0 Next with this []\n",
+    "competing": "2026-12-12T16:53:45.941Z 200 https://teach.peabody.kids/area-shapes Area of a Parallelogram, Triangle and Trapezoid: Cut and Move\n[\n  [ 'h2', 'MY DAY', null ],\n  [ 'h2', 'AT HOME', null ],\n  [ 'h2', 'COLLECTIONS', null ],\n  [ 'h2', 'EVERYTHING ELSE', null ],\n  [ 'h1', 'Area of shapes: cut and move\\nv0.1.0', null ],\n  [ 'button', 'Parallelogram', null ],\n  [ 'button', 'Triangle', null ],\n  [ 'button', 'Trapezoid', null ],\n  [ 'button', 'Play', null ],\n  [ 'h2', 'Next with this', null ],\n  [ 'h2', 'Busy in Math', null ],\n  [ 'h2', 'This month: December', null ]\n]\nhttps://teach.peabody.kids/area-shapes [ 'Parallelogram', 'Triangle', 'Trapezoid', 'Play' ]\nbefore <button type=\"button\" class=\"mt-btn\" aria-pressed=\"false\">Trapezoid</button>\nafter <button type=\"button\" class=\"mt-btn\" aria-pressed=\"true\">Trapezoid</button> https://teach.peabody.kids/area-shapes\n2026-12-12T16:53:47.827Z 200 https://class.interactivelessons.nl/worksheets/cut-and-move Parallelograms: cut, move, base × height: free worksheet (PDF)\n[\n  [ 'h1', 'Parallelograms: cut, move, base × height', null ],\n  [\n    'a',\n    'Download the free PDF',\n    '/worksheet/cut-and-move.pdf?v=28f7d0dac9'\n  ],\n  [ 'a', 'Open the related application', '/play/cut-and-move' ],\n  [ 'h2', 'WHAT STUDENTS DO', null ],\n  [ 'h2', 'IN THE PACK', null ],\n  [ 'h2', 'SCHOOL YEARS', null ],\n  [ 'h2', 'More worksheets', null ]\n]\nhttps://class.interactivelessons.nl/worksheets/cut-and-move []\n2026-12-12T16:53:49.476Z 511 https://www.thecorestandards.org/Math/Content/6/G/ Grade 6 Geometry (6.G) | TheCoreStandards.org\n[\n  [ 'h1', 'Grade 6 » Geometry', null ],\n  [ 'h2', 'Standards in this domain:', null ]\n]\nhttps://www.thecorestandards.org/Math/Content/6/G/ []\n []\nhttps://player.vimeo.com/video/116380110?api=1 []\n",
+    "before": "2026-12-12T16:50:13.170Z Chromium 159.0.8154.6\nShape from ?shape=triangle Parallelogram\nURL after selecting Trapezoid ./?shape=triangle\nArea Studio — Cut and rearrange shapes on a grid Cut, turn and move polygons into rectangles. Explore area with a student workspace, printable questions and separate worked solutions.\nVisible links []\nBoard { x: 158.109375, y: 203.75, width: 632.375, height: 494.390625 }\nPhone\nFiles\nUndo\nPrint ↓ { x: 10.59375, y: 178.5625, width: 298.796875, height: 233.59375 }\nPrint Worksheet\n×\n\nTrapezoid\n\nPrint question\nPrint worked solution\nPrint my work\nNo JS labels and resources Area Studio\nFiles\nUndo\nPrint ↓\nMake a rectangle\nParallelogram\nTriangle\nTrapezoid\nCut\nMove\nTurn 180°\nHint\n\nMy pieces\nReset\nWhat is the original area?\nsquare units\nCheck\n\nHow do you know?\nMy steps\n\nEnable JavaScript to cut shapes. Print the question or answer for the parallelogram. [ [ 'question', 'question.pdf' ], [ 'answer', 'solution.pdf' ] ]\n",
+    "after": "2026-12-12T16:56:56.744Z Chromium 159.0.8154.6\nShape from ?shape=triangle Triangle\nURL after selecting Trapezoid ./?shape=trapezoid\nFind Area by Decomposing and Rearranging Shapes | Area Studio Grade 6 geometry activity. Cut and rearrange a parallelogram, triangle or trapezoid into a rectangle. Get free PDF worksheets and separate worked solutions.\nVisible links [\n  [ 'Grade 6\\nLessons', '#lessons' ],\n  [\n    '6.G.A.1',\n    'https://www.doe.mass.edu/frameworks/search/Map.aspx?ST_CODE=Mathematics.6.G.A.01&a=1'\n  ],\n  [ 'Try parallelogram →', '?shape=parallelogram' ],\n  [ 'Worksheet PDF', 'question.pdf' ],\n  [ 'Worked solution PDF', 'solution.pdf' ],\n  [ 'Try triangle →', '?shape=triangle' ],\n  [ 'Worksheet PDF', 'triangle-question.pdf' ],\n  [ 'Worked solution PDF', 'triangle-solution.pdf' ],\n  [ 'Try trapezoid →', '?shape=trapezoid' ],\n  [ 'Worksheet PDF', 'trapezoid-question.pdf' ],\n  [ 'Worked solution PDF', 'trapezoid-solution.pdf' ],\n  [ 'Back to grid ↑', '#workspace' ]\n]\nBoard { x: 158.109375, y: 203.75, width: 632.375, height: 494.390625 }\nPhone\nLessons\nFiles\nUndo\nPrint ↓ { x: 10.59375, y: 178.5625, width: 298.796875, height: 233.59375 }\nPrint Worksheet\n×\n\nTrapezoid\n\nQuestion PDF\nSolution PDF\n\nPrint question\nPrint worked solution\nPrint my work\nNo JS labels and resources Area Studio\nFind area by decomposing and rearranging shapes\n\nGrade 6 geometry · 6.G.A.1 · Plan 15 minutes per shape\n\nUse after students can find the area of a rectangle. Cut a polygon on the grid, then slide or turn the pieces to fill the dashed rectangle. Why does the area stay the same?\n\nEnable JavaScript to use the grid, or print a worksheet below.\n\nParallelogram\n\nIntroduce base × height. Which distance measures the height when the sides lean?\n\nWorksheet PDF\nWorked solution PDF\nTriangle\n\nExplore the factor ½. How can you keep the base but halve the height?\n\nWorksheet PDF\nWorked solution PDF\nTrapezoid\n\nCompare parallel sides. How does the rectangle’s width relate to the two base lengths?\n\nWorksheet PDF\nWorked solution PDF\n\nExit ticket. Write a multiplication equation for your rectangle. Explain why every piece fits exactly once, with no gaps or overlaps. For an extension, compare the areas of the triangle and the trapezoid. [\n  [\n    '6.G.A.1',\n    'https://www.doe.mass.edu/frameworks/search/Map.aspx?ST_CODE=Mathematics.6.G.A.01&a=1'\n  ],\n  [ 'Worksheet PDF', 'question.pdf' ],\n  [ 'Worked solution PDF', 'solution.pdf' ],\n  [ 'Worksheet PDF', 'triangle-question.pdf' ],\n  [ 'Worked solution PDF', 'triangle-solution.pdf' ],\n  [ 'Worksheet PDF', 'trapezoid-question.pdf' ],\n  [ 'Worked solution PDF', 'trapezoid-solution.pdf' ]\n]\n"
+  },
+  "public_status": "HTTP 404 for supplied public entry, original PDFs and source directory. Local snapshot only, not published. No ranking data.",
+  "corrections": [
+    "609px header wrap fixed and tested",
+    "Print links originally selected the activity link, corrected selector and replayed all 6 destinations"
+  ]
+}

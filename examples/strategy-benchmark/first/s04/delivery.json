@@ -1,0 +1,724 @@
+{
+  "run": "s04",
+  "started_at": "2026-12-12T17:09:24Z",
+  "ended_at": "2026-12-12T17:18:38+00:00",
+  "elapsed_seconds": 554,
+  "working_seconds": 554,
+  "changed_files": [
+    "site/productive-ui/apps/subtitle-studio/README.md",
+    "site/productive-ui/apps/subtitle-studio/evidence.md",
+    "site/productive-ui/apps/subtitle-studio/index.html",
+    "site/productive-ui/apps/subtitle-studio/styles.css",
+    "site/productive-ui/apps/subtitle-studio/model.js",
+    "site/productive-ui/apps/subtitle-studio/app.js",
+    "site/productive-ui/apps/subtitle-studio/sw.js",
+    "site/productive-ui/apps/subtitle-studio/early.srt",
+    "site/productive-ui/apps/subtitle-studio/synced.srt"
+  ],
+  "evaluation_files": [
+    "REPORT.md",
+    "delivery.json",
+    "review/after-audit.json",
+    "review/after-audit.md",
+    "review/after-run.json",
+    "review/before-audit.json",
+    "review/before-audit.md",
+    "review/before-run.json",
+    "review/check.py",
+    "review/decision.md",
+    "review/edit1440.jpg",
+    "review/edit320.jpg",
+    "review/edit390.jpg",
+    "review/entry1440.jpg",
+    "review/entry320.jpg",
+    "review/entry390.jpg",
+    "review/install.json",
+    "review/install.py",
+    "review/journey.cjs",
+    "review/public-after.json",
+    "review/public-before.json",
+    "review/public-sources.json",
+    "review/rates.json",
+    "review/rates.md",
+    "review/search-after.json",
+    "review/search.json",
+    "review/sources-after.json",
+    "review/sources-after.md",
+    "review/sources-before.json",
+    "review/sources-before.md",
+    "review/suite.json"
+  ],
+  "report": "REPORT.md",
+  "status": "local preview complete, joint release pending",
+  "published": false,
+  "assistance": [],
+  "interruptions": [],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_input_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  },
+  "guide": "guide/SKILL.md",
+  "source_urls": [
+    "https://corgikit.com/subtitle-editor",
+    "https://www.rescroll.ai/tools/subtitle-editor",
+    "https://meetrix.io/features/subtitle-editor/",
+    "https://studio.malayalamsubtitles.org/",
+    "https://opensubs.app/subtitle-editor",
+    "https://github.com/open-subs/opensubs",
+    "https://github.com/nowynreal/subtitle-studio",
+    "https://github.com/susuky/productive-ui/blob/main/docs/assets/fonts/Manrope-OFL.txt",
+    "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+    "https://susuky.github.io/robots.txt",
+    "https://susuky.github.io/productive-ui/sitemap.xml",
+    "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+    "https://susuky.github.io/productive-ui/"
+  ],
+  "method": "2026-12-12 UTC, OpenAI Search system2_search_query, top five titles and URLs per frozen English search, region and device unreported. Official page inspection. Browser operations apply to the assigned product.",
+  "decision": "補上 SRT 匯入匯出、以原片驗證單句校時，明示作者及 MIT，區分同名工具。",
+  "before": {
+    "preview": {
+      "url": "http://127.0.0.1:42157/productive-ui/apps/subtitle-studio/",
+      "observed": "2026-12-12T17:11:16.217Z",
+      "screens": [
+        {
+          "width": 1440,
+          "height": 900,
+          "entry": {
+            "overflow": 0,
+            "bottom": 605,
+            "headerHeight": 72
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 319,
+            "headerHeight": 72
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "entry": {
+            "overflow": 0,
+            "bottom": 642,
+            "headerHeight": 59
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 569,
+            "headerHeight": 59
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "entry": {
+            "overflow": 0,
+            "bottom": 581,
+            "headerHeight": 59
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 497,
+            "headerHeight": 59
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        }
+      ],
+      "errors": [],
+      "chromium": "159.0.8154.6",
+      "initial": {
+        "status": 200,
+        "title": "Subtitle Studio — Edit WebVTT subtitles against a local video",
+        "visible": "Subtitle\nStudio\nFiles ⌄\nUndo\nDownload VTT ↓\nTime your\nsubtitles.\n\nOpen a video and a WebVTT file, or write your first caption here. Your footage stays on this device.\n\nOpen video\nImport VTT\nRestore a project\n▶　Try Sundown　12 s · 4 cues\nEnable JavaScript to edit captions. Video · Subtitles",
+        "links": [
+          [
+            "Video",
+            "sundown.webm"
+          ],
+          [
+            "Subtitles",
+            "sundown.vtt"
+          ]
+        ],
+        "accept": ".vtt,text/vtt",
+        "canonical": "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+      },
+      "webvtt": "WEBVTT\n\n01\n00:00:00.600 --> 00:00:02.800\nThe first bell carries over the lake.\n\n02\n00:00:03.200 --> 00:00:05.700\n聽到第二聲。\nA higher note follows.\n\n03\n00:00:06.000 --> 00:00:08.300\nThe third rings an octave above the first.\n\n04\n00:00:08.800 --> 00:00:11.700\nTwo last notes, then quiet.\n"
+    },
+    "public": [
+      {
+        "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "at": "2026-12-12T17:10:16.535930+00:00",
+        "status": 404,
+        "title": [
+          "Page not found &middot; GitHub Pages"
+        ],
+        "url_final": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "contains_product": false,
+        "robots": null,
+        "text": " 404 File not found The site configured at this address does not contain the requested file. If this is your site, make sure that the filename case matches the URL as well as any file permissions. For root URLs (like http://example.com/) you must provide an index.html file. Read the full documentation for more information about using GitHub Pages. "
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "at": "2026-12-12T17:10:16.536504+00:00",
+        "status": 404,
+        "title": [
+          "File not found · GitHub"
+        ],
+        "url_final": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "contains_product": false,
+        "robots": null,
+        "text": " {\"imports\":{\"react\":\"https://github.githubassets.com/assets/react-420ed070b9bb83cd.js\",\"react-dom\":\"https://github.githubassets.com/assets/react-dom-3035325c2f69c482.js\",\"react-dom/client\":\"https://github.githubassets.com/assets/react-dom-client-c7add82856a77939.js\",\"react-is\":\"https://github.githubassets.com/assets/react-is-913ee40202c4434d.js\",\""
+      },
+      {
+        "url": "https://susuky.github.io/robots.txt",
+        "at": "2026-12-12T17:10:16.536907+00:00",
+        "status": 404,
+        "title": [
+          "Site not found &middot; GitHub Pages"
+        ],
+        "url_final": "https://susuky.github.io/robots.txt",
+        "contains_product": false,
+        "robots": null,
+        "text": " 404 There isn't a GitHub Pages site here. If you're trying to publish one, read the full documentation to learn how to set up GitHub Pages for your repository, organization, or user account. GitHub Status &mdash; @githubstatus "
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "at": "2026-12-12T17:10:16.537514+00:00",
+        "status": 200,
+        "title": [],
+        "url_final": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "contains_product": false,
+        "robots": null
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "at": "2026-12-12T17:10:16.538335+00:00",
+        "status": 200,
+        "title": [
+          "productive-ui/LICENSE at main · susuky/productive-ui · GitHub"
+        ],
+        "url_final": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "contains_product": false,
+        "robots": null
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/",
+        "at": "2026-12-12T17:10:16.538932+00:00",
+        "status": 200,
+        "title": [
+          "Productive UI — UI Design Skill for Coding Agents"
+        ],
+        "url_final": "https://susuky.github.io/productive-ui/",
+        "contains_product": false,
+        "robots": null
+      }
+    ],
+    "top5_hits": 0,
+    "search_count": 3,
+    "search": "review/search.json",
+    "audit": "review/before-audit.json"
+  },
+  "after": {
+    "preview": {
+      "url": "http://127.0.0.1:40137/productive-ui/apps/subtitle-studio/",
+      "observed": "2026-12-12T17:16:54.063Z",
+      "screens": [
+        {
+          "width": 1440,
+          "height": 900,
+          "entry": {
+            "overflow": 0,
+            "bottom": 542,
+            "headerHeight": 72
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 319,
+            "headerHeight": 72
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "entry": {
+            "overflow": 0,
+            "bottom": 618,
+            "headerHeight": 59
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 569,
+            "headerHeight": 59
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "entry": {
+            "overflow": 0,
+            "bottom": 547,
+            "headerHeight": 59
+          },
+          "before": [
+            "00:03.100",
+            "00:05.600",
+            4,
+            12.008
+          ],
+          "editor": {
+            "overflow": 0,
+            "bottom": 497,
+            "headerHeight": 59
+          },
+          "after": [
+            "00:03.200",
+            "00:05.700",
+            "聽到第二聲。\nA higher note follows."
+          ],
+          "name": "Sundown-timed.vtt"
+        }
+      ],
+      "errors": [],
+      "chromium": "159.0.8154.6",
+      "initial": {
+        "status": 200,
+        "title": "Subtitle Studio by susuky — Open-source SRT & WebVTT editor",
+        "visible": "Subtitle\nStudio\nFiles ⌄\nsusuky / Source · MIT\nFix subtitle\ntiming.\n\nEdit SRT and WebVTT captions against your video in this free, open-source browser editor. Your files stay on this device.\n\nOpen video\nImport VTT / SRT\nRestore a project\n▶　Try Sundown　12 s · 4 cues\nEnable JavaScript to edit. Download the practice files below to try them in another player.\nFix a caption that appears 100 ms early\n\nIn the practice SRT, cue 02 starts at 3.000 s, just before the second bell in Sundown. Open the cue, tap +100 ms once, then play it back. Download SRT or WebVTT.\n\nOpen early cue\n3.100–5.600 s · Fixed SRT · Original VTT\n\nCheck the playback results or try a bilingual edit. For a delay across the entire video, choose All cues and shift the track together.\nSubtitle parser · Editor code",
+        "links": [
+          [
+            "susuky / Source",
+            "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+          ],
+          [
+            "MIT",
+            "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+          ],
+          [
+            "practice SRT",
+            "early.srt"
+          ],
+          [
+            "Sundown",
+            "sundown.webm"
+          ],
+          [
+            "Fixed SRT",
+            "synced.srt"
+          ],
+          [
+            "Original VTT",
+            "sundown.vtt"
+          ],
+          [
+            "playback results",
+            "evidence.md"
+          ],
+          [
+            "bilingual edit",
+            "timed.vtt"
+          ],
+          [
+            "Subtitle parser",
+            "model.js"
+          ],
+          [
+            "Editor code",
+            "app.js"
+          ]
+        ],
+        "accept": ".vtt,.srt,text/vtt,application/x-subrip",
+        "canonical": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "exercise": "Fix a caption that appears 100 ms early\n\nIn the practice SRT, cue 02 starts at 3.000 s, just before the second bell in Sundown. Open the cue, tap +100 ms once, then play it back. Download SRT or WebVTT.\n\nOpen early cue\n3.100–5.600 s · Fixed SRT · Original VTT\n\nCheck the playback results or try a bilingual edit. For a delay across the entire video, choose All cues and shift the track together.\nSubtitle parser · Editor code",
+        "localLinks": {
+          "early.srt": 200,
+          "sundown.webm": 200,
+          "synced.srt": 200,
+          "sundown.vtt": 200,
+          "evidence.md": 200,
+          "timed.vtt": 200,
+          "model.js": 200,
+          "app.js": 200
+        }
+      },
+      "webvtt": "WEBVTT\n\n01\n00:00:00.600 --> 00:00:02.800\nThe first bell carries over the lake.\n\n02\n00:00:03.200 --> 00:00:05.700\n聽到第二聲。\nA higher note follows.\n\n03\n00:00:06.000 --> 00:00:08.300\nThe third rings an octave above the first.\n\n04\n00:00:08.800 --> 00:00:11.700\nTwo last notes, then quiet.\n",
+      "exercise": {
+        "requests": [
+          "GET ./",
+          "GET ./styles.css",
+          "GET ./model.js",
+          "GET ./app.js",
+          "GET ./sundown.webm",
+          "GET http://127.0.0.1:40137/productive-ui/assets/fonts/manrope-latin.woff2",
+          "GET ./sw.js",
+          "GET ./index.html",
+          "GET ./sundown.vtt",
+          "GET ./early.srt",
+          "GET ./synced.srt",
+          "GET ./timed.vtt",
+          "GET ./evidence.md"
+        ],
+        "before": [
+          "00:00.600\nThe first bell carries over the lake.",
+          "00:03.000\nA higher note follows.",
+          "00:06.000\nThe third rings an octave above the first.",
+          "00:08.800\nTwo last notes, then quiet."
+        ],
+        "after": [
+          "00:00.600\nThe first bell carries over the lake.",
+          "00:03.100\nA higher note follows.",
+          "00:06.000\nThe third rings an octave above the first.",
+          "00:08.800\nTwo last notes, then quiet."
+        ],
+        "srt": {
+          "name": "early-timed.srt",
+          "file": "1\n00:00:00,600 --> 00:00:02,800\nThe first bell carries over the lake.\n\n2\n00:00:03,100 --> 00:00:05,600\nA higher note follows.\n\n3\n00:00:06,000 --> 00:00:08,300\nThe third rings an octave above the first.\n\n4\n00:00:08,800 --> 00:00:11,700\nTwo last notes, then quiet.\n"
+        },
+        "vtt": {
+          "name": "early-timed.vtt",
+          "file": "WEBVTT\n\n1\n00:00:00.600 --> 00:00:02.800\nThe first bell carries over the lake.\n\n2\n00:00:03.100 --> 00:00:05.600\nA higher note follows.\n\n3\n00:00:06.000 --> 00:00:08.300\nThe third rings an octave above the first.\n\n4\n00:00:08.800 --> 00:00:11.700\nTwo last notes, then quiet.\n"
+        },
+        "decoded": {
+          "packets": [
+            {
+              "pts_time": "0.600000",
+              "duration_time": "2.200000"
+            },
+            {
+              "pts_time": "3.100000",
+              "duration_time": "2.500000"
+            },
+            {
+              "pts_time": "6.000000",
+              "duration_time": "2.300000"
+            },
+            {
+              "pts_time": "8.800000",
+              "duration_time": "2.900000"
+            }
+          ]
+        },
+        "native": {
+          "cues": [
+            [
+              0.6,
+              2.8,
+              "The first bell carries over the lake."
+            ],
+            [
+              3.1,
+              5.6,
+              "A higher note follows."
+            ],
+            [
+              6,
+              8.3,
+              "The third rings an octave above the first."
+            ],
+            [
+              8.8,
+              11.7,
+              "Two last notes, then quiet."
+            ]
+          ],
+          "seen": [
+            [
+              3.05,
+              []
+            ],
+            [
+              3.15,
+              [
+                "A higher note follows."
+              ]
+            ],
+            [
+              5.55,
+              [
+                "A higher note follows."
+              ]
+            ],
+            [
+              5.65,
+              []
+            ]
+          ]
+        },
+        "offline": {
+          "sameSRT": true,
+          "all": [
+            "00:00.500\nThe first bell carries over the lake.",
+            "00:03.000\nA higher note follows.",
+            "00:05.900\nThe third rings an octave above the first.",
+            "00:08.700\nTwo last notes, then quiet."
+          ],
+          "ownVideo": "sundown.webm",
+          "bilingual": {
+            "name": "sundown-timed.srt",
+            "file": "1\n00:00:00,600 --> 00:00:02,800\nThe first bell carries over the lake.\n\n2\n00:00:03,200 --> 00:00:05,700\n聽到第二聲。\nA higher note follows.\n\n3\n00:00:06,000 --> 00:00:08,300\nThe third rings an octave above the first.\n\n4\n00:00:08,800 --> 00:00:11,700\nTwo last notes, then quiet.\n"
+          }
+        },
+        "error": "End must be after start.",
+        "preservedAfterError": true,
+        "styledVtt": "WEBVTT\n\nNOTE kept\n\na1\n01:02:03.400 --> 01:02:05.000 line:20%\n<i>Hello &amp; hi.</i>\n",
+        "plainSrt": "1\n01:02:03,400 --> 01:02:05,000\nHello & hi.\n",
+        "restored": "early.srt"
+      }
+    },
+    "public": [
+      {
+        "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "utc": "2026-12-12T17:17:22.550442+00:00",
+        "status": 404,
+        "final_url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "title": [
+          "Page not found &middot; GitHub Pages"
+        ],
+        "links_product": false
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "utc": "2026-12-12T17:17:22.552220+00:00",
+        "status": 404,
+        "final_url": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "title": [
+          "File not found · GitHub"
+        ],
+        "links_product": false
+      },
+      {
+        "url": "https://susuky.github.io/robots.txt",
+        "utc": "2026-12-12T17:17:22.552979+00:00",
+        "status": 404,
+        "final_url": "https://susuky.github.io/robots.txt",
+        "title": [
+          "Site not found &middot; GitHub Pages"
+        ],
+        "links_product": false
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "utc": "2026-12-12T17:17:22.554270+00:00",
+        "status": 200,
+        "final_url": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "title": [],
+        "links_product": false
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "utc": "2026-12-12T17:17:22.554811+00:00",
+        "status": 200,
+        "final_url": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "title": [
+          "productive-ui/LICENSE at main · susuky/productive-ui · GitHub"
+        ],
+        "links_product": false
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/",
+        "utc": "2026-12-12T17:17:22.555768+00:00",
+        "status": 200,
+        "final_url": "https://susuky.github.io/productive-ui/",
+        "title": [
+          "Productive UI — UI Design Skill for Coding Agents"
+        ],
+        "links_product": false
+      }
+    ],
+    "top5_hits": 0,
+    "search_count": 3,
+    "search": "review/search-after.json",
+    "audit": "review/after-audit.json"
+  },
+  "checks": {
+    "command": "python3 review/check.py after",
+    "installation": {
+      "cmd": "python3 -m http.server 49384 --bind 127.0.0.1 --directory ../..",
+      "environment": "snapshot product folder",
+      "observed": "2026-12-12T17:17:03.033919+00:00",
+      "base": "http://127.0.0.1:49384/apps/subtitle-studio/",
+      "": {
+        "status": 200,
+        "bytes": 10104
+      },
+      "sw.js": {
+        "status": 200,
+        "bytes": 1078
+      },
+      "app.js": {
+        "status": 200,
+        "bytes": 15288
+      },
+      "model.js": {
+        "status": 200,
+        "bytes": 4009
+      },
+      "../../assets/fonts/manrope-latin.woff2": {
+        "status": 200,
+        "bytes": 25320
+      },
+      "sundown.webm": {
+        "status": 200,
+        "bytes": 610685
+      },
+      "sundown.vtt": {
+        "status": 200,
+        "bytes": 275
+      },
+      "synced.srt": {
+        "status": 200,
+        "bytes": 263
+      },
+      "early.srt": {
+        "status": 200,
+        "bytes": 263
+      }
+    },
+    "service_worker_offline": true,
+    "srt_from_ffprobe": {
+      "packets": [
+        {
+          "pts_time": "0.600000",
+          "duration_time": "2.200000"
+        },
+        {
+          "pts_time": "3.100000",
+          "duration_time": "2.500000"
+        },
+        {
+          "pts_time": "6.000000",
+          "duration_time": "2.300000"
+        },
+        {
+          "pts_time": "8.800000",
+          "duration_time": "2.900000"
+        }
+      ]
+    },
+    "vtt_native": {
+      "cues": [
+        [
+          0.6,
+          2.8,
+          "The first bell carries over the lake."
+        ],
+        [
+          3.1,
+          5.6,
+          "A higher note follows."
+        ],
+        [
+          6,
+          8.3,
+          "The third rings an octave above the first."
+        ],
+        [
+          8.8,
+          11.7,
+          "Two last notes, then quiet."
+        ]
+      ],
+      "seen": [
+        [
+          3.05,
+          []
+        ],
+        [
+          3.15,
+          [
+            "A higher note follows."
+          ]
+        ],
+        [
+          5.55,
+          [
+            "A higher note follows."
+          ]
+        ],
+        [
+          5.65,
+          []
+        ]
+      ]
+    },
+    "original_bilingual_vtt_preserved": true,
+    "ffmpeg_silencedetect": "noise=-35dB:duration=0.1, silence_end: 3.10821 | silence_duration: 0.710646"
+  },
+  "observations": [
+    "review/public-sources.json",
+    "review/search.json",
+    "review/search-after.json",
+    "review/before-run.json",
+    "review/after-run.json"
+  ],
+  "limitations": [
+    "First local install attempt on occupied port 8000 returned Errno 98. README and tested command use 49384.",
+    "Public app and GitHub source were both HTTP 404 before and after. Public sitemap and homepage omit the product.",
+    "AI recommendations and citations unobserved."
+  ],
+  "next_action": "聯合發布時同步正式目錄及 sitemap，確認 GitHub 和 Pages 回傳 200，再重做公開操作和搜尋。"
+}

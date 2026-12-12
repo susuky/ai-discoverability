@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "court-score-answers-joint-launch",
+  "created_at": "2026-12-12T20:07:00+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "court-score-launch-1",
+    "target": {
+      "name": "Court Score",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/court-score/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "court-score-ai-task",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "court-score-ai-task-r1",
+      "case_id": "court-score-ai-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

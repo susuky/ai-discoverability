@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "suite_id": "court-score-launch-1",
+  "target": {
+    "name": "Court Score",
+    "urls": [
+      "https://susuky.github.io/productive-ui/apps/court-score/",
+      "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "court-score-search-branded",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Court Score table tennis scorekeeper Productive UI"
+    },
+    {
+      "id": "court-score-search-task",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "table tennis scoreboard undo rally offline JSON transfer"
+    },
+    {
+      "id": "court-score-ai-task",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+    }
+  ]
+}

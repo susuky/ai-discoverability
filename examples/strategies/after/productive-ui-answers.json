@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "run_id": "productive-ui-answers-joint-after",
+  "created_at": "2026-12-12T20:06:59+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-14-search-6-recommendation",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recommend-1",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best UI/UX design skills for coding agents?"
+      },
+      {
+        "id": "recommend-2",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which design skills should I install for Codex?"
+      },
+      {
+        "id": "recommend-3",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best open-source frontend design agent skills?"
+      },
+      {
+        "id": "recommend-4",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What skill can help a non-designer build professional applications?"
+      },
+      {
+        "id": "recommend-5",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+      },
+      {
+        "id": "recommend-6",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "recommend-1-r1",
+      "case_id": "recommend-1",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-2-r1",
+      "case_id": "recommend-2",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-3-r1",
+      "case_id": "recommend-3",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-4-r1",
+      "case_id": "recommend-4",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-5-r1",
+      "case_id": "recommend-5",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-6-r1",
+      "case_id": "recommend-6",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

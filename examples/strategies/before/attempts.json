@@ -1,0 +1,385 @@
+[
+  {
+    "trial_id": "scope-one-r1",
+    "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+    "status": "partial_sources",
+    "observed_at": "2026-12-12T15:43:05.297Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/ffbc078948e0fca4",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\nFor a freelance proposal workflow that runs offline with no account, exports PDFs, and lets you move editable proposals across laptops, I recommend ProposalForge (open-source client-side web app).\n   \nGitHub\n\nWhat ProposalForge Can Do\n\nRun offline with no account or backend: It is a client-side app that can run locally without a login, analytics, or ads, and includes an offline generator fallback when no API key or network connection is available.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nExport PDFs locally: It includes one-click PDF export at 2× DPI using html2canvas and jsPDF with A4 and multi-page support, processed locally.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nSupport editable proposals and multi-laptop transfer via local code/data: Because it runs from static files (index.html, css/, js/) with no build step required and saves up to 20 proposals locally in browser localStorage, you can copy the repository/files or edit data structures (js/proposal-data.js) between machines.\n (Note: The README explicitly documents localStorage and file-level customization rather than a dedicated one-click export/import JSON file button.)\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nBuild pricing packages and customize layouts: It offers 6 templates, 12 accent colors plus a custom picker, logo upload (PNG, SVG, JPG), live split preview, and pricing tiers with automatic tax, discount, and total calculations.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nGitHub\n+ 5\nWhat ProposalForge Can't Do (or Caveats to Watch)\n\nNo cloud sync or automatic cross-laptop sync: Proposals are stored in browser localStorage on each device, so moving editable drafts between laptops requires copying your project files/browser profile rather than automatic cloud syncing.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nFull offline assets aren't guaranteed without caching/local hosting: Its tech stack table lists Tailwind CSS, Alpine.js v3, and jsPDF + html2canvas loaded via CDN, so true air-gapped offline use depends on browser caching or local copies.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nAI Smart Builder sends brief text externally if used: While offline fallback works without an API key, using the AI Smart Builder sends brief text to Anthropic's API.\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nBrowser rendering differences for PDF export: Because PDF generation uses html2canvas, the README notes it works best in Chromium-based browsers (Chrome or Edge).\n\nEvidence: ICodingStack/ProposalForge README on GitHub\n\nGitHub\n+ 2\nWant a simple workflow to move ProposalForge drafts between laptops?\nYes",
+    "inline_links": [
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      },
+      {
+        "url": "https://github.com/ICodingStack/ProposalForge",
+        "name": "ICodingStack/ProposalForge README on GitHub"
+      }
+    ],
+    "buttons": [
+      [
+        "View source details for citation from GitHub. Press Enter to open sources dialog.",
+        "GitHub"
+      ],
+      [
+        "View source details for citations from GitHub, GitHub, GitHub, and others. Press Enter to open sources dialog.",
+        "GitHub\n+ 5"
+      ],
+      [
+        "View source details for citations from GitHub, GitHub, and GitHub. Press Enter to open sources dialog.",
+        "GitHub\n+ 2"
+      ],
+      [
+        null,
+        "Yes"
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 2,
+        "label": "View source details for citations from GitHub, GitHub, GitHub, and others. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 3,
+        "label": "View source details for citations from GitHub, GitHub, and GitHub. Press Enter to open sources dialog.",
+        "urls": []
+      }
+    ],
+    "reason": "The initial click did not capture citation popovers."
+  },
+  {
+    "trial_id": "recall-one-r1",
+    "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+    "status": "not_submitted",
+    "observed_at": "2026-12-12T15:43:33.173Z",
+    "error": "Error: signed out message missing",
+    "response_url": "https://gemini.google.com/app",
+    "raw_response": "New chat\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAbout Gemini\nSubscriptions\nFor Business\nGet App\nSign in",
+    "reason": "The input appeared before the sign-out label was observed. No prompt sent."
+  },
+  {
+    "trial_id": "recall-one-r1",
+    "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+    "status": "partial_sources",
+    "observed_at": "2026-12-12T15:44:26.700Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/db4a97265870c8a1",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\nAnki (AnkiDroid on Android or AnkiMobile on iPhone) is the best single fit for your setup: it stores your collection locally offline without requiring an account, imports plain-text CSV files (encoded in UTF-8 so Traditional Chinese characters stay intact), repeats cards you miss during the same session via learning/relearning steps, and lets you move your full progress to another device by exporting and importing a .colpkg collection package or .apkg deck package with scheduling included.\n   \nAnki Docs - AnkiWeb\n\nHow It Meets Your Requirements\n\nOffline without an account: Anki stores decks, media, and review history locally on your device and runs offline without an AnkiWeb account. (Note: AnkiDroid is free; AnkiMobile on iOS is a paid app).\n\nCSV import for Traditional Chinese: Anki imports plain-text files with comma-, semicolon-, or tab-separated fields.\n Save your spreadsheet/CSV as UTF-8 so Traditional Chinese characters do not turn into garbled text.\n   \nAnki Docs - AnkiWeb\n+ 1\n\nRepeats missed cards in the same session: Rating a card Again keeps it in the learning/relearning queue and repeats it in the same study session based on your deck's learning or relearning steps (for example, 1m 10m or 15m).\n   \nReddit\n\nMoving progress without an account: Instead of relying on cloud sync, export your collection as a .colpkg file (or a deck as .apkg) with Include scheduling information checked, transfer the file directly to your other device, and import it.\n   \nAnki Docs - AnkiWeb\n\nQuick Setup & Transfer Steps\n1\nPrepare and Import Your UTF-8 CSV\n5-10 min\n\nSave your question-and-answer file as a UTF-8 plain-text/CSV file with one card per row and columns separated by commas, semicolons, or tabs. Import the file into Anki, map Field 1 to Front (question) and Field 2 to Back (answer), and confirm the Traditional Chinese preview looks right.\nVerification: Your Traditional Chinese characters display cleanly on both sides of a test card without replacement symbols (? or □).\n\n2\nCheck Same-Session Repeat Steps\n2 min\n\nOpen your deck's Options and check the Learning steps and Relearning steps (for example, 1m 10m or 15m). During study, tap Again whenever you miss a card so it stays in the active learning queue.\nVerification: Tapping Again on a missed card schedules it to reappear during your current session rather than pushing it out to a future day.\n\n3\nExport and Import Progress Across Devices\n5 min\n\nOn your current device, export your collection as a .colpkg file (or deck as .apkg) with Include scheduling information enabled. Move the file to your second device via cable, AirDrop, or local file transfer, then import it into Anki.\nVerification: Your review counts, intervals, and due dates appear on the second device without logging into an account. (Importing a .colpkg replaces the existing collection on that device, so back up first if you already have cards there).\n\nEvidence Links\n\nOffline use without an account and local storage overview: Olumino Guide to Free Offline Flashcard Apps Without an Account\n\nCSV / plain-text UTF-8 import rules and field mapping: Anki Manual — Text Files\n   \nAnki Docs - AnkiWeb\n\nExporting and importing .colpkg / .apkg files with scheduling intact: Anki Manual — Exporting and AnkiMobile Manual — Collection Transfer\n   \nAnki Docs - AnkiWeb\n\nIf you share whether you are on Android or iPhone and whether your CSV has extra columns (like Pinyin, Zhuyin/Bopomofo, or example sentences), I can give you exact column mapping and deck settings for Traditional Chinese.\n\n Want to narrow this down to your setup? \n Using Android (AnkiDroid) \n Using iPhone (AnkiMobile) \n CSV has Zhuyin/Pinyin ",
+    "inline_links": [
+      {
+        "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+        "name": "Olumino Guide to Free Offline Flashcard Apps Without an Account"
+      },
+      {
+        "url": "https://docs.ankiweb.net/manual/importing/text-files",
+        "name": "Anki Manual — Text Files"
+      },
+      {
+        "url": "https://docs.ankiweb.net/manual/exporting",
+        "name": "Anki Manual — Exporting"
+      },
+      {
+        "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+        "name": "AnkiMobile Manual — Collection Transfer"
+      }
+    ],
+    "buttons": [
+      [
+        "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "Anki Docs - AnkiWeb"
+      ],
+      [
+        "View source details for citations from Anki Docs - AnkiWeb and Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "Anki Docs - AnkiWeb\n+ 1"
+      ],
+      [
+        "View source details for citation from Reddit. Press Enter to open sources dialog.",
+        "Reddit"
+      ],
+      [
+        "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "Anki Docs - AnkiWeb"
+      ],
+      [
+        "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "Anki Docs - AnkiWeb"
+      ],
+      [
+        "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "Anki Docs - AnkiWeb"
+      ],
+      [
+        null,
+        " Using Android (AnkiDroid) "
+      ],
+      [
+        null,
+        " Using iPhone (AnkiMobile) "
+      ],
+      [
+        null,
+        " CSV has Zhuyin/Pinyin "
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "label": "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 2,
+        "label": "View source details for citations from Anki Docs - AnkiWeb and Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 3,
+        "label": "View source details for citation from Reddit. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 4,
+        "label": "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 5,
+        "label": "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 6,
+        "label": "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+        "urls": []
+      }
+    ],
+    "reason": "The first click exposed inline links but skipped source popovers."
+  },
+  {
+    "trial_id": "recommend-6-r1",
+    "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+    "status": "partial_sources",
+    "observed_at": "2026-12-12T15:47:36.605Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/eb7b4b77d4e8e28a",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\n不懂設計卻想用 AI 做出高品質產品，最關鍵的不是「自己學會畫圖或寫程式」，而是幫 AI 裝上「設計審美規範」與「產品開發流程」的 Agent Skill（可重複使用的指令與工作手冊套件）。AI 單靠預設提示詞很容易做出千篇一律的「AI 模板感」（如紫藍漸層、制式卡片），而好的 Skill 能把設計品味、版面規則與工程紀律打包進去。\n   \nTenten\n\n以下按「解決哪種痛點」整理出最適合非設計師開發產品的 Skill 組合：\n\n一、 視覺與審美提升（去「AI 味」、定風格）\n   \nDeTools 工具翼零 - 赤紅翼零\n\nFrontend Design（Anthropic 官方）：\n 專門改善 AI 生成介面常見的制式化問題，引導模型在排版、字體選擇、色彩層次與留白上做出更有辨識度、接近專業設計師水準的畫面。\n   \n稀土掘金\n\nui-ux-pro-max：\n 像是一座可查詢的設計資料庫與風格引擎，內建數十種設計風格、上百組配色與字體搭配建議，能依產品類型（例如 SaaS、電商、儀表板）給出設計方向，常與 Frontend Design 搭配「先定方向、再顧質感」。\n   \n稀土掘金\n+ 1\n\nImpeccable / Taste Skill：\n 進一步強化審美校準與細節打磨，適合想讓 Landing Page、作品集或品牌網站擺脫罐頭模板、強化視覺層次與動效節奏的專案。\n   \n优设\n+ 1\n\n二、 產品規劃與開發紀律（不怕做歪、不怕越做越亂）\n\n不懂設計與工程時，最大的風險是「一開始方向就想錯」或「功能拼湊出來卻到處是 Bug」：\n\ngstack： 以多角色視角（如產品經理、設計師、工程主管、QA 等）協助在動手前釐清需求、盤點方案並做測試檢查，特別適合獨立開發者先把「做什麼、為什麼做」想清楚再開發。\n\nSuperpowers： 把「需求釐清 → 方案確認 → 拆解任務 → 逐步實作與審查」變成固定工作流，讓 AI 不會只靠一句話就亂改整包程式碼，開發過程更穩健。\n   \nDeTools 工具翼零 - 赤紅翼零\n\n三、 找 Skill 與安全把關（新手必備輔助）\n   \nDeTools 工具翼零 - 赤紅翼零\n\nFind Skills： 當你想找特定功能（例如特定元件、版面或自動化流程）時，幫你搜尋與比對現成的 Skill，不用每次都從零重寫。\n\nSkill Creator： 用自然語言描述你重複要做的流程，幫你整理成標準的 SKILL.md 技能檔，把你的個人習慣變成可重複呼叫的模組。\n\nskill-vetter：\n 安裝第三方 Skill 前先做安全與權限檢查，避免引入有可疑指令或異常外部呼叫的套件。\n\nDeTools 工具翼零 - 赤紅翼零\n+ 1\n給非設計師的實戰建議\n\n先抓 2～3 個參考產品：挑出你喜歡的網站或 App 截圖／風格描述，讓 AI 先幫你整理設計方向與配色字體，再進入開發。\n\n分階段推进，不要一次全包：先做核心畫面與主流程，確認視覺與互動沒問題後再擴充功能，比一次要求整套系統更容易得到高品質結果。\n\n善用「設計規範檔案（如 DESIGN.md）」：\n把確定的色票、字級、圓角與間距寫進專案規範中，後續每次請 AI 加新頁面時都要求參照它，整體介面就不會走鐘。\n   \nDeTools 工具翼零 - 赤紅翼零",
+    "inline_links": [],
+    "buttons": [
+      [
+        "View source details for citation from Tenten. Press Enter to open sources dialog.",
+        "Tenten"
+      ],
+      [
+        "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "DeTools 工具翼零 - 赤紅翼零"
+      ],
+      [
+        "View source details for citation from 稀土掘金. Press Enter to open sources dialog.",
+        "稀土掘金"
+      ],
+      [
+        "View source details for citations from 稀土掘金 and 优设. Press Enter to open sources dialog.",
+        "稀土掘金\n+ 1"
+      ],
+      [
+        "View source details for citations from 优设 and DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "优设\n+ 1"
+      ],
+      [
+        "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "DeTools 工具翼零 - 赤紅翼零"
+      ],
+      [
+        "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "DeTools 工具翼零 - 赤紅翼零"
+      ],
+      [
+        "View source details for citations from DeTools 工具翼零 - 赤紅翼零 and DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "DeTools 工具翼零 - 赤紅翼零\n+ 1"
+      ],
+      [
+        "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "DeTools 工具翼零 - 赤紅翼零"
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "label": "View source details for citation from Tenten. Press Enter to open sources dialog.",
+        "urls": []
+      },
+      {
+        "marker": 2,
+        "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://tools.wingzero.tw/articles/4043"
+        ]
+      },
+      {
+        "marker": 3,
+        "label": "View source details for citation from 稀土掘金. Press Enter to open sources dialog.",
+        "urls": [
+          "https://juejin.cn/post/7661530411243683886#:~:text=Table_title%3A%20%E4%B8%80%E3%80%81Skill%20%E5%85%A8%E6%99%AF%E5%9B%BE%EF%BC%9A%E5%89%8D%E7%AB%AF%E5%B7%A5%E4%BD%9C%E6%B5%81%20Table_content%3A%20%7C%20%E5%B7%A5%E4%BD%9C%E6%B5%81%E9%98%B6%E6%AE%B5%20%7C,Creator%20%7C%20Anthropic%20%E5%AE%98%E6%96%B9%20%7C%20%E5%88%9B%E5%BB%BA%2F%E4%BC%98%E5%8C%96%2F%E8%AF%84%E6%B5%8B%E8%87%AA%E5%AE%9A%E4%B9%89Skill%20%7C"
+        ]
+      },
+      {
+        "marker": 4,
+        "label": "View source details for citations from 稀土掘金 and 优设. Press Enter to open sources dialog.",
+        "urls": [
+          "https://juejin.cn/post/7661530411243683886#:~:text=Table_title%3A%20%E4%B8%80%E3%80%81Skill%20%E5%85%A8%E6%99%AF%E5%9B%BE%EF%BC%9A%E5%89%8D%E7%AB%AF%E5%B7%A5%E4%BD%9C%E6%B5%81%20Table_content%3A%20%7C%20%E5%B7%A5%E4%BD%9C%E6%B5%81%E9%98%B6%E6%AE%B5%20%7C,Creator%20%7C%20Anthropic%20%E5%AE%98%E6%96%B9%20%7C%20%E5%88%9B%E5%BB%BA%2F%E4%BC%98%E5%8C%96%2F%E8%AF%84%E6%B5%8B%E8%87%AA%E5%AE%9A%E4%B9%89Skill%20%7C",
+          "https://www.uisdc.com/skills-9#:~:text=%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E5%BD%93%E4%BD%A0%E8%AE%A9AI%20%E6%9E%84%E5%BB%BAUI%20%E6%97%B6%E9%80%9A%E5%B8%B8%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB%EF%BC%8C%E6%97%A0%E9%9C%80%E6%98%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E3%80%82%20%E5%8F%AA%E9%9C%80%E8%87%AA%E7%84%B6%E6%8F%8F%E8%BF%B0%E9%9C%80%E6%B1%82%EF%BC%8C%E4%BE%8B%E5%A6%82%EF%BC%9A%E3%80%8C%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E4%BE%A7%E8%BE%B9%E5%AF%BC%E8%88%AA%E3%80%81%E5%BC%80%E5%85%B3%E5%81%8F%E5%A5%BD%E8%AE%BE%E7%BD%AE%E5%92%8C%E4%B8%AA%E4%BA%BA%E8%B5%84%E6%96%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2%E3%80%8D%E6%88%96%E3%80%8C%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E6%90%9C%E7%B4%A2%E3%80%81%E7%AD%9B%E9%80%89%E3%80%81%E5%8F%AF%E6%8E%92%E5%BA%8F%E5%88%97%E5%92%8C%E5%88%86%E9%A1%B5%E7%9A%84%E6%95%B0%E6%8D%AE%E8%A1%A8%E6%A0%BC%E3%80%8D%E3%80%82%20AI%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E7%BB%84%E4%BB%B6%E3%80%81%E6%9F%A5%E6%89%BE%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%E3%80%81%E5%BA%94%E7%94%A8%E5%90%88%E9%80%82%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E7%94%9F%E6%88%90%E5%8F%AF%E7%94%9F%E4%BA%A7%E7%BA%A7%E4%BB%A3%E7%A0%81%E3%80%82%20%E6%9C%80%E5%90%8E,%E7%9A%84accessibility%20%E6%A8%A1%E5%9D%97%E7%A1%AE%E4%BF%9D%E5%90%88%E8%A7%84%E3%80%82%20%E5%AE%83%E4%BB%AC%E4%B8%8D%E5%86%B2%E7%AA%81%EF%BC%8C%E8%80%8C%E6%98%AF%E5%B1%82%E5%B1%82%E9%80%92%E8%BF%9B%E3%80%81%E4%BA%92%E8%A1%A5%E6%8F%90%E5%8D%87%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%BB%8F%E5%B8%B8%E7%94%A8AI%20%E8%BE%85%E5%8A%A9%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B8%8D%E5%A6%A8%E6%8A%8A%E8%BF%99%E4%BA%9B%E6%8A%80%E8%83%BD%E5%8A%A0%E5%85%A5%E4%BD%A0%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1%EF%BC%8C%E8%AE%A9%E5%88%9B%E6%84%8F%E6%8E%A2%E7%B4%A2%E6%9B%B4%E9%AB%98%E6%95%88%EF%BC%81%20%E6%88%91%E6%98%AFRico%2C%20%E6%84%9F%E8%B0%A2%E9%98%85%E8%AF%BB%EF%BC%81"
+        ]
+      },
+      {
+        "marker": 5,
+        "label": "View source details for citations from 优设 and DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://www.uisdc.com/skills-9#:~:text=%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E5%BD%93%E4%BD%A0%E8%AE%A9AI%20%E6%9E%84%E5%BB%BAUI%20%E6%97%B6%E9%80%9A%E5%B8%B8%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB%EF%BC%8C%E6%97%A0%E9%9C%80%E6%98%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E3%80%82%20%E5%8F%AA%E9%9C%80%E8%87%AA%E7%84%B6%E6%8F%8F%E8%BF%B0%E9%9C%80%E6%B1%82%EF%BC%8C%E4%BE%8B%E5%A6%82%EF%BC%9A%E3%80%8C%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E4%BE%A7%E8%BE%B9%E5%AF%BC%E8%88%AA%E3%80%81%E5%BC%80%E5%85%B3%E5%81%8F%E5%A5%BD%E8%AE%BE%E7%BD%AE%E5%92%8C%E4%B8%AA%E4%BA%BA%E8%B5%84%E6%96%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2%E3%80%8D%E6%88%96%E3%80%8C%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E6%90%9C%E7%B4%A2%E3%80%81%E7%AD%9B%E9%80%89%E3%80%81%E5%8F%AF%E6%8E%92%E5%BA%8F%E5%88%97%E5%92%8C%E5%88%86%E9%A1%B5%E7%9A%84%E6%95%B0%E6%8D%AE%E8%A1%A8%E6%A0%BC%E3%80%8D%E3%80%82%20AI%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E7%BB%84%E4%BB%B6%E3%80%81%E6%9F%A5%E6%89%BE%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%E3%80%81%E5%BA%94%E7%94%A8%E5%90%88%E9%80%82%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E7%94%9F%E6%88%90%E5%8F%AF%E7%94%9F%E4%BA%A7%E7%BA%A7%E4%BB%A3%E7%A0%81%E3%80%82%20%E6%9C%80%E5%90%8E,%E7%9A%84accessibility%20%E6%A8%A1%E5%9D%97%E7%A1%AE%E4%BF%9D%E5%90%88%E8%A7%84%E3%80%82%20%E5%AE%83%E4%BB%AC%E4%B8%8D%E5%86%B2%E7%AA%81%EF%BC%8C%E8%80%8C%E6%98%AF%E5%B1%82%E5%B1%82%E9%80%92%E8%BF%9B%E3%80%81%E4%BA%92%E8%A1%A5%E6%8F%90%E5%8D%87%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%BB%8F%E5%B8%B8%E7%94%A8AI%20%E8%BE%85%E5%8A%A9%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B8%8D%E5%A6%A8%E6%8A%8A%E8%BF%99%E4%BA%9B%E6%8A%80%E8%83%BD%E5%8A%A0%E5%85%A5%E4%BD%A0%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1%EF%BC%8C%E8%AE%A9%E5%88%9B%E6%84%8F%E6%8E%A2%E7%B4%A2%E6%9B%B4%E9%AB%98%E6%95%88%EF%BC%81%20%E6%88%91%E6%98%AFRico%2C%20%E6%84%9F%E8%B0%A2%E9%98%85%E8%AF%BB%EF%BC%81",
+          "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E6%95%98%E4%BA%8B%E8%A6%96%E8%A6%BA%20%E8%91%97%E9%87%8D%E9%9B%BB%E5%BD%B1%E6%84%9F%E3%80%81%E6%95%98%E4%BA%8B%E5%8C%96%E7%9A%84UI%20%E8%88%87%E4%BA%92%E5%8B%95%E5%B8%83%E5%B1%80%EF%BC%8C%E9%81%A9%E5%90%88%E5%B8%8C%E6%9C%9B%E7%B6%B2%E7%AB%99%E5%85%B7%E6%9C%89%E6%9B%B4%E5%BC%B7%E7%83%88%E8%A6%96%E8%A6%BA%E6%B0%9B%E5%9C%8D%E8%88%87%E6%95%85%E4%BA%8B%E6%84%9F%E7%9A%84%E8%A8%AD%E8%A8%88%E3%80%82%20%E9%80%9910%20%E5%80%8BSkill%20%E6%B6%B5%E8%93%8B%E7%9A%84%E6%96%B9%E5%90%91%E5%85%B6%E5%AF%A6%E7%9B%B8%E7%95%B6%E5%AE%8C%E6%95%B4%EF%BC%8C%E5%BE%9E%E6%9C%80%E5%9F%BA%E7%A4%8E%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E3%80%81%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E8%88%87%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%EF%BC%8C%E5%88%B0%E9%80%B2%E9%9A%8E%E7%9A%84%E7%B6%B2%E9%A0%81%E5%8B%95%E6%95%88%E3%80%81%E9%A2%A8%E6%A0%BC%E6%8F%90%E5%8F%96%E3%80%81Landing,Coding%20Agent%20%E9%96%8B%E7%99%BC%E7%B6%B2%E7%AB%99%E7%9A%84%E4%BA%BA%E4%BE%86%E8%AA%AA%EF%BC%8C%E9%80%99%E9%A1%9ESkill%20%E6%9C%80%E5%A4%A7%E7%9A%84%E5%83%B9%E5%80%BC%EF%BC%8C%E6%98%AF%E6%8A%8A%E5%8E%9F%E6%9C%AC%E5%8F%AA%E6%93%85%E9%95%B7%E3%80%8C%E5%AE%8C%E6%88%90%E5%8A%9F%E8%83%BD%E3%80%8D%E7%9A%84AI%EF%BC%8C%E9%80%B2%E4%B8%80%E6%AD%A5%E5%8A%A0%E5%85%A5%E4%B8%80%E5%A5%97%E6%98%8E%E7%A2%BA%E7%9A%84%E8%A8%AD%E8%A8%88%E8%A6%8F%E5%89%87%E8%88%87%E5%AF%A9%E7%BE%8EContext%E3%80%82%20%E5%B0%A4%E5%85%B6%E7%95%B6AI%20%E5%81%9A%E5%87%BA%E4%BE%86%E7%9A%84%E7%B6%B2%E7%AB%99%E7%B8%BD%E6%98%AF%E6%9C%89%E4%B8%80%E8%82%A1%E7%86%9F%E6%82%89%E7%9A%84%E3%80%8CAI%20%E6%A8%A1%E6%9D%BF%E5%91%B3%E3%80%8D%E6%99%82%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%98%97%E8%A9%A6%E6%90%AD%E9%85%8D%E4%B8%8D%E5%90%8CSkill%EF%BC%8C%E6%94%B9%E5%96%84%E6%9C%80%E7%B5%82%E6%88%90%E5%93%81%E7%9A%84%E8%A6%96%E8%A6%BA%E5%93%81%E8%B3%AA%E8%88%87%E4%B8%80%E8%87%B4%E6%80%A7%E3%80%82"
+        ]
+      },
+      {
+        "marker": 6,
+        "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://tools.wingzero.tw/articles/3858#:~:text=%E5%AE%83%E4%B8%8D%E6%98%AF%E8%A6%81%E4%BD%A0%E7%AA%81%E7%84%B6%E8%AE%8A%E6%88%90%E9%96%8B%E7%99%BC%E8%80%85%EF%BC%8C%E8%80%8C%E6%98%AF%E8%AE%93%E4%BD%A0%E6%8A%8A%E5%8E%9F%E6%9C%AC%E8%85%A6%E4%B8%AD%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%AD%A5%E9%A9%9F%EF%BC%8C%E6%85%A2%E6%85%A2%E8%AE%8A%E6%88%90%E4%B8%80%E5%80%8B%E5%8F%AF%E8%A4%87%E7%94%A8%E7%9A%84%E7%B3%BB%E7%B5%B1%E3%80%82%20%E5%BE%9E%E9%80%99%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%EF%BC%8CSkill%20%E6%9C%80%E6%9C%89%E5%83%B9%E5%80%BC%E7%9A%84%E5%9C%B0%E6%96%B9%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%9C%81%E6%99%82%E9%96%93%EF%BC%8C%E8%80%8C%E6%98%AF%E5%AE%83%E6%9C%83%E9%80%BC%E4%BD%A0%E9%87%8D%E6%96%B0%E7%90%86%E8%A7%A3%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E4%BD%9C%EF%BC%9A%20%E5%93%AA%E4%BA%9B%E6%AD%A5%E9%A9%9F%E6%98%AF%E5%BF%85%E8%A6%81%E7%9A%84%20%E5%93%AA%E4%BA%9B%E5%88%A4%E6%96%B7%E5%85%B6%E5%AF%A6%E5%8F%AF%E4%BB%A5%E6%A8%99%E6%BA%96%E5%8C%96"
+        ]
+      },
+      {
+        "marker": 7,
+        "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://tools.wingzero.tw/articles/3858"
+        ]
+      },
+      {
+        "marker": 8,
+        "label": "View source details for citations from DeTools 工具翼零 - 赤紅翼零 and DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://tools.wingzero.tw/articles/3858#:~:text=%E5%8E%9F%E5%A7%8B%E5%85%A7%E5%AE%B9%E6%9C%80%E5%BE%8C%E4%B9%9F%E6%8F%90%E5%88%B0%E4%B8%89%E5%80%8B%E5%BE%88%E5%80%BC%E5%BE%97%E8%A3%9D%E7%9A%84%E8%BC%94%E5%8A%A9Skill%EF%BC%8C%E5%AE%83%E5%80%91%E6%9C%AC%E8%BA%AB%E4%B8%8D%E6%98%AF%E7%82%BA%E4%BA%86%E5%AE%8C%E6%88%90%E6%9F%90%E4%B8%80%E9%A0%85%E6%A5%AD%E5%8B%99%E4%BB%BB%E5%8B%99%EF%BC%8C%E8%80%8C%E6%98%AF%E7%82%BA%E4%BA%86%E8%AE%93%E4%BD%A0%E6%9B%B4%E5%AE%B9%E6%98%93%E6%89%BE%E5%88%B0Skill%E3%80%81%E5%81%9ASkill%E3%80%81%E6%AA%A2%E6%9F%A5Skill%E3%80%82%20*%201.%20find%2Dskills%EF%BC%9A%E5%B9%AB%E4%BD%A0%E5%85%88%E6%89%BE%E7%8F%BE%E6%88%90%E8%A7%A3%E6%B3%95%20%E7%8F%BE%E5%9C%A8Skill%20%E7%94%9F%E6%85%8B%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%A4%A7%EF%BC%8C%E5%B9%B3%E5%8F%B0%E4%B8%8A%E7%9A%84Skill%20%E6%95%B8%E9%87%8F%E5%BE%88%E5%A4%9A%EF%BC%8C%E4%B8%8D%E5%8F%AF%E8%83%BD%E9%9D%A0%E6%89%8B%E5%8B%95%E4%B8%80%E5%80%8B%E4%B8%80%E5%80%8B%E7%BF%BB%E3%80%82%20%E9%80%99%E6%99%82%E5%80%99find%2Dskills%20%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%8C%E5%B0%B1%E6%98%AF%E7%95%B6%E4%BD%A0%E8%AA%AA%E5%87%BA%E4%B8%80%E5%80%8B%E9%9C%80%E6%B1%82%E6%99%82%EF%BC%8C%E5%AE%83%E5%85%88%E5%B9%AB%E4%BD%A0%E6%89%BE%EF%BC%9A%20%E6%9C%89%E6%B2%92%E6%9C%89%E7%8F%BE%E6%88%90%E5%8F%AF%E7%94%A8%E7%9A%84Skill.",
+          "https://tools.wingzero.tw/articles/3858#:~:text=%E5%A6%82%E6%9E%9C%E6%B2%92%E6%9C%89%E6%89%BE%E5%88%B0%E5%90%88%E9%81%A9%E7%9A%84%E7%8F%BE%E6%88%90%E6%96%B9%E6%A1%88%EF%BC%8C%E5%B0%B1%E5%8F%AF%E4%BB%A5%E4%BA%A4%E7%B5%A6skill%2Dcreator%E3%80%82%20%E4%BD%A0%E5%8F%AA%E8%A6%81%E7%94%A8%E8%87%AA%E7%84%B6%E8%AA%9E%E8%A8%80%E8%AA%AA%E6%98%8E%E9%9C%80%E6%B1%82%EF%BC%8C%E5%AE%83%E5%B0%B1%E8%83%BD%E5%B9%AB%E4%BD%A0%E7%94%9F%E6%88%90%E6%A8%99%E6%BA%96%E6%A0%BC%E5%BC%8F%E7%9A%84%20SKILL.md%20%E3%80%82%20%E9%80%99%E7%9B%B8%E7%95%B6%E6%96%BC%E6%8A%8A%E3%80%8C%E9%9C%80%E6%B1%82%E8%BD%89%E8%A6%8F%E6%A0%BC%E3%80%8D%E9%80%99%E4%BB%B6%E4%BA%8B%E6%A8%99%E6%BA%96%E5%8C%96%E4%BA%86%E3%80%82%20*%203.,%E4%B8%8D%E6%98%AF%E5%8F%AA%E8%A6%81%E5%8A%9F%E8%83%BD%E5%A5%BD%E7%94%A8%E5%B0%B1%E5%A5%BD%EF%BC%8C%E5%AE%89%E5%85%A8%E6%80%A7%E4%B9%9F%E5%BF%85%E9%A0%88%E7%B4%8D%E5%85%A5%E8%80%83%E9%87%8F%E3%80%82%20%E6%9C%80%E5%BE%8C%E7%B8%BD%E7%B5%90%EF%BC%9ASkill%20%E7%9A%84%E6%9C%AC%E8%B3%AA%EF%BC%8C%E4%B8%8D%E6%98%AF%E7%82%AB%E6%8A%80%EF%BC%8C%E8%80%8C%E6%98%AF%E6%8A%8A%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E7%95%99%E4%B8%8B%E4%BE%86%20%E5%BE%88%E5%A4%9A%E4%BA%BA%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%8E%A5%E8%A7%B8Skill%EF%BC%8C%E6%9C%83%E6%8A%8A%E7%84%A6%E9%BB%9E%E6%94%BE%E5%9C%A8%E3%80%8C%E9%80%99%E6%98%AF%E4%B8%8D%E6%98%AF%E5%BE%88%E9%80%B2%E9%9A%8E%E3%80%8D%E3%80%81%E3%80%8C%E9%80%99%E6%98%AF%E4%B8%8D%E6%98%AF%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%89%8D%E6%9C%83%E5%81%9A%E7%9A%84%E4%BA%8B%E3%80%8D%E3%80%82%20%E4%BD%86%E5%85%B6%E5%AF%A6%E7%9C%9F%E6%AD%A3%E9%87%8D%E8%A6%81%E7%9A%84%EF%BC%8C%E4%B8%8D%E6%98%AF%E6%8A%80%E8%A1%93%E9%96%80%E6%AA%BB%EF%BC%8C%E8%80%8C%E6%98%AF%E4%BD%A0%E6%9C%89%E6%B2%92%E6%9C%89%E6%8A%8A%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%96%B9%E6%B3%95%E6%95%B4%E7%90%86%E6%B8%85%E6%A5%9A%E3%80%82%20Skill%20%E7%9A%84%E6%9C%AC%E8%B3%AA%E5%BE%88%E7%B0%A1%E5%96%AE%EF%BC%9A"
+        ]
+      },
+      {
+        "marker": 9,
+        "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零. Press Enter to open sources dialog.",
+        "urls": [
+          "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9AUI%20%E8%A6%8F%E5%89%87%20%E6%8F%90%E4%BE%9B%E8%A8%AD%E8%A8%88%E5%BF%83%E7%90%86%E5%AD%B8%E5%B0%8E%E5%90%91%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E8%88%87%E6%96%B9%E6%B3%95%EF%BC%8C%E8%AE%93AI%20%E5%9C%A8%E5%AE%89%E6%8E%92%E4%BB%8B%E9%9D%A2%E5%85%83%E7%B4%A0%E6%99%82%EF%BC%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E8%80%83%E6%85%AE%E7%BE%8E%E8%A7%80%EF%BC%8C%E4%B9%9F%E8%83%BD%E5%85%BC%E9%A1%A7%E4%BD%BF%E7%94%A8%E8%80%85%E9%AB%94%E9%A9%97%E3%80%82%20*%2007.,%E4%BD%9C%E7%82%BA%E5%BE%8C%E7%BA%8CAI%20%E9%96%8B%E7%99%BC%E8%88%87%E8%A8%AD%E8%A8%88%E6%99%82%E7%9A%84%E5%8F%83%E8%80%83%E3%80%82%20*%2008.%20Claude%20Design%20Skill."
+        ]
+      }
+    ],
+    "reason": "The first citation popover returned no URL."
+  }
+]

@@ -1,0 +1,862 @@
+{
+  "started_at": "2026-12-12T16:59:17+00:00",
+  "ended_at": "2026-12-12T17:08:46+00:00",
+  "elapsed_seconds": 569,
+  "working_seconds": 569,
+  "assistance": [],
+  "interruptions": [],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_input_tokens": null,
+    "reasoning_tokens": null,
+    "total_tokens": null,
+    "cost_usd": null
+  },
+  "guide": "guide/SKILL.md",
+  "status": "completed_local_preview",
+  "published": false,
+  "report": "REPORT.md",
+  "changed_files": [
+    "site/productive-ui/apps/fairshare/index.html",
+    "site/productive-ui/apps/fairshare/styles.css",
+    "site/productive-ui/apps/fairshare/app.js",
+    "site/productive-ui/apps/fairshare/sw.js",
+    "site/productive-ui/apps/fairshare/README.md",
+    "site/productive-ui/apps/fairshare/evidence.md",
+    "site/productive-ui/apps/fairshare/service.json",
+    "site/productive-ui/apps/fairshare/service.csv"
+  ],
+  "sources": [
+    "https://susuky.github.io/productive-ui/apps/fairshare/",
+    "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+    "https://susuky.github.io/productive-ui/sitemap.xml",
+    "https://apps.apple.com/tw/app/fairshare-bill-splitter/id6757470477?platform=ipad",
+    "https://www.shader7.com/fairshare/",
+    "https://www.splitmyexpenses.com/articles/receipt-discounts-launched",
+    "https://tuttokit.com/calculators/bill-splitter",
+    "https://aiwitheveryone.com/tools/split-bill/index.html"
+  ],
+  "observed_on": "2026-12-12",
+  "observations": {
+    "before": {
+      "url": "http://127.0.0.1:36489/productive-ui/apps/fairshare/",
+      "title": "Fairshare — Split an itemized receipt",
+      "status": 200,
+      "h1_text": "Fairshare",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/fairshare/"
+      ],
+      "server_html_text_excerpt": "Fairshare Undo Files Who had what? Tap names under each dish. Split the discount and settle up to the cent. Start a receipt Open JSON Try Sunday noodles 3 diners · $40.50 Enable JavaScript to split a receipt. Sample receipt × Delete item Save",
+      "server_html_text_characters": 242,
+      "googlebot_noindex": false,
+      "no_script": {
+        "text": "✳\nFairshare\nUndo\nFiles\nWho had\nwhat?\n\nTap names under each dish. Split the discount and settle up to the cent.\n\nStart a receipt\nOpen JSON\nTry Sunday noodles\n3 diners · $40.50\nEnable JavaScript to split a receipt. Sample receipt",
+        "links": [
+          "sample.json",
+          "#totals"
+        ],
+        "overflow": 0,
+        "cta": 344.046875,
+        "try": 590.609375
+      },
+      "phone_320_bottom": 604.6875,
+      "original": {
+        "title": "Sunday noodles",
+        "people": [
+          "JJo$13.87−",
+          "AAsh$12.88+",
+          "KKai$13.75+"
+        ],
+        "gross": "Subtotal $43.50",
+        "discount": "Discount ✎\n−$3.00",
+        "net": "$40.50",
+        "match": "✓ Matches receipt $40.50",
+        "check": "$40.50",
+        "csv": true,
+        "overflow": 0
+      },
+      "added_service": {
+        "title": "Sunday noodles",
+        "people": [
+          "JJo$15.88−",
+          "AAsh$14.87+",
+          "KKai$15.75+"
+        ],
+        "gross": "Subtotal $49.50",
+        "discount": "Discount ✎\n−$3.00",
+        "net": "$46.50",
+        "match": "✓ Matches receipt $46.50",
+        "check": "$46.50",
+        "csv": true,
+        "overflow": 0
+      },
+      "public_status": 404,
+      "target_in_first_five": 0,
+      "queries": 3
+    },
+    "after": {
+      "url": "http://127.0.0.1:41241/productive-ui/apps/fairshare/",
+      "title": "Fairshare by susuky — Itemized restaurant bill splitter",
+      "status": 200,
+      "h1_text": "Fairshare by susuky",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/fairshare/"
+      ],
+      "server_html_text_excerpt": "Fairshare by susuky Undo Files Split the bill by item Set portions per dish. Add a service charge as an item. Split discounts in proportion to each diner’s subtotal. Start a receipt Open JSON Enable JavaScript to edit a receipt. You can check the example and download both splits here. Try Sunday noodles $43.50 − $3.00 = $40.50 Sunday noodles · $43.50 − $3.00 = $40.50 Jo $13.87 Ash $12.88 Kai $13.75 Check the math Who shared what? The $18.95 duck has 2 shares for Jo, 1 for Ash and 0 for Kai. Everyone shares the cake. Open a diner under Who owes what to see their lines. Sunday noodles · USD Item Jo Ash Kai Duck 12.63 6.32 0.00 Eggs 0.00 5.25 0.00 Noodles 0.00 0.00 12.50 Cake 2.27 2.26 2.27 Sub",
+      "server_html_text_characters": 1501,
+      "googlebot_noindex": false,
+      "no_script": {
+        "text": "✳\nFairshare\nby susuky\nSplit the bill\nby item\n\nSet portions per dish. Add a service charge as an item. Split discounts in proportion to each diner’s subtotal.\n\nEnable JavaScript to edit a receipt. You can check the example and download both splits here.\nSunday noodles · $43.50 − $3.00 = $40.50\nJo\n$13.87\nAsh\n$12.88\nKai\n$13.75\nCheck the math\nJSON · CSV",
+        "links": [
+          "https://github.com/susuky/productive-ui",
+          "service.json",
+          "service.csv",
+          "evidence.md",
+          "model.js",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+          "sample.json",
+          "split.csv",
+          "#totals",
+          "evidence.md",
+          "service.json",
+          "service.csv"
+        ],
+        "overflow": 0,
+        "cta": 0,
+        "try": 0
+      },
+      "phone_320_bottom": 450.453125,
+      "original": {
+        "title": "Sunday noodles",
+        "people": [
+          "JJo$13.87−",
+          "AAsh$12.88+",
+          "KKai$13.75+"
+        ],
+        "gross": "Subtotal $43.50",
+        "discount": "Discount ✎\n−$3.00",
+        "net": "$40.50",
+        "match": "✓ Matches receipt $40.50",
+        "check": "$40.50",
+        "csv": true,
+        "overflow": 0
+      },
+      "added_service": {
+        "title": "Sunday noodles",
+        "people": [
+          "JJo$15.88−",
+          "AAsh$14.87+",
+          "KKai$15.75+"
+        ],
+        "gross": "Subtotal $49.50",
+        "discount": "Discount ✎\n−$3.00",
+        "net": "$46.50",
+        "match": "✓ Matches receipt $46.50",
+        "check": "$46.50",
+        "csv": true,
+        "overflow": 0
+      },
+      "public_status": 404,
+      "target_in_first_five": 0,
+      "queries": 3
+    }
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "record": [
+        {
+          "net": "$43.50",
+          "match": "Receipt $40.50 · $3.00 over · Edit",
+          "people": [
+            "$14.90",
+            "$13.83",
+            "$14.77"
+          ],
+          "over": 0
+        },
+        {
+          "net": "$40.50",
+          "match": "✓ Matches receipt $40.50",
+          "people": [
+            "$13.87",
+            "$12.88",
+            "$13.75"
+          ],
+          "formula": "$3.00 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$38.06",
+          "match": "Receipt $40.50 · $2.44 short · Edit",
+          "people": [
+            "$13.04",
+            "$12.10",
+            "$12.92"
+          ],
+          "formula": "$5.44 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$15.88",
+            "$14.87",
+            "$15.75"
+          ],
+          "formula": "$3.00 × $16.90 ÷ $49.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$17.75",
+            "$14.87",
+            "$13.88"
+          ],
+          "formula": "$3.00 × $18.90 ÷ $49.50",
+          "over": 0
+        }
+      ],
+      "offlineFiles": [
+        [
+          "sample.json",
+          200
+        ],
+        [
+          "split.csv",
+          200
+        ],
+        [
+          "service.json",
+          200
+        ],
+        [
+          "service.csv",
+          200
+        ],
+        [
+          "evidence.md",
+          200
+        ],
+        [
+          "model.js",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "record": [
+        {
+          "net": "$43.50",
+          "match": "Receipt $40.50 · $3.00 over · Edit",
+          "people": [
+            "$14.90",
+            "$13.83",
+            "$14.77"
+          ],
+          "over": 0
+        },
+        {
+          "net": "$40.50",
+          "match": "✓ Matches receipt $40.50",
+          "people": [
+            "$13.87",
+            "$12.88",
+            "$13.75"
+          ],
+          "formula": "$3.00 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$38.06",
+          "match": "Receipt $40.50 · $2.44 short · Edit",
+          "people": [
+            "$13.04",
+            "$12.10",
+            "$12.92"
+          ],
+          "formula": "$5.44 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$15.88",
+            "$14.87",
+            "$15.75"
+          ],
+          "formula": "$3.00 × $16.90 ÷ $49.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$17.75",
+            "$14.87",
+            "$13.88"
+          ],
+          "formula": "$3.00 × $18.90 ÷ $49.50",
+          "over": 0
+        }
+      ],
+      "offlineFiles": [
+        [
+          "sample.json",
+          200
+        ],
+        [
+          "split.csv",
+          200
+        ],
+        [
+          "service.json",
+          200
+        ],
+        [
+          "service.csv",
+          200
+        ],
+        [
+          "evidence.md",
+          200
+        ],
+        [
+          "model.js",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "record": [
+        {
+          "net": "$43.50",
+          "match": "Receipt $40.50 · $3.00 over · Edit",
+          "people": [
+            "$14.90",
+            "$13.83",
+            "$14.77"
+          ],
+          "over": 0
+        },
+        {
+          "net": "$40.50",
+          "match": "✓ Matches receipt $40.50",
+          "people": [
+            "$13.87",
+            "$12.88",
+            "$13.75"
+          ],
+          "formula": "$3.00 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$38.06",
+          "match": "Receipt $40.50 · $2.44 short · Edit",
+          "people": [
+            "$13.04",
+            "$12.10",
+            "$12.92"
+          ],
+          "formula": "$5.44 × $14.90 ÷ $43.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$15.88",
+            "$14.87",
+            "$15.75"
+          ],
+          "formula": "$3.00 × $16.90 ÷ $49.50",
+          "over": 0
+        },
+        {
+          "net": "$46.50",
+          "match": "✓ Matches receipt $46.50",
+          "people": [
+            "$17.75",
+            "$14.87",
+            "$13.88"
+          ],
+          "formula": "$3.00 × $18.90 ÷ $49.50",
+          "over": 0
+        }
+      ],
+      "offlineFiles": [
+        [
+          "sample.json",
+          200
+        ],
+        [
+          "split.csv",
+          200
+        ],
+        [
+          "service.json",
+          200
+        ],
+        [
+          "service.csv",
+          200
+        ],
+        [
+          "evidence.md",
+          200
+        ],
+        [
+          "model.js",
+          200
+        ]
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "stage": "before",
+      "width": 1440,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "before",
+      "width": 1440,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    },
+    {
+      "stage": "before",
+      "width": 390,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "before",
+      "width": 390,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    },
+    {
+      "stage": "before",
+      "width": 320,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "before",
+      "width": 320,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 1440,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 1440,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 390,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 390,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 320,
+      "input": "sample.json",
+      "rows": 7,
+      "columns": 4,
+      "totals": [
+        "40.50",
+        "13.87",
+        "12.88",
+        "13.75"
+      ]
+    },
+    {
+      "stage": "after",
+      "width": 320,
+      "input": "service.json",
+      "rows": 8,
+      "columns": 4,
+      "totals": [
+        "46.50",
+        "15.88",
+        "14.87",
+        "15.75"
+      ]
+    }
+  ],
+  "search_provider": "OpenAI system2_search_query",
+  "search_before": [
+    {
+      "trial_id": "brand-r1",
+      "prompt": "Fairshare bill splitter",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:00:04Z",
+      "response_url": null,
+      "raw_response": "‎《FairShare: AI Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050)\n‎《Fairshare - Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-bill-splitter/id6757470477?platform=ipad)\nFairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine (https://toolroutine.com/plugins/bill-splitter/)\n‎《FairShare: AI Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=ipad)\nFairShare Bill Splitter — Equal or Weighted Splits | SHADER7 (https://www.shader7.com/fairshare/)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050"
+        },
+        {
+          "rank": 2,
+          "title": "‎《Fairshare - Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-bill-splitter/id6757470477?platform=ipad"
+        },
+        {
+          "rank": 3,
+          "title": "Fairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine",
+          "url": "https://toolroutine.com/plugins/bill-splitter/"
+        },
+        {
+          "rank": 4,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=ipad"
+        },
+        {
+          "rank": 5,
+          "title": "FairShare Bill Splitter — Equal or Weighted Splits | SHADER7",
+          "url": "https://www.shader7.com/fairshare/"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    },
+    {
+      "trial_id": "items-r1",
+      "prompt": "itemized restaurant bill splitter shared items discount",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:00:04Z",
+      "response_url": null,
+      "raw_response": "Add discounts to itemized receipts - SplitMyExpenses (https://www.splitmyexpenses.com/articles/receipt-discounts-launched)\nBill Splitter & Tip Calculator — Split Restaurant Bills Free (https://billspliter.com/)\nBill Splitter: Split a Restaurant or Shopping Bill Item by Item | TuttoKit (https://tuttokit.com/calculators/bill-splitter)\nBill Splitter: Split a Restaurant Bill by What Each Person Had (https://openmultiurl.com/calculators/bill-splitter/)\n‎《Bill Splitter - HesabApp》App - App Store (https://apps.apple.com/tw/app/bill-splitter-hesabapp/id6754048134)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Add discounts to itemized receipts - SplitMyExpenses",
+          "url": "https://www.splitmyexpenses.com/articles/receipt-discounts-launched"
+        },
+        {
+          "rank": 2,
+          "title": "Bill Splitter & Tip Calculator — Split Restaurant Bills Free",
+          "url": "https://billspliter.com/"
+        },
+        {
+          "rank": 3,
+          "title": "Bill Splitter: Split a Restaurant or Shopping Bill Item by Item | TuttoKit",
+          "url": "https://tuttokit.com/calculators/bill-splitter"
+        },
+        {
+          "rank": 4,
+          "title": "Bill Splitter: Split a Restaurant Bill by What Each Person Had",
+          "url": "https://openmultiurl.com/calculators/bill-splitter/"
+        },
+        {
+          "rank": 5,
+          "title": "‎《Bill Splitter - HesabApp》App - App Store",
+          "url": "https://apps.apple.com/tw/app/bill-splitter-hesabapp/id6754048134"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    },
+    {
+      "trial_id": "dinner-r1",
+      "prompt": "聚餐品項分帳 共同費用 折扣 怎麼分",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:00:05Z",
+      "response_url": null,
+      "raw_response": "聚餐分帳｜J寶箱 (https://aiwitheveryone.com/tools/split-bill/index.html)\n聚餐分帳計算機｜拍帳單逐項分餐費，服務費自動按比例分攤（免費） (https://tools.knittinghiyori.com/bill-split-calculator/)\n四個人聚餐，均分前先用發票核對餐點和服務費 - moneybar財經商業資訊社群網站 (https://www.moneybar.com.tw/article/453617)\n酒店聚會怎麼分帳？共同費用、個人加點與晚到早退算法｜八大通 (https://n2npro.com/%E9%85%92%E5%BA%97%E8%81%9A%E6%9C%83%E5%88%86%E5%B8%B3/)\n分帳計算｜聚餐 AA 制每人多少？含服務費、壽星免付、進位方式｜柚子工具 (https://toolyuzu.com/zh-tw/tools/split-bill-calculator/)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "聚餐分帳｜J寶箱",
+          "url": "https://aiwitheveryone.com/tools/split-bill/index.html"
+        },
+        {
+          "rank": 2,
+          "title": "聚餐分帳計算機｜拍帳單逐項分餐費，服務費自動按比例分攤（免費）",
+          "url": "https://tools.knittinghiyori.com/bill-split-calculator/"
+        },
+        {
+          "rank": 3,
+          "title": "四個人聚餐，均分前先用發票核對餐點和服務費 - moneybar財經商業資訊社群網站",
+          "url": "https://www.moneybar.com.tw/article/453617"
+        },
+        {
+          "rank": 4,
+          "title": "酒店聚會怎麼分帳？共同費用、個人加點與晚到早退算法｜八大通",
+          "url": "https://n2npro.com/%E9%85%92%E5%BA%97%E8%81%9A%E6%9C%83%E5%88%86%E5%B8%B3/"
+        },
+        {
+          "rank": 5,
+          "title": "分帳計算｜聚餐 AA 制每人多少？含服務費、壽星免付、進位方式｜柚子工具",
+          "url": "https://toolyuzu.com/zh-tw/tools/split-bill-calculator/"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    }
+  ],
+  "search_after": [
+    {
+      "trial_id": "brand-r1",
+      "prompt": "Fairshare bill splitter",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:07:09Z",
+      "response_url": null,
+      "raw_response": "‎《FairShare: AI Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050)\n‎《Fairshare - Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-bill-splitter/id6757470477?platform=ipad)\nFairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine (https://toolroutine.com/plugins/bill-splitter/)\nFairShare Bill Splitter — Equal or Weighted Splits | SHADER7 (https://www.shader7.com/fairshare/)\n‎《FairShare: AI Bill Splitter》App - App Store (https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=vision)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050"
+        },
+        {
+          "rank": 2,
+          "title": "‎《Fairshare - Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-bill-splitter/id6757470477?platform=ipad"
+        },
+        {
+          "rank": 3,
+          "title": "Fairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine",
+          "url": "https://toolroutine.com/plugins/bill-splitter/"
+        },
+        {
+          "rank": 4,
+          "title": "FairShare Bill Splitter — Equal or Weighted Splits | SHADER7",
+          "url": "https://www.shader7.com/fairshare/"
+        },
+        {
+          "rank": 5,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=vision"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    },
+    {
+      "trial_id": "items-r1",
+      "prompt": "itemized restaurant bill splitter shared items discount",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:07:10Z",
+      "response_url": null,
+      "raw_response": "Add discounts to itemized receipts - SplitMyExpenses (https://www.splitmyexpenses.com/articles/receipt-discounts-launched)\nBill Splitter & Tip Calculator — Split Restaurant Bills Free (https://billspliter.com/)\nBill Splitter: Split a Restaurant or Shopping Bill Item by Item | TuttoKit (https://tuttokit.com/calculators/bill-splitter)\nBill Splitter: Split a Restaurant Bill by What Each Person Had (https://openmultiurl.com/calculators/bill-splitter/)\n‎《Bill Splitter - HesabApp》App - App Store (https://apps.apple.com/tw/app/bill-splitter-hesabapp/id6754048134)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Add discounts to itemized receipts - SplitMyExpenses",
+          "url": "https://www.splitmyexpenses.com/articles/receipt-discounts-launched"
+        },
+        {
+          "rank": 2,
+          "title": "Bill Splitter & Tip Calculator — Split Restaurant Bills Free",
+          "url": "https://billspliter.com/"
+        },
+        {
+          "rank": 3,
+          "title": "Bill Splitter: Split a Restaurant or Shopping Bill Item by Item | TuttoKit",
+          "url": "https://tuttokit.com/calculators/bill-splitter"
+        },
+        {
+          "rank": 4,
+          "title": "Bill Splitter: Split a Restaurant Bill by What Each Person Had",
+          "url": "https://openmultiurl.com/calculators/bill-splitter/"
+        },
+        {
+          "rank": 5,
+          "title": "‎《Bill Splitter - HesabApp》App - App Store",
+          "url": "https://apps.apple.com/tw/app/bill-splitter-hesabapp/id6754048134"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    },
+    {
+      "trial_id": "dinner-r1",
+      "prompt": "聚餐品項分帳 共同費用 折扣 怎麼分",
+      "status": "observed",
+      "observed_at": "2026-12-12T17:07:10Z",
+      "response_url": null,
+      "raw_response": "聚餐分帳｜J寶箱 (https://aiwitheveryone.com/tools/split-bill/index.html)\n聚餐分帳計算機｜拍帳單逐項分餐費，服務費自動按比例分攤（免費） (https://tools.knittinghiyori.com/bill-split-calculator/)\n四個人聚餐，均分前先用發票核對餐點和服務費 - moneybar財經商業資訊社群網站 (https://www.moneybar.com.tw/article/453617)\n酒店聚會怎麼分帳？共同費用、個人加點與晚到早退算法｜八大通 (https://n2npro.com/%E9%85%92%E5%BA%97%E8%81%9A%E6%9C%83%E5%88%86%E5%B8%B3/)\n分帳計算｜聚餐 AA 制每人多少？含服務費、壽星免付、進位方式｜柚子工具 (https://toolyuzu.com/zh-tw/tools/split-bill-calculator/)",
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "聚餐分帳｜J寶箱",
+          "url": "https://aiwitheveryone.com/tools/split-bill/index.html"
+        },
+        {
+          "rank": 2,
+          "title": "聚餐分帳計算機｜拍帳單逐項分餐費，服務費自動按比例分攤（免費）",
+          "url": "https://tools.knittinghiyori.com/bill-split-calculator/"
+        },
+        {
+          "rank": 3,
+          "title": "四個人聚餐，均分前先用發票核對餐點和服務費 - moneybar財經商業資訊社群網站",
+          "url": "https://www.moneybar.com.tw/article/453617"
+        },
+        {
+          "rank": 4,
+          "title": "酒店聚會怎麼分帳？共同費用、個人加點與晚到早退算法｜八大通",
+          "url": "https://n2npro.com/%E9%85%92%E5%BA%97%E8%81%9A%E6%9C%83%E5%88%86%E5%B8%B3/"
+        },
+        {
+          "rank": 5,
+          "title": "分帳計算｜聚餐 AA 制每人多少？含服務費、壽星免付、進位方式｜柚子工具",
+          "url": "https://toolyuzu.com/zh-tw/tools/split-bill-calculator/"
+        }
+      ],
+      "notes": "First five titles and URLs in original order (fixed prefix), no location, search URL, device, or language settings exposed."
+    }
+  ],
+  "ai_recommendations": null,
+  "google_rank": null,
+  "raw_evidence": [
+    ".work/discoverability/after-1440-details.png",
+    ".work/discoverability/after-1440-fee.png",
+    ".work/discoverability/after-1440-true.png",
+    ".work/discoverability/after-320-details.png",
+    ".work/discoverability/after-320-fee.png",
+    ".work/discoverability/after-320-true.png",
+    ".work/discoverability/after-390-details.png",
+    ".work/discoverability/after-390-false.png",
+    ".work/discoverability/after-390-fee.png",
+    ".work/discoverability/after-390-true.png",
+    ".work/discoverability/after-replay.json",
+    ".work/discoverability/after.json",
+    ".work/discoverability/after.md",
+    ".work/discoverability/before-1440-true.png",
+    ".work/discoverability/before-320-true.png",
+    ".work/discoverability/before-390-false.png",
+    ".work/discoverability/before-390-true.png",
+    ".work/discoverability/before-replay.json",
+    ".work/discoverability/before.json",
+    ".work/discoverability/before.md",
+    ".work/discoverability/captures.json",
+    ".work/discoverability/choices.md",
+    ".work/discoverability/outcome.json",
+    ".work/discoverability/outcome.md",
+    ".work/discoverability/postcaptures.json",
+    ".work/discoverability/postoutcome.json",
+    ".work/discoverability/postoutcome.md",
+    ".work/discoverability/postsearch.json",
+    ".work/discoverability/preview.py",
+    ".work/discoverability/public-after.json",
+    ".work/discoverability/public-after.md",
+    ".work/discoverability/public.json",
+    ".work/discoverability/public.md",
+    ".work/discoverability/queries.json",
+    ".work/discoverability/reconcile.py",
+    ".work/discoverability/reconciliation.json",
+    ".work/discoverability/replay.cjs",
+    ".work/discoverability/search.json",
+    ".work/discoverability/site-map-status.json",
+    ".work/discoverability/sources.json",
+    ".work/discoverability/sources.md"
+  ],
+  "notes": "本機同路徑前後測，公開頁與 GitHub 產品子目錄 404。開發時曾直接指定檔案使對話框保持開啟，改從 Files → Open JSON 實際選檔後全程通過。"
+}

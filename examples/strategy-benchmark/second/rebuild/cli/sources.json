@@ -1,0 +1,539 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "replay-ai",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-one",
+          "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+          "observed_at": "2026-12-12T05:59:28.000Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "books.libreoffice.org": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "thelibreoffice.com": 1,
+                "books.libreoffice.org": 1,
+                "www.propal.io": 1,
+                "help.libreoffice.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "LibreOffice Writer",
+              "quote": "LibreOffice Writer",
+              "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+              "rank": 1,
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://thelibreoffice.com/libreoffice-pdf-export/",
+              "quote": "Saves editable master files locally (such as .odt)",
+              "claim": "Saves editable master files locally (such as .odt)",
+              "support": "supported",
+              "source_excerpt": "The guide tells readers to save the editable ODT master before exporting the PDF copy.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "thelibreoffice.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+              "quote": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+              "claim": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+              "support": "supported",
+              "source_excerpt": "Writer Guide 26.2 describes including both PDF and ODF in the same file.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.propal.io/blog/proposal-template-software",
+              "quote": "No built-in client tracking, e-signatures, or proposal CRM features",
+              "claim": "No built-in client tracking, e-signatures, or proposal CRM features",
+              "support": "unsupported",
+              "source_excerpt": "The comparison lists tracking features in proposal platforms. It never examines LibreOffice Writer. The Writer guide separately describes signed PDFs.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "www.propal.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://help.libreoffice.org/latest/km/text/shared/guide/cmis-remote-files.html",
+              "quote": "setting up a supported remote server/service connection",
+              "claim": "setting up a supported remote server/service connection",
+              "support": "supported",
+              "source_excerpt": "LibreOffice Help requires a configured connection to open and save remote files.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "help.libreoffice.org",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "replay-search",
+      "suite_id": "scope-search",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "Codex web search aggregation",
+        "search_mode": "web.run search_query, no date filter, medium response, tool order",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-task",
+          "prompt": "offline freelance proposal builder PDF JSON export no account",
+          "observed_at": "2026-12-12T03:32:25+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "growthpickr.com": 2,
+                "www.smartsheet.com": 2,
+                "tools.launchllama.co": 1,
+                "fwdtools.com": 1,
+                "chenphiengmailcom.itch.io": 1,
+                "soloos.in": 1,
+                "www.gentletools.com": 1,
+                "www.zenifiq.com": 1,
+                "jikimy.gumroad.com": 1,
+                "gentletools.com": 1,
+                "hub.aroralabs.org": 1,
+                "freelancedesk.online": 1,
+                "tools.qbmfx.com": 1,
+                "stelaah.com": 1,
+                "www.reddit.com": 1,
+                "www.draftyourbid.com": 1,
+                "www.jotform.com": 1,
+                "www.techradar.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+              "url": "https://tools.launchllama.co/products/scopecraft",
+              "host": "tools.launchllama.co",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools",
+              "url": "https://fwdtools.com/proposal-builder/",
+              "host": "fwdtools.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "host": "chenphiengmailcom.itch.io",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Free Invoice, Proposal & Contract Generator | Solo OS",
+              "url": "https://soloos.in/",
+              "host": "soloos.in",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Proposal & Contract Bank · GentleTools",
+              "url": "https://www.gentletools.com/business/proposal-contract-bank/",
+              "host": "www.gentletools.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Proposal Maker: Build a Client Proposal and Export a PDF",
+              "url": "https://www.zenifiq.com/ai-proposal-maker",
+              "host": "www.zenifiq.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+              "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder",
+              "host": "jikimy.gumroad.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Proposal & Contract Bank · GentleTools",
+              "url": "https://gentletools.com/business/proposal-contract-bank/",
+              "host": "gentletools.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Business Proposal Builder — Professional Project Proposals | AroraLabs Hub",
+              "url": "https://hub.aroralabs.org/tools/proposal-builder/",
+              "host": "hub.aroralabs.org",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "FreelanceDesk | Professional Freelance Documents in 2 Minutes",
+              "url": "https://freelancedesk.online/",
+              "host": "freelancedesk.online",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Proposal and Scope-of-Work Generator | QBMFX Tools",
+              "url": "https://tools.qbmfx.com/proposal-sow-generator/",
+              "host": "tools.qbmfx.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "Free Freelance Proposal Generator and Exporter | Stelaah",
+              "url": "https://stelaah.com/tools/freelance-proposal-generator/",
+              "host": "stelaah.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "# What you get for $25",
+              "url": "https://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=2",
+              "host": "growthpickr.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "I built a free, zero-signup Invoice & Proposal PDF generator for freelancers (runs 100% in the browser)",
+              "url": "https://www.reddit.com/r/SideProject/comments/1ya82nl/i_built_a_free_zerosignup_invoice_proposal_pdf/",
+              "host": "www.reddit.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "FREELANCE JOB PROPOSAL TEMPLATE",
+              "url": "https://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOor0g9ktrgcgxICMZIp4NLKBai0_rBy574r5ZP0dW0i1EMyJBhrY#page=5",
+              "host": "www.smartsheet.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "# Create Better Proposals with DraftYourBid",
+              "url": "https://www.draftyourbid.com/api/templates/download?format=pdf&locale=en&slug=consulting-services-quote#page=6",
+              "host": "www.draftyourbid.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "# GrowthPickr",
+              "url": "https://growthpickr.com/wp-content/uploads/2026/11/freelancer-action-kit-review-report-2-growthpickr.pdf#page=1",
+              "host": "growthpickr.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "Freelance Proposal Template (PDF)",
+              "url": "https://www.jotform.com/pdf-templates/freelance-proposal-template/pdf#page=1",
+              "host": "www.jotform.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "FREELANCE JOB PROPOSAL TEMPLATE",
+              "url": "https://www.smartsheet.com/sites/default/files/IC-Job-Proposal-Freelance-Job-Proposal-Template-PDF.pdf?srsltid=AfmBOoqD9ehO-oCMOc85AWR3GgCDdV20v-fWzID6oR54XBqAXbBCzq3f#page=2",
+              "host": "www.smartsheet.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "I asked AI to turn our articles into PDF brochures - these 4 tools actually worked",
+              "url": "https://www.techradar.com/pro/4-great-tools-to-produce-your-own-pdf-bookazine",
+              "host": "www.techradar.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "scope-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-branded",
+          "prompt": "Scope offline proposal builder freelancer productive ui",
+          "observed_at": "2026-12-12T03:32:25+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 19,
+              "unique_urls": 19,
+              "hosts": {
+                "play.google.com": 2,
+                "investors.upwork.com": 2,
+                "bib.pucminas.br": 2,
+                "gigglegang.itch.io": 1,
+                "github.com": 1,
+                "payhip.com": 1,
+                "tools.launchllama.co": 1,
+                "andywong16168.itch.io": 1,
+                "jikimy.gumroad.com": 1,
+                "ktalltt1.itch.io": 1,
+                "www.etsy.com": 1,
+                "www.agensi.io": 1,
+                "chenphiengmailcom.itch.io": 1,
+                "www.reddit.com": 1,
+                "aisevak.in": 1,
+                "vrivera2017.github.io": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang",
+              "url": "https://gigglegang.itch.io/scopeprint",
+              "host": "gigglegang.itch.io",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "proposal-builder · GitHub Topics · GitHub",
+              "url": "https://github.com/topics/proposal-builder",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Scopefolio - Offline Proposal Builder for Designers & Creative Studios - Payhip",
+              "url": "https://payhip.com/b/YHwrt",
+              "host": "payhip.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+              "url": "https://tools.launchllama.co/products/scopecraft",
+              "host": "tools.launchllama.co",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Freelancer OS — Client Pipeline, Project Pricing & Proposal Workspace by andywong",
+              "url": "https://andywong16168.itch.io/freelancer-os",
+              "host": "andywong16168.itch.io",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+              "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder",
+              "host": "jikimy.gumroad.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Proposal Builder - Freelancers - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.devbyak.proposalbuilder",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "ScopeDesk — Offline Brief & Quote Builder by Ktalltt1",
+              "url": "https://ktalltt1.itch.io/scopedesk",
+              "host": "ktalltt1.itch.io",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Freelance Client Proposal Kit With Pricing Tables and Scope Builder | Project Timeline, E-signature Ready | Interactive Tool, No App - Etsy",
+              "url": "https://www.etsy.com/listing/4506149887/freelance-client-proposal-kit-with",
+              "host": "www.etsy.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "ScopeDraft Builder - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.scopedraft.builder",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Freelancer Proposal Scope Builder | Agensi",
+              "url": "https://www.agensi.io/skills/freelancer-proposal-scope-builder",
+              "host": "www.agensi.io",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "host": "chenphiengmailcom.itch.io",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "I made an offline toolkit for scoping freelance projects—what would make it worth using?",
+              "url": "https://www.reddit.com/r/SideProject/comments/1xuqz4f/i_made_an_offline_toolkit_for_scoping_freelance/",
+              "host": "www.reddit.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "Upwork Investor Day Presentation - 2025",
+              "url": "https://investors.upwork.com/static-files/05da4a4c-c6f3-4187-94c1-8ba64c271a78#page=37",
+              "host": "investors.upwork.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "shortpaper.docx",
+              "url": "https://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=8",
+              "host": "bib.pucminas.br",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "shortpaper.docx",
+              "url": "https://bib.pucminas.br/pergamumweb/vinculos/0000b7/0000b7e5.pdf#page=7",
+              "host": "bib.pucminas.br",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "Consulting & Professional Services — tool catalogue",
+              "url": "https://aisevak.in/service/guide.php?lang=en&vertical=consulting#page=1",
+              "host": "aisevak.in",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "Design Tensions in Online Freelancing Platforms: Using Speculative Participatory Design to Support Freelancers' Relationships with Clients",
+              "url": "https://vrivera2017.github.io/docs/CSCW24_Huang.pdf#page=28",
+              "host": "vrivera2017.github.io",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "Upwork Expands AI Innovation and Unveils New Solutions for Better Work Outcomes with Upwork Updates Fall 2024 Release",
+              "url": "https://investors.upwork.com/node/11271/pdf#page=1",
+              "host": "investors.upwork.com",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {
+    "https://tools.launchllama.co/products/scopecraft": [
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://chenphiengmailcom.itch.io/freelance-proposal-builder": [
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      }
+    ],
+    "https://jikimy.gumroad.com/l/black-k-quote-scope-builder": [
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      },
+      {
+        "run_id": "replay-search",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      }
+    ]
+  }
+}
