@@ -164,6 +164,11 @@ def leaked_prompt(prompt, target):
             if match.group()[0].isupper():
                 if re.search(r"(?:\b(?:use|try|recommend|compare|can|does|will|has|is)\s+|比較\s*)$", before, re.I):
                     return True
+                # A named source or alternative ends before a preposition or punctuation.
+                # Keep longer phrases such as "Scope of Work" and "Recall Practice" intact.
+                if (re.search(r"\b(?:alternatives?\s+to|(?:export|transfer)\b[^.!?;]*\bfrom)\s+$", before, re.I)
+                        and re.match(r"\s*(?:$|[.,!?;:]|(?:to|into|as|for|with|without|in|on)\b)", after, re.I)):
+                    return True
                 if re.match(r"\s*(?:能|可以|有沒有|支援|是否|會|vs\.?\b)", after, re.I):
                     return True
     return False

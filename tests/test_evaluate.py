@@ -564,6 +564,33 @@ class EvaluationBehavior(unittest.TestCase):
                     else:
                         evaluate.validate_suite(suite)
 
+    def test_prepare_rejects_named_sources_and_alternatives_in_task_prompts(self):
+        for name, prompt in [
+            ("scope", "How do I export my proposal from Scope?"),
+            ("recall", "How do I transfer my flashcard deck from Recall to Anki?"),
+            ("scope", "Which tools are alternatives to Scope for pricing proposals?"),
+        ]:
+            with self.subTest(prompt=prompt):
+                study = evaluate.read_json(ROOT / "examples/discovery-study" / name / "answers-before.json")["suite"]
+                study["cases"][0]["prompt"] = prompt
+                with self.assertRaisesRegex(ValueError, "target leaked into non-brand prompt"):
+                    evaluate.prepare(study, run_id="replay", provider="local", model="unknown",
+                                     surface="fixture", search_mode="off", country="TW", device="desktop")
+
+    def test_generic_phrases_in_source_and_alternative_prompts(self):
+        for name, prompt in [
+            ("scope", "How do I export milestones from Scope of Work templates?"),
+            ("scope", "How do I export tasks from Project Scope?"),
+            ("recall", "How do I transfer notes from Active Recall to Anki?"),
+            ("recall", "How do I transfer cards from Recall Practice worksheets to Anki?"),
+            ("scope", "Which tools are alternatives to Scope of Work templates for pricing proposals?"),
+            ("recall", "What are the alternatives to active recall for language study?"),
+        ]:
+            with self.subTest(prompt=prompt):
+                study = evaluate.read_json(ROOT / "examples/discovery-study" / name / "answers-before.json")["suite"]
+                study["cases"][0]["prompt"] = prompt
+                evaluate.validate_suite(study)
+
     def test_recommendation_url_requires_a_destination_in_the_original_answer(self):
         for evidence, identity in [
             ({}, "unresolved_url"),
