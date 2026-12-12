@@ -14,9 +14,9 @@ npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
 
 Ask your coding agent:
 
-> Use $ai-discoverability on https://example.com and this repository. Measure Google discovery and unsolicited AI recommendations, improve the gaps supported by evidence, and repeat the same prompts after publication.
+> Use $ai-discoverability on https://example.com and this repository. Check how people find the product. Fix the gaps you can demonstrate, then use the live site to verify a claim and complete the main task.
 
-The skill captures the baseline, implements focused changes, checks the live result, and repeats the original search or recommendation task.
+The skill checks the live product and reports search results and AI recommendations separately. For a before-and-after comparison, ask it to repeat the original prompts.
 
 ## Measure recommendations
 

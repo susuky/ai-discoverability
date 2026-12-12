@@ -185,6 +185,6 @@ Export owner reports with property, date range, filters and timezone. Record URL
 
 ## Compare and act
 
-Use goal, before, after and evidence columns. Keep preview and public observations labeled. Repeat the same prompt mix and method after publication, preserving failed and unchanged outcomes.
+Use goal, before, after and evidence columns. Keep preview and public observations labeled. For a requested comparison, repeat the same prompt mix and method after publication, preserving failed and unchanged outcomes. Verify the live reader journey immediately, even if search results still show an earlier release.
 
 Choose the next change from what the results explain: access or indexing evidence for missing retrieval; competitor answers and sources for relevant queries that choose other products; exact claim support for citation failures. A causal comparison records concurrent changes and repeated observations using the same method.

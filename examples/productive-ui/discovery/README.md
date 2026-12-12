@@ -35,7 +35,7 @@ The exact search inputs were `productive ui`, `productive-ui`, `ui agent skill`,
 
 The public release passed an actual 390px browser journey: homepage → Work search → Scope → create and edit a proposal → reload saved data → Traditional Chinese and TWD → download the complete JSON. The new page, scripts, stylesheet, service worker and preview returned HTTP 200. [HTTP and browser observations](http-after.json) identify the published revision and deployment. [Changed-URL notification](https://github.com/susuky/productive-ui/actions/runs/48749577197) completed successfully for the seven changed public entries.
 
-Public discovery and unsolicited recommendation remain below the joint outcome gate. These before/after collections took place on the same date.
+Both collections took place on the same date. Neither showed a change in public discovery or unsolicited recommendations.
 
 ## Method and original records
 

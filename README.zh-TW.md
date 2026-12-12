@@ -14,9 +14,9 @@ npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
 
 把網站與專案交給程式代理：
 
-> 使用 $ai-discoverability 改善 https://example.com 與這個專案。先量測 Google 搜尋與 AI 自發推薦，修正有證據支持的問題，發布後用同一組提示重新評測。
+> 使用 $ai-discoverability 改善 https://example.com 與這個專案。檢查使用者如何找到產品，修正實際遇到的問題。發布後從公開入口查證一項產品主張，並完成主要操作。
 
-Skill 會保留原始目標、取得基線、實作改動、檢查公開結果，並重跑搜尋或推薦任務。
+Skill 會實際操作公開產品，另列搜尋結果與 AI 推薦情形。若要比較發布前後的差異，可要求用原題重測。
 
 ## 量測 AI 是否推薦
 
