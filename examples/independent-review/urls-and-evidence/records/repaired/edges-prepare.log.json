@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite edges.suite.json --output edges.json --prompts edges.prompts.md --run-id edges --provider independent-fixture --model synthetic --surface 'offline replay' --search-mode off --country TW --device desktop --kind ai",
+  "code": 0,
+  "out": "Prepared 16 unobserved trials: edges.json\n",
+  "err": ""
+}

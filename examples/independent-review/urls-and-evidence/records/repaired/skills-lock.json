@@ -1,0 +1,10 @@
+{
+  "skills": {
+    "ai-discoverability": {
+      "computedHash": "7a48ec7da5bd9551c288b9dc6991307cd4994a36cd16c5a99f953e22fe7a9860",
+      "source": "../../../../skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}

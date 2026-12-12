@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "suite_id": "search",
+  "target": {
+    "name": "Oxbow Weave",
+    "aliases": [
+      "oxbow-weave",
+      "彎灣織圖"
+    ],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "first",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "old cartography river vectorizer"
+    },
+    {
+      "id": "two",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "old cartography river vectorizer"
+    },
+    {
+      "id": "three",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "old cartography river vectorizer"
+    },
+    {
+      "id": "exhausted",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "old cartography river vectorizer"
+    },
+    {
+      "id": "four",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "old cartography river vectorizer"
+    }
+  ]
+}

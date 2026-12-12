@@ -1,0 +1,61 @@
+{
+  "id": "inline-zh",
+  "expected": [
+    true,
+    true,
+    true,
+    0
+  ],
+  "reference": [
+    true,
+    true,
+    true
+  ],
+  "reference_gets": [
+    {
+      "path": "/geo/wrapped",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出<strong>兩條</strong>河道<a href=\"data/river.csv\">查看河道資料</a></body></html>"
+    },
+    {
+      "path": "/geo/data/river.csv",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/csv",
+      "body": "編號,名稱\nA,溪頭\nB,南溪\n"
+    }
+  ],
+  "reference_text": "可匯出兩條河道查看河道資料",
+  "reference_links": [
+    "http://127.0.0.1:37449/geo/data/river.csv"
+  ],
+  "reference_source_text": "編號,名稱\nA,溪頭\nB,南溪\n",
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evidence.py http://127.0.0.1:37449/geo/wrapped --claim '可匯出兩條河道' --source data/river.csv --evidence 'B,南溪'",
+  "output": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:37449/geo/wrapped\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"可匯出兩條河道\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:37449/geo/data/river.csv\",\n  \"linked\": true,\n  \"document\": {\n    \"final_url\": \"http://127.0.0.1:37449/geo/data/river.csv\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"B,南溪\",\n    \"found\": true\n  }\n}\n",
+  "err": "",
+  "tool_gets": [
+    {
+      "path": "/geo/wrapped",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出<strong>兩條</strong>河道<a href=\"data/river.csv\">查看河道資料</a></body></html>"
+    },
+    {
+      "path": "/geo/data/river.csv",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/csv",
+      "body": "編號,名稱\nA,溪頭\nB,南溪\n"
+    }
+  ],
+  "actual": [
+    true,
+    true,
+    true,
+    0
+  ],
+  "ok": true
+}

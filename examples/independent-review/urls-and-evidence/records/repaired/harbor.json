@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "run_id": "harbor",
+  "created_at": "2026-12-12T16:18:26+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "harbor",
+    "target": {
+      "name": "Harbor Kit",
+      "urls": [
+        "https://dock.example.com/harbor/"
+      ],
+      "aliases": [
+        "harbor-kit"
+      ]
+    },
+    "cases": [
+      {
+        "id": "linked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "linked-r1",
+      "case_id": "linked",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Harbor Kit. Reads contours. https://dock.example.com/harbor/guide",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "linked",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Harbor Kit",
+          "url": "https://dock.example.com/harbor/guide",
+          "quote": "Harbor Kit"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://dock.example.com/harbor/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "root-r1",
+      "case_id": "root",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Harbor Kit. Reads contours. https://dock.example.com/harbor/",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "root",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Harbor Kit",
+          "url": "https://dock.example.com/harbor/",
+          "quote": "Harbor Kit"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://dock.example.com/harbor/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    }
+  ]
+}

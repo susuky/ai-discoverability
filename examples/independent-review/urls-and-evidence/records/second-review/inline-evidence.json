@@ -1,0 +1,28 @@
+{
+  "args": [
+    "/home/nvidia/ping/webcodex/.venv/bin/python3",
+    "-B",
+    "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evidence.py",
+    "http://127.0.0.1:43007/exhibition/",
+    "--claim",
+    "支援繁中排版示例",
+    "--source",
+    "作品集/開幕(新版).html?主題=插畫#導讀",
+    "--evidence",
+    "精準繁中比對"
+  ],
+  "expected": 0,
+  "actual": 0,
+  "requests": [
+    {
+      "raw": "/exhibition/",
+      "decoded": "/exhibition/"
+    },
+    {
+      "raw": "/exhibition/%E4%BD%9C%E5%93%81%E9%9B%86/%E9%96%8B%E5%B9%95(%E6%96%B0%E7%89%88).html?%E4%B8%BB%E9%A1%8C=%E6%8F%92%E7%95%AB",
+      "decoded": "/exhibition/作品集/開幕(新版).html?主題=插畫"
+    }
+  ],
+  "stdout": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:43007/exhibition/\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"支援繁中排版示例\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:43007/exhibition/作品集/開幕(新版).html?主題=插畫#導讀\",\n  \"linked\": true,\n  \"document\": {\n    \"final_url\": \"http://127.0.0.1:43007/exhibition/%E4%BD%9C%E5%93%81%E9%9B%86/%E9%96%8B%E5%B9%95(%E6%96%B0%E7%89%88).html?%E4%B8%BB%E9%A1%8C=%E6%8F%92%E7%95%AB\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"精準繁中比對\",\n    \"found\": true\n  }\n}\n",
+  "stderr": ""
+}

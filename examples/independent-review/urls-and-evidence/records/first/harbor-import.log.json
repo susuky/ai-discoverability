@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py import --run harbor.json --capture harbor.captures.json",
+  "code": 0,
+  "out": "Imported 2 capture(s): harbor.json\n",
+  "err": ""
+}

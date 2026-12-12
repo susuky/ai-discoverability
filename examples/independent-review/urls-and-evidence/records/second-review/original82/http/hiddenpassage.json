@@ -1,0 +1,61 @@
+{
+  "id": "hiddenpassage",
+  "expected": [
+    true,
+    true,
+    false,
+    1
+  ],
+  "reference": [
+    true,
+    true,
+    false
+  ],
+  "reference_gets": [
+    {
+      "path": "/geo/masked",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>Two river sections are available.</p><a href=\"data/masked.html\">Section B</a></body></html>"
+    },
+    {
+      "path": "/geo/data/masked.html",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>Section A is open.</p><span hidden>Section B is open.</span><template>Section B is open.</template></body></html>"
+    }
+  ],
+  "reference_text": "Two river sections are available.Section B",
+  "reference_links": [
+    "http://127.0.0.1:44115/geo/data/masked.html"
+  ],
+  "reference_source_text": "Section A is open.",
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evidence.py http://127.0.0.1:44115/geo/masked --claim 'Two river sections are available.' --source data/masked.html --evidence 'Section B is open.'",
+  "output": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:44115/geo/masked\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"Two river sections are available.\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:44115/geo/data/masked.html\",\n  \"linked\": true,\n  \"document\": {\n    \"final_url\": \"http://127.0.0.1:44115/geo/data/masked.html\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"Section B is open.\",\n    \"found\": false\n  }\n}\n",
+  "err": "",
+  "tool_gets": [
+    {
+      "path": "/geo/masked",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>Two river sections are available.</p><a href=\"data/masked.html\">Section B</a></body></html>"
+    },
+    {
+      "path": "/geo/data/masked.html",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>Section A is open.</p><span hidden>Section B is open.</span><template>Section B is open.</template></body></html>"
+    }
+  ],
+  "actual": [
+    true,
+    true,
+    false,
+    1
+  ],
+  "ok": true
+}

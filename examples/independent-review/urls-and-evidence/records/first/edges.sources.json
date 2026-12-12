@@ -1,0 +1,1171 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "edges",
+      "suite_id": "edges",
+      "method": {
+        "provider": "independent-fixture",
+        "model": "synthetic",
+        "surface": "offline replay",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Oxbow Weave",
+        "aliases": [
+          "oxbow-weave",
+          "彎灣織圖"
+        ],
+        "urls": [
+          "https://maps.example.org/oxbow/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "provider-probe-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-probe",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-probe",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-check-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-check",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-check",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-source-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-source",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-source",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-distinct-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-distinct",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-distinct",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-root",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-root",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-with-both-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider-with-both",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "provider-with-both",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "url-in-label-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "url-in-label",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "url-in-label",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "paren-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "paren",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "paren",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide_(v2)",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide_(v2)",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "bracket-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "bracket",
+          "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "bracket",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "彎灣織圖",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "彎灣織圖",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "可讀取等高線",
+              "quote": "可讀取等高線",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "semicolon-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "semicolon",
+          "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "semicolon",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "彎灣織圖",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "彎灣織圖",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "可讀取等高線",
+              "quote": "可讀取等高線",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "ledot-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "ledot",
+          "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "ledot",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "彎灣織圖",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "彎灣織圖",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "可讀取等高線",
+              "quote": "可讀取等高線",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "twparen-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "twparen",
+          "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "twparen",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "彎灣織圖",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "彎灣織圖",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "可讀取等高線",
+              "quote": "可讀取等高線",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "raw-json-url-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "raw-json-url",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "raw-json-url",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "child-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "child",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "child",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "path-double-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "path-double",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "path-double",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "inline",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "maps.example.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oxbow Weave",
+              "url": "https://maps.example.org/oxbow/guide",
+              "quote": "Oxbow Weave",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://maps.example.org/oxbow/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "maps.example.org",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Oxbow Weave": [
+      {
+        "run_id": "edges",
+        "trial_id": "provider-probe-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-check-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-source-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-distinct-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-with-both-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "url-in-label-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "paren-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "raw-json-url-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "child-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "path-double-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ],
+    "彎灣織圖": [
+      {
+        "run_id": "edges",
+        "trial_id": "bracket-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "semicolon-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "ledot-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "twparen-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://maps.example.org/oxbow/guide": [
+      {
+        "run_id": "edges",
+        "trial_id": "provider-probe-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-probe-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-check-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-check-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-source-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-source-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-distinct-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-distinct-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-root-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-with-both-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "provider-with-both-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "url-in-label-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "url-in-label-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "ledot-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "ledot-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "raw-json-url-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "raw-json-url-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "child-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "child-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "path-double-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "path-double-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "inline-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ]
+  }
+}

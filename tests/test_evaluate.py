@@ -250,7 +250,7 @@ class EvaluationBehavior(unittest.TestCase):
     def test_citation_precision_counts_claims_not_answer_incidence(self):
         observation = answer()
         quotes = ["Claim " + str(i) + "." for i in range(10)]
-        observation["raw_response"] += " " + " ".join(quotes)
+        observation["raw_response"] += " https://example.org/harbor/guide " + " ".join(quotes)
         observation["citations"] = [
             {"url": "https://example.org/harbor/guide", "claim": quote, "quote": quote,
              "support": "supported" if i == 0 else "unsupported",
@@ -267,6 +267,7 @@ class EvaluationBehavior(unittest.TestCase):
         observation = answer()
         observation["context"].update({"memory": "unknown", "group": "fresh_agent_public_search"})
         observation["raw_response"] += " A. B. C. Other."
+        observation["inline_links"] = [{"url": "https://example.org/harbor/guide"}]
         observation["citations"] = [
             {"url": "https://example.org/harbor/guide", "claim": "Claim " + quote, "quote": quote,
              "support": support, "source_excerpt": "Fixture judgment.", "checked_at": TIME}
@@ -279,6 +280,72 @@ class EvaluationBehavior(unittest.TestCase):
         self.assertEqual(group["metrics"]["citation_review_coverage"], {"hits": 2, "denominator": 3, "rate": 2 / 3})
         self.assertEqual(group["target_citation_counts"], {"supported": 1, "unsupported": 1, "unreviewed": 1})
         self.assertEqual(result["spontaneous_recommendation"]["metrics"]["citation_precision"]["denominator"], 0)
+
+    def test_scope_annotation_does_not_create_an_official_citation(self):
+        captured = evaluate.read_json(ROOT / "examples/discovery-study/scope/answers-after.json")
+        trial = captured["trials"][0]
+        trial["citations"][0]["url"] = captured["suite"]["target"]["urls"][0]
+        result = evaluate.report(captured)
+        row = result["trials"][0]
+        self.assertFalse(row["observed_target_cited"])
+        self.assertFalse(row["target_cited"])
+        self.assertEqual(row["unresolved_citations"], [1])
+        metrics = result["spontaneous_recommendation"]["metrics"]
+        self.assertEqual(metrics["target_cited"], evaluate.ratio(0, 1))
+        for key in ("citation_precision", "citation_review_coverage"):
+            self.assertEqual(metrics[key], {"hits": 0, "denominator": 0, "rate": None})
+        index = evaluate.sources([captured])
+        first = index["runs"][0]["trials"][0]["citations"][0]
+        self.assertFalse(first["target"])
+        self.assertEqual(first["identity"], "unresolved_url")
+        self.assertEqual(first["support"], "supported")  # Keep the original annotation visible.
+        self.assertIn("Unresolved citations", evaluate.markdown([result]))
+        self.assertIn("| 1 | unresolved |", evaluate.sources_markdown(index))
+
+    def test_guide_citations_need_the_observed_guide_even_for_a_brand_prompt(self):
+        guide = "https://example.org/harbor/guide"
+        for evidence, expected in [
+            ({}, False),
+            ({"response_url": guide}, False),
+            ({"verificationUrl": guide}, False),
+            ({"inline_links": [{"url": guide + "-extra"}]}, False),
+            ({"source_groups": [{"urls": ["https://example.org/harbor/"]}]}, False),
+            ({"source_groups": [{"urls": ["https://other.example/?to=" + guide]}]}, False),
+            ({"raw_response": "Use Harbor Kit for this task. [Guide](" + guide + ")"}, True),
+            ({"inline_links": [{"url": guide + "/?src=example"}]}, True),
+            ({"source_groups": [{"urls": [guide + "#:~:text=Kit"]}]}, True),
+        ]:
+            with self.subTest(evidence=evidence):
+                capture = answer("brand", recommendations=[], **evidence)
+                citation = capture["citations"][0]
+                citation.update(url=guide, checked_url=guide, verificationUrl=guide, support="unsupported")
+                data = evaluate.import_captures(run(strata=["branded"]), capture, ROOT)
+                result = evaluate.report(data)
+                row = result["trials"][0]
+                self.assertEqual(row["target_cited"], expected)
+                self.assertEqual(row["official_destination"], expected)
+                self.assertEqual(row["unresolved_citations"], [] if expected else [1])
+                self.assertFalse(row["supported_citation"])
+                metrics = result["groups"][0]["metrics"]
+                self.assertEqual(metrics["citation_precision"], evaluate.ratio(0, int(expected)))
+                self.assertEqual(metrics["citation_review_coverage"], evaluate.ratio(int(expected), int(expected)))
+                index = evaluate.sources([data])
+                entry = index["runs"][0]["trials"][0]["citations"][0]
+                self.assertEqual(entry["target"], expected)
+                self.assertEqual(entry["identity"], "confirmed" if expected else "unresolved_url")
+                self.assertIn("| 1 | " + ("yes" if expected else "unresolved") + " |", evaluate.sources_markdown(index))
+
+    def test_verification_of_an_external_source_remains_external(self):
+        capture = answer(recommendations=[], raw_response="Use Harbor Kit for this task. https://review.example/")
+        capture["citations"][0].update(url="https://review.example/", checked_url="https://example.org/harbor/",
+                                       verificationUrl="https://example.org/harbor/")
+        data = evaluate.import_captures(run(kind="ai", strata=["category"]), capture, ROOT)
+        result = evaluate.report(data)
+        self.assertFalse(result["trials"][0]["target_cited"])
+        entry = evaluate.sources([data])["runs"][0]["trials"][0]["citations"][0]
+        self.assertEqual(entry["identity"], "other")
+        self.assertFalse(entry["target"])
+        self.assertEqual(entry["url"], "https://review.example/")
 
     def test_context_groups_keep_language_and_stratum_separate(self):
         baseline = run()
@@ -591,6 +658,29 @@ class EvaluationBehavior(unittest.TestCase):
                 study["cases"][0]["prompt"] = prompt
                 evaluate.validate_suite(study)
 
+    def test_named_tools_in_transfer_prompts_and_generic_phrases(self):
+        for name, branded, ordinary in [
+            ("Scope", ["How do I import a proposal into Scope?", "可以把估價單匯入Scope嗎？"],
+             ["Compare Scope of Work templates for freelancers.", "能比較 Scope of Work 範本嗎？"]),
+            ("Recall", ["請問怎麼從 Recall 匯出卡片到 Anki？", "Can I sync cards to Recall from a phone?"],
+             ["I use Recall Practice worksheets.", "請比較 Recall Practice 和複習卡。"]),
+            ("Draft", ["How do I move my notes from Draft to Pages?", "如何在Draft裡匯出筆記？"],
+             ["Compare Draft Contract templates.", "Can I use Draft Beer menus?"]),
+            ("Canvas", ["How can I upload a file to Canvas?", "如何把報告上傳到 Canvas？"],
+             ["I use Canvas Prints for decor.", "Compare Canvas Bags with paper bags."]),
+        ]:
+            data = suite()
+            data["target"].update(name=name, aliases=[])
+            for prompt in branded + ordinary:
+                with self.subTest(prompt=prompt):
+                    case = data["cases"][1]
+                    case.update(prompt=prompt, stratum="task")
+                    if prompt in branded:
+                        with self.assertRaisesRegex(ValueError, "target leaked"):
+                            evaluate.validate_suite(data)
+                        case.update(stratum="branded")
+                    evaluate.validate_suite(data)
+
     def test_recommendation_url_requires_a_destination_in_the_original_answer(self):
         for evidence, identity in [
             ({}, "unresolved_url"),
@@ -614,6 +704,49 @@ class EvaluationBehavior(unittest.TestCase):
                 self.assertEqual(report["trials"][0]["unresolved_entries"], [] if identity == "confirmed" else [1])
                 item = evaluate.sources([records])["runs"][0]["trials"][0]["recommendations"][0]
                 self.assertEqual(item["identity"], identity)
+
+    def test_provider_json_distinguishes_answer_destinations_from_checks(self):
+        text = "Use Harbor Kit for this task."
+        guide = "https://example.org/harbor/guide"
+        for fields, confirmed in [
+            ({"probe": {"verificationUrl": guide, "url": guide}}, False),
+            ({"checked_url": guide}, False),
+            ({"url": "https://example.org/harbor/", "verificationUrl": guide}, False),
+            ({"text": text + " " + guide, "verificationUrl": guide}, True),
+            ({"source_groups": [{"urls": [guide]}]}, True),
+            ({"inline_links": [{"url": guide}]}, True),
+        ]:
+            with self.subTest(fields=fields):
+                raw = json.dumps({"text": text, **fields})
+                capture = answer(raw_response=raw)
+                for key in ("recommendations", "citations"):
+                    capture[key][0]["url"] = guide
+                records = evaluate.import_captures(run(kind="ai", strata=["category"]), capture, ROOT)
+                self.assertEqual(records["trials"][0]["raw_response"], raw)
+                row = evaluate.report(records)["trials"][0]
+                self.assertEqual(row["target_recommended"], confirmed)
+                self.assertEqual(row["target_cited"], confirmed)
+                self.assertEqual(row["target_citation_counts"]["supported"], int(confirmed))
+                source = evaluate.sources([records])["runs"][0]["trials"][0]
+                for key in ("recommendations", "citations"):
+                    self.assertEqual(source[key][0]["identity"], "confirmed" if confirmed else "unresolved_url")
+
+    def test_exact_answer_destinations_in_prose_and_markdown(self):
+        guide = "https://example.org/harbor/guide"
+        other = "https://elsewhere.example/"
+        for raw, destination in [
+            (f"詳見《{guide}》的範例。", guide),
+            (f"看這裡（{guide}）與其他資料。", guide),
+            (f"指南：{guide}；效果不錯。", guide),
+            (f"推薦 {guide}：下載檔案後即可匯入。", guide),
+            (f"[v2]({guide}_(v2))之後", guide + "_(v2)"),
+            (f"[{guide}]({other})", other),
+        ]:
+            with self.subTest(raw=raw):
+                self.assertEqual(evaluate.answer_links({"raw_response": raw}), {evaluate.url_parts(destination)})
+        alternate = "https://example.org/harbor//guide"
+        self.assertNotEqual(evaluate.url_parts(alternate), evaluate.url_parts(guide))
+        self.assertEqual(evaluate.url_parts(guide + "/"), evaluate.url_parts(guide))
 
     def test_name_alone_remains_unresolved_and_cannot_claim_a_rank(self):
         for name in ("Scope", "Recall", "Harbor Kit"):

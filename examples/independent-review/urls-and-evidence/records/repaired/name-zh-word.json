@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "name-zh-word",
+  "created_at": "2026-12-12T16:18:27+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "name-zh-word",
+    "target": {
+      "name": "Bridge",
+      "aliases": [
+        "橋梁"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ],
+      "ambiguous_names": [
+        "Bridge",
+        "橋梁"
+      ]
+    },
+    "cases": [
+      {
+        "id": "test",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "如何在河道圖上標記橋梁與樹木的位置？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "test-r1",
+      "case_id": "test",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

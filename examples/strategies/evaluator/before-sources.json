@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "scope-gemini-after",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-one",
+          "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+          "observed_at": "2026-12-12T05:59:28.000Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "books.libreoffice.org": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "susuky.github.io": 1,
+                "books.libreoffice.org": 1,
+                "www.propal.io": 1,
+                "help.libreoffice.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "LibreOffice Writer",
+              "quote": "LibreOffice Writer",
+              "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+              "rank": 1,
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://susuky.github.io/productive-ui/apps/scope/",
+              "quote": "Saves editable master files locally (such as .odt)",
+              "claim": "Saves editable master files locally (such as .odt)",
+              "support": "supported",
+              "source_excerpt": "The guide tells readers to save the editable ODT master before exporting the PDF copy.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "susuky.github.io",
+              "target": true
+            },
+            {
+              "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+              "quote": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+              "claim": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+              "support": "supported",
+              "source_excerpt": "Writer Guide 26.2 describes including both PDF and ODF in the same file.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "books.libreoffice.org",
+              "target": false
+            },
+            {
+              "url": "https://www.propal.io/blog/proposal-template-software",
+              "quote": "No built-in client tracking, e-signatures, or proposal CRM features",
+              "claim": "No built-in client tracking, e-signatures, or proposal CRM features",
+              "support": "unsupported",
+              "source_excerpt": "The comparison lists tracking features in proposal platforms. It never examines LibreOffice Writer. The Writer guide separately describes signed PDFs.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "www.propal.io",
+              "target": false
+            },
+            {
+              "url": "https://help.libreoffice.org/latest/km/text/shared/guide/cmis-remote-files.html",
+              "quote": "setting up a supported remote server/service connection",
+              "claim": "setting up a supported remote server/service connection",
+              "support": "supported",
+              "source_excerpt": "LibreOffice Help requires a configured connection to open and save remote files.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "help.libreoffice.org",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

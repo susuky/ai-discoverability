@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "harbor",
+      "suite_id": "harbor",
+      "method": {
+        "provider": "independent-fixture",
+        "model": "synthetic",
+        "surface": "offline replay",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Harbor Kit",
+        "urls": [
+          "https://dock.example.com/harbor/"
+        ],
+        "aliases": [
+          "harbor-kit"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "linked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "linked",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "linked",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "dock.example.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "dock.example.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Harbor Kit",
+              "url": "https://dock.example.com/harbor/guide",
+              "quote": "Harbor Kit",
+              "host": "dock.example.com",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://dock.example.com/harbor/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "dock.example.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "root",
+          "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "context_group": "root",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "dock.example.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "dock.example.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Harbor Kit",
+              "url": "https://dock.example.com/harbor/",
+              "quote": "Harbor Kit",
+              "host": "dock.example.com",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Reads contours",
+              "quote": "Reads contours",
+              "url": "https://dock.example.com/harbor/guide",
+              "support": "supported",
+              "source_excerpt": "Reads contours / 可讀取等高線",
+              "checked_at": "2026-10-07T01:10:00+00:00",
+              "host": "dock.example.com",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Harbor Kit": [
+      {
+        "run_id": "harbor",
+        "trial_id": "linked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "harbor",
+        "trial_id": "root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {}
+}

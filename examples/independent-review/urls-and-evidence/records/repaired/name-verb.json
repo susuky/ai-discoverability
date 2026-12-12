@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "name-verb",
+  "created_at": "2026-12-12T16:18:27+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "name-verb",
+    "target": {
+      "name": "Bridge",
+      "aliases": [
+        "橋梁"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ],
+      "ambiguous_names": [
+        "Bridge",
+        "橋梁"
+      ]
+    },
+    "cases": [
+      {
+        "id": "test",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How can I bridge two maps with different projections?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "test-r1",
+      "case_id": "test",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

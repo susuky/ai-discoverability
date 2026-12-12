@@ -1,0 +1,20 @@
+{
+  "entry": {
+    "final_url": "http://127.0.0.1:37277/",
+    "status": 200,
+    "error": null,
+    "truncated": false,
+    "phrase": "海岸調查可離線繪製樣帶。",
+    "found": true
+  },
+  "source": "http://127.0.0.1:37277/離線調查紀錄.html",
+  "linked": true,
+  "document": {
+    "final_url": "http://127.0.0.1:37277/%E9%9B%A2%E7%B7%9A%E8%AA%BF%E6%9F%A5%E7%B4%80%E9%8C%84.html",
+    "status": 200,
+    "error": null,
+    "truncated": false,
+    "phrase": "潮池區在無網路時完成六條樣帶。",
+    "found": true
+  }
+}

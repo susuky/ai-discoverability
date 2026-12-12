@@ -1,0 +1,15 @@
+colon-zh-r1 confirmed 7 source entries matched in JSON and Markdown
+colon-en-r1 confirmed 5 source entries matched in JSON and Markdown
+parentheses-yes-r1 confirmed 2 source entries matched in JSON and Markdown
+parentheses-no-r1 unresolved 2 source entries matched in JSON and Markdown
+markdown-yes-r1 confirmed 2 source entries matched in JSON and Markdown
+markdown-no-r1 unresolved 2 source entries matched in JSON and Markdown
+json-yes-r1 confirmed 2 source entries matched in JSON and Markdown
+json-no-r1 unresolved 2 source entries matched in JSON and Markdown
+ai / branded / zh-TW (3, 0, 0) ['3/6 (50.0%)', '3/6 (50.0%)', '3/6 (50.0%)', '3/3 (100.0%)', '3/3 (100.0%)']
+ai / task / en (1, 2, 1) ['1/1 (100.0%)', '1/1 (100.0%)', '1/1 (100.0%)', '1/3 (33.3%)', '3/4 (75.0%)']
+ai / task / zh-TW (3, 1, 2) ['1/1 (100.0%)', '1/1 (100.0%)', '1/1 (100.0%)', '3/4 (75.0%)', '4/6 (66.7%)']
+cold_session / cold_session / en / task (1, 2, 1) ['1/1 (100.0%)', '1/1 (100.0%)', '1/1 (100.0%)', '1/3 (33.3%)', '3/4 (75.0%)']
+cold_session / cold_session / zh-TW / task (3, 1, 2) ['1/1 (100.0%)', '1/1 (100.0%)', '1/1 (100.0%)', '3/4 (75.0%)', '4/6 (66.7%)']
+all task trials (4, 3, 3) ['2/2 (100.0%)', '2/2 (100.0%)', '2/2 (100.0%)', '4/7 (57.1%)', '7/10 (70.0%)']
+HTTP evidence OK. All checks passed.

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "run_id": "harbor",
+  "created_at": "2026-12-12T16:09:48+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "harbor",
+    "target": {
+      "name": "Harbor Kit",
+      "urls": [
+        "https://dock.example.com/harbor/"
+      ],
+      "aliases": [
+        "harbor-kit"
+      ]
+    },
+    "cases": [
+      {
+        "id": "linked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "linked-r1",
+      "case_id": "linked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "root-r1",
+      "case_id": "root",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

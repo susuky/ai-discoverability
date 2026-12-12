@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite search.suite.json --output search.json --prompts search.prompts.md --run-id search --provider independent-fixture --model synthetic --surface 'offline replay' --search-mode off --country TW --device desktop --kind search",
+  "code": 0,
+  "out": "Prepared 5 unobserved trials: search.json\n",
+  "err": ""
+}

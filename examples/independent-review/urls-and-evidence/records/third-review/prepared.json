@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "run_id": "tide-test",
+  "created_at": "2026-12-12T16:32:00+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "intertidal-records",
+    "target": {
+      "name": "Tideseam Atlas",
+      "aliases": [
+        "潮縫圖誌"
+      ],
+      "urls": [
+        "https://archipelago.example/tideseam"
+      ]
+    },
+    "cases": [
+      {
+        "id": "colon-zh",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "想做潮間帶樣帶調查，推薦一款可帶到岸邊的工具。"
+      },
+      {
+        "id": "colon-en",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Which tool can I use to log marine salinity in the field?"
+      },
+      {
+        "id": "parentheses-yes",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上手冊。"
+      },
+      {
+        "id": "parentheses-no",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上手冊。"
+      },
+      {
+        "id": "markdown-yes",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上指南。"
+      },
+      {
+        "id": "markdown-no",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上指南。"
+      },
+      {
+        "id": "json-yes",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上目錄。"
+      },
+      {
+        "id": "json-no",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上目錄。"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "fixture",
+    "surface": "offline",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "colon-zh-r1",
+      "case_id": "colon-zh",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "colon-en-r1",
+      "case_id": "colon-en",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "parentheses-yes-r1",
+      "case_id": "parentheses-yes",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "parentheses-no-r1",
+      "case_id": "parentheses-no",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "markdown-yes-r1",
+      "case_id": "markdown-yes",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "markdown-no-r1",
+      "case_id": "markdown-no",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "json-yes-r1",
+      "case_id": "json-yes",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "json-no-r1",
+      "case_id": "json-no",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

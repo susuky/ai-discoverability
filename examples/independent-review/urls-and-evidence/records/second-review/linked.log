@@ -1,0 +1,4 @@
+inline EXPECTED 0 ACTUAL 0 [{'raw': '/exhibition/', 'decoded': '/exhibition/'}, {'raw': '/exhibition/%E4%BD%9C%E5%93%81%E9%9B%86/%E9%96%8B%E5%B9%95(%E6%96%B0%E7%89%88).html?%E4%B8%BB%E9%A1%8C=%E6%8F%92%E7%95%AB', 'decoded': '/exhibition/作品集/開幕(新版).html?主題=插畫'}]
+en EXPECTED 0 ACTUAL 0 [{'raw': '/exhibition/', 'decoded': '/exhibition/'}, {'raw': '/exhibition/%E4%BD%9C%E5%93%81%E9%9B%86/%E9%96%8B%E5%B9%95(%E6%96%B0%E7%89%88).html?%E4%B8%BB%E9%A1%8C=%E6%8F%92%E7%95%AB', 'decoded': '/exhibition/作品集/開幕(新版).html?主題=插畫'}]
+missing-char EXPECTED 1 ACTUAL 1 [{'raw': '/exhibition/', 'decoded': '/exhibition/'}, {'raw': '/exhibition/%E4%BD%9C%E5%93%81%E9%9B%86/%E9%96%8B%E5%B9%95(%E6%96%B0%E7%89%88).html?%E4%B8%BB%E9%A1%8C=%E6%8F%92%E7%95%AB', 'decoded': '/exhibition/作品集/開幕(新版).html?主題=插畫'}]
+wrong-fragment EXPECTED 1 ACTUAL 1 [{'raw': '/exhibition/', 'decoded': '/exhibition/'}]

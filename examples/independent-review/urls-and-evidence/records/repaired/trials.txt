@@ -1,0 +1,19 @@
+ai 26 ran
+harbor 2 ran
+search 5 ran
+caps False pass 2
+dash False pass 2
+alias False pass 2
+brand-url False pass 2
+unrelated-url True pass 0
+word True pass 0
+verb True pass 0
+zh-word True pass 0
+explicit False pass 2
+into False pass 2
+from False pass 2
+zh-product False pass 2
+longnoun True pass 0
+dash-noalias False pass 2
+near True pass 0
+phrase True pass 0

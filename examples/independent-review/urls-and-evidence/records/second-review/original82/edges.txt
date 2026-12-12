@@ -1,0 +1,17 @@
+edges 16 ran
+provider-probe expected False got False pass
+provider-check expected False got False pass
+provider-source expected True got True pass
+provider-distinct expected False got False pass
+provider-root expected False got False pass
+provider-with-both expected True got True pass
+url-in-label expected False got False pass
+paren expected True got True pass
+bracket expected True got True pass
+semicolon expected True got True pass
+ledot expected True got True pass
+twparen expected True got True pass
+raw-json-url expected True got True pass
+child expected True got True pass
+path-double expected False got False pass
+inline expected True got True pass

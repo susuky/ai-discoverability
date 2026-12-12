@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "run_id": "name-near",
+  "created_at": "2026-12-12T16:09:50+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "name-near",
+    "target": {
+      "name": "Oxbow Weave",
+      "aliases": [
+        "oxbow-weave",
+        "彎灣織圖"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "test",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which products can import files from the Oxbow Weavers Guild?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "test-r1",
+      "case_id": "test",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

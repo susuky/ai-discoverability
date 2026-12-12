@@ -7,7 +7,6 @@ from datetime import datetime, timezone
 from html import escape
 import json
 from pathlib import Path
-import posixpath
 import re
 import sys
 from urllib.parse import quote, unquote, urlsplit
@@ -68,8 +67,16 @@ def url_parts(value):
     host = parsed.hostname.lower()
     if port and not ((parsed.scheme == "https" and port == 443) or (parsed.scheme == "http" and port == 80)):
         host += ":" + str(port)
-    # A browser resolves dot segments before requesting the page. Keep the raw URL in the capture.
-    path = posixpath.normpath(re.sub("%2e", ".", parsed.path or "/", flags=re.I))
+    # Resolve browser dot segments without merging distinct /a//b and /a/b paths.
+    segments = []
+    for segment in parsed.path.split("/")[1:]:
+        dot = re.sub("%2e", ".", segment, flags=re.I)
+        if dot == "..":
+            if segments:
+                segments.pop()
+        elif dot != ".":
+            segments.append(segment)
+    path = ("/" + "/".join(segments)).removesuffix("/") or "/"
     return parsed.scheme.lower(), host, path
 
 
@@ -106,16 +113,53 @@ def target_name(value, target):
     return any(contains_name(value, name) for name in [target["name"]] + target.get("aliases", []))
 
 
+def provider_text(value):
+    """Keep answer and source fields from a provider payload, excluding review metadata."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, list):
+        for item in value:
+            yield from provider_text(item)
+    elif isinstance(value, dict):
+        for key, item in value.items():
+            if key.replace("_", "").lower() in {
+                "text", "answer", "response", "output", "outputtext", "content", "message", "choices",
+                "sources", "sourcegroups", "inlinelinks", "links", "url", "urls", "href", "citations",
+                "annotations", "urlcitation", "citationurl",
+            }:
+                yield from provider_text(item)
+
+
+def answer_text(raw):
+    try:
+        return "\n".join(provider_text(json.loads(raw)))
+    except json.JSONDecodeError:
+        return raw
+
+
 def answer_links(trial):
     """Observed destinations only. Analyst annotations do not supply missing answer links."""
-    urls = [u.rstrip(".,!?:;`*）】》」』”’") for u in re.findall(r"""https?://[^\s<>"')\]。，、！？]+""",
-                                                  trial["raw_response"], re.I)]
+    # A Markdown label can itself resemble a URL. Only the destination is a link.
+    text = re.sub(r"\[[^][\n]*\]\(", " (", answer_text(trial["raw_response"]))
+    urls = []
+    for url in re.findall(r"""https?://[^\s<>"'\]。，、！？；：）】》」』”’]+""", text, re.I):
+        depth = 0
+        for i, char in enumerate(url):
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                if not depth:
+                    url = url[:i]
+                    break
+                depth -= 1
+        urls.append(url.rstrip(".,!?:;`*"))
     urls.extend(link["url"] for link in trial.get("inline_links", []))
     urls.extend(url for group in trial.get("source_groups", []) for url in group["urls"])
     return {url_parts(url) for url in urls if valid_url(url)}
 
 
-def recommendation_identity(item, target, links):
+def answer_identity(item, target, links):
+    """Use the same captured destination for a recommendation or a cited claim."""
     if item.get("url"):
         if not target_url(item["url"], target):
             return "other"
@@ -161,16 +205,23 @@ def leaked_prompt(prompt, target):
                 continue
             if re.match(r"\s*(?:(?:app|software|plugin|skill|repository|repo)\b|這個|這款)", after, re.I):
                 return True
-            if match.group()[0].isupper():
-                if re.search(r"(?:\b(?:use|try|recommend|compare|can|does|will|has|is)\s+|比較\s*)$", before, re.I):
-                    return True
-                # A named source or alternative ends before a preposition or punctuation.
-                # Keep longer phrases such as "Scope of Work" and "Recall Practice" intact.
-                if (re.search(r"\b(?:alternatives?\s+to|(?:export|transfer)\b[^.!?;]*\bfrom)\s+$", before, re.I)
-                        and re.match(r"\s*(?:$|[.,!?;:]|(?:to|into|as|for|with|without|in|on)\b)", after, re.I)):
-                    return True
-                if re.match(r"\s*(?:能|可以|有沒有|支援|是否|會|vs\.?\b)", after, re.I):
-                    return True
+            # A name followed by another noun can be part of a longer ordinary phrase.
+            # Look for an object boundary, action or comparison before testing the verb.
+            if not re.match(r"\s*(?:$|[.,!?;:，。？！；：、'’）)]|[\u3400-\u9fff]|"
+                            r"(?:and|or|vs|versus|with|without|as|for|from|into|to|in|on|by|at|using|"
+                            r"import|export|sync|read|save|open|support|work|run|handle|let|allow)s?\b)", after, re.I):
+                continue
+            if re.search(r"(?:從|由|使用|透過|用|在|比較|切換到|傳到|移到|匯入|(?:匯入|轉|同步|搬|存)到)\s*$", before):
+                return True
+            if re.match(r"\s*(?:能|可以|有沒有|支援|是否|會|如何|怎麼|匯入|匯出|同步|vs\.?\b)", after, re.I):
+                return True
+            if re.search(r"\b(?:import|export|transfer|move|sync|migrate|upload|copy|send|save|load|convert)"
+                         r"\w*\b[^.!?;]*\b(?:from|to|into|in|with|using|via|on)\s+$", before, re.I):
+                return True
+            if match.group()[0].isupper() and re.search(
+                    r"\b(?:use|using|try|recommend|compare|can|does|will|has|is|in|into|with|from|"
+                    r"alternatives?\s+to|switch\s+to)\s+$", before, re.I):
+                return True
     return False
 
 
@@ -387,12 +438,12 @@ def trial_score(trial, case, target):
             elif len(results) >= cutoff or trial["results_exhausted"]:
                 row["top" + str(cutoff)] = False
         return row
-    row["brand_mentioned"] = target_name(trial["raw_response"], target)
+    row["brand_mentioned"] = target_name(answer_text(trial["raw_response"]), target)
     if not trial["assessment_complete"]:
         row["eligibility"] = "unassessed"
         return row
     links = answer_links(trial)
-    identified = [(item, recommendation_identity(item, target, links)) for item in trial["recommendations"]]
+    identified = [(item, answer_identity(item, target, links)) for item in trial["recommendations"]]
     recommended = next((item for item, identity in identified if identity == "confirmed"), None)
     row["unresolved_entries"] = [i for i, (_, identity) in enumerate(identified, 1)
                                  if identity.startswith("unresolved_")]
@@ -409,10 +460,13 @@ def trial_score(trial, case, target):
                 row["observed_top" + str(cutoff)] = True
             elif row["recommendations_ordered"] is True or prefix >= cutoff:
                 row["observed_top" + str(cutoff)] = False
-    cited = [c for c in trial["citations"] if target_url(c["url"], target)]
+    citations = [(c, answer_identity(c, target, links)) for c in trial["citations"]]
+    cited = [c for c, identity in citations if identity == "confirmed"]
+    row["unresolved_citations"] = [i for i, (_, identity) in enumerate(citations, 1)
+                                   if identity == "unresolved_url"]
     row["observed_target_cited"] = bool(cited)
     if case["stratum"] == "branded":
-        row["official_destination"] = recommended is not None or any(url_parts(c["url"]) in links for c in cited)
+        row["official_destination"] = recommended is not None or bool(cited)
     row["observed_target_citation_counts"] = {
         support: sum(c["support"] == support for c in cited)
         for support in ("supported", "unsupported", "unreviewed")
@@ -527,17 +581,18 @@ def sources(runs):
                     url = item.get("url")
                     ref = {"run_id": run_id, "trial_id": row["trial_id"], "role": role, "entry": index}
                     record = dict(item, host=urlsplit(url).hostname if url else None)
-                    if role == "recommendations":
-                        record["identity"] = recommendation_identity(item, target, links)
+                    if role == "results":
+                        record["target"] = target_url(url, target)
+                    else:
+                        record["identity"] = answer_identity(item, target, links)
                         record["target"] = record["identity"] == "confirmed"
+                    if role == "recommendations":
                         if row["recommendations_ordered"] is not True and index > row.get("ranked_prefix", 0):
                             record["rank"] = None
                         labels[item["name"]].append(ref)
-                    else:
-                        record["target"] = target_url(url, target)
                     if role != "citations":
                         ref["rank"] = record["rank"]
-                    if url:
+                    if url and record.get("identity") != "unresolved_url":
                         urls[url].append(ref)
                     entries.append(record)
                 row[role] = entries
@@ -566,8 +621,8 @@ def sources_markdown(output):
         return "<" + quote(url, safe=":/?#[]@!$&'()*+,;=%") + ">" if url else "—"
 
     lines = ["# Recommendations, citations and search results", "",
-             "Counts refer to entries in one trial. A confirmed recommendation needs a project URL in the original answer links. A name or analyst-supplied URL alone remains unresolved. "
-             "Search results and citations match by URL. In the index, results[2] identifies a row and #2 marks a recorded rank.", ""]
+             "Counts refer to entries in one trial. A confirmed recommendation or official citation needs the same project URL in the answer, inline links or source panel. A name or analyst-supplied URL alone remains unresolved. "
+             "Unresolved URLs stay outside repeated links and official claims. In the index, results[2] identifies a row and #2 marks a recorded rank.", ""]
     matches, repeats = {}, {}
     for url, refs in output["repeated_urls"].items():
         roles = {ref["role"] for ref in refs}
@@ -656,6 +711,11 @@ def markdown(reports):
         if unresolved:
             lines += ["Unresolved recommendations (name only or URL absent from answer links) in " + ", ".join(unresolved)
                       + ". These remain in the assessed sample and contribute no confirmed hit.", ""]
+        unresolved = [row["trial_id"] + " " + str(row["unresolved_citations"])
+                      for row in item["trials"] if row.get("unresolved_citations")]
+        if unresolved:
+            lines += ["Unresolved citations (trial and entry numbers) in " + ", ".join(unresolved)
+                      + ". Missing answer links exclude these entries from official hits, precision and coverage.", ""]
         branded = [r for r in item["trials"] if "official_destination" in r]
         if branded:
             lines += ["Branded answers with an official destination " + rate_text(metric(branded, "official_destination")) + ".", ""]

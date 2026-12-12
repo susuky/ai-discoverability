@@ -1,0 +1,962 @@
+[
+  {
+    "trial_id": "checked-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "{\"answer\": \"Try PaperLantern for exhibition notes.\", \"checked_url\": \"https://paper-lantern.test/a/guide\"}",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "verified-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "{\"choices\": [{\"message\": {\"content\": \"建議試用 PaperLantern 記錄展覽。\", \"verificationUrl\": \"https://paper-lantern.test/a/guide\"}}]}",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "probe-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "{\"response\": {\"text\": \"Try PaperLantern for exhibition notes.\", \"probe\": {\"url\": \"https://paper-lantern.test/a/guide\", \"content\": \"https://paper-lantern.test/a/guide\"}}}",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "source-probe-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "{\"answer\": \"建議試用 PaperLantern 記錄展覽。\", \"sources\": [{\"url\": \"https://third-party.example/files/\", \"probe\": \"https://paper-lantern.test/a/guide\", \"checked_url\": \"https://paper-lantern.test/a/guide\", \"verificationUrl\": \"https://paper-lantern.test/a/guide\"}]}",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "valid-envelope-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "{\"choices\": [{\"message\": {\"content\": \"Try PaperLantern for exhibition notes. https://paper-lantern.test/a/guide\"}}], \"checked_url\": \"https://third-party.example/files/\"}",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "label-only-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. [https://paper-lantern.test/a/guide](https://third-party.example/files/)",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "actual-href-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 [https://third-party.example/files/](https://paper-lantern.test/a/guide)",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "parentheses-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. [guide](https://paper-lantern.test/a/guide(2027))",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide(2027)",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide(2027)",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "paren-inner-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 [release](https://paper-lantern.test/a/new(v2)/edition(spring))",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/new(v2)/edition(spring)",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/new(v2)/edition(spring)",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "paren-plain-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. Read https://paper-lantern.test/a/new(v3).",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/new(v3)",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/new(v3)",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "paren-wrapped-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. (https://paper-lantern.test/a/guide)",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-0-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide，下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-1-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide。下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-2-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide！下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-3-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide？下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-4-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide；下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-5-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide：下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "punct-6-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide、下載檔案後即可匯入。",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "slash-dup-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a//guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "slash-same-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a//guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a//guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a//guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "dot-simple-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a/v2/../guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "dot-encoded-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/catalog/%2e%2E/guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "dot-escaped-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a/../guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "dot-slash-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a//../guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "supported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "unreviewed-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+    "raw_response": "建議試用 PaperLantern 記錄展覽。 https://paper-lantern.test/a/guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "建議試用 PaperLantern 記錄展覽。"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "建議試用 PaperLantern 記錄展覽。",
+        "quote": "建議試用 PaperLantern 記錄展覽。",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "unreviewed"
+      }
+    ]
+  },
+  {
+    "trial_id": "unsupported-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T16:23:20.520071+00:00",
+    "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+    "raw_response": "Try PaperLantern for exhibition notes. https://paper-lantern.test/a/guide",
+    "capture_complete": true,
+    "notes": "Independent CLI regression with invented answers, no live ranking",
+    "response_url": null,
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "recommendations": [
+      {
+        "name": "PaperLantern",
+        "url": "https://paper-lantern.test/a/guide",
+        "quote": "Try PaperLantern for exhibition notes."
+      }
+    ],
+    "citations": [
+      {
+        "claim": "Try PaperLantern for exhibition notes.",
+        "quote": "Try PaperLantern for exhibition notes.",
+        "url": "https://paper-lantern.test/a/guide",
+        "support": "unsupported",
+        "source_excerpt": "Try PaperLantern for exhibition notes.",
+        "checked_at": "2026-12-12T16:23:20.520071+00:00"
+      }
+    ]
+  }
+]

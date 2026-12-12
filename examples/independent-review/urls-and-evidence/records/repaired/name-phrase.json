@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "name-phrase",
+  "created_at": "2026-12-12T16:18:28+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "name-phrase",
+    "target": {
+      "name": "Bridge",
+      "aliases": [
+        "橋梁"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ],
+      "ambiguous_names": [
+        "Bridge",
+        "橋梁"
+      ]
+    },
+    "cases": [
+      {
+        "id": "test",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I draw a bridge in a map editor?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "test-r1",
+      "case_id": "test",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "run_id": "search",
+  "created_at": "2026-12-12T16:18:27+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "search",
+    "target": {
+      "name": "Oxbow Weave",
+      "aliases": [
+        "oxbow-weave",
+        "彎灣織圖"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "first",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "old cartography river vectorizer"
+      },
+      {
+        "id": "two",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "old cartography river vectorizer"
+      },
+      {
+        "id": "three",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "old cartography river vectorizer"
+      },
+      {
+        "id": "exhausted",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "old cartography river vectorizer"
+      },
+      {
+        "id": "four",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "old cartography river vectorizer"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "first-r1",
+      "case_id": "first",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "two-r1",
+      "case_id": "two",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "three-r1",
+      "case_id": "three",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "exhausted-r1",
+      "case_id": "exhausted",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "four-r1",
+      "case_id": "four",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

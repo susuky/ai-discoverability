@@ -1,0 +1,342 @@
+{
+  "ai": {
+    "actual": {
+      "passed": true,
+      "errors": []
+    },
+    "inline": {
+      "passed": true,
+      "errors": []
+    },
+    "panel": {
+      "passed": true,
+      "errors": []
+    },
+    "late": {
+      "passed": true,
+      "errors": []
+    },
+    "rootonly": {
+      "passed": true,
+      "errors": []
+    },
+    "otherpage": {
+      "passed": true,
+      "errors": []
+    },
+    "onlychecked": {
+      "passed": true,
+      "errors": []
+    },
+    "probe": {
+      "passed": true,
+      "errors": []
+    },
+    "rawchecked": {
+      "passed": true,
+      "errors": []
+    },
+    "similar": {
+      "passed": true,
+      "errors": []
+    },
+    "unlinked": {
+      "passed": true,
+      "errors": []
+    },
+    "prefix": {
+      "passed": true,
+      "errors": []
+    },
+    "explicit": {
+      "passed": true,
+      "errors": []
+    },
+    "two": {
+      "passed": true,
+      "errors": []
+    },
+    "twotail": {
+      "passed": true,
+      "errors": []
+    },
+    "three": {
+      "passed": true,
+      "errors": []
+    },
+    "full": {
+      "passed": true,
+      "errors": []
+    },
+    "mixed": {
+      "passed": true,
+      "errors": []
+    },
+    "unsupported": {
+      "passed": true,
+      "errors": []
+    },
+    "unreviewed": {
+      "passed": true,
+      "errors": []
+    },
+    "branded": {
+      "passed": true,
+      "errors": []
+    },
+    "brandedlate": {
+      "passed": true,
+      "errors": []
+    },
+    "redirect": {
+      "passed": true,
+      "errors": []
+    },
+    "pathcase": {
+      "passed": true,
+      "errors": []
+    },
+    "scheme": {
+      "passed": true,
+      "errors": []
+    },
+    "punct": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "harbor": {
+    "linked": {
+      "passed": true,
+      "errors": []
+    },
+    "root": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "edges": {
+    "provider-probe": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-check": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-source": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-distinct": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-root": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-with-both": {
+      "passed": true,
+      "errors": []
+    },
+    "url-in-label": {
+      "passed": true,
+      "errors": []
+    },
+    "paren": {
+      "passed": true,
+      "errors": []
+    },
+    "bracket": {
+      "passed": true,
+      "errors": []
+    },
+    "semicolon": {
+      "passed": true,
+      "errors": []
+    },
+    "ledot": {
+      "passed": true,
+      "errors": []
+    },
+    "twparen": {
+      "passed": true,
+      "errors": []
+    },
+    "raw-json-url": {
+      "passed": true,
+      "errors": []
+    },
+    "child": {
+      "passed": true,
+      "errors": []
+    },
+    "path-double": {
+      "passed": true,
+      "errors": []
+    },
+    "inline": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "search": {
+    "first": {
+      "passed": true,
+      "errors": []
+    },
+    "two": {
+      "passed": true,
+      "errors": []
+    },
+    "three": {
+      "passed": true,
+      "errors": []
+    },
+    "exhausted": {
+      "passed": true,
+      "errors": []
+    },
+    "four": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "names": {
+    "caps": {
+      "passed": true,
+      "errors": []
+    },
+    "dash": {
+      "passed": true,
+      "errors": []
+    },
+    "alias": {
+      "passed": true,
+      "errors": []
+    },
+    "brand-url": {
+      "passed": true,
+      "errors": []
+    },
+    "unrelated-url": {
+      "passed": true,
+      "errors": []
+    },
+    "word": {
+      "passed": true,
+      "errors": []
+    },
+    "verb": {
+      "passed": true,
+      "errors": []
+    },
+    "zh-word": {
+      "passed": true,
+      "errors": []
+    },
+    "explicit": {
+      "passed": true,
+      "errors": []
+    },
+    "into": {
+      "passed": true,
+      "errors": []
+    },
+    "from": {
+      "passed": true,
+      "errors": []
+    },
+    "zh-product": {
+      "passed": true,
+      "errors": []
+    },
+    "longnoun": {
+      "passed": true,
+      "errors": []
+    },
+    "dash-noalias": {
+      "passed": true,
+      "errors": []
+    },
+    "near": {
+      "passed": true,
+      "errors": []
+    },
+    "phrase": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "http": {
+    "csv": {
+      "passed": true,
+      "errors": []
+    },
+    "absent": {
+      "passed": true,
+      "errors": []
+    },
+    "unlinked": {
+      "passed": true,
+      "errors": []
+    },
+    "wrongpath": {
+      "passed": true,
+      "errors": []
+    },
+    "wrongbody": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenclaim": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenanchor": {
+      "passed": true,
+      "errors": []
+    },
+    "html": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenpassage": {
+      "passed": true,
+      "errors": []
+    },
+    "json": {
+      "passed": true,
+      "errors": []
+    },
+    "text": {
+      "passed": true,
+      "errors": []
+    },
+    "http404": {
+      "passed": true,
+      "errors": []
+    },
+    "base": {
+      "passed": true,
+      "errors": []
+    },
+    "inline-en": {
+      "passed": true,
+      "errors": []
+    },
+    "inline-zh": {
+      "passed": true,
+      "errors": []
+    },
+    "inline-body": {
+      "passed": true,
+      "errors": []
+    },
+    "unicode-href": {
+      "passed": true,
+      "errors": []
+    }
+  }
+}

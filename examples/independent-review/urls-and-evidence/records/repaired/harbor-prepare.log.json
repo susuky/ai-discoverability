@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite harbor.suite.json --output harbor.json --prompts harbor.prompts.md --run-id harbor --provider independent-fixture --model synthetic --surface 'offline replay' --search-mode off --country TW --device desktop --kind ai",
+  "code": 0,
+  "out": "Prepared 2 unobserved trials: harbor.json\n",
+  "err": ""
+}

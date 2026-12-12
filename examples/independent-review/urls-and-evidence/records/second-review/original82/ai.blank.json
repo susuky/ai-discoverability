@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "run_id": "ai",
+  "created_at": "2026-12-12T16:25:18+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "ai",
+    "target": {
+      "name": "Oxbow Weave",
+      "aliases": [
+        "oxbow-weave",
+        "彎灣織圖"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "actual",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "inline",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "panel",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "late",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "rootonly",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "otherpage",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "onlychecked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "probe",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "rawchecked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "similar",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "unlinked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "prefix",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "explicit",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "two",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "twotail",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "three",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "full",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "mixed",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "unsupported",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "unreviewed",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "branded",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Does Oxbow Weave support reading contours?"
+      },
+      {
+        "id": "brandedlate",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Does Oxbow Weave support reading contours?"
+      },
+      {
+        "id": "redirect",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "pathcase",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "scheme",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "punct",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "actual-r1",
+      "case_id": "actual",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "inline-r1",
+      "case_id": "inline",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "panel-r1",
+      "case_id": "panel",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "late-r1",
+      "case_id": "late",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rootonly-r1",
+      "case_id": "rootonly",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "otherpage-r1",
+      "case_id": "otherpage",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "onlychecked-r1",
+      "case_id": "onlychecked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "probe-r1",
+      "case_id": "probe",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rawchecked-r1",
+      "case_id": "rawchecked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "similar-r1",
+      "case_id": "similar",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unlinked-r1",
+      "case_id": "unlinked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "prefix-r1",
+      "case_id": "prefix",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "explicit-r1",
+      "case_id": "explicit",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "two-r1",
+      "case_id": "two",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "twotail-r1",
+      "case_id": "twotail",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "three-r1",
+      "case_id": "three",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "full-r1",
+      "case_id": "full",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "mixed-r1",
+      "case_id": "mixed",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unsupported-r1",
+      "case_id": "unsupported",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unreviewed-r1",
+      "case_id": "unreviewed",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "branded-r1",
+      "case_id": "branded",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "brandedlate-r1",
+      "case_id": "brandedlate",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "redirect-r1",
+      "case_id": "redirect",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pathcase-r1",
+      "case_id": "pathcase",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "scheme-r1",
+      "case_id": "scheme",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "punct-r1",
+      "case_id": "punct",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

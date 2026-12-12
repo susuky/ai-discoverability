@@ -1,0 +1,36 @@
+0 ('prepare', '--suite', 'suite.json', '--run-id', 'independent-observation', '--provider', 'fixture', '--model', 'offline', '--surface', 'test', '--search-mode', 'off', '--country', 'TW', '--device', 'desktop', '--kind', 'ai', '--output', 'run.json') Prepared 26 unobserved trials: run.json
+ 
+0 ('import', '--run', 'run.json', '--capture', 'captures.json') Imported 26 capture(s): run.json
+ 
+0 ('report', 'run.json', '--output', 'report.json', '--markdown', 'report.md') # Discovery observations
+
+Each run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.
+Recommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recom 
+0 ('sources', 'run.json', '--output', 'sources.json', '--markdown', 'sources.md')  
+Counts 26 26
+OK checked-r1 False [False, False, False, False] False unresolved_url
+OK verified-r1 False [False, False, False, False] False unresolved_url
+OK probe-r1 False [False, False, False, False] False unresolved_url
+OK source-probe-r1 False [False, False, False, False] False unresolved_url
+OK valid-envelope-r1 True [True, True, True, True] True confirmed
+OK label-only-r1 False [False, False, False, False] False unresolved_url
+OK actual-href-r1 True [True, True, True, True] True confirmed
+OK parentheses-r1 True [True, True, True, True] True confirmed
+OK paren-inner-r1 True [True, True, True, True] True confirmed
+OK paren-plain-r1 True [True, True, True, True] True confirmed
+OK paren-wrapped-r1 True [True, True, True, True] True confirmed
+OK punct-0-r1 True [True, True, True, True] True confirmed
+OK punct-1-r1 True [True, True, True, True] True confirmed
+OK punct-2-r1 True [True, True, True, True] True confirmed
+OK punct-3-r1 True [True, True, True, True] True confirmed
+OK punct-4-r1 True [True, True, True, True] True confirmed
+FAIL punct-5-r1 True [False, False, False, False] False unresolved_url
+OK punct-6-r1 True [True, True, True, True] True confirmed
+OK slash-dup-r1 False [False, False, False, False] False unresolved_url
+OK slash-same-r1 True [True, True, True, True] True confirmed
+OK dot-simple-r1 True [True, True, True, True] True confirmed
+OK dot-encoded-r1 True [True, True, True, True] True confirmed
+OK dot-escaped-r1 False [False, False, False, False] False unresolved_url
+OK dot-slash-r1 True [True, True, True, True] True confirmed
+OK unreviewed-r1 True [True, True, True, True] None confirmed
+OK unsupported-r1 True [True, True, True, True] False confirmed

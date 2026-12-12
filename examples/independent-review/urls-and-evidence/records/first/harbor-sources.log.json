@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py sources harbor.json --output harbor.sources.json --markdown harbor.sources.md",
+  "code": 0,
+  "out": "",
+  "err": ""
+}

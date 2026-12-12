@@ -1,0 +1,61 @@
+{
+  "id": "inline-body",
+  "expected": [
+    true,
+    true,
+    true,
+    0
+  ],
+  "reference": [
+    true,
+    true,
+    true
+  ],
+  "reference_gets": [
+    {
+      "path": "/geo/second",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<a href=\"data/wrapped.html\">HTML</a></body></html>"
+    },
+    {
+      "path": "/geo/data/wrapped.html",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>河道名稱為<strong>南溪</strong>。</p></body></html>"
+    }
+  ],
+  "reference_text": "可匯出兩條河道HTML",
+  "reference_links": [
+    "http://127.0.0.1:44115/geo/data/wrapped.html"
+  ],
+  "reference_source_text": "河道名稱為南溪。",
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evidence.py http://127.0.0.1:44115/geo/second --claim '可匯出兩條河道' --source data/wrapped.html --evidence '河道名稱為南溪。'",
+  "output": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:44115/geo/second\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"可匯出兩條河道\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:44115/geo/data/wrapped.html\",\n  \"linked\": true,\n  \"document\": {\n    \"final_url\": \"http://127.0.0.1:44115/geo/data/wrapped.html\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"河道名稱為南溪。\",\n    \"found\": true\n  }\n}\n",
+  "err": "",
+  "tool_gets": [
+    {
+      "path": "/geo/second",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<a href=\"data/wrapped.html\">HTML</a></body></html>"
+    },
+    {
+      "path": "/geo/data/wrapped.html",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body><p>河道名稱為<strong>南溪</strong>。</p></body></html>"
+    }
+  ],
+  "actual": [
+    true,
+    true,
+    true,
+    0
+  ],
+  "ok": true
+}

@@ -1,0 +1,359 @@
+[
+  {
+    "id": "csv",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "absent",
+    "expected": [
+      false,
+      true,
+      true,
+      1
+    ],
+    "reference": [
+      false,
+      true,
+      true
+    ],
+    "actual": [
+      false,
+      true,
+      true,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "unlinked",
+    "expected": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "reference": [
+      true,
+      false,
+      null
+    ],
+    "actual": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "wrongpath",
+    "expected": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "reference": [
+      true,
+      false,
+      null
+    ],
+    "actual": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "wrongbody",
+    "expected": [
+      true,
+      true,
+      false,
+      1
+    ],
+    "reference": [
+      true,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      true,
+      false,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "hiddenclaim",
+    "expected": [
+      false,
+      true,
+      true,
+      1
+    ],
+    "reference": [
+      false,
+      true,
+      true
+    ],
+    "actual": [
+      false,
+      true,
+      true,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "hiddenanchor",
+    "expected": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "reference": [
+      true,
+      false,
+      null
+    ],
+    "actual": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "html",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "hiddenpassage",
+    "expected": [
+      true,
+      true,
+      false,
+      1
+    ],
+    "reference": [
+      true,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      true,
+      false,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "id": "json",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "text",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "http404",
+    "expected": [
+      true,
+      true,
+      null,
+      2
+    ],
+    "reference": [
+      true,
+      true,
+      null
+    ],
+    "actual": [
+      true,
+      true,
+      null,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "base",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "inline-en",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "id": "inline-zh",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      false,
+      true,
+      true,
+      1
+    ],
+    "ok": false
+  },
+  {
+    "id": "inline-body",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      false,
+      1
+    ],
+    "ok": false
+  },
+  {
+    "id": "unicode-href",
+    "expected": [
+      true,
+      true,
+      true,
+      0
+    ],
+    "reference": [
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      null,
+      2
+    ],
+    "ok": false
+  }
+]

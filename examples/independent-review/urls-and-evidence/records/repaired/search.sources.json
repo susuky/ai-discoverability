@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "search",
+      "suite_id": "search",
+      "method": {
+        "provider": "independent-fixture",
+        "model": "synthetic",
+        "surface": "offline replay",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Oxbow Weave",
+        "aliases": [
+          "oxbow-weave",
+          "彎灣織圖"
+        ],
+        "urls": [
+          "https://maps.example.org/oxbow/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "first-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "first",
+          "prompt": "old cartography river vectorizer",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "maps.example.org": 1,
+                "index.example.net": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Result 1",
+              "url": "https://maps.example.org/oxbow/guide",
+              "host": "maps.example.org",
+              "target": true
+            },
+            {
+              "rank": 2,
+              "title": "Result 2",
+              "url": "https://index.example.net/oxbow/",
+              "host": "index.example.net",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "two-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "two",
+          "prompt": "old cartography river vectorizer",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "index.example.net": 2
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Result 1",
+              "url": "https://index.example.net/oxbow/",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Result 2",
+              "url": "https://index.example.net/oxbow/x",
+              "host": "index.example.net",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "three-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "three",
+          "prompt": "old cartography river vectorizer",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "index.example.net": 3
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Result 1",
+              "url": "https://index.example.net/oxbow/",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Result 2",
+              "url": "https://index.example.net/oxbow/x",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Result 3",
+              "url": "https://index.example.net/oxbow/y",
+              "host": "index.example.net",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "exhausted-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "exhausted",
+          "prompt": "old cartography river vectorizer",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "index.example.net": 2
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Result 1",
+              "url": "https://index.example.net/oxbow/",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Result 2",
+              "url": "https://index.example.net/oxbow/x",
+              "host": "index.example.net",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "four-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "four",
+          "prompt": "old cartography river vectorizer",
+          "observed_at": "2026-10-07T01:10:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "index.example.net": 3,
+                "maps.example.org": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Result 1",
+              "url": "https://index.example.net/oxbow/",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Result 2",
+              "url": "https://index.example.net/oxbow/x",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Result 3",
+              "url": "https://index.example.net/oxbow/y",
+              "host": "index.example.net",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Result 4",
+              "url": "https://maps.example.org/oxbow/",
+              "host": "maps.example.org",
+              "target": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {
+    "https://index.example.net/oxbow/": [
+      {
+        "run_id": "search",
+        "trial_id": "first-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "two-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "exhausted-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "four-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://index.example.net/oxbow/x": [
+      {
+        "run_id": "search",
+        "trial_id": "two-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "exhausted-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "four-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://index.example.net/oxbow/y": [
+      {
+        "run_id": "search",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "search",
+        "trial_id": "four-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ]
+  }
+}

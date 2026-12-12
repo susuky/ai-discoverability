@@ -1,0 +1,1801 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "independent-observation",
+      "suite_id": "independent-repairs",
+      "method": {
+        "provider": "fixture",
+        "model": "offline",
+        "surface": "test",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "PaperLantern",
+        "aliases": [],
+        "ambiguous_names": [],
+        "urls": [
+          "https://paper-lantern.test/a/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "checked",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "verified-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "verified",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "probe-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "probe",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "source-probe-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "source-probe",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "valid-envelope-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "valid-envelope",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "label-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "label-only",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "actual-href-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "actual-href",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "parentheses-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "parentheses",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide(2027)",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide(2027)",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "paren-inner-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "paren-inner",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/new(v2)/edition(spring)",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/new(v2)/edition(spring)",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "paren-plain-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "paren-plain",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/new(v3)",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/new(v3)",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "paren-wrapped-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "paren-wrapped",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-0-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-0",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-1-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-1",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-2-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-2",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-3-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-3",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-4-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-4",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-5-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-5",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "punct-6-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punct-6",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "slash-dup-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "slash-dup",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "slash-same-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "slash-same",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a//guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a//guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "dot-simple-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "dot-simple",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "dot-encoded-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "dot-encoded",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "建議試用 PaperLantern 記錄展覽。",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "dot-escaped-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "dot-escaped",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "dot-slash-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "dot-slash",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "supported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "unreviewed-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "unreviewed",
+          "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議試用 PaperLantern 記錄展覽。",
+              "quote": "建議試用 PaperLantern 記錄展覽。",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "unreviewed",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "unsupported-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "unsupported",
+          "prompt": "What can I use to record exhibitions and share the notes with a colleague?",
+          "observed_at": "2026-12-12T16:23:20.520071+00:00",
+          "context_group": "fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paper-lantern.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperLantern",
+              "url": "https://paper-lantern.test/a/guide",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "Try PaperLantern for exhibition notes.",
+              "quote": "Try PaperLantern for exhibition notes.",
+              "url": "https://paper-lantern.test/a/guide",
+              "support": "unsupported",
+              "source_excerpt": "Try PaperLantern for exhibition notes.",
+              "checked_at": "2026-12-12T16:23:20.520071+00:00",
+              "host": "paper-lantern.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "PaperLantern": [
+      {
+        "run_id": "independent-observation",
+        "trial_id": "checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "verified-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "probe-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "source-probe-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "valid-envelope-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "label-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "actual-href-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "parentheses-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "paren-inner-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "paren-plain-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "paren-wrapped-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-0-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-2-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-4-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-5-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-6-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "slash-dup-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "slash-same-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-simple-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-encoded-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-escaped-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-slash-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unsupported-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://paper-lantern.test/a/guide": [
+      {
+        "run_id": "independent-observation",
+        "trial_id": "valid-envelope-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "valid-envelope-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "actual-href-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "actual-href-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "paren-wrapped-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "paren-wrapped-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-0-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-0-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-1-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-2-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-2-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-3-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-4-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-4-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-6-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "punct-6-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-simple-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-simple-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-encoded-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-encoded-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-slash-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "dot-slash-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unreviewed-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unsupported-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "independent-observation",
+        "trial_id": "unsupported-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "suite_id": "name-longnoun",
+  "target": {
+    "name": "Bridge",
+    "aliases": [
+      "橋梁"
+    ],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ],
+    "ambiguous_names": [
+      "Bridge",
+      "橋梁"
+    ]
+  },
+  "cases": [
+    {
+      "id": "test",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which Bridge Inspection worksheets can I edit on a phone?"
+    }
+  ]
+}

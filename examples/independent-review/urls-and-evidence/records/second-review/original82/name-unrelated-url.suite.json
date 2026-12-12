@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "suite_id": "name-unrelated-url",
+  "target": {
+    "name": "Oxbow Weave",
+    "aliases": [
+      "oxbow-weave",
+      "彎灣織圖"
+    ],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "test",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Use https://maps.example.org/oxbowtools/ to convert maps."
+    }
+  ]
+}

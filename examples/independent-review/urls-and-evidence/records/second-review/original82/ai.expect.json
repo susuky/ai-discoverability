@@ -1,0 +1,364 @@
+{
+  "actual": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "inline": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "panel": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "late": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "rootonly": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "otherpage": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "onlychecked": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      2
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "probe": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "rawchecked": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "other"
+    ]
+  },
+  "similar": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "other"
+    ]
+  },
+  "unlinked": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "unresolved_name"
+    ]
+  },
+  "prefix": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "other"
+    ]
+  },
+  "explicit": {
+    "present": true,
+    "k3": true,
+    "k5": true,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "two": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "twotail": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "three": {
+    "present": true,
+    "k3": false,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "full": {
+    "present": false,
+    "k3": false,
+    "k5": false,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "mixed": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "unsupported": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      1,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "unreviewed": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      1
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "branded": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": []
+  },
+  "brandedlate": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": []
+  },
+  "redirect": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "pathcase": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "scheme": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "punct": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  }
+}

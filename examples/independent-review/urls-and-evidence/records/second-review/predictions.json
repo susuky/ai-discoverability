@@ -1,0 +1,106 @@
+{
+  "checked-r1": {
+    "correct": false,
+    "support": null
+  },
+  "verified-r1": {
+    "correct": false,
+    "support": null
+  },
+  "probe-r1": {
+    "correct": false,
+    "support": null
+  },
+  "source-probe-r1": {
+    "correct": false,
+    "support": null
+  },
+  "valid-envelope-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "label-only-r1": {
+    "correct": false,
+    "support": null
+  },
+  "actual-href-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "parentheses-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "paren-inner-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "paren-plain-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "paren-wrapped-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-0-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-1-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-2-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-3-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-4-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-5-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "punct-6-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "slash-dup-r1": {
+    "correct": false,
+    "support": null
+  },
+  "slash-same-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "dot-simple-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "dot-encoded-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "dot-escaped-r1": {
+    "correct": false,
+    "support": null
+  },
+  "dot-slash-r1": {
+    "correct": true,
+    "support": "supported"
+  },
+  "unreviewed-r1": {
+    "correct": true,
+    "support": "unreviewed"
+  },
+  "unsupported-r1": {
+    "correct": true,
+    "support": "unsupported"
+  }
+}

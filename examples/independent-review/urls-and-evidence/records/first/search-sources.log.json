@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py sources search.json --output search.sources.json --markdown search.sources.md",
+  "code": 0,
+  "out": "",
+  "err": ""
+}

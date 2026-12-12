@@ -1,0 +1,18 @@
+{
+  "caps": false,
+  "dash": false,
+  "alias": false,
+  "brand-url": false,
+  "unrelated-url": true,
+  "word": true,
+  "verb": true,
+  "zh-word": true,
+  "explicit": false,
+  "into": false,
+  "from": false,
+  "zh-product": false,
+  "longnoun": true,
+  "dash-noalias": false,
+  "near": true,
+  "phrase": true
+}

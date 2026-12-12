@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "suite_id": "name-dash-noalias",
+  "target": {
+    "name": "Oxbow Weave",
+    "aliases": [],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "test",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can Oxbow-Weave import elevation rasters?"
+    }
+  ]
+}

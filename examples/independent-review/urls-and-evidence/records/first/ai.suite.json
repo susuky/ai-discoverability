@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "suite_id": "ai",
+  "target": {
+    "name": "Oxbow Weave",
+    "aliases": [
+      "oxbow-weave",
+      "彎灣織圖"
+    ],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "actual",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "inline",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+    },
+    {
+      "id": "panel",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+    },
+    {
+      "id": "late",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "rootonly",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "otherpage",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "onlychecked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "probe",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "rawchecked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "similar",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "unlinked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "prefix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "explicit",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "two",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "twotail",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "three",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "full",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "mixed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "unsupported",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+    },
+    {
+      "id": "unreviewed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+    },
+    {
+      "id": "branded",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Does Oxbow Weave support reading contours?"
+    },
+    {
+      "id": "brandedlate",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Does Oxbow Weave support reading contours?"
+    },
+    {
+      "id": "redirect",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "pathcase",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "scheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "punct",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+    }
+  ]
+}

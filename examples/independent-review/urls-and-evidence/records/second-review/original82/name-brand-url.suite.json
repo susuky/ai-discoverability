@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "suite_id": "name-brand-url",
+  "target": {
+    "name": "Oxbow Weave",
+    "aliases": [
+      "oxbow-weave",
+      "彎灣織圖"
+    ],
+    "urls": [
+      "https://maps.example.org/oxbow/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "test",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "可以用 https://maps.example.org/oxbow/guide 做圖嗎？"
+    }
+  ]
+}

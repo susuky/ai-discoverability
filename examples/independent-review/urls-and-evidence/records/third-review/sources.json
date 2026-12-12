@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "tide-test",
+      "suite_id": "intertidal-records",
+      "method": {
+        "provider": "Synthetic",
+        "model": "fixture",
+        "surface": "offline",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Tideseam Atlas",
+        "aliases": [
+          "潮縫圖誌"
+        ],
+        "urls": [
+          "https://archipelago.example/tideseam"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "colon-zh-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "colon-zh",
+          "prompt": "想做潮間帶樣帶調查，推薦一款可帶到岸邊的工具。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "cold_session",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 6,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 6
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/shore",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "能繪製藻場樣帶",
+              "quote": "能繪製藻場樣帶",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "supported",
+              "source_excerpt": "藻場樣帶可沿岸繪製。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "可附潮位照片",
+              "quote": "可附潮位照片",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "supported",
+              "source_excerpt": "潮位紀錄可附照片。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "有離線圖層",
+              "quote": "有離線圖層",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "supported",
+              "source_excerpt": "支援離線圖層。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "能自動預測颱風",
+              "quote": "能自動預測颱風",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "unsupported",
+              "source_excerpt": "本工具不提供颱風預報。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "支援聲納圖",
+              "quote": "支援聲納圖",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "unreviewed",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "可匯出標籤",
+              "quote": "可匯出標籤",
+              "url": "https://archipelago.example/tideseam/shore",
+              "support": "unreviewed",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "colon-en-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "colon-en",
+          "prompt": "Which tool can I use to log marine salinity in the field?",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "cold_session",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 4
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/salinity",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "records salinity",
+              "quote": "records salinity",
+              "url": "https://archipelago.example/tideseam/salinity",
+              "support": "supported",
+              "source_excerpt": "Each log includes salt concentration.",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "syncs by satellite",
+              "quote": "syncs by satellite",
+              "url": "https://archipelago.example/tideseam/salinity",
+              "support": "unsupported",
+              "source_excerpt": "Only WiFi synchronization is available.",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "prints waterproof maps",
+              "quote": "prints waterproof maps",
+              "url": "https://archipelago.example/tideseam/salinity",
+              "support": "unsupported",
+              "source_excerpt": "There is no print function.",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "sends daily alerts",
+              "quote": "sends daily alerts",
+              "url": "https://archipelago.example/tideseam/salinity",
+              "support": "unreviewed",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "parentheses-yes-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "parentheses-yes",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上手冊。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/survey(rock)",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/survey(rock)",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "parentheses-no-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "parentheses-no",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上手冊。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/survey(rock)",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/survey(rock)",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "markdown-yes-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "markdown-yes",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上指南。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/guide",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/guide",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "markdown-no-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "markdown-no",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上指南。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/guide",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/guide",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "json-yes-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "json-yes",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上目錄。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/catalogue",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/catalogue",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "json-no-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "json-no",
+          "prompt": "Tideseam Atlas 支援礁岸樣帶嗎？請附上目錄。",
+          "observed_at": "2026-12-12T16:32:00+00:00",
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "archipelago.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tideseam Atlas",
+              "rank": 1,
+              "quote": "Tideseam Atlas",
+              "url": "https://archipelago.example/tideseam/catalogue",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援礁岸樣帶",
+              "quote": "支援礁岸樣帶",
+              "url": "https://archipelago.example/tideseam/catalogue",
+              "support": "supported",
+              "source_excerpt": "可繪製礁岸樣帶。",
+              "checked_at": "2026-12-12T16:32:00+00:00",
+              "host": "archipelago.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Tideseam Atlas": [
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "parentheses-yes-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "parentheses-no-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "markdown-yes-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "markdown-no-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "json-yes-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "json-no-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://archipelago.example/tideseam/shore": [
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-zh-r1",
+        "role": "citations",
+        "entry": 6
+      }
+    ],
+    "https://archipelago.example/tideseam/salinity": [
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "tide-test",
+        "trial_id": "colon-en-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ]
+  }
+}

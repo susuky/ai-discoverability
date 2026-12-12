@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite name-near.suite.json --output name-near.json --prompts name-near.prompts.md --run-id name-near --provider independent-fixture --model synthetic --surface 'offline replay' --search-mode off --country TW --device desktop --kind ai",
+  "code": 0,
+  "out": "Prepared 1 unobserved trials: name-near.json\n",
+  "err": ""
+}

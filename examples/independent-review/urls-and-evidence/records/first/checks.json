@@ -1,0 +1,2025 @@
+{
+  "ai": {
+    "actual": {
+      "passed": true,
+      "errors": []
+    },
+    "inline": {
+      "passed": true,
+      "errors": []
+    },
+    "panel": {
+      "passed": true,
+      "errors": []
+    },
+    "late": {
+      "passed": true,
+      "errors": []
+    },
+    "rootonly": {
+      "passed": true,
+      "errors": []
+    },
+    "otherpage": {
+      "passed": true,
+      "errors": []
+    },
+    "onlychecked": {
+      "passed": true,
+      "errors": []
+    },
+    "probe": {
+      "passed": true,
+      "errors": []
+    },
+    "rawchecked": {
+      "passed": true,
+      "errors": []
+    },
+    "similar": {
+      "passed": true,
+      "errors": []
+    },
+    "unlinked": {
+      "passed": true,
+      "errors": []
+    },
+    "prefix": {
+      "passed": true,
+      "errors": []
+    },
+    "explicit": {
+      "passed": true,
+      "errors": []
+    },
+    "two": {
+      "passed": true,
+      "errors": []
+    },
+    "twotail": {
+      "passed": true,
+      "errors": []
+    },
+    "three": {
+      "passed": true,
+      "errors": []
+    },
+    "full": {
+      "passed": true,
+      "errors": []
+    },
+    "mixed": {
+      "passed": true,
+      "errors": []
+    },
+    "unsupported": {
+      "passed": true,
+      "errors": []
+    },
+    "unreviewed": {
+      "passed": true,
+      "errors": []
+    },
+    "branded": {
+      "passed": true,
+      "errors": []
+    },
+    "brandedlate": {
+      "passed": true,
+      "errors": []
+    },
+    "redirect": {
+      "passed": true,
+      "errors": []
+    },
+    "pathcase": {
+      "passed": true,
+      "errors": []
+    },
+    "scheme": {
+      "passed": true,
+      "errors": []
+    },
+    "punct": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "harbor": {
+    "linked": {
+      "passed": true,
+      "errors": []
+    },
+    "root": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "edges": {
+    "provider-probe": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| provider-probe / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| provider-probe / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| provider-probe / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| provider-probe / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "provider-check": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| provider-check / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| provider-check / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| provider-check / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| provider-check / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "provider-source": {
+      "passed": true,
+      "errors": []
+    },
+    "provider-distinct": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| provider-distinct / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| provider-distinct / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| provider-distinct / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| provider-distinct / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "provider-root": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| provider-root / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| provider-root / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| provider-root / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| provider-root / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "provider-with-both": {
+      "passed": true,
+      "errors": []
+    },
+    "url-in-label": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| url-in-label / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| url-in-label / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| url-in-label / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| url-in-label / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "paren": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "cited",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "supported",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "counts",
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "actual": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [],
+          "actual": [
+            1
+          ]
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| paren / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| paren / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| paren / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |",
+          "actual": "| paren / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |"
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "bracket": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "cited",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "supported",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "counts",
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "actual": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [],
+          "actual": [
+            1
+          ]
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| bracket / cold_session | zh-TW | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| bracket / cold_session | zh-TW | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| bracket / cold_session / zh-TW / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |",
+          "actual": "| bracket / cold_session / zh-TW / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |"
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "semicolon": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "cited",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "supported",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "counts",
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "actual": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [],
+          "actual": [
+            1
+          ]
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| semicolon / cold_session | zh-TW | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| semicolon / cold_session | zh-TW | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| semicolon / cold_session / zh-TW / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |",
+          "actual": "| semicolon / cold_session / zh-TW / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |"
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "ledot": {
+      "passed": true,
+      "errors": []
+    },
+    "twparen": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "cited",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "supported",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "counts",
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "actual": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [],
+          "actual": [
+            1
+          ]
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| twparen / cold_session | zh-TW | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| twparen / cold_session | zh-TW | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| twparen / cold_session / zh-TW / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |",
+          "actual": "| twparen / cold_session / zh-TW / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |"
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "confirmed",
+          "actual": "unresolved_url"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "raw-json-url": {
+      "passed": true,
+      "errors": []
+    },
+    "child": {
+      "passed": true,
+      "errors": []
+    },
+    "path-double": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "recommended",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "cited",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "supported",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "counts",
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "field": "unresolved_citations",
+          "expected": [
+            1
+          ],
+          "actual": []
+        },
+        {
+          "field": "metrics",
+          "expected": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          },
+          "actual": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_precision": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "citation_review_coverage": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            }
+          }
+        },
+        {
+          "field": "report.md rec",
+          "expected": "| path-double / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |",
+          "actual": "| path-double / cold_session | en | task | 1 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid) |"
+        },
+        {
+          "field": "report.md citation",
+          "expected": "| path-double / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |",
+          "actual": "| path-double / cold_session / en / task | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1 / 0 / 0 |"
+        },
+        {
+          "field": "report.md unresolved",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "recommendations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "recommendations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "recommendations[1].repeated",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].identity",
+          "expected": "unresolved_url",
+          "actual": "confirmed"
+        },
+        {
+          "field": "citations[1].target",
+          "expected": false,
+          "actual": true
+        },
+        {
+          "field": "citations[1].md",
+          "expected": true,
+          "actual": false
+        },
+        {
+          "field": "citations[1].repeated",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "inline": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "search": {
+    "first": {
+      "passed": true,
+      "errors": []
+    },
+    "two": {
+      "passed": true,
+      "errors": []
+    },
+    "three": {
+      "passed": true,
+      "errors": []
+    },
+    "exhausted": {
+      "passed": true,
+      "errors": []
+    },
+    "four": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "names": {
+    "caps": {
+      "passed": true,
+      "errors": []
+    },
+    "dash": {
+      "passed": true,
+      "errors": []
+    },
+    "alias": {
+      "passed": true,
+      "errors": []
+    },
+    "brand-url": {
+      "passed": true,
+      "errors": []
+    },
+    "unrelated-url": {
+      "passed": true,
+      "errors": []
+    },
+    "word": {
+      "passed": true,
+      "errors": []
+    },
+    "verb": {
+      "passed": true,
+      "errors": []
+    },
+    "zh-word": {
+      "passed": true,
+      "errors": []
+    },
+    "explicit": {
+      "passed": true,
+      "errors": []
+    },
+    "into": {
+      "passed": true,
+      "errors": []
+    },
+    "from": {
+      "passed": true,
+      "errors": []
+    },
+    "zh-product": {
+      "passed": true,
+      "errors": []
+    },
+    "longnoun": {
+      "passed": true,
+      "errors": []
+    },
+    "dash-noalias": {
+      "passed": true,
+      "errors": []
+    },
+    "near": {
+      "passed": true,
+      "errors": []
+    },
+    "phrase": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "http": {
+    "csv": {
+      "passed": true,
+      "errors": []
+    },
+    "absent": {
+      "passed": true,
+      "errors": []
+    },
+    "unlinked": {
+      "passed": true,
+      "errors": []
+    },
+    "wrongpath": {
+      "passed": true,
+      "errors": []
+    },
+    "wrongbody": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenclaim": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenanchor": {
+      "passed": true,
+      "errors": []
+    },
+    "html": {
+      "passed": true,
+      "errors": []
+    },
+    "hiddenpassage": {
+      "passed": true,
+      "errors": []
+    },
+    "json": {
+      "passed": true,
+      "errors": []
+    },
+    "text": {
+      "passed": true,
+      "errors": []
+    },
+    "http404": {
+      "passed": true,
+      "errors": []
+    },
+    "base": {
+      "passed": true,
+      "errors": []
+    },
+    "inline-en": {
+      "passed": true,
+      "errors": []
+    },
+    "inline-zh": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "CLI output",
+          "expected": [
+            true,
+            true,
+            true,
+            0
+          ],
+          "actual": [
+            false,
+            true,
+            true,
+            1
+          ]
+        },
+        {
+          "field": "GETs, destination and output",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "inline-body": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "CLI output",
+          "expected": [
+            true,
+            true,
+            true,
+            0
+          ],
+          "actual": [
+            true,
+            true,
+            false,
+            1
+          ]
+        },
+        {
+          "field": "GETs, destination and output",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    },
+    "unicode-href": {
+      "passed": false,
+      "errors": [
+        {
+          "field": "CLI output",
+          "expected": [
+            true,
+            true,
+            true,
+            0
+          ],
+          "actual": [
+            true,
+            true,
+            null,
+            2
+          ]
+        },
+        {
+          "field": "GETs, destination and output",
+          "expected": true,
+          "actual": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "args": [
+    "/home/nvidia/ping/webcodex/.venv/bin/python3",
+    "-B",
+    "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evidence.py",
+    "http://127.0.0.1:43007/exhibition/",
+    "--claim",
+    "支援繁中排版示例",
+    "--source",
+    "作品集/開幕(新版).html?主題=插畫#續篇",
+    "--evidence",
+    "精準繁中比對"
+  ],
+  "expected": 1,
+  "actual": 1,
+  "requests": [
+    {
+      "raw": "/exhibition/",
+      "decoded": "/exhibition/"
+    }
+  ],
+  "stdout": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:43007/exhibition/\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"支援繁中排版示例\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:43007/exhibition/作品集/開幕(新版).html?主題=插畫#續篇\",\n  \"linked\": false,\n  \"document\": null\n}\n",
+  "stderr": ""
+}

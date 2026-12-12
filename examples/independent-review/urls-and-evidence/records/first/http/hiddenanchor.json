@@ -1,0 +1,45 @@
+{
+  "id": "hiddenanchor",
+  "expected": [
+    true,
+    false,
+    null,
+    1
+  ],
+  "reference": [
+    true,
+    false,
+    null
+  ],
+  "reference_gets": [
+    {
+      "path": "/geo/hidden-link",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<div hidden><a href=\"data/river.csv\">查看河道資料</a></div></body></html>"
+    }
+  ],
+  "reference_text": "可匯出兩條河道",
+  "reference_links": [],
+  "reference_source_text": null,
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evidence.py http://127.0.0.1:41799/geo/hidden-link --claim '可匯出兩條河道' --source data/river.csv --evidence 'B,南溪'",
+  "output": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:41799/geo/hidden-link\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"可匯出兩條河道\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:41799/geo/data/river.csv\",\n  \"linked\": false,\n  \"document\": null\n}\n",
+  "err": "",
+  "tool_gets": [
+    {
+      "path": "/geo/hidden-link",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<div hidden><a href=\"data/river.csv\">查看河道資料</a></div></body></html>"
+    }
+  ],
+  "actual": [
+    true,
+    false,
+    null,
+    1
+  ],
+  "ok": true
+}

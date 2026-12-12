@@ -1,0 +1,32 @@
+{
+  "linked": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "root": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "target"
+    ]
+  }
+}

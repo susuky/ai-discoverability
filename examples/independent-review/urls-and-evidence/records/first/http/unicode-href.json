@@ -1,0 +1,54 @@
+{
+  "id": "unicode-href",
+  "expected": [
+    true,
+    true,
+    true,
+    0
+  ],
+  "reference": [
+    true,
+    true,
+    true
+  ],
+  "reference_gets": [
+    {
+      "path": "/geo/utf",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<a href=\"data/河道.csv\">查看</a></body></html>"
+    },
+    {
+      "path": "/geo/data/%E6%B2%B3%E9%81%93.csv",
+      "status": 200,
+      "agent": "Python-urllib/3.12",
+      "content_type": "text/csv",
+      "body": "編號,名稱\nA,溪頭\nB,南溪\n"
+    }
+  ],
+  "reference_text": "可匯出兩條河道查看",
+  "reference_links": [
+    "http://127.0.0.1:41799/geo/data/河道.csv"
+  ],
+  "reference_source_text": "編號,名稱\nA,溪頭\nB,南溪\n",
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evidence.py http://127.0.0.1:41799/geo/utf --claim '可匯出兩條河道' --source 'data/河道.csv' --evidence 'B,南溪'",
+  "output": "{\n  \"entry\": {\n    \"final_url\": \"http://127.0.0.1:41799/geo/utf\",\n    \"status\": 200,\n    \"error\": null,\n    \"truncated\": false,\n    \"phrase\": \"可匯出兩條河道\",\n    \"found\": true\n  },\n  \"source\": \"http://127.0.0.1:41799/geo/data/河道.csv\",\n  \"linked\": true,\n  \"document\": {\n    \"final_url\": \"http://127.0.0.1:41799/geo/data/河道.csv\",\n    \"status\": null,\n    \"error\": \"'ascii' codec can't encode characters in position 14-15: ordinal not in range(128)\",\n    \"truncated\": false,\n    \"phrase\": \"B,南溪\",\n    \"found\": null\n  }\n}\n",
+  "err": "",
+  "tool_gets": [
+    {
+      "path": "/geo/utf",
+      "status": 200,
+      "agent": "AI-Discoverability-Audit/0.2",
+      "content_type": "text/html",
+      "body": "<!doctype html><html lang=\"zh-TW\"><head><meta charset=\"utf-8\"></head><body>可匯出兩條河道<a href=\"data/河道.csv\">查看</a></body></html>"
+    }
+  ],
+  "actual": [
+    true,
+    true,
+    null,
+    2
+  ],
+  "ok": false
+}

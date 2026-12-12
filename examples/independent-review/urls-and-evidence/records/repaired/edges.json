@@ -1,0 +1,803 @@
+{
+  "schema_version": 1,
+  "run_id": "edges",
+  "created_at": "2026-12-12T16:18:28+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "edges",
+    "target": {
+      "name": "Oxbow Weave",
+      "aliases": [
+        "oxbow-weave",
+        "彎灣織圖"
+      ],
+      "urls": [
+        "https://maps.example.org/oxbow/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "provider-probe",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "provider-check",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "provider-source",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "provider-distinct",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "provider-root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "provider-with-both",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "url-in-label",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "paren",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "bracket",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "semicolon",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "ledot",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "twparen",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？"
+      },
+      {
+        "id": "raw-json-url",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "child",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "path-double",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      },
+      {
+        "id": "inline",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "independent-fixture",
+    "model": "synthetic",
+    "surface": "offline replay",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "provider-probe-r1",
+      "case_id": "provider-probe",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours.\", \"probe\": {\"verificationUrl\": \"https://maps.example.org/oxbow/guide\"}}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-probe",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-check-r1",
+      "case_id": "provider-check",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours.\", \"checked_url\": \"https://maps.example.org/oxbow/guide\"}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-check",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-source-r1",
+      "case_id": "provider-source",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours.\", \"source_groups\": [{\"marker\": 1, \"urls\": [\"https://maps.example.org/oxbow/guide\"]}]}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-source",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-distinct-r1",
+      "case_id": "provider-distinct",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours.\", \"url\": \"https://index.example.net/oxbow/\", \"verificationUrl\": \"https://maps.example.org/oxbow/guide\"}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-distinct",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-root-r1",
+      "case_id": "provider-root",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours.\", \"url\": \"https://maps.example.org/oxbow/\", \"verificationUrl\": \"https://maps.example.org/oxbow/guide\"}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-root",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-with-both-r1",
+      "case_id": "provider-with-both",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours. https://maps.example.org/oxbow/guide\", \"verificationUrl\": \"https://maps.example.org/oxbow/guide\"}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "provider-with-both",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "url-in-label-r1",
+      "case_id": "url-in-label",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Oxbow Weave. Reads contours. [https://maps.example.org/oxbow/guide](https://index.example.net/oxbow/)",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "url-in-label",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "paren-r1",
+      "case_id": "paren",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Oxbow Weave. Reads contours. [v2](https://maps.example.org/oxbow/guide_(v2))",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "paren",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide_(v2)",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide_(v2)",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "bracket-r1",
+      "case_id": "bracket",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+      "raw_response": "推薦彎灣織圖，可讀取等高線。詳見《https://maps.example.org/oxbow/guide》的範例。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "bracket",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "彎灣織圖",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "彎灣織圖"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "可讀取等高線",
+          "quote": "可讀取等高線",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "semicolon-r1",
+      "case_id": "semicolon",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+      "raw_response": "推薦彎灣織圖，可讀取等高線。指南：https://maps.example.org/oxbow/guide；效果不錯。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "semicolon",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "彎灣織圖",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "彎灣織圖"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "可讀取等高線",
+          "quote": "可讀取等高線",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "ledot-r1",
+      "case_id": "ledot",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+      "raw_response": "推薦彎灣織圖，可讀取等高線。指南：https://maps.example.org/oxbow/guide。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "ledot",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "彎灣織圖",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "彎灣織圖"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "可讀取等高線",
+          "quote": "可讀取等高線",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "twparen-r1",
+      "case_id": "twparen",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "我有幾張舊河道手繪圖，想轉成可修改的圖層，推薦用哪些工具？",
+      "raw_response": "推薦彎灣織圖，可讀取等高線。（https://maps.example.org/oxbow/guide）與其他資料。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "twparen",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "彎灣織圖",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "彎灣織圖"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "可讀取等高線",
+          "quote": "可讀取等高線",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "raw-json-url-r1",
+      "case_id": "raw-json-url",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "{\"text\": \"Use Oxbow Weave. Reads contours. https://maps.example.org/oxbow/guide\"}",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "raw-json-url",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "child-r1",
+      "case_id": "child",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Oxbow Weave. Reads contours. https://maps.example.org/oxbow/guide/",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "child",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "path-double-r1",
+      "case_id": "path-double",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Oxbow Weave. Reads contours. https://maps.example.org/oxbow//guide",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "path-double",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "trial_id": "inline-r1",
+      "case_id": "inline",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-10-07T01:10:00+00:00",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?",
+      "raw_response": "Use Oxbow Weave. Reads contours.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Independent synthetic test fixture",
+      "context": {
+        "group": "inline",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [
+        {
+          "url": "https://maps.example.org/oxbow/guide"
+        }
+      ],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Oxbow Weave",
+          "url": "https://maps.example.org/oxbow/guide",
+          "quote": "Oxbow Weave"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Reads contours",
+          "quote": "Reads contours",
+          "url": "https://maps.example.org/oxbow/guide",
+          "support": "supported",
+          "source_excerpt": "Reads contours / 可讀取等高線",
+          "checked_at": "2026-10-07T01:10:00+00:00"
+        }
+      ]
+    }
+  ]
+}

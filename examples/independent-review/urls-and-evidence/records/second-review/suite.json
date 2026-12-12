@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "suite_id": "independent-repairs",
+  "target": {
+    "name": "PaperLantern",
+    "aliases": [],
+    "ambiguous_names": [],
+    "urls": [
+      "https://paper-lantern.test/a/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "checked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "verified",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "probe",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "source-probe",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "valid-envelope",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "label-only",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "actual-href",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "parentheses",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "paren-inner",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "paren-plain",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "paren-wrapped",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "punct-0",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-1",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-2",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-3",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-4",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-5",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "punct-6",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "slash-dup",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "slash-same",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "dot-simple",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "dot-encoded",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "dot-escaped",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "dot-slash",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    },
+    {
+      "id": "unreviewed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼記錄完整展覽場次，再將筆記移交同事？"
+    },
+    {
+      "id": "unsupported",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What can I use to record exhibitions and share the notes with a colleague?"
+    }
+  ]
+}

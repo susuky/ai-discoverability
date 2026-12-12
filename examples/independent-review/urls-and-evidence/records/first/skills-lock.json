@@ -1,0 +1,10 @@
+{
+  "skills": {
+    "ai-discoverability": {
+      "computedHash": "a52997647702be107dcace8299151ec056f9f58f584f99a02f24739a47b3d02d",
+      "source": "../../candidate-skill",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "trial_id": "first-r1",
+    "status": "observed",
+    "observed_at": "2026-10-07T01:10:00+00:00",
+    "prompt": "old cartography river vectorizer",
+    "raw_response": "https://maps.example.org/oxbow/guide\nhttps://index.example.net/oxbow/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Independent synthetic test fixture",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Result 1",
+        "url": "https://maps.example.org/oxbow/guide"
+      },
+      {
+        "rank": 2,
+        "title": "Result 2",
+        "url": "https://index.example.net/oxbow/"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "two-r1",
+    "status": "observed",
+    "observed_at": "2026-10-07T01:10:00+00:00",
+    "prompt": "old cartography river vectorizer",
+    "raw_response": "https://index.example.net/oxbow/\nhttps://index.example.net/oxbow/x",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Independent synthetic test fixture",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Result 1",
+        "url": "https://index.example.net/oxbow/"
+      },
+      {
+        "rank": 2,
+        "title": "Result 2",
+        "url": "https://index.example.net/oxbow/x"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "three-r1",
+    "status": "observed",
+    "observed_at": "2026-10-07T01:10:00+00:00",
+    "prompt": "old cartography river vectorizer",
+    "raw_response": "https://index.example.net/oxbow/\nhttps://index.example.net/oxbow/x\nhttps://index.example.net/oxbow/y",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Independent synthetic test fixture",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Result 1",
+        "url": "https://index.example.net/oxbow/"
+      },
+      {
+        "rank": 2,
+        "title": "Result 2",
+        "url": "https://index.example.net/oxbow/x"
+      },
+      {
+        "rank": 3,
+        "title": "Result 3",
+        "url": "https://index.example.net/oxbow/y"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "exhausted-r1",
+    "status": "observed",
+    "observed_at": "2026-10-07T01:10:00+00:00",
+    "prompt": "old cartography river vectorizer",
+    "raw_response": "https://index.example.net/oxbow/\nhttps://index.example.net/oxbow/x",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Independent synthetic test fixture",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Result 1",
+        "url": "https://index.example.net/oxbow/"
+      },
+      {
+        "rank": 2,
+        "title": "Result 2",
+        "url": "https://index.example.net/oxbow/x"
+      }
+    ],
+    "results_exhausted": true
+  },
+  {
+    "trial_id": "four-r1",
+    "status": "observed",
+    "observed_at": "2026-10-07T01:10:00+00:00",
+    "prompt": "old cartography river vectorizer",
+    "raw_response": "https://index.example.net/oxbow/\nhttps://index.example.net/oxbow/x\nhttps://index.example.net/oxbow/y\nhttps://maps.example.org/oxbow/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Independent synthetic test fixture",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Result 1",
+        "url": "https://index.example.net/oxbow/"
+      },
+      {
+        "rank": 2,
+        "title": "Result 2",
+        "url": "https://index.example.net/oxbow/x"
+      },
+      {
+        "rank": 3,
+        "title": "Result 3",
+        "url": "https://index.example.net/oxbow/y"
+      },
+      {
+        "rank": 4,
+        "title": "Result 4",
+        "url": "https://maps.example.org/oxbow/"
+      }
+    ],
+    "results_exhausted": false
+  }
+]

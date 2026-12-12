@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "suite_id": "harbor",
+  "target": {
+    "name": "Harbor Kit",
+    "urls": [
+      "https://dock.example.com/harbor/"
+    ],
+    "aliases": [
+      "harbor-kit"
+    ]
+  },
+  "cases": [
+    {
+      "id": "linked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    },
+    {
+      "id": "root",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools would you pick for converting old river maps to editable layers?"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py import --run search.json --capture search.captures.json",
+  "code": 0,
+  "out": "Imported 5 capture(s): search.json\n",
+  "err": ""
+}

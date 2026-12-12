@@ -1,0 +1,238 @@
+{
+  "provider-probe": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "provider-check": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "provider-source": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "provider-distinct": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "provider-root": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "provider-with-both": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "url-in-label": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "paren": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "bracket": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "semicolon": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "ledot": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "twparen": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "raw-json-url": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "child": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  },
+  "path-double": {
+    "present": false,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": [
+      1
+    ],
+    "rec_identity": [
+      "unresolved_url"
+    ]
+  },
+  "inline": {
+    "present": true,
+    "k3": null,
+    "k5": null,
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "unresolved": [],
+    "rec_identity": [
+      "target"
+    ]
+  }
+}

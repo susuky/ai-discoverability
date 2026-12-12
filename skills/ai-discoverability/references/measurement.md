@@ -58,7 +58,7 @@ A different product or existing natural prompt uses the same JSON schema:
 }
 ```
 
-Preserve an existing prompt verbatim in its own suite. The CLI flags explicit target URLs, GitHub or GitLab owner/repository paths, distinctive names and aliases in non-brand prompts. Single English words are ambiguous in prose by default. “Price the scope of work” and “Which active recall app works offline?” are valid tasks. “Does Scope export PDFs?” and “請比較 Recall 和 Anki 的 CSV 匯入。” identify a product. Freeze `target.ambiguous_names` to identify ordinary names or aliases in any language. Use an empty list for a distinctive brand such as Loomlet. Read each overlap in context before fielding it, especially sentence-initial names or translations. URLs match the configured scheme/host and exact path or its descendants, with a path boundary; query strings and fragments do not affect the match. Original URLs remain unchanged in the evidence.
+Preserve an existing prompt verbatim in its own suite. The CLI flags explicit target URLs, GitHub or GitLab owner/repository paths, distinctive names and aliases in non-brand prompts. Single English words are ambiguous in prose by default. “Price the scope of work” and “Which active recall app works offline?” are valid tasks. “Does Scope export PDFs?” and “請比較 Recall 和 Anki 的 CSV 匯入。” identify a product. Freeze `target.ambiguous_names` to identify ordinary names or aliases in any language. Use an empty list for a distinctive brand such as Loomlet. Before fielding, read each overlap in context. A named transfer destination such as “import a proposal into Scope” or “從 Recall 匯出卡片” identifies the product. Longer noun phrases such as “Scope of Work templates” and “Recall Practice worksheets” can describe an ordinary task. Keep an explicitly named product in the branded group. URLs match the configured scheme/host and exact path or its descendants, with a path boundary; query strings and fragments do not affect the match. Original URLs remain unchanged in the evidence.
 
 ## Import real observations
 
@@ -138,7 +138,7 @@ Record one citation judgment per quoted claim and source URL. A source used for 
 }
 ```
 
-These objects illustrate the format. Substitute actual answer text, sources and times. `support` is `supported`, `unsupported` or `unreviewed`. A reviewed judgment retains the source excerpt and check time. If the cited directory links to a file containing the evidence, keep the directory in `url` and record the file in `checked_url`. Only the cited URL enters the counts. Keep unresolved citation URLs and the retrieval outcome in notes, with support unreviewed. Once the recommendation and citation lists cover the complete answer, set `assessment_complete: true`. A complete answer with no recommendation uses an empty list and is an observed miss.
+These objects illustrate the format. Substitute actual answer text, sources and times. `support` is `supported`, `unsupported` or `unreviewed`. A reviewed judgment retains the source excerpt and check time. If the cited directory links to a file containing the evidence, keep the directory in `url` and record the file in `checked_url`. A confirmed target citation uses the same scheme, host and path found in the answer text, inline links or source panel. A link to a product root leaves an annotation for its guide unresolved. Later verification links, including `checked_url` or `verificationUrl`, stay separate from `citations[].url`. Preserve the original annotation. The report lists one-based `unresolved_citations` and the source index shows `identity: unresolved_url` and `target: false`. Those entries contribute no official hit or claim to either denominator. An observed citation whose source could not be assessed counts as unreviewed. Use unsupported when a reviewed passage fails to support the claim. Once the recommendation and citation lists cover the complete answer, set `assessment_complete: true`. A complete answer with no recommendation uses an empty list and is an observed miss.
 
 ### Search results
 
@@ -203,7 +203,7 @@ The report provides complete-answer rates separately for each collection label, 
 | Recommendation presence (`target_recommended`) | Answers recommending the target, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
 | Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed non-brand answers establishing a hit, fully ordered or ranked through the cutoff, grouped by collection, context class, language and stratum |
 | Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Same ordering rule for category/task answers with a fresh session, no supplied target, explicit `private_context: false`, and memory/custom instructions off or not applicable |
-| Target-citing answer incidence (`target_cited`) | Answers containing at least one target URL citation | Complete, assessed answers in the reported group |
+| Target-citing answer incidence (`target_cited`) | Answers containing at least one confirmed target URL citation | Complete, assessed answers in the reported group |
 | Supported-citation answer incidence (`supported_citation`) | Answers containing at least one supported target citation | Answers with a known outcome: supported target citation, only unsupported target citations, or no target citation |
 | Citation precision (`citation_precision`) | Supported target citation/claim judgments | Supported + unsupported target citation/claim judgments |
 | Citation review coverage (`citation_review_coverage`) | Supported + unsupported target citation/claim judgments | All target citation/claim judgments, including unreviewed |
@@ -211,7 +211,7 @@ The report provides complete-answer rates separately for each collection label, 
 
 A target citation awaiting source review leaves the answer-incidence outcome unknown unless another target citation is already supported. The full citation list retains each judgment. Brand prompts appear in their own stratum and never enter non-brand recommendation rates.
 
-The branded `official_destination` field records whether a recommendation or citation identified an official URL. Check actual installation and use separately.
+The branded `official_destination` field records whether a recommendation or citation identified a confirmed official URL. Check actual installation and use separately.
 
 The report also gives raw supported, unsupported and unreviewed target-citation counts. One supported claim and nine unsupported claims produce 10% citation precision and 100% review coverage. That answer still has a supported-citation incidence of 1/1. One supported, one unsupported and one unreviewed claim produce 50% precision with 2/3 review coverage. If the user requires 90% citation quality, check for at least 90% precision, 100% review coverage and a nonzero reviewed denominator.
 

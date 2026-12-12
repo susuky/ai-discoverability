@@ -1,0 +1,22 @@
+{
+  "first": [
+    true,
+    true
+  ],
+  "two": [
+    null,
+    null
+  ],
+  "three": [
+    false,
+    null
+  ],
+  "exhausted": [
+    false,
+    false
+  ],
+  "four": [
+    false,
+    true
+  ]
+}

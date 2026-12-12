@@ -1,0 +1,6 @@
+{
+  "cmd": "python3 -B .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite name-zh-product.suite.json --output name-zh-product.json --prompts name-zh-product.prompts.md --run-id name-zh-product --provider independent-fixture --model synthetic --surface 'offline replay' --search-mode off --country TW --device desktop --kind ai",
+  "code": 2,
+  "out": "",
+  "err": "error: target leaked into non-brand prompt: test\n"
+}
