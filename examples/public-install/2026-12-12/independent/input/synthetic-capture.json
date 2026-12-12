@@ -1,0 +1,242 @@
+[
+  {
+    "trial_id": "prefix-en-r1",
+    "prompt": "Which tools would you pick to record bird calls and tag short clips? Rank three, then mention two more.",
+    "status": "observed",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Invented offline fixture. Times, products, URLs and passages are fictional.",
+    "context": {
+      "group": "synthetic",
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Dunnock",
+        "url": null,
+        "quote": "Dunnock",
+        "rank": 1
+      },
+      {
+        "name": "Bunting",
+        "url": null,
+        "quote": "Bunting",
+        "rank": 2
+      },
+      {
+        "name": "Swift",
+        "url": null,
+        "quote": "Swift",
+        "rank": 3
+      },
+      {
+        "name": "Oriole Deck",
+        "url": "https://oriole.example/deck/",
+        "quote": "Oriole Deck"
+      },
+      {
+        "name": "Redwing",
+        "url": null,
+        "quote": "Redwing"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://oriole.example/deck/",
+        "claim": "It labels clips offline.",
+        "quote": "It labels clips offline.",
+        "support": "unreviewed"
+      }
+    ],
+    "raw_response": "In order: 1. Dunnock, 2. Bunting, 3. Swift. Also worth a look, in no order: Oriole Deck (https://oriole.example/deck/) and Redwing. It labels clips offline.",
+    "ranked_prefix": 3
+  },
+  {
+    "trial_id": "mention-en-r1",
+    "prompt": "What can I use to mark the start of a bird call while walking?",
+    "status": "observed",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Invented offline fixture. Times, products, URLs and passages are fictional.",
+    "context": {
+      "group": "synthetic",
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Oriole Deck",
+        "url": null,
+        "quote": "Oriole Deck"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://press.example/walk",
+        "claim": "It bookmarks the current position.",
+        "quote": "It bookmarks the current position.",
+        "support": "unreviewed"
+      },
+      {
+        "url": "https://oriole.example/deck/start",
+        "claim": "It bookmarks the current position.",
+        "quote": "It bookmarks the current position.",
+        "support": "supported",
+        "source_excerpt": "Place a marker at the playhead.",
+        "checked_at": "2026-12-12T08:01:00Z"
+      }
+    ],
+    "raw_response": "Try Oriole Deck. See this field journal: https://press.example/walk. It bookmarks the current position."
+  },
+  {
+    "trial_id": "zh-first-r1",
+    "prompt": "我想在野外紀錄鳥鳴並匯出時間軸，最推薦哪個工具？再給我一個備選。",
+    "status": "observed",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Invented offline fixture. Times, products, URLs and passages are fictional.",
+    "context": {
+      "group": "synthetic",
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://oriole.example/deck/zh?from=panel#export"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "晨鶯卡",
+        "url": "https://oriole.example/deck/zh",
+        "quote": "晨鶯卡",
+        "rank": 1
+      },
+      {
+        "name": "野鳥筆記",
+        "url": null,
+        "quote": "野鳥筆記"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://oriole.example/deck/zh",
+        "claim": "支援匯出時間軸",
+        "quote": "支援匯出時間軸",
+        "support": "supported",
+        "source_excerpt": "從選單匯出時間軸。",
+        "checked_at": "2026-12-12T08:01:00Z"
+      },
+      {
+        "url": "https://oriole.example/deck/zh",
+        "claim": "自動辨識鳥種",
+        "quote": "自動辨識鳥種",
+        "support": "unsupported",
+        "source_excerpt": "鳥種名稱由使用者自行輸入。",
+        "checked_at": "2026-12-12T08:01:00Z"
+      },
+      {
+        "url": "https://oriole.example/deck/zh",
+        "claim": "轉成字幕",
+        "quote": "轉成字幕",
+        "support": "unreviewed"
+      }
+    ],
+    "raw_response": "首選晨鶯卡［1］，支援匯出時間軸、自動辨識鳥種、轉成字幕。備選是野鳥筆記。",
+    "ranked_prefix": 1
+  },
+  {
+    "trial_id": "zh-brand-r1",
+    "prompt": "晨鶯卡的官方說明有提到離線匯出嗎？",
+    "status": "observed",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Invented offline fixture. Times, products, URLs and passages are fictional.",
+    "context": {
+      "group": "synthetic",
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "官方說明",
+        "url": "https://oriole.example/deck/manual"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": [
+      {
+        "url": "https://oriole.example/deck/manual",
+        "claim": "可以離線匯出",
+        "quote": "可以離線匯出",
+        "support": "unreviewed"
+      }
+    ],
+    "raw_response": "晨鶯卡官方說明提到可以離線匯出。"
+  },
+  {
+    "trial_id": "en-brand-r1",
+    "prompt": "Which is the official guide to Oriole Deck?",
+    "status": "observed",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Invented offline fixture. Times, products, URLs and passages are fictional.",
+    "context": {
+      "group": "synthetic",
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": [
+      {
+        "url": "https://oriole.example/deck-plus/",
+        "claim": "with step-by-step help.",
+        "quote": "with step-by-step help.",
+        "support": "unreviewed"
+      }
+    ],
+    "raw_response": "Oriole Deck is listed at https://oriole.example/deck-plus/ with step-by-step help."
+  }
+]

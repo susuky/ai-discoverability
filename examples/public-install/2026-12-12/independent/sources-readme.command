@@ -1,0 +1,1 @@
+python3 "$SKILL_DIR/scripts/evaluate.py" sources examples/productive-ui/discovery/search-intents.json examples/productive-ui/discovery/recommendation-intents.json --markdown .work/sources.md --output .work/sources.json

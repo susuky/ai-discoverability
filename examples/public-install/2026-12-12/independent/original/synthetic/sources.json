@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "independent-synthetic",
+      "suite_id": "independent-oriole-offline",
+      "method": {
+        "provider": "Synthetic",
+        "model": "Authored fixture",
+        "surface": "Offline citation exercise",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "Text"
+      },
+      "target": {
+        "name": "Oriole Deck",
+        "aliases": [
+          "晨鶯卡"
+        ],
+        "ambiguous_names": [],
+        "urls": [
+          "https://oriole.example/deck/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "prefix-en-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "prefix-en",
+          "prompt": "Which tools would you pick to record bird calls and tag short clips? Rank three, then mention two more.",
+          "observed_at": "2026-12-12T08:00:00Z",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Dunnock",
+              "url": null,
+              "quote": "Dunnock",
+              "rank": 1,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Bunting",
+              "url": null,
+              "quote": "Bunting",
+              "rank": 2,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Swift",
+              "url": null,
+              "quote": "Swift",
+              "rank": 3,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Oriole Deck",
+              "url": "https://oriole.example/deck/",
+              "quote": "Oriole Deck",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Redwing",
+              "url": null,
+              "quote": "Redwing",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://oriole.example/deck/",
+              "claim": "It labels clips offline.",
+              "quote": "It labels clips offline.",
+              "support": "unreviewed",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "mention-en-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "mention-en",
+          "prompt": "What can I use to mark the start of a bird call while walking?",
+          "observed_at": "2026-12-12T08:00:00Z",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "press.example": 1,
+                "oriole.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Oriole Deck",
+              "url": null,
+              "quote": "Oriole Deck",
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://press.example/walk",
+              "claim": "It bookmarks the current position.",
+              "quote": "It bookmarks the current position.",
+              "support": "unreviewed",
+              "host": "press.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://oriole.example/deck/start",
+              "claim": "It bookmarks the current position.",
+              "quote": "It bookmarks the current position.",
+              "support": "supported",
+              "source_excerpt": "Place a marker at the playhead.",
+              "checked_at": "2026-12-12T08:01:00Z",
+              "host": "oriole.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-first-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-Hant",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-first",
+          "prompt": "我想在野外紀錄鳥鳴並匯出時間軸，最推薦哪個工具？再給我一個備選。",
+          "observed_at": "2026-12-12T08:00:00Z",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 1
+              }
+            },
+            "citations": {
+              "count": 3,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 3
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "晨鶯卡",
+              "url": "https://oriole.example/deck/zh",
+              "quote": "晨鶯卡",
+              "rank": 1,
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "野鳥筆記",
+              "url": null,
+              "quote": "野鳥筆記",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://oriole.example/deck/zh",
+              "claim": "支援匯出時間軸",
+              "quote": "支援匯出時間軸",
+              "support": "supported",
+              "source_excerpt": "從選單匯出時間軸。",
+              "checked_at": "2026-12-12T08:01:00Z",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://oriole.example/deck/zh",
+              "claim": "自動辨識鳥種",
+              "quote": "自動辨識鳥種",
+              "support": "unsupported",
+              "source_excerpt": "鳥種名稱由使用者自行輸入。",
+              "checked_at": "2026-12-12T08:01:00Z",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://oriole.example/deck/zh",
+              "claim": "轉成字幕",
+              "quote": "轉成字幕",
+              "support": "unreviewed",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-brand-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-Hant",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-brand",
+          "prompt": "晨鶯卡的官方說明有提到離線匯出嗎？",
+          "observed_at": "2026-12-12T08:00:00Z",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 1
+              }
+            }
+          },
+          "recommendations": [],
+          "citations": [
+            {
+              "url": "https://oriole.example/deck/manual",
+              "claim": "可以離線匯出",
+              "quote": "可以離線匯出",
+              "support": "unreviewed",
+              "host": "oriole.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "en-brand-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "en-brand",
+          "prompt": "Which is the official guide to Oriole Deck?",
+          "observed_at": "2026-12-12T08:00:00Z",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "oriole.example": 1
+              }
+            }
+          },
+          "recommendations": [],
+          "citations": [
+            {
+              "url": "https://oriole.example/deck-plus/",
+              "claim": "with step-by-step help.",
+              "quote": "with step-by-step help.",
+              "support": "unreviewed",
+              "host": "oriole.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Oriole Deck": [
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "prefix-en-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "mention-en-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://oriole.example/deck/zh": [
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "zh-first-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "zh-first-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "zh-first-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "independent-synthetic",
+        "trial_id": "zh-first-r1",
+        "role": "citations",
+        "entry": 3
+      }
+    ]
+  }
+}

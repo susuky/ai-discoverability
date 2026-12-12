@@ -1,0 +1,34 @@
+{
+  "recorded_at": "2026-12-12T20:52:53Z",
+  "task": "幫我從公開的搜尋與 AI 回答紀錄看出產品有沒有被正確找到、推薦及引用，並做出能重查來源的報告。",
+  "reviewer": "independent",
+  "public_main_observed": "aabd0df1255ae26c676403cdcf6cd412e1093d58",
+  "input_boundary": "只用公開 README、裝入本機專案的 SKILL.md、measurement.md、CLI 說明和公開觀察 JSON。獨立撰寫 5 筆英文與繁中模擬回答。未讀作者測試、其他驗收或研究結論文件。",
+  "host_usage": null,
+  "installation": {
+    "command": "npx --yes skills add susuky/ai-discoverability --skill ai-discoverability --agent codex --yes --copy",
+    "project_copy": true,
+    "installer_version": "1.10.1",
+    "exit": 0,
+    "assessment": "Gen Safe, Socket 0 alerts, Snyk FAIL HIGH 3 issues",
+    "snyk": "https://skills.sh/susuky/ai-discoverability/ai-discoverability/security/snyk"
+  },
+  "decision": "實際 CLI 可完成資料匯入、計算與來源核查。README 的來源指令在純安裝環境缺少範例檔，首次照貼會中斷。",
+  "real_observations": {
+    "sample": "Loomlet 公開歷史紀錄。兩筆 OpenAI 搜尋、一筆未登入 Gemini 回答。",
+    "search": "兩組各 9 筆皆無目標。品牌首筆是 Loomet，網址 loomet.app。兩組前 3、前 5 分別各 0/1。",
+    "ai": "原答首推 Threadologie，另提 Biser Studio。Loomlet 推薦 0/1，官方引用 0/1，只有一項明確排名，前 3 與前 5 各 0 個有效分母。",
+    "citations": "4 筆引用都屬其他產品，目標引用準確率沒有有效分母。"
+  },
+  "synthetic": {
+    "sample": "Oriole Deck／晨鶯卡，英文與繁中共 5 筆虛構案例。",
+    "rates": "三筆非品牌的推薦 2/3，前 3 命中 1/2，前 5 命中 1/1。兩筆品牌問題中 1/2 指到官方。",
+    "sources": "繁中任務引用 1 支持、1 不支持、1 未審查，準確率 1/2，覆核 2/3。英文只有名稱的回答與評估時才補上的官網都不記命中。",
+    "manual_expected_rates_match": true
+  },
+  "friction": [
+    "公開安裝只含 Skill。照 README 的 sources 例子執行，缺少 examples/productive-ui/discovery/search-intents.json，exit 2。改用 measurement.md 的實際 run 檔成功。",
+    "report.md 只按 run ID 顯示，缺少明確產品標題和連向 trial 的入口。sources.md 帶產品、題目與來源，需開兩份檔案對照。",
+    "來源表格很寬，長 URL 難掃讀。未審查與未觀察到連結有不同標示，可依試次和欄位追查。"
+  ]
+}

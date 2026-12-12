@@ -1,0 +1,381 @@
+{
+  "host_usage": null,
+  "installed": {
+    "installer": "skills 1.10.1",
+    "node": "v24.15.0",
+    "npx": "11.12.1",
+    "python": "3.12.12",
+    "github_main": "aabd0df1255ae26c676403cdcf6cd412e1093d58",
+    "path": ".agents/skills/ai-discoverability",
+    "exit": 0
+  },
+  "core_cli": {
+    "loomlet": [
+      {
+        "exit": 0,
+        "operation": "prepare"
+      },
+      {
+        "exit": 0,
+        "operation": "import"
+      },
+      {
+        "exit": 0,
+        "operation": "prepare"
+      },
+      {
+        "exit": 0,
+        "operation": "import"
+      },
+      {
+        "exit": 0,
+        "operation": "report"
+      },
+      {
+        "exit": 0,
+        "operation": "sources"
+      }
+    ],
+    "synthetic": [
+      {
+        "exit": 0,
+        "operation": "prepare"
+      },
+      {
+        "exit": 0,
+        "operation": "import"
+      },
+      {
+        "exit": 0,
+        "operation": "report"
+      },
+      {
+        "exit": 0,
+        "operation": "sources"
+      }
+    ]
+  },
+  "capture_fields_preserved": {
+    "search": {
+      "method": true,
+      "suite": true,
+      "trials": true
+    },
+    "answers": {
+      "method": true,
+      "suite": true,
+      "trials": true
+    }
+  },
+  "fraction_format": "[hits, denominator]  分母 0 表示沒有可判讀的觀察",
+  "loomlet": {
+    "source": "input/search-after.json + input/answers-after.json",
+    "search": [
+      {
+        "trial": "loomlet-task-r1",
+        "inspected": 9,
+        "targets": 0,
+        "first": "https://beadpattern.net/bead-loom-pattern-maker"
+      },
+      {
+        "trial": "loomlet-branded-r1",
+        "inspected": 9,
+        "targets": 0,
+        "first": "https://loomet.app/"
+      }
+    ],
+    "search_cutoffs": {
+      "branded": {
+        "top3": [
+          0,
+          1
+        ],
+        "top5": [
+          0,
+          1
+        ]
+      },
+      "task": {
+        "top3": [
+          0,
+          1
+        ],
+        "top5": [
+          0,
+          1
+        ]
+      }
+    },
+    "ai": {
+      "target_recommended": [
+        0,
+        1
+      ],
+      "top3": [
+        0,
+        0
+      ],
+      "top5": [
+        0,
+        0
+      ],
+      "target_cited": [
+        0,
+        1
+      ],
+      "supported_citation": [
+        0,
+        1
+      ],
+      "citation_precision": [
+        0,
+        0
+      ],
+      "citation_review_coverage": [
+        0,
+        0
+      ]
+    },
+    "source_revisit": "source-requests.json"
+  },
+  "synthetic": {
+    "source": "input/synthetic-capture.json",
+    "manual_expectation": {
+      "strict_nonbrand": {
+        "target_recommended": [
+          2,
+          3
+        ],
+        "top3": [
+          1,
+          2
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "target_cited": [
+          2,
+          3
+        ],
+        "supported_citation": [
+          1,
+          2
+        ],
+        "citation_precision": [
+          1,
+          2
+        ],
+        "citation_review_coverage": [
+          2,
+          4
+        ]
+      },
+      "official_brand": [
+        1,
+        2
+      ],
+      "zh_first_precision": [
+        1,
+        2
+      ],
+      "zh_first_review": [
+        2,
+        3
+      ]
+    },
+    "strict_nonbrand": {
+      "target_recommended": [
+        2,
+        3
+      ],
+      "top3": [
+        1,
+        2
+      ],
+      "top5": [
+        1,
+        1
+      ],
+      "target_cited": [
+        2,
+        3
+      ],
+      "supported_citation": [
+        1,
+        2
+      ],
+      "citation_precision": [
+        1,
+        2
+      ],
+      "citation_review_coverage": [
+        2,
+        4
+      ]
+    },
+    "by_language_and_stratum": {
+      "en/branded": {
+        "target_recommended": [
+          0,
+          1
+        ],
+        "top3": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "target_cited": [
+          0,
+          1
+        ],
+        "supported_citation": [
+          0,
+          1
+        ],
+        "citation_precision": [
+          0,
+          0
+        ],
+        "citation_review_coverage": [
+          0,
+          0
+        ]
+      },
+      "zh-Hant/branded": {
+        "target_recommended": [
+          0,
+          1
+        ],
+        "top3": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "target_cited": [
+          1,
+          1
+        ],
+        "supported_citation": [
+          0,
+          0
+        ],
+        "citation_precision": [
+          0,
+          0
+        ],
+        "citation_review_coverage": [
+          0,
+          1
+        ]
+      },
+      "en/task": {
+        "target_recommended": [
+          1,
+          2
+        ],
+        "top3": [
+          0,
+          1
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "target_cited": [
+          1,
+          2
+        ],
+        "supported_citation": [
+          0,
+          1
+        ],
+        "citation_precision": [
+          0,
+          0
+        ],
+        "citation_review_coverage": [
+          0,
+          1
+        ]
+      },
+      "zh-Hant/task": {
+        "target_recommended": [
+          1,
+          1
+        ],
+        "top3": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "target_cited": [
+          1,
+          1
+        ],
+        "supported_citation": [
+          1,
+          1
+        ],
+        "citation_precision": [
+          1,
+          2
+        ],
+        "citation_review_coverage": [
+          2,
+          3
+        ]
+      }
+    },
+    "official_brand": [
+      1,
+      2
+    ],
+    "unresolved": [
+      {
+        "trial_id": "mention-en-r1",
+        "unresolved_entries": [
+          1
+        ],
+        "unresolved_citations": [
+          2
+        ]
+      }
+    ]
+  },
+  "multi_product_report": {
+    "headings": [
+      "## independent-answers",
+      "## independent-synthetic"
+    ],
+    "visible_product_occurrences": {
+      "Loomlet": 0,
+      "Oriole Deck": 0,
+      "晨鶯卡": 0
+    },
+    "evidence": "original/mixed/report.md"
+  },
+  "raw_markdown_max_line_characters": {
+    "report": 194,
+    "sources": 351
+  },
+  "readme_sources": {
+    "original_exit": 2,
+    "original_error": "error: [Errno 2] No such file or directory: 'examples/productive-ui/discovery/search-intents.json'",
+    "retest_exit": 0,
+    "retest_input": "original/loomlet/answers.json copied to .work/evaluation/run.json",
+    "trial": "loomlet-one-r1",
+    "recommendations": 2,
+    "citations": 4,
+    "same_indexed_answer": true
+  }
+}

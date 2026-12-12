@@ -1,0 +1,106 @@
+Security Audit — snyk — ai-discoverability
+Skills
+Packs
+Topics
+Official
+Audits
+Docs
+Navigate
+Packs
+Topics
+Official
+Audits
+Docs
+skills
+/
+susuky
+/
+ai-discoverability
+/
+ai-discoverability
+/
+Snyk
+ai-discoverability
+Fail
+Audited by
+Snyk
+on
+Dec 12, 2026
+Risk Level:
+CRITICAL
+Full Analysis
+CRITICAL
+E004: Prompt injection detected in skill instructions.
+Potential prompt injection detected (medium risk: 0.30). The skill is a legitimate discoverability workflow, but its references and evals repeatedly promote one specific product (Productive UI, the author's repository) with self-serving case studies and examples, which is promotion unrelated to a generic skill's purpose and not malicious.
+MEDIUM
+W011: Third-party content exposure detected (indirect prompt injection risk).
+Third-party content exposure detected (low risk: 0.10). The required workflow reads search results, AI answers, competitor pages and linked sources that the agent must actively search for or select, so outsiders can publish poison but cannot force delivery into a monitored queue.
+MEDIUM
+W013: Attempt to modify system services in skill instructions.
+Attempt to modify system services in skill instructions detected (low risk: 0.10). The skill can change live operational systems (deploying sites, editing CI workflow checkout settings, and inserting noindex/robots controls into generated publications), but it describes no irreversible operational loss, so gate 2 fails and the tier stays at low.
+Issues (
+3
+)
+E004
+CRITICAL
+Prompt injection detected in skill instructions.
+W011
+MEDIUM
+Third-party content exposure detected (indirect prompt injection risk).
+W013
+MEDIUM
+Attempt to modify system services in skill instructions.
+Audit Metadata
+Risk Level
+CRITICAL
+Analyzed
+Dec 12, 2026, 08:50 PM
+Issues
+3
+Browse
+All skills
+Trending
+Hot
+Official
+Packs
+Security audits
+Topics
+React
+Next.js
+Design & UI
+Mobile
+Agent workflows
+Databases
+Testing
+Marketing
+All topics →
+Agents
+Claude Code
+Cursor
+Codex
+GitHub Copilot
+Windsurf
+Gemini
+Cline
+AMP
+Antigravity
+OpenClaw
+All agents →
+Docs
+Overview
+CLI
+Customize pages
+API
+FAQ
+Project
+About
+Contact
+Privacy
+Terms
+GitHub
+Made with care by
+Vercel
+.
+Skills are open source on
+GitHub
+.

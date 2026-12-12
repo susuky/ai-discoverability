@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "independent-answers",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-one",
+          "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+          "observed_at": "2026-12-12T06:02:35.035Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "threadologie-app.com": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "play.google.com": 2,
+                "apps.apple.com": 1,
+                "threadologie-app.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Threadologie",
+              "quote": "Threadologie",
+              "url": "https://threadologie-app.com/",
+              "rank": 1,
+              "host": "threadologie-app.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Biser Studio",
+              "quote": "Biser Studio",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+              "quote": "including PDF exports with bead counts and legends (Pro feature)",
+              "claim": "including PDF exports with bead counts and legends (Pro feature)",
+              "support": "supported",
+              "source_excerpt": "The App Store lists Pro PDF export with legends and bead quantities.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "apps.apple.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+              "quote": "bead-by-bead or row-by-row tracking",
+              "claim": "bead-by-bead or row-by-row tracking",
+              "support": "supported",
+              "source_excerpt": "Google Play describes tracking each bead or row to retain progress.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "play.google.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://threadologie-app.com/",
+              "quote": "loom pattern design and row/bead progress tracking",
+              "claim": "loom pattern design and row/bead progress tracking",
+              "support": "supported",
+              "source_excerpt": "Threadologie describes loom patterns and following a design by row or bead.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "threadologie-app.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ",
+              "quote": "save reusable shapes",
+              "claim": "save reusable shapes",
+              "support": "supported",
+              "source_excerpt": "The en_NZ Play listing explicitly lists saving reusable shapes in the pattern editor.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "play.google.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

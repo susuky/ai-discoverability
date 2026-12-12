@@ -1,0 +1,124 @@
+{
+  "verdict": "pass",
+  "public_readme": "https://github.com/susuky/ai-discoverability/blob/839655c154ed7ac7b2bf4c66ea28f01aad799471/README.md",
+  "install": {
+    "command": "npx --yes skills add susuky/ai-discoverability --skill ai-discoverability --agent codex --yes --copy",
+    "exit_code": 0,
+    "node": "v24.15.0",
+    "python": "3.12.12",
+    "scope": "project",
+    "stdout": "install.stdout",
+    "stderr": "install.stderr"
+  },
+  "cli": "raw/cli.json",
+  "cli_successful": 8,
+  "single_run_sources": "pass",
+  "single_run_equal_in_combined_outputs": true,
+  "two_products_report_and_sources": "pass",
+  "observations": [
+    {
+      "heading": "## independent-answers · Loomlet",
+      "surface": "Gemini web, signed out",
+      "suite_id": "loomlet-work",
+      "prepared_unobserved": 1,
+      "imported_observed": 1,
+      "original_trials_preserved": true,
+      "report_and_sources_target_matches_input": true,
+      "entries_checked_in_original_order": {
+        "recommendations": 2,
+        "citations": 4
+      },
+      "citation_urls_match": true,
+      "metrics": {
+        "target_recommended": {
+          "hits": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "supported_citation": {
+          "hits": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "citation_precision": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_review_coverage": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    {
+      "heading": "## independent-synthetic · Oriole Deck",
+      "surface": "Offline citation exercise",
+      "suite_id": "independent-oriole-offline",
+      "prepared_unobserved": 5,
+      "imported_observed": 5,
+      "original_trials_preserved": true,
+      "report_and_sources_target_matches_input": true,
+      "entries_checked_in_original_order": {
+        "recommendations": 8,
+        "citations": 8
+      },
+      "citation_urls_match": true,
+      "metrics": {
+        "target_recommended": {
+          "hits": 2,
+          "denominator": 3,
+          "rate": 0.6666666666666666
+        },
+        "top3": {
+          "hits": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "top5": {
+          "hits": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "target_cited": {
+          "hits": 2,
+          "denominator": 3,
+          "rate": 0.6666666666666666
+        },
+        "supported_citation": {
+          "hits": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "citation_precision": {
+          "hits": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "citation_review_coverage": {
+          "hits": 2,
+          "denominator": 4,
+          "rate": 0.5
+        }
+      }
+    }
+  ],
+  "host_tokens": null,
+  "host_cost": null
+}

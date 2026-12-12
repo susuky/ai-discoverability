@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "run_id": "independent-synthetic",
+  "created_at": "2026-12-12T21:24:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "independent-oriole-offline",
+    "target": {
+      "name": "Oriole Deck",
+      "aliases": [
+        "晨鶯卡"
+      ],
+      "ambiguous_names": [],
+      "urls": [
+        "https://oriole.example/deck/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "prefix-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools would you pick to record bird calls and tag short clips? Rank three, then mention two more."
+      },
+      {
+        "id": "mention-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What can I use to mark the start of a bird call while walking?"
+      },
+      {
+        "id": "zh-first",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-Hant",
+        "prompt": "我想在野外紀錄鳥鳴並匯出時間軸，最推薦哪個工具？再給我一個備選。"
+      },
+      {
+        "id": "zh-brand",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-Hant",
+        "prompt": "晨鶯卡的官方說明有提到離線匯出嗎？"
+      },
+      {
+        "id": "en-brand",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Which is the official guide to Oriole Deck?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "Authored fixture",
+    "surface": "Offline citation exercise",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "Text"
+  },
+  "trials": [
+    {
+      "trial_id": "prefix-en-r1",
+      "case_id": "prefix-en",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "mention-en-r1",
+      "case_id": "mention-en",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-first-r1",
+      "case_id": "zh-first",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-brand-r1",
+      "case_id": "zh-brand",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "en-brand-r1",
+      "case_id": "en-brand",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

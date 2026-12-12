@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+    "at": "2026-12-12T20:53:47+00:00",
+    "result": "200 https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+    "exit": 0,
+    "stderr": "",
+    "title": "‎Threadologie: Bead Pattern App - App Store Search Today Games Apps Platform iPhone i",
+    "observed_passage": "Export PDFs with word charts, bead counts, legends and QR codes (Pro).",
+    "reference": "loomlet-one-r1 citations[1]"
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+    "at": "2026-12-12T20:53:48+00:00",
+    "result": "200 https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+    "exit": 0,
+    "stderr": "",
+    "title": "Threadologie: Beading Patterns - Apps on Google Play Games Apps Movies & TV Books Kid",
+    "observed_passage": "Follow your designs bead by bead or row by row",
+    "reference": "loomlet-one-r1 citations[2]"
+  },
+  {
+    "url": "https://threadologie-app.com/",
+    "at": "2026-12-12T20:53:50+00:00",
+    "result": "403 https://threadologie-app.com/",
+    "exit": 0,
+    "stderr": "",
+    "title": "403 Forbidden Forbidden You don't have permission to access this resource.",
+    "observed_passage": "403 Forbidden",
+    "reference": "loomlet-one-r1 citations[3]"
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ",
+    "at": "2026-12-12T20:53:51+00:00",
+    "result": "200 https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ",
+    "exit": 0,
+    "stderr": "",
+    "title": "Threadologie: Beading patterns – Apps on Google Play Games Apps Movies & TV Books Kid",
+    "observed_passage": "save reusable shapes",
+    "reference": "loomlet-one-r1 citations[4]"
+  },
+  {
+    "url": "https://loomet.app/",
+    "at": "2026-12-12T20:53:52+00:00",
+    "result": "200 https://loomet.app/",
+    "exit": 0,
+    "stderr": "",
+    "title": "Online Bead Pattern Maker — Free Grid & Build Mode | Loomet Loomet Pattern makers Fre",
+    "observed_passage": "Online Bead Pattern Maker — Free Grid & Build Mode | Loomet",
+    "reference": "loomlet-branded-r1 results[1]"
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "at": "2026-12-12T20:53:53+00:00",
+    "result": "200 https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "exit": 0,
+    "stderr": "",
+    "title": "Loomlet — Bead loom pattern maker and row counter Loomlet Patterns New Export Retry N",
+    "observed_passage": "Loomlet — Bead loom pattern maker and row counter",
+    "reference": "suite.target.urls[0]"
+  }
+]

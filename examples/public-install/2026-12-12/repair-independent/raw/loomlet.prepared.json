@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "independent-answers",
+  "created_at": "2026-12-12T21:24:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-one-r1",
+      "case_id": "loomlet-one",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

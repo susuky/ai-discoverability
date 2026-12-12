@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-gemini-after",
+  "created_at": "2026-12-12T06:06:13+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-one-r1",
+      "case_id": "loomlet-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:02:35.035Z",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "raw_response": "Threadologie (by Lulu Lab) is a strong fit for phone-based bead loom bracelet weaving.\n It supports bead loom patterns and bracelets, calculates per-color bead counts, and tracks your place row by row or bead by bead so you can resume where you left off.\n   \nGoogle Play\n+ 1\n\nHow It Fits Your Workflow\n\nPattern drawing & reuse: You can draw patterns bead by bead or generate an editable chart from a photo, and save reusable shapes/motifs for future designs (Pro feature).\n (Note: if you want a dedicated automatic tile/repeat or mirror tool on Android, check Biser Studio as well.)\n\nBead counts by color: Generates bead counts and word charts for your design, including PDF exports with bead counts and legends (Pro feature).\n\nRow & bead progress memory: Offers row-by-row and bead-by-bead tracking on your phone, keeping your current row/run visible as you advance and letting you return to where you stopped.\n\nGoogle Play\n+ 2\nEvidence & App Links\n\niOS (App Store): Threadologie: Bead Pattern on the Apple App Store — lists loom beading support, word charts, bead counts, and row/bead tracking.\n   \nApp Store - Apple\n\nAndroid (Google Play): Threadologie: Beading patterns on Google Play — covers bracelet and loom pattern creation, bead-by-bead or row-by-row tracking, and reusable shapes.\n   \nGoogle Play\n\nOfficial site: Threadologie by Lu — overview of loom pattern design and row/bead progress tracking.\n   \nthreadologie-app.com\n\n To narrow this down for your setup: \n Check if Threadologie fits iPhone or Android best \n Compare repeating-pattern tools across beading apps",
+      "response_url": "https://gemini.google.com/app/ad4b1704c3c08dad",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Threadologie",
+          "quote": "Threadologie",
+          "url": "https://threadologie-app.com/",
+          "rank": 1
+        },
+        {
+          "name": "Biser Studio",
+          "quote": "Biser Studio",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+          "quote": "including PDF exports with bead counts and legends (Pro feature)",
+          "claim": "including PDF exports with bead counts and legends (Pro feature)",
+          "support": "supported",
+          "source_excerpt": "The App Store lists Pro PDF export with legends and bead quantities.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+          "quote": "bead-by-bead or row-by-row tracking",
+          "claim": "bead-by-bead or row-by-row tracking",
+          "support": "supported",
+          "source_excerpt": "Google Play describes tracking each bead or row to retain progress.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://threadologie-app.com/",
+          "quote": "loom pattern design and row/bead progress tracking",
+          "claim": "loom pattern design and row/bead progress tracking",
+          "support": "supported",
+          "source_excerpt": "Threadologie describes loom patterns and following a design by row or bead.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ",
+          "quote": "save reusable shapes",
+          "claim": "save reusable shapes",
+          "support": "supported",
+          "source_excerpt": "The en_NZ Play listing explicitly lists saving reusable shapes in the pattern editor.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+          "name": "Threadologie: Bead Pattern on the Apple App Store"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+          "name": "Threadologie: Beading patterns on Google Play"
+        },
+        {
+          "url": "https://threadologie-app.com/",
+          "name": "Threadologie by Lu"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from Google Play and Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Threadologie%20helps%20you%20create%20bracelet%20patterns%2C%20earring,your%20project.%20WORK%20WITH%20POPULAR%20BEADING%20STITCHES.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Use%20preset%20palettes%20or%20build%20your%20own.,keep%20a%20consistent%20style%20across%20your%20designs."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from Google Play, Google Play, and Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Create%20beadwork%20designs%20from%20scratch%2C%20start%20from,Draw%20bead%20by%20bead%20with%20intuitive%20tools.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Work%20faster%2C%20create%20variations%2C%20and%20keep%20a,a%20shared%20pattern%20and%20continue%20working%20digitally.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Use%20bead%2Dby%2Dbead%20or%20row%2Dby%2Drow%20tracking%20to%20keep,use%2C%20classes%2C%20workshops%2C%20sharing%2C%20or%20customer%20delivery."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from App Store - Apple",
+          "urls": [
+            "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad#:~:text=Choose%20your%20bead%20type%20and%20size%20to,reopen%20a%20compatible%20pattern%20and%20continue%20digitally."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ#:~:text=Use%20bead%2Dby%2Dbead%20or%20row%2Dby%2Drow%20tracking%20to%20keep,use%2C%20classes%2C%20workshops%2C%20sharing%2C%20or%20customer%20delivery."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from threadologie-app.com",
+          "urls": [
+            "https://threadologie-app.com/"
+          ]
+        }
+      ],
+      "notes": "Threadologie is the direct answer to the request for one tool. Biser Studio is an unranked Android suggestion for an automatic tile or mirror feature. A one-item prefix does not establish misses through three or five. Google Play locale variants retain their separate URLs.",
+      "ranked_prefix": 1
+    }
+  ]
+}

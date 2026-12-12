@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "independent-search",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-task",
+          "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+          "observed_at": "2026-12-12T06:00:10Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "wevyapp.com": 2,
+                "beadpattern.net": 1,
+                "play.google.com": 1,
+                "pixvael.com": 1,
+                "beaddot.com": 1,
+                "www.patterngrid.io": 1,
+                "shinebead.org": 1,
+                "patternnook.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Bead Loom Pattern Maker | Loom Bracelet Patterns",
+              "url": "https://beadpattern.net/bead-loom-pattern-maker",
+              "host": "beadpattern.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Beaded Bracelet Patterns: Size, Stitches, Free Charts | Wevy",
+              "url": "https://wevyapp.com/guides/beaded-bracelet-pattern",
+              "host": "wevyapp.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Beadsketch: Bead Pattern Maker - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.sceapps.beadsketch",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Free Bead Loom Pattern Maker — Miyuki Delica 11/0 Bracelet Designer",
+              "url": "https://pixvael.com/bead-loom-pattern-maker",
+              "host": "pixvael.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Bead Loom Bracelet Pattern Maker, Free Online | Wevy",
+              "url": "https://wevyapp.com/patterns/loom-bracelet",
+              "host": "wevyapp.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Loom Pattern Maker — Free Bead Loom Pattern Designer | BeadDot",
+              "url": "https://beaddot.com/loom-pattern-maker",
+              "host": "beaddot.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Bead Loom & Alpha Pattern Generator from Images | PatternGrid",
+              "url": "https://www.patterngrid.io/bead-loom",
+              "host": "www.patterngrid.io",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Bead Loom Pattern Maker: Design Loom Bracelets Free | ShineBead",
+              "url": "https://shinebead.org/bead-pattern-maker/loom",
+              "host": "shinebead.org",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Free Bead Loom Pattern Maker | PatternNook.com",
+              "url": "https://patternnook.com/bead-loom-pattern-maker",
+              "host": "patternnook.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "loomlet-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-branded",
+          "prompt": "Loomlet bead loom patterns productive ui",
+          "observed_at": "2026-12-12T06:00:12Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "loomet.app": 5,
+                "beadmod.com": 1,
+                "beaddot.com": 1,
+                "thepixelzone.com": 1,
+                "www.youtube.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Online Bead Pattern Maker | Loomet",
+              "url": "https://loomet.app/",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Showcases — Loomet",
+              "url": "https://loomet.app/showcases",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Product Updates | Loomet",
+              "url": "https://loomet.app/updates",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "BeadMod - Create Beautiful Bracelet Models",
+              "url": "https://beadmod.com/docs/readme",
+              "host": "beadmod.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Bead Loom Pattern Maker — Create Loom Patterns Online Free | Loomet",
+              "url": "https://loomet.app/bead-loom",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Free Loom Bead Patterns — Miyuki Loom Bracelet Patterns | BeadDot",
+              "url": "https://beaddot.com/loom-bead-patterns",
+              "host": "beaddot.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Free beginner loom patterns | The Pixel Zone",
+              "url": "https://thepixelzone.com/patterns/free-beginner-loom/",
+              "host": "thepixelzone.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Loomet Blog | Loomet",
+              "url": "https://loomet.app/blog",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "How to draw seed bead patterns on iPhone & iPad (Loomerly Tutorial) - YouTube",
+              "url": "https://www.youtube.com/watch?v=3murxV25w2U",
+              "host": "www.youtube.com",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "independent-answers",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-one",
+          "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+          "observed_at": "2026-12-12T06:02:35.035Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "threadologie-app.com": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "play.google.com": 2,
+                "apps.apple.com": 1,
+                "threadologie-app.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Threadologie",
+              "quote": "Threadologie",
+              "url": "https://threadologie-app.com/",
+              "rank": 1,
+              "host": "threadologie-app.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Biser Studio",
+              "quote": "Biser Studio",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://apps.apple.com/hk/app/threadologie-bead-pattern/id6755602806?l=en-GB&platform=ipad",
+              "quote": "including PDF exports with bead counts and legends (Pro feature)",
+              "claim": "including PDF exports with bead counts and legends (Pro feature)",
+              "support": "supported",
+              "source_excerpt": "The App Store lists Pro PDF export with legends and bead quantities.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "apps.apple.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en",
+              "quote": "bead-by-bead or row-by-row tracking",
+              "claim": "bead-by-bead or row-by-row tracking",
+              "support": "supported",
+              "source_excerpt": "Google Play describes tracking each bead or row to retain progress.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "play.google.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://threadologie-app.com/",
+              "quote": "loom pattern design and row/bead progress tracking",
+              "claim": "loom pattern design and row/bead progress tracking",
+              "support": "supported",
+              "source_excerpt": "Threadologie describes loom patterns and following a design by row or bead.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "threadologie-app.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie&hl=en_NZ",
+              "quote": "save reusable shapes",
+              "claim": "save reusable shapes",
+              "support": "supported",
+              "source_excerpt": "The en_NZ Play listing explicitly lists saving reusable shapes in the pattern editor.",
+              "checked_at": "2026-12-12T06:05:44Z",
+              "host": "play.google.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}
