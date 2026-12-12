@@ -138,12 +138,18 @@ class EvaluationBehavior(unittest.TestCase):
 
     def test_nonbrand_suite_rejects_alias_and_url_leaks(self):
         for text in ["Recommend HARBOR-KIT.", "Try Harbor Kit", "See https://example.org/harbor/docs",
-                     "Use github.com/owner/harbor-kit"]:
+                     "Use github.com/owner/harbor-kit", "請推薦與Harbor Kit類似的工具。",
+                     "想了解harbor-kit怎麼安裝", "請參考https://example.org/harbor列出的工具。"]:
             with self.subTest(text=text):
                 value = suite()
                 value["cases"][1]["prompt"] = text
                 with self.assertRaisesRegex(ValueError, "leaked"):
                     evaluate.validate_suite(value)
+
+    def test_nonbrand_chinese_prompt_allows_unrelated_english_words(self):
+        value = suite()
+        value["cases"][2]["prompt"] = "哪些工具適合Harbor Kitchen使用？"
+        evaluate.validate_suite(value)
 
     def test_target_matching_uses_path_boundary_and_preserves_raw_urls(self):
         target = suite()["target"]
@@ -189,6 +195,21 @@ class EvaluationBehavior(unittest.TestCase):
         self.assertEqual(row["rank"], 1)
         self.assertTrue(row["top3"])
         self.assertTrue(row["top5"])
+
+    def test_search_report_distinguishes_depth_from_missing_observations(self):
+        results = [{"rank": n, "title": "Other", "url": f"https://elsewhere.example/{n}"}
+                   for n in range(1, 6)]
+        observed = search(results)
+        blocked = search([], trial_id="search-r2", status="blocked", reason="challenge")
+        late_hit = search(results + [{"rank": 6, "title": "Harbor", "url": "https://example.org/harbor/"}],
+                          trial_id="search-r3")
+        report = self.scored([observed, blocked, late_hit], repeats=4, kind="search")
+        rendered = evaluate.markdown([report])
+        self.assertIn("UI design skill | category | 5 | Absent from captured results", rendered)
+        self.assertIn("UI design skill | category | — | blocked", rendered)
+        self.assertIn("UI design skill | category | 6 | 6 |", rendered)
+        self.assertIn("UI design skill | category | — | unobserved", rendered)
+        self.assertEqual(report["groups"][0]["metrics"]["top5"]["denominator"], 2)
 
     def test_import_preserves_observations_and_rejects_mutated_prompt(self):
         first = evaluate.import_captures(run(), answer(), ROOT)
@@ -367,6 +388,14 @@ class EvaluationBehavior(unittest.TestCase):
             repeated = command("import", "--run", root / "run.json", "--capture", root / "capture.json")
             self.assertEqual(repeated.returncode, 2)
             self.assertIn("already captured", repeated.stderr)
+            replay = command("prepare", "--suite", root / "run.json", "--output", root / "next.json",
+                             "--run-id", "next", "--provider", "second", "--surface", "new session")
+            self.assertEqual(replay.returncode, 0, replay.stderr)
+            new_run = evaluate.read_json(root / "next.json")
+            self.assertEqual(new_run["suite"], evaluate.read_json(root / "run.json")["suite"])
+            self.assertEqual(new_run["method"]["provider"], "second")
+            self.assertEqual(new_run["trials"], [{"trial_id": "category-r1", "case_id": "category",
+                                                  "repeat": 1, "status": "unobserved"}])
 
 
 if __name__ == "__main__":

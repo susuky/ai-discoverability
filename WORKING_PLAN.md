@@ -39,6 +39,6 @@ Release readiness follows successful CLI operation, reliable calculations, origi
 
 ## Current observation and next decision
 
-The [December 11 before/after case](examples/productive-ui/discovery/) preserves the same seven exact public-search queries and two target-blind recommendation prompts on both sides of the public release. Both collections returned 0/7 search inclusion and 0/2 recommendation inclusion. The public site and a complete Scope browser journey passed. Re-run the captured inputs to reproduce scores; collect the unchanged suite on a later observation date to measure an exposure change.
+The [current case](examples/productive-ui/discovery/) retains the December 11 before/after observations and the December 12 follow-up. The latest search found no official link in 195 positions across seven queries. Neither the English nor the Traditional Chinese recommendation included Productive UI. Google returned a challenge. Keep the search and recommendation surfaces separate and collect the same prompts outside the target workspace on subsequent dates. The outcome remains open.
 
 The next product decision follows the failure stage: access failures lead to page/access fixes; missing discovery leads to clearer public identity, useful linked work and source-backed comparisons; retrieved but unselected products lead to stronger task fit and evidence.

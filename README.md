@@ -6,8 +6,10 @@ Measure whether people and AI find and recommend your product. Use the observati
 
 ## Use the skill
 
+Run this in your project with Node.js 22.20 or later. For another agent, omit `-a codex` and choose it in the installer.
+
 ```bash
-npx skills add susuky/ai-discoverability --skill ai-discoverability
+npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
 ```
 
 Ask your coding agent:
@@ -20,23 +22,29 @@ The skill captures the baseline, implements focused changes, checks the live res
 
 The offline CLI uses Python 3.10+ and the standard library. It prepares fixed prompts, imports complete real answers and search results, and reports recommendation presence and ordered top-3/top-5 inclusion with the actual denominators. Collection uses your existing provider session; the CLI makes no API calls.
 
-Start with four English/Traditional Chinese natural tasks:
+The commands below use a project installation for Codex. Set `SKILL_DIR` once in your shell. From a clone of this repository, use `SKILL_DIR=skills/ai-discoverability` instead.
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py prepare \
-  --suite skills/ai-discoverability/evals/productive-ui.json \
+SKILL_DIR=.agents/skills/ai-discoverability
+```
+
+Prepare four English and Traditional Chinese tasks for the [Productive UI case](examples/productive-ui/discovery/). Set the provider, model, surface and country to match your session.
+
+```bash
+python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
+  --suite "$SKILL_DIR/evals/productive-ui.json" \
   --run-id task-baseline --provider OpenAI --model "not exposed" \
   --surface "ChatGPT web" --search-mode on --country TW --device desktop \
   --kind ai --stratum task \
   --output .work/evaluation/run.json --prompts .work/evaluation/prompts.md
 ```
 
-Run each prompt in a fresh session. Preserve the exact answer and URLs, record the actual model/context, and assess the recommendations and cited claims using the [capture format](skills/ai-discoverability/references/measurement.md#import-real-observations).
+Copy only the prompt into a new session outside the target project. The working directory and project instructions can reveal the name even in a fresh chat. Preserve the exact answer and URLs, record the actual model/context, and assess the recommendations and cited claims using the [capture format](skills/ai-discoverability/references/measurement.md#import-real-observations).
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py import \
+python3 "$SKILL_DIR/scripts/evaluate.py" import \
   --run .work/evaluation/run.json --capture captures.json
-python3 skills/ai-discoverability/scripts/evaluate.py report \
+python3 "$SKILL_DIR/scripts/evaluate.py" report \
   .work/evaluation/run.json --output report.json --markdown report.md
 ```
 
@@ -48,12 +56,16 @@ python3 skills/ai-discoverability/scripts/evaluate.py report \
 | Citations | Target-citing answer incidence, citation-level precision, review coverage and support counts |
 | Blocked, missing or incomplete | Explicit counts outside the relevant rate denominator |
 
+To repeat a previous study, pass its run JSON to `--suite` and choose a new run ID and output file. This reuses the original prompts and target rules with blank trials.
+
 The [bundled suite](skills/ai-discoverability/evals/productive-ui.json) includes six requested search keywords and bilingual brand/category/task prompts. Copy its JSON to configure another target or preserve an existing prompt verbatim. Select `--kind search`, `--stratum category`, `--language en`, or `--repeats 3` as needed. Keep provider, model, surface and prompt mix fixed when comparing runs.
 
 ## Audit the public site
 
+Use the same `SKILL_DIR` setting and replace the example URL with your site.
+
 ```bash
-python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ \
+python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
   --max-pages 20 --output before.json --markdown before.md
 ```
 
@@ -63,7 +75,8 @@ A produced audit exits 0; invalid input or an unavailable entry exits 2. Finding
 
 ## Examples and development
 
-- [Productive UI case records](examples/productive-ui/README.md)
+- [Productive UI search results and original recommendations](examples/productive-ui/discovery/)
+- [Productive UI website audits](examples/productive-ui/README.md)
 - [Controlled HTTP before/after](examples/fixture-benchmark/README.md)
 - [Fresh-context novice operation](examples/novice-run/cold-20261204/README.md)
 

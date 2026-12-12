@@ -23,10 +23,12 @@ Read [measurement.md](references/measurement.md) when setting a search or recomm
 4. Observe the agreed search query in the actual engine and save its URL, time, locale, ordered organic results, and screenshot or textual evidence. If the engine presents a challenge, record that state and continue implementation; use an authorized browser session or manual observation when available.
 5. For AI visibility, prepare a fixed run with [evaluate.py](scripts/evaluate.py), then run each agreed prompt in a separate session. Save the complete answer, recommendation order, citation URLs, provider/model/surface/time and actual context. Keep branded, category and natural-task results separate; record blocked and unobserved trials explicitly. The [bundled bilingual suite](evals/productive-ui.json) is a starting point; configure the target and preserve existing prompts verbatim when needed.
 
-Resolve SKILL_DIR from this skill's installation path:
+Use a fresh session outside the project for each non-brand prompt. A new agent may inherit the project name in its working directory, skill list or instructions. Keep any such answer with `target_in_context: true`. To run the original prompts again, give `prepare --suite` the previous run file and specify a new output path.
+
+Set `SKILL_DIR` to the folder containing this file. For a project installation in Codex, run `SKILL_DIR=.agents/skills/ai-discoverability`. Replace the example URL with the public site.
 
 ```bash
-python3 "$SKILL_DIR/scripts/audit.py" https://example.com/product/ --max-pages 20 --output .work/discoverability/before.json --markdown .work/discoverability/before.md
+python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ --max-pages 20 --output .work/discoverability/before.json --markdown .work/discoverability/before.md
 ```
 
 The CLI reads initial server HTML, origin-root robots.txt, up to three same-origin sitemaps, and bounded document links. It reports coverage and leaves external search outcomes unobserved. Use browser rendering and provider reports for the observations they supply.

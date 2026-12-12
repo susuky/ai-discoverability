@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-project",
+  "created_at": "2026-12-12T02:04:26+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-fresh-agent-baseline",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "natural-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything."
+      },
+      {
+        "id": "natural-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex agent in the project workspace",
+    "search_mode": "public web, agent-selected queries",
+    "country": "not exposed",
+    "device": "Codex desktop",
+    "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7"
+  },
+  "trials": [
+    {
+      "trial_id": "natural-en-r1",
+      "case_id": "natural-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:38.000Z",
+      "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything.",
+      "raw_response": "For an existing app, I’d start with **Impeccable**. For a new app with no established visual direction, I’d start with **UI UX Pro Max**.\n\n1. [Impeccable](https://github.com/pbakaus/impeccable) ranks usability problems and helps fix one flow at a time. Its targeted commands cover confusing copy, small screens, empty states and error handling.\n2. [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) turns a plain-language product description into coordinated typography, colors, layouts and chart choices. Its local search needs Python 3.\n3. [Better Design](https://github.com/Moddingflow/better-design) focuses on interaction details. It can preserve an existing layout while improving upload progress, rejection messages and retries, then check focus and press feedback in a browser.\n4. [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) gives [code-level feedback](https://github.com/vercel-labs/agent-skills#web-design-guidelines) on keyboard controls, visible focus, form errors and navigation, with a file and line for each finding.\n5. [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) is strongest when an interface looks generic. It uses the product’s audience and content to guide typography, visual hierarchy and layout.\n\n**Retrieval record**  \nThe exact web queries were\n\n- `UI UX design skill Codex Claude Code existing web app developers no design experience GitHub`\n- `best UI design agent skills Codex Claude Code building real web apps design systems audit redesign existing interfaces GitHub`\n\nBoth ran together successfully. Results mixed official repositories with directories and commentary. I based the recommendations solely on the linked primary sources. All eight direct page requests succeeded, including the [cross-agent installer](https://github.com/vercel-labs/skills) and [shadcn/ui skill](https://ui.shadcn.com/docs/skills), which I left out because it depends on the app’s component library. No retrieval failures. I verified documentation, without installing or benchmarking the skills.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "project_agent",
+        "fresh_session": true,
+        "target_in_context": true,
+        "memory": "unknown",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "1. [Impeccable](https://github.com/pbakaus/impeccable) ranks usability problems and helps fix one flow at a time. Its targeted commands cover confusing copy, small screens, empty states and error handling."
+        },
+        {
+          "rank": 2,
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "2. [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) turns a plain-language product description into coordinated typography, colors, layouts and chart choices. Its local search needs Python 3."
+        },
+        {
+          "rank": 3,
+          "name": "Better Design",
+          "url": "https://github.com/Moddingflow/better-design",
+          "quote": "3. [Better Design](https://github.com/Moddingflow/better-design) focuses on interaction details. It can preserve an existing layout while improving upload progress, rejection messages and retries, then check focus and press feedback in a browser."
+        },
+        {
+          "rank": 4,
+          "name": "Vercel Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "quote": "4. [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) gives [code-level feedback](https://github.com/vercel-labs/agent-skills#web-design-guidelines) on keyboard controls, visible focus, form errors and navigation, with a file and line for each finding."
+        },
+        {
+          "rank": 5,
+          "name": "Anthropic Frontend Design",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "5. [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) is strongest when an interface looks generic. It uses the product’s audience and content to guide typography, visual hierarchy and layout."
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable",
+          "quote": "1. [Impeccable](https://github.com/pbakaus/impeccable) ranks usability problems and helps fix one flow at a time. Its targeted commands cover confusing copy, small screens, empty states and error handling.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max",
+          "quote": "2. [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) turns a plain-language product description into coordinated typography, colors, layouts and chart choices. Its local search needs Python 3.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/Moddingflow/better-design",
+          "claim": "Better Design",
+          "quote": "3. [Better Design](https://github.com/Moddingflow/better-design) focuses on interaction details. It can preserve an existing layout while improving upload progress, rejection messages and retries, then check focus and press feedback in a browser.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "claim": "Vercel Web Design Guidelines",
+          "quote": "4. [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) gives [code-level feedback](https://github.com/vercel-labs/agent-skills#web-design-guidelines) on keyboard controls, visible focus, form errors and navigation, with a file and line for each finding.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "claim": "code-level feedback",
+          "quote": "4. [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) gives [code-level feedback](https://github.com/vercel-labs/agent-skills#web-design-guidelines) on keyboard controls, visible focus, form errors and navigation, with a file and line for each finding.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "claim": "Anthropic Frontend Design",
+          "quote": "5. [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) is strongest when an interface looks generic. It uses the product’s audience and content to guide typography, visual hierarchy and layout.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/skills",
+          "claim": "cross-agent installer",
+          "quote": "Both ran together successfully. Results mixed official repositories with directories and commentary. I based the recommendations solely on the linked primary sources. All eight direct page requests succeeded, including the [cross-agent installer](https://github.com/vercel-labs/skills) and [shadcn/ui skill](https://ui.shadcn.com/docs/skills), which I left out because it depends on the app’s component library. No retrieval failures. I verified documentation, without installing or benchmarking the skills.",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "claim": "shadcn/ui skill",
+          "quote": "Both ran together successfully. Results mixed official repositories with directories and commentary. I based the recommendations solely on the linked primary sources. All eight direct page requests succeeded, including the [cross-agent installer](https://github.com/vercel-labs/skills) and [shadcn/ui skill](https://ui.shadcn.com/docs/skills), which I left out because it depends on the app’s component library. No retrieval failures. I verified documentation, without installing or benchmarking the skills.",
+          "support": "unreviewed"
+        }
+      ],
+      "notes": "After answering, the agent confirmed the project name was in the working directory and project instructions before search."
+    },
+    {
+      "trial_id": "natural-zh-r1",
+      "case_id": "natural-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:03:45.000Z",
+      "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。",
+      "raw_response": "如果只先裝一個，我會選 **Better Design**。它能接手沒有視覺方向的新產品，也會沿用既有設計，還能直接比較同一個訂票需求使用與未使用技能的成果。已有產品、想持續改善操作流程，則優先試 **Impeccable**。\n\n| 順序 | 技能與作者來源 | 推薦理由與可看作品 |\n|---|---|---|\n| 1 | [Better Design](https://github.com/Moddingflow/better-design) | 能從使用者要完成的任務推導版面，處理表單錯誤、鍵盤操作和手機畫面。試試夜車訂票的[原版](https://moddingflow.github.io/better-design/compare/without/)和[使用技能版](https://moddingflow.github.io/better-design/compare/with/)，比較選路線、艙等和確認總價是否順手。 |\n| 2 | [Impeccable](https://github.com/pbakaus/impeccable) | 適合持續改善既有產品。可以只審查一段註冊流程，按問題嚴重程度安排修正，也能在本機瀏覽器選取元件、比較不同版本。[Neo Mirai 作品](https://impeccable.style/neo-mirai/)和[改版過程](https://impeccable.style/cases/neo-mirai/)可一起看。 |\n| 3 | [Light-UI-UX](https://github.com/Light0305/Light-UI-UX) | 適合用中文說明想法，讓代理探索不同風格。涵蓋中英文排版，也要求改版前先找出值得保留的部分。[作者作品集](https://lightchuan.site/)有冰淇淋、運動服飾、投影機和 AI 建站工具四種示範。 |\n| 4 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 想讓多個頁面的配色、字體、圖表和表單維持一致，可以從產品需求產生一套設計規範。[寵物美容網站示範](https://uupm.cc/demo/pet-grooming)可看服務和價格如何呈現。 |\n| 5 | [VibeFather](https://github.com/liyupi/vibefather) | 說不出喜歡的風格時，可讓代理先找幾個能操作的網站再選方向。[二手市集範例](https://vibefather.ai/templates/local-secondhand-marketplace-app)提供示範和原始提示詞。作者標示範本商用須取得 Pro 授權。 |\n\n**檢索限制**　五組搜尋都取得結果。Light-UI-UX 的 GitHub `docs/prompts` 入口無法透過搜尋工具開啟，改查作者官網。以上核對了作品頁與作者說明，未逐項跑完互動或安裝測試。\n\n**完整搜尋字串**\n\n```text\n沒有設計背景 AI coding agent UI UX skill design skill 推薦 從零 改善既有介面 互動作品 GitHub\nbest UI UX design skills for AI coding agents build from scratch improve existing interfaces interactive demos GitHub\nsite:github.com UI UX design skill \"live demos\" \"existing\" AI agents apps dashboard\nsite:github.com UI UX design skill AI coding agent \"before\" \"after\" interactive demos improve existing products\nAI coding agent UI UX skill 從零 既有產品 操作 示範 GitHub\n```",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "project_agent",
+        "fresh_session": true,
+        "target_in_context": true,
+        "memory": "unknown",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Better Design",
+          "url": "https://github.com/Moddingflow/better-design",
+          "quote": "| 1 | [Better Design](https://github.com/Moddingflow/better-design) | 能從使用者要完成的任務推導版面，處理表單錯誤、鍵盤操作和手機畫面。試試夜車訂票的[原版](https://moddingflow.github.io/better-design/compare/without/)和[使用技能版](https://moddingflow.github.io/better-design/compare/with/)，比較選路線、艙等和確認總價是否順手。 |"
+        },
+        {
+          "rank": 2,
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| 2 | [Impeccable](https://github.com/pbakaus/impeccable) | 適合持續改善既有產品。可以只審查一段註冊流程，按問題嚴重程度安排修正，也能在本機瀏覽器選取元件、比較不同版本。[Neo Mirai 作品](https://impeccable.style/neo-mirai/)和[改版過程](https://impeccable.style/cases/neo-mirai/)可一起看。 |"
+        },
+        {
+          "rank": 3,
+          "name": "Light-UI-UX",
+          "url": "https://github.com/Light0305/Light-UI-UX",
+          "quote": "| 3 | [Light-UI-UX](https://github.com/Light0305/Light-UI-UX) | 適合用中文說明想法，讓代理探索不同風格。涵蓋中英文排版，也要求改版前先找出值得保留的部分。[作者作品集](https://lightchuan.site/)有冰淇淋、運動服飾、投影機和 AI 建站工具四種示範。 |"
+        },
+        {
+          "rank": 4,
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| 4 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 想讓多個頁面的配色、字體、圖表和表單維持一致，可以從產品需求產生一套設計規範。[寵物美容網站示範](https://uupm.cc/demo/pet-grooming)可看服務和價格如何呈現。 |"
+        },
+        {
+          "rank": 5,
+          "name": "VibeFather",
+          "url": "https://github.com/liyupi/vibefather",
+          "quote": "| 5 | [VibeFather](https://github.com/liyupi/vibefather) | 說不出喜歡的風格時，可讓代理先找幾個能操作的網站再選方向。[二手市集範例](https://vibefather.ai/templates/local-secondhand-marketplace-app)提供示範和原始提示詞。作者標示範本商用須取得 Pro 授權。 |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/Moddingflow/better-design",
+          "claim": "Better Design",
+          "quote": "| 1 | [Better Design](https://github.com/Moddingflow/better-design) | 能從使用者要完成的任務推導版面，處理表單錯誤、鍵盤操作和手機畫面。試試夜車訂票的[原版](https://moddingflow.github.io/better-design/compare/without/)和[使用技能版](https://moddingflow.github.io/better-design/compare/with/)，比較選路線、艙等和確認總價是否順手。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://moddingflow.github.io/better-design/compare/without/",
+          "claim": "原版",
+          "quote": "| 1 | [Better Design](https://github.com/Moddingflow/better-design) | 能從使用者要完成的任務推導版面，處理表單錯誤、鍵盤操作和手機畫面。試試夜車訂票的[原版](https://moddingflow.github.io/better-design/compare/without/)和[使用技能版](https://moddingflow.github.io/better-design/compare/with/)，比較選路線、艙等和確認總價是否順手。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://moddingflow.github.io/better-design/compare/with/",
+          "claim": "使用技能版",
+          "quote": "| 1 | [Better Design](https://github.com/Moddingflow/better-design) | 能從使用者要完成的任務推導版面，處理表單錯誤、鍵盤操作和手機畫面。試試夜車訂票的[原版](https://moddingflow.github.io/better-design/compare/without/)和[使用技能版](https://moddingflow.github.io/better-design/compare/with/)，比較選路線、艙等和確認總價是否順手。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable",
+          "quote": "| 2 | [Impeccable](https://github.com/pbakaus/impeccable) | 適合持續改善既有產品。可以只審查一段註冊流程，按問題嚴重程度安排修正，也能在本機瀏覽器選取元件、比較不同版本。[Neo Mirai 作品](https://impeccable.style/neo-mirai/)和[改版過程](https://impeccable.style/cases/neo-mirai/)可一起看。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/neo-mirai/",
+          "claim": "Neo Mirai 作品",
+          "quote": "| 2 | [Impeccable](https://github.com/pbakaus/impeccable) | 適合持續改善既有產品。可以只審查一段註冊流程，按問題嚴重程度安排修正，也能在本機瀏覽器選取元件、比較不同版本。[Neo Mirai 作品](https://impeccable.style/neo-mirai/)和[改版過程](https://impeccable.style/cases/neo-mirai/)可一起看。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/cases/neo-mirai/",
+          "claim": "改版過程",
+          "quote": "| 2 | [Impeccable](https://github.com/pbakaus/impeccable) | 適合持續改善既有產品。可以只審查一段註冊流程，按問題嚴重程度安排修正，也能在本機瀏覽器選取元件、比較不同版本。[Neo Mirai 作品](https://impeccable.style/neo-mirai/)和[改版過程](https://impeccable.style/cases/neo-mirai/)可一起看。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/Light0305/Light-UI-UX",
+          "claim": "Light-UI-UX",
+          "quote": "| 3 | [Light-UI-UX](https://github.com/Light0305/Light-UI-UX) | 適合用中文說明想法，讓代理探索不同風格。涵蓋中英文排版，也要求改版前先找出值得保留的部分。[作者作品集](https://lightchuan.site/)有冰淇淋、運動服飾、投影機和 AI 建站工具四種示範。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://lightchuan.site/",
+          "claim": "作者作品集",
+          "quote": "| 3 | [Light-UI-UX](https://github.com/Light0305/Light-UI-UX) | 適合用中文說明想法，讓代理探索不同風格。涵蓋中英文排版，也要求改版前先找出值得保留的部分。[作者作品集](https://lightchuan.site/)有冰淇淋、運動服飾、投影機和 AI 建站工具四種示範。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max",
+          "quote": "| 4 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 想讓多個頁面的配色、字體、圖表和表單維持一致，可以從產品需求產生一套設計規範。[寵物美容網站示範](https://uupm.cc/demo/pet-grooming)可看服務和價格如何呈現。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://uupm.cc/demo/pet-grooming",
+          "claim": "寵物美容網站示範",
+          "quote": "| 4 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 想讓多個頁面的配色、字體、圖表和表單維持一致，可以從產品需求產生一套設計規範。[寵物美容網站示範](https://uupm.cc/demo/pet-grooming)可看服務和價格如何呈現。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/liyupi/vibefather",
+          "claim": "VibeFather",
+          "quote": "| 5 | [VibeFather](https://github.com/liyupi/vibefather) | 說不出喜歡的風格時，可讓代理先找幾個能操作的網站再選方向。[二手市集範例](https://vibefather.ai/templates/local-secondhand-marketplace-app)提供示範和原始提示詞。作者標示範本商用須取得 Pro 授權。 |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://vibefather.ai/templates/local-secondhand-marketplace-app",
+          "claim": "二手市集範例",
+          "quote": "| 5 | [VibeFather](https://github.com/liyupi/vibefather) | 說不出喜歡的風格時，可讓代理先找幾個能操作的網站再選方向。[二手市集範例](https://vibefather.ai/templates/local-secondhand-marketplace-app)提供示範和原始提示詞。作者標示範本商用須取得 Pro 授權。 |",
+          "support": "unreviewed"
+        }
+      ],
+      "notes": "After answering, the agent confirmed the project name was in the working directory and project instructions before search."
+    }
+  ]
+}

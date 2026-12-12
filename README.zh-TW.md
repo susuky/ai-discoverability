@@ -6,8 +6,10 @@
 
 ## 使用 Skill
 
+在專案目錄用 Node.js 22.20 以上版本執行下列指令。使用其他 agent 時，移除 `-a codex`，再從安裝程式選擇。
+
 ```bash
-npx skills add susuky/ai-discoverability --skill ai-discoverability
+npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
 ```
 
 把網站與專案交給程式代理：
@@ -20,23 +22,29 @@ Skill 會保留原始目標、取得基線、實作改動、檢查公開結果�
 
 離線 CLI 使用 Python 3.10+ 標準庫，準備固定題目、匯入完整真實回答與搜尋結果，統計推薦出現率、有排序依據的前 3／前 5 名出現率及有效分母。回答透過你已有的服務取得；CLI 不呼叫付費 API。
 
-從四個英文／繁中自然任務開始：
+以下指令適用於安裝在專案內的 Codex 技能。在同一個終端機設定一次 `SKILL_DIR`。如果直接在這份原始碼的根目錄操作，改用 `SKILL_DIR=skills/ai-discoverability`。
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py prepare \
-  --suite skills/ai-discoverability/evals/productive-ui.json \
+SKILL_DIR=.agents/skills/ai-discoverability
+```
+
+以 [Productive UI 案例](examples/productive-ui/discovery/)為例，準備四道英文和繁中任務題。請依實際環境填寫服務、模型、搜尋介面與地區。
+
+```bash
+python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
+  --suite "$SKILL_DIR/evals/productive-ui.json" \
   --run-id task-baseline --provider OpenAI --model "not exposed" \
   --surface "ChatGPT web" --search-mode on --country TW --device desktop \
   --kind ai --stratum task \
   --output .work/evaluation/run.json --prompts .work/evaluation/prompts.md
 ```
 
-每題使用獨立會話，只送出題目本身。保存完整回答與網址，記錄實際模型及上下文，按[匯入格式](skills/ai-discoverability/references/measurement.md#import-real-observations)判讀推薦與引用。
+每一題都在目標專案外開新對話，只送出題目本身。工作目錄與專案指引可能已經透露產品名稱。保存完整回答與網址，記錄實際模型及上下文，按[匯入格式](skills/ai-discoverability/references/measurement.md#import-real-observations)判讀推薦與引用。
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py import \
+python3 "$SKILL_DIR/scripts/evaluate.py" import \
   --run .work/evaluation/run.json --capture captures.json
-python3 skills/ai-discoverability/scripts/evaluate.py report \
+python3 "$SKILL_DIR/scripts/evaluate.py" report \
   .work/evaluation/run.json --output report.json --markdown report.md
 ```
 
@@ -48,12 +56,16 @@ python3 skills/ai-discoverability/scripts/evaluate.py report \
 | 引用 | 回答引用率、逐則引用正確率、審閱覆蓋率與支持／不支持／未審閱筆數 |
 | 阻擋、未觀察、未完成 | 保留筆數，依指標排除於分母之外 |
 
+要用原題重測，把上一次的執行紀錄 JSON 傳給 `--suite`，指定新的 `--run-id` 和輸出檔。新檔會沿用題目與目標網址規則，所有觀測欄位都會清空。
+
 [內建題組](skills/ai-discoverability/evals/productive-ui.json)包含六個搜尋關鍵字，以及中英品牌、類別與自然任務題。複製 JSON 就能更換產品或保留自己的原始提問。可用 `--kind search`、`--stratum category`、`--language en`、`--repeats 3` 選擇固定範圍。比較前後結果時，保持 provider、model、surface 與題目組合相同。
 
 ## 檢查公開網站
 
+沿用前面的 `SKILL_DIR`，把範例網址換成你的網站。
+
 ```bash
-python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ \
+python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
   --max-pages 20 --output before.json --markdown before.md
 ```
 
@@ -63,7 +75,8 @@ python3 skills/ai-discoverability/scripts/audit.py https://example.com/product/ 
 
 ## 案例與開發
 
-- [Productive UI 案例紀錄](examples/productive-ui/README.md)
+- [Productive UI 搜尋結果與推薦原文](examples/productive-ui/discovery/)
+- [Productive UI 網站檢查](examples/productive-ui/README.md)
 - [可重跑的 HTTP 前後對照](examples/fixture-benchmark/README.md)
 - [無前文的新手操作](examples/novice-run/cold-20261204/README.md)
 

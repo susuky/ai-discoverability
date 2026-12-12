@@ -91,7 +91,9 @@ def contains_name(text, name):
         return False
     if re.search(r"[\u3400-\u9fff]", token):
         return token in value
-    return re.search(r"(?<!\w)" + re.escape(token) + r"(?!\w)", value) is not None
+    # A Latin product name or URL can touch Han characters without spaces.
+    word = r"[^\W\u3400-\u9fff]"
+    return re.search(rf"(?<!{word}){re.escape(token)}(?!{word})", value) is not None
 
 
 def target_name(value, target):
@@ -277,6 +279,8 @@ def trial_score(trial, case, target):
            "target_citation_counts": None, "observed_target_citation_counts": None,
            "context_group": context_group(trial.get("context", {}), case["stratum"]),
            "context_class": context_class(trial.get("context", {}), case["stratum"])}
+    if case["kind"] == "search":
+        row["query"] = case["prompt"]
     if trial["status"] != "observed":
         return row
     if not trial["capture_complete"]:
@@ -405,6 +409,17 @@ def markdown(reports):
     for item in reports:
         method = item["method"]
         lines += ["## " + item["run_id"], "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
+        searches = [row for row in item["trials"] if row["kind"] == "search"]
+        if searches:
+            lines += ["| Search query | Group | Inspected | First target rank |",
+                      "| --- | --- | ---: | --- |"]
+            for row in searches:
+                query = row["query"].replace("|", r"\|").replace("\n", " ")
+                rank = row["eligibility"]
+                if rank == "eligible":
+                    rank = row["rank"] or "Absent from captured results"
+                lines.append(f'| {query} | {row["stratum"]} | {row.get("inspected_count", "—")} | {rank} |')
+            lines.append("")
         spontaneous = item["spontaneous_recommendation"]
         if item["observed_recommendation_by_context"]:
             lines += ["### Complete non-brand answers by collection, context, language and stratum", "",
@@ -442,7 +457,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     init = sub.add_parser("prepare", help="freeze a target/suite and create unobserved trials")
-    init.add_argument("--suite", required=True)
+    init.add_argument("--suite", required=True, help="suite JSON or a previous run containing the fixed suite")
     init.add_argument("--output", required=True)
     init.add_argument("--prompts", help="write only prompt text with neutral numbered headings")
     init.add_argument("--run-id", required=True)
@@ -468,11 +483,13 @@ def main(argv=None):
         if args.command == "prepare":
             require(not Path(args.output).exists(), "output already exists; choose a new run path")
             require(not args.prompts or not Path(args.prompts).exists(), "prompts path already exists")
-            run = prepare(read_json(args.suite), run_id=args.run_id, provider=args.provider, model=args.model,
+            source = read_json(args.suite)
+            suite = source["suite"] if isinstance(source, dict) and "suite" in source else source
+            run = prepare(suite, run_id=args.run_id, provider=args.provider, model=args.model,
                           surface=args.surface, search_mode=args.search_mode, country=args.country, device=args.device,
                           repeats=args.repeats, kind=args.kind, strata=args.stratum, languages=args.language)
             if args.prompts:
-                lines = ["# Observation prompts", "", "Use each prompt in its own fresh session. Copy only the prompt body.", ""]
+                lines = ["# Observation prompts", "", "Start each session outside the target project. Copy only the prompt body.", ""]
                 for index, case in enumerate(run["suite"]["cases"], 1):
                     lines += ["## Prompt " + str(index) + " (" + case["language"] + ")", "", case["prompt"], ""]
                 path = Path(args.prompts)

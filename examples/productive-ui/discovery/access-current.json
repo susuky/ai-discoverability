@@ -1,0 +1,127 @@
+{
+  "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7",
+  "observation_date": "2026-12-12",
+  "timezone": "Asia/Taipei",
+  "http": {
+    "observed_at": "2026-12-12T02:02:45.044901+00:00",
+    "url": "https://susuky.github.io/productive-ui/",
+    "sitemap": "https://susuky.github.io/productive-ui/sitemap.xml",
+    "max_pages": 35,
+    "pages_fetched": 35,
+    "sitemap_entries_fetched": 30,
+    "sitemap_http_200": 30,
+    "sitemap_googlebot_noindex": 0,
+    "sitemap_bingbot_noindex": 0
+  },
+  "direct_web_retrieval": {
+    "surface": "Codex web.run open with supplied URLs",
+    "observations": [
+      {
+        "url": "https://susuky.github.io/productive-ui/",
+        "outcome": "not accessible via this tool"
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/ui-design-skill/",
+        "outcome": "not accessible via this tool"
+      },
+      {
+        "url": "https://susuky.github.io/productive-ui/install/",
+        "outcome": "not accessible via this tool"
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui",
+        "outcome": "Retrieved an earlier README linking sixteen working projects. Scope was absent."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/README.md",
+        "outcome": "Current README contained Scope, Arena and the install command."
+      },
+      {
+        "url": "https://github.com/susuky/productive-ui/blob/main/skills/productive-ui/SKILL.md",
+        "outcome": "Skill source retrieved."
+      }
+    ]
+  },
+  "google": {
+    "observed_at": "2026-12-12T02:05:18.805Z",
+    "query": "productive-ui",
+    "url": "https://www.google.com/search?q=productive-ui&hl=en&gl=tw&pws=0",
+    "status": 200,
+    "final_url": "https://www.google.com/sorry/index",
+    "surface": "Google Search, fresh signed-out Chromium, 1440 × 900, en-US, gl=tw, pws=0",
+    "outcome": "blocked",
+    "reason": "Traffic challenge before the result list.",
+    "message": "About this page\n\nOur systems have detected unusual traffic from your computer network.",
+    "organic_rank": null
+  },
+  "retrieval_diagnostics": {
+    "surface": "Codex web.run search_query, medium response, no recency filter",
+    "date": "2026-12-12",
+    "purpose": "Supplemental author and URL retrieval checks. Excluded from the frozen seven-query suite.",
+    "queries": [
+      {
+        "query": "\"productive-ui\" \"susuky\"",
+        "results": [],
+        "message": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "query": "site:susuky.github.io/productive-ui/",
+        "results": [],
+        "message": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "query": "site:github.com/susuky/productive-ui \"Productive UI\"",
+        "results": [
+          {
+            "title": "GitHub - cmzf/android-inspector: A productive UI layout inspector app for Android and Appium, with embed HTTP server, is an alternative to uiautomatorviewer (monitor.bat). · GitHub",
+            "url": "https://github.com/cmzf/android-inspector"
+          },
+          {
+            "title": "GitHub - nestrilabs/gpui-rs: A fast, productive UI framework for Rust from the creators of Zed. · GitHub",
+            "url": "https://github.com/nestrilabs/gpui-rs"
+          },
+          {
+            "title": "GitHub - Lej77/pdf-reader-gpui: A PDF reader implemented in Rust · GitHub",
+            "url": "https://github.com/Lej77/pdf-reader-gpui"
+          },
+          {
+            "title": "GitHub - birobirobiro/awesome-shadcn-ui at dailydev · GitHub",
+            "url": "https://github.com/birobirobiro/awesome-shadcn-ui?ref=dailydev"
+          },
+          {
+            "title": "GitHub - Aliriyaj007/Free-AI-Tools: A directory of free AI Tools · GitHub",
+            "url": "https://github.com/Aliriyaj007/Free-AI-Tools"
+          },
+          {
+            "title": "GitHub - suma/rusthex: A modern hex editor built with Rust and GPUI (in development) · GitHub",
+            "url": "https://github.com/suma/rusthex"
+          },
+          {
+            "title": "GitHub - shadcnblockscom/shadcn-ui-blocks: ShadcnUI Blocks, Components, Templates & Themes for NextJS, React, Vue, Astro, Svelte & More · GitHub",
+            "url": "https://github.com/shadcnblockscom/shadcn-ui-blocks"
+          },
+          {
+            "title": "GitHub - longbridge/gpui-kit: Rust GUI components for building fantastic cross-platform desktop application by using GPUI. · GitHub",
+            "url": "https://github.com/longbridge/gpui-kit"
+          },
+          {
+            "title": "gpui-kit/README.md at main · longbridge/gpui-kit · GitHub",
+            "url": "https://github.com/longbridge/gpui-kit/blob/main/README.md?plain=1"
+          },
+          {
+            "title": "GitHub - taskade/awesome-vibe-coding: A curated list of vibe-coding tools and resources: build software with AI from plain-language prompts. Maintained by Taskade. · GitHub",
+            "url": "https://github.com/taskade/awesome-vibe-coding"
+          },
+          {
+            "title": "GitHub - 2-fly-4-ai/awesome-shadcnui: The largest list online of awesome things related to shadcn/ui · GitHub",
+            "url": "https://github.com/2-fly-4-ai/awesome-shadcnui"
+          },
+          {
+            "title": "awesome-electron-alternatives/README.md at main · sudhakar3697/awesome-electron-alternatives · GitHub",
+            "url": "https://github.com/sudhakar3697/awesome-electron-alternatives/blob/main/README.md"
+          }
+        ]
+      }
+    ]
+  }
+}

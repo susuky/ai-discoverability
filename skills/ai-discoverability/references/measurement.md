@@ -18,11 +18,11 @@ For a low-cost recurring check, run the same four bilingual natural tasks. Add c
 
 The standard-library [evaluate.py](../scripts/evaluate.py) CLI runs offline. It creates unobserved trials, imports captures, and computes rates. Use the existing browser, search connector or provider session to obtain the answers.
 
-The [Productive UI suite](../evals/productive-ui.json) contains six exact search queries, two branded AI prompts, six category prompts and four natural tasks. Each AI stratum includes English and Traditional Chinese. Start with natural tasks:
+The [Productive UI suite](../evals/productive-ui.json) contains six exact search queries, two branded AI prompts, six category prompts and four natural tasks. Each AI stratum includes English and Traditional Chinese. Set `SKILL_DIR` to the directory containing this skill’s `SKILL.md`. For a project-level Codex installation run `SKILL_DIR=.agents/skills/ai-discoverability`. From the source checkout use `SKILL_DIR=skills/ai-discoverability`. Start with natural tasks.
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py prepare \
-  --suite skills/ai-discoverability/evals/productive-ui.json \
+python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
+  --suite "$SKILL_DIR/evals/productive-ui.json" \
   --run-id task-baseline --provider OpenAI --model "not exposed" \
   --surface "ChatGPT web" --search-mode on --country TW --device desktop \
   --kind ai --stratum task --repeats 1 \
@@ -31,7 +31,9 @@ python3 skills/ai-discoverability/scripts/evaluate.py prepare \
 
 Use `--kind search` for search queries, `--stratum category` for category recommendations, or repeat `--stratum` and `--language` to select a fixed subset. Set provider/model/surface/search mode to the actual interface. A model label that is unavailable is recorded as `not exposed`.
 
-Copy only one prompt body into each fresh session. Give the evaluator the target configuration separately. For non-brand trials, avoid introducing the target through earlier turns, attachments, workspace files or evaluator instructions.
+For a repeat observation, use the previous run file as `--suite` with a fresh run ID and output path. Only the embedded suite is reused. Supply the new session settings and number of repeats.
+
+Copy only one prompt body into each fresh session. Start outside the target workspace. Check the working directory, loaded project instructions and installed skill list for the target name. If it was visible, keep that answer with `target_in_context: true` and report it separately. Use `null` if the context is unknown. Give the evaluator the target configuration separately. For non-brand trials, avoid introducing the target through earlier turns, attachments, workspace files or evaluator instructions.
 
 A different product or existing natural prompt uses the same JSON schema:
 
@@ -144,9 +146,9 @@ A search aggregator's output retains that provider and surface name. Google web 
 ### Import and report
 
 ```bash
-python3 skills/ai-discoverability/scripts/evaluate.py import \
+python3 "$SKILL_DIR/scripts/evaluate.py" import \
   --run .work/evaluation/run.json --capture captures.json
-python3 skills/ai-discoverability/scripts/evaluate.py report \
+python3 "$SKILL_DIR/scripts/evaluate.py" report \
   .work/evaluation/run.json --output report.json --markdown report.md
 ```
 

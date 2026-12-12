@@ -1,0 +1,1183 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-search",
+  "created_at": "2026-12-12T02:04:26+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-public-search-baseline",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "query-1",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive ui"
+      },
+      {
+        "id": "query-2",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "ui agent skill"
+      },
+      {
+        "id": "query-3",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "uiux skill"
+      },
+      {
+        "id": "query-4",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "llm ui"
+      },
+      {
+        "id": "query-5",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "UI design skill"
+      },
+      {
+        "id": "query-6",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "design skill"
+      },
+      {
+        "id": "query-7",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive-ui"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "Codex web search aggregation",
+    "search_mode": "web.run search_query, recency=365, long response, tool order",
+    "country": "not exposed",
+    "device": "cloud tool",
+    "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7"
+  },
+  "trials": [
+    {
+      "trial_id": "query-1-r1",
+      "case_id": "query-1",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:01:58Z",
+      "prompt": "productive ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Pricing & Plans - Productive",
+          "url": "https://productive.io/pricing/"
+        },
+        {
+          "rank": 2,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 3,
+          "title": "Productive — Design reference | Swipefile",
+          "url": "https://swipefile.design/ref/mobile-productive/"
+        },
+        {
+          "rank": 4,
+          "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+          "url": "https://www.uilane.com/categories/productivity/"
+        },
+        {
+          "rank": 5,
+          "title": "Productive AI - Automated Reports, Projects & Workflows in Minutes",
+          "url": "https://productive.io/productive-ai/"
+        },
+        {
+          "rank": 6,
+          "title": "Design at Productive - Productive",
+          "url": "https://productive.io/career-stories/design-at-productive/"
+        },
+        {
+          "rank": 7,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://digitalagencynetwork.com/wp-content/uploads/2021/11/The_Future_of_Digital_Agencies.pdf#page=12"
+        },
+        {
+          "rank": 8,
+          "title": "‎Productive - Habit Tracker App - App Store",
+          "url": "https://apps.apple.com/id/app/productive-habit-tracker/id983826477"
+        },
+        {
+          "rank": 9,
+          "title": "Productive App",
+          "url": "https://anahitaazari.com/work/productive-app"
+        },
+        {
+          "rank": 10,
+          "title": "Browse thousands of UI Task Manager images for design inspiration | Dribbble",
+          "url": "https://dribbble.com/search/ui-task-manager"
+        },
+        {
+          "rank": 11,
+          "title": "Productive designs, themes, templates and downloadable graphic elements on Dribbble",
+          "url": "https://dribbble.com/tags/productive"
+        },
+        {
+          "rank": 12,
+          "title": "Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase",
+          "url": "https://screensdesign.com/showcase/productive-habit-tracker"
+        },
+        {
+          "rank": 13,
+          "title": "GitHub - atharvotech/Productive-OS: A system-level digital wellbeing and distraction blocker for Windows. Features DNS-level filtering, smart game termination, and a gamified study-token economy. · GitHub",
+          "url": "https://github.com/atharvotech/Productive-OS"
+        },
+        {
+          "rank": 14,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://repositorio.usfq.edu.ec/jspui/bitstream/23000/11378/1/201583.pdf#page=15"
+        },
+        {
+          "rank": 15,
+          "title": "# 1. ОГЛЯД ТА АНАЛІЗ ІСНУЮЧИХ РІШЕНЬ",
+          "url": "https://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=19"
+        },
+        {
+          "rank": 16,
+          "title": "NL TheProductiveSpace",
+          "url": "https://assets.nextleap.app/submissions/NLTheProductiveSpace-b966e788-f78c-4ec9-a035-2517ffd3858f.pdf#page=7"
+        },
+        {
+          "rank": 17,
+          "title": "iOS Human Interface Guidelines",
+          "url": "https://tableless.github.io/exemplos/pdf/guidelines-interface-mobiles/MobileHIG.pdf#page=21"
+        },
+        {
+          "rank": 18,
+          "title": "iOS Human Interface Guidelines (TP40006556 7.4.0)",
+          "url": "https://developer.bag-xml.com/assets/docs/MobileHIG.pdf#page=19"
+        },
+        {
+          "rank": 19,
+          "title": "Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language",
+          "url": "https://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language"
+        }
+      ],
+      "raw_response": "1. Pricing & Plans - Productive\nhttps://productive.io/pricing/\n\n2. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n3. Productive — Design reference | Swipefile\nhttps://swipefile.design/ref/mobile-productive/\n\n4. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://www.uilane.com/categories/productivity/\n\n5. Productive AI - Automated Reports, Projects & Workflows in Minutes\nhttps://productive.io/productive-ai/\n\n6. Design at Productive - Productive\nhttps://productive.io/career-stories/design-at-productive/\n\n7. <visual_element id=\"e1\">\nhttps://digitalagencynetwork.com/wp-content/uploads/2021/11/The_Future_of_Digital_Agencies.pdf#page=12\n\n8. ‎Productive - Habit Tracker App - App Store\nhttps://apps.apple.com/id/app/productive-habit-tracker/id983826477\n\n9. Productive App\nhttps://anahitaazari.com/work/productive-app\n\n10. Browse thousands of UI Task Manager images for design inspiration | Dribbble\nhttps://dribbble.com/search/ui-task-manager\n\n11. Productive designs, themes, templates and downloadable graphic elements on Dribbble\nhttps://dribbble.com/tags/productive\n\n12. Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase\nhttps://screensdesign.com/showcase/productive-habit-tracker\n\n13. GitHub - atharvotech/Productive-OS: A system-level digital wellbeing and distraction blocker for Windows. Features DNS-level filtering, smart game termination, and a gamified study-token economy. · GitHub\nhttps://github.com/atharvotech/Productive-OS\n\n14. <visual_element id=\"e1\">\nhttps://repositorio.usfq.edu.ec/jspui/bitstream/23000/11378/1/201583.pdf#page=15\n\n15. # 1. ОГЛЯД ТА АНАЛІЗ ІСНУЮЧИХ РІШЕНЬ\nhttps://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=19\n\n16. NL TheProductiveSpace\nhttps://assets.nextleap.app/submissions/NLTheProductiveSpace-b966e788-f78c-4ec9-a035-2517ffd3858f.pdf#page=7\n\n17. iOS Human Interface Guidelines\nhttps://tableless.github.io/exemplos/pdf/guidelines-interface-mobiles/MobileHIG.pdf#page=21\n\n18. iOS Human Interface Guidelines (TP40006556 7.4.0)\nhttps://developer.bag-xml.com/assets/docs/MobileHIG.pdf#page=19\n\n19. Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language\nhttps://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-2-r1",
+      "case_id": "query-2",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:00Z",
+      "prompt": "ui agent skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Building an App with Skills",
+          "url": "https://help.agentui.ai/doc/utilize-skills-in-agent-ui"
+        },
+        {
+          "rank": 2,
+          "title": "The 7 Best Agent Skills for UI Design in 2026",
+          "url": "https://www.uiarchives.com/blog/best-agent-skills-for-ui-design"
+        },
+        {
+          "rank": 3,
+          "title": "Frontend UI Engineering Skill by Addy Osmani | Open Skills",
+          "url": "https://openskills.app/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 4,
+          "title": "Frontend UI Engineering Skill by addyosmani · appsgit",
+          "url": "https://appsgit.com/skills/addyosmani-frontend-ui-engineering"
+        },
+        {
+          "rank": 5,
+          "title": "Design and UI agent skills — skill-sets.md",
+          "url": "https://skill-sets.md/skills/topic/design-ui/"
+        },
+        {
+          "rank": 6,
+          "title": "UI Design Agent by majiayu000 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/majiayu000/ui-design-agent"
+        },
+        {
+          "rank": 7,
+          "title": "Ui — AI Agent Skill | SkillHub",
+          "url": "https://skillhub-psi-beryl.vercel.app/skills/ui/"
+        },
+        {
+          "rank": 8,
+          "title": "UI Skills by ibelick — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/ibelick/ui-skills"
+        },
+        {
+          "rank": 9,
+          "title": "ui — AI Agent Skill for Cursor, Claude & Copilot | agentskills.in | Agent Skills",
+          "url": "https://www.agentskills.in/marketplace/%40Chachamaru127%2Fui"
+        },
+        {
+          "rank": 10,
+          "title": "UI Skills · Index",
+          "url": "https://index.chele.bi/r/ui-skills/"
+        },
+        {
+          "rank": 11,
+          "title": "UI Skills Router for AI Coding Agents: Install and Use | UiChemy",
+          "url": "https://uichemy.com/design-skills/ui-skills/"
+        },
+        {
+          "rank": 12,
+          "title": "UI Skills by yanacuti1121 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/yanacuti1121/ui-skills"
+        },
+        {
+          "rank": 13,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://aclanthology.org/2025.acl-long.381.pdf#page=2"
+        },
+        {
+          "rank": 14,
+          "title": "MAKE IT LOOK GOOD",
+          "url": "https://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4"
+        },
+        {
+          "rank": 15,
+          "title": "UIPro: Unleashing Superior Interaction Capability For GUI Agents",
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_UIPro_Unleashing_Superior_Interaction_Capability_For_GUI_Agents_ICCV_2025_paper.pdf#page=3"
+        },
+        {
+          "rank": 16,
+          "title": "CUA-Skill: Develop Skills for Computer Using Agent",
+          "url": "https://www.researchgate.net/publication/400237014_CUA-Skill_Develop_Skills_for_Computer_Using_Agent/fulltext/697c311a42f94d1212a519b6/CUA-Skill-Develop-Skills-for-Computer-Using-Agent.pdf?origin=scientificContributions#page=1"
+        },
+        {
+          "rank": 17,
+          "title": "Skills. A skill in AXIS is a structured unit designed to accomplish a specific task within the environment. It is a high-level representation of UI- and API-based actions, with priority given to API actions². Following the design of tool usage and function call (Cai et al., 2023; Wang et al., 2023), each skill consists of three components: description, skill code, and usage example. Appendix B.1 shows details of each component.",
+          "url": "https://aclanthology.org/2025.acl-long.381.pdf#page=4"
+        },
+        {
+          "rank": 18,
+          "title": "Trust No Skill: Integrity Verification for AI",
+          "url": "https://unit42.paloaltonetworks.com/ai-agent-supply-chain-risks/?_wpnonce=c2de159f80&lg=en&pdf=print#page=2"
+        },
+        {
+          "rank": 19,
+          "title": "UX/UI Agent Skills: Turn Claude into a senior design architect (2.0k stars)",
+          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x8vuae/uxui_agent_skills_turn_claude_into_a_senior/"
+        },
+        {
+          "rank": 20,
+          "title": "I dug into how Microsoft is pushing Windows 11 toward fully native apps, and it could lead to major speed gains",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/i-dug-into-how-microsoft-is-pushing-windows-11-toward-fully-native-apps-and-it-could-lead-to-major-speed-gains"
+        },
+        {
+          "rank": 21,
+          "title": "VISUALSKILL: Multimodal Skills for Computer-Use Agents",
+          "url": "https://arxiv.org/abs/2606.18448"
+        },
+        {
+          "rank": 22,
+          "title": "OpenAI's 'Skills in Codex' service aims to supercharge agent efficiency for developers",
+          "url": "https://www.itpro.com/software/development/openais-skills-in-codex-service-aims-to-supercharge-agent-efficiency-for-developers"
+        },
+        {
+          "rank": 23,
+          "title": "AI agent skills are becoming the next enterprise supply chain risk - here's how to govern them",
+          "url": "https://www.techradar.com/pro/ai-agent-skills-are-becoming-the-next-enterprise-supply-chain-risk-heres-how-to-govern-them"
+        },
+        {
+          "rank": 24,
+          "title": "Experts warn malicious AI skills are hitting more victims than ever - with one family amassing 1.7 million downloads",
+          "url": "https://www.techradar.com/pro/security/experts-warn-malicious-ai-skills-are-hitting-more-victims-than-ever-with-one-family-amassing-1-7-million-downloads"
+        }
+      ],
+      "raw_response": "1. Building an App with Skills\nhttps://help.agentui.ai/doc/utilize-skills-in-agent-ui\n\n2. The 7 Best Agent Skills for UI Design in 2026\nhttps://www.uiarchives.com/blog/best-agent-skills-for-ui-design\n\n3. Frontend UI Engineering Skill by Addy Osmani | Open Skills\nhttps://openskills.app/skills/frontend-ui-engineering\n\n4. Frontend UI Engineering Skill by addyosmani · appsgit\nhttps://appsgit.com/skills/addyosmani-frontend-ui-engineering\n\n5. Design and UI agent skills — skill-sets.md\nhttps://skill-sets.md/skills/topic/design-ui/\n\n6. UI Design Agent by majiayu000 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/majiayu000/ui-design-agent\n\n7. Ui — AI Agent Skill | SkillHub\nhttps://skillhub-psi-beryl.vercel.app/skills/ui/\n\n8. UI Skills by ibelick — Agent Skill · SkillMD\nhttps://skillmd.com/skills/ibelick/ui-skills\n\n9. ui — AI Agent Skill for Cursor, Claude & Copilot | agentskills.in | Agent Skills\nhttps://www.agentskills.in/marketplace/%40Chachamaru127%2Fui\n\n10. UI Skills · Index\nhttps://index.chele.bi/r/ui-skills/\n\n11. UI Skills Router for AI Coding Agents: Install and Use | UiChemy\nhttps://uichemy.com/design-skills/ui-skills/\n\n12. UI Skills by yanacuti1121 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/yanacuti1121/ui-skills\n\n13. <visual_element id=\"e1\">\nhttps://aclanthology.org/2025.acl-long.381.pdf#page=2\n\n14. MAKE IT LOOK GOOD\nhttps://fadeadeniyi.com/static/guides/claude-code-skills-to-steal.pdf?v=1#page=4\n\n15. UIPro: Unleashing Superior Interaction Capability For GUI Agents\nhttps://openaccess.thecvf.com/content/ICCV2025/papers/Li_UIPro_Unleashing_Superior_Interaction_Capability_For_GUI_Agents_ICCV_2025_paper.pdf#page=3\n\n16. CUA-Skill: Develop Skills for Computer Using Agent\nhttps://www.researchgate.net/publication/400237014_CUA-Skill_Develop_Skills_for_Computer_Using_Agent/fulltext/697c311a42f94d1212a519b6/CUA-Skill-Develop-Skills-for-Computer-Using-Agent.pdf?origin=scientificContributions#page=1\n\n17. Skills. A skill in AXIS is a structured unit designed to accomplish a specific task within the environment. It is a high-level representation of UI- and API-based actions, with priority given to API actions². Following the design of tool usage and function call (Cai et al., 2023; Wang et al., 2023), each skill consists of three components: description, skill code, and usage example. Appendix B.1 shows details of each component.\nhttps://aclanthology.org/2025.acl-long.381.pdf#page=4\n\n18. Trust No Skill: Integrity Verification for AI\nhttps://unit42.paloaltonetworks.com/ai-agent-supply-chain-risks/?_wpnonce=c2de159f80&lg=en&pdf=print#page=2\n\n19. UX/UI Agent Skills: Turn Claude into a senior design architect (2.0k stars)\nhttps://www.reddit.com/r/BestGitHubRepos/comments/1x8vuae/uxui_agent_skills_turn_claude_into_a_senior/\n\n20. I dug into how Microsoft is pushing Windows 11 toward fully native apps, and it could lead to major speed gains\nhttps://www.windowscentral.com/microsoft/windows-11/i-dug-into-how-microsoft-is-pushing-windows-11-toward-fully-native-apps-and-it-could-lead-to-major-speed-gains\n\n21. VISUALSKILL: Multimodal Skills for Computer-Use Agents\nhttps://arxiv.org/abs/2606.18448\n\n22. OpenAI's 'Skills in Codex' service aims to supercharge agent efficiency for developers\nhttps://www.itpro.com/software/development/openais-skills-in-codex-service-aims-to-supercharge-agent-efficiency-for-developers\n\n23. AI agent skills are becoming the next enterprise supply chain risk - here's how to govern them\nhttps://www.techradar.com/pro/ai-agent-skills-are-becoming-the-next-enterprise-supply-chain-risk-heres-how-to-govern-them\n\n24. Experts warn malicious AI skills are hitting more victims than ever - with one family amassing 1.7 million downloads\nhttps://www.techradar.com/pro/security/experts-warn-malicious-ai-skills-are-hitting-more-victims-than-ever-with-one-family-amassing-1-7-million-downloads",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-3-r1",
+      "case_id": "query-3",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:02Z",
+      "prompt": "uiux skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "UIUX Claude Skill: UI Design and UX Audit Rules",
+          "url": "https://hostedmcp.org/skills/marvelcollin/uiux"
+        },
+        {
+          "rank": 2,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 3,
+          "title": "GitHub - jenovauh/ui-ux-pro-max-UIUX: An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms · GitHub",
+          "url": "https://github.com/jenovauh/ui-ux-pro-max-UIUX"
+        },
+        {
+          "rank": 4,
+          "title": "Uiux Engineer (Grade A) - Claude Skill | Skills Directory",
+          "url": "https://www.skillsdirectory.com/skills/me-workspace-uiux-engineer"
+        },
+        {
+          "rank": 5,
+          "title": "Ui Ux Designer Skill by Nick: How to Install | Open Skills",
+          "url": "https://openskills.app/skills/ui-ux-designer"
+        },
+        {
+          "rank": 6,
+          "title": "uiux: Audit and redesign application screens to pixel-perfect UI/UX standards | skills.rest",
+          "url": "https://skills.rest/skill/uiux-dawitlabs"
+        },
+        {
+          "rank": 7,
+          "title": "Uiux (Grade A) - Claude Skill | Skills Directory",
+          "url": "https://www.skillsdirectory.com/skills/aibot88-uiux"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - Payoss/UIUX-high-taste-skill: Curated collection of premium UI/UX design skills for Claude Code and AI coding agents. Anti-slop, anti-generic, high-taste. · GitHub",
+          "url": "https://github.com/Payoss/UIUX-high-taste-skill"
+        },
+        {
+          "rank": 9,
+          "title": "UI/UX Design Skillset | AgentSkill.sh",
+          "url": "https://agentskill.sh/skillsets/uiux-design"
+        },
+        {
+          "rank": 10,
+          "title": "uiux: Generate design system documentation with tokens and WCAG AA accessibility criteria | skills.rest",
+          "url": "https://skills.rest/skill/uiux"
+        },
+        {
+          "rank": 11,
+          "title": "uiux: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/uiux-4dc279"
+        },
+        {
+          "rank": 12,
+          "title": "uiux: a Claude skill · Skills Library",
+          "url": "https://sokolinski.com/skille/en/s/uiux-4dc279"
+        },
+        {
+          "rank": 13,
+          "title": "Uiux Toolkit (Grade A) - Claude Skill | Skills Directory",
+          "url": "https://www.skillsdirectory.com/skills/georgekhananaev-uiux-toolkit"
+        },
+        {
+          "rank": 14,
+          "title": "Final  Version _CS_UI-UX_IT-17 April 2025.docx",
+          "url": "https://sicip.gov.bd/wp-content/uploads/2025/07/Final-Version-_CS_UI-UX_IT-17-April-2025.pdf#page=35"
+        },
+        {
+          "rank": 15,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://repo.unikadelasalle.ac.id/3464/1/Template_Laporan_Akhir_Magang_Studi_Independed_Lesthari_1802.pdf#page=39"
+        },
+        {
+          "rank": 16,
+          "title": "# Skill Report",
+          "url": "https://sanbercode.com/sertifikat/generate/ced9b8c2-7538-4e32-a892-9db6f7068354#page=2"
+        },
+        {
+          "rank": 17,
+          "title": "# Skill Report",
+          "url": "https://sanbercode.com/certificate/in/fc54c507-be1e-482d-b13e-89226d4d48cd#page=2"
+        },
+        {
+          "rank": 18,
+          "title": "Job Circular UiUX",
+          "url": "https://career.padakhep.org/uploads/1773122267936_job-circular-uiux.pdf#page=1"
+        },
+        {
+          "rank": 19,
+          "title": "5 levels of UI skill. Only 4+ gets you hired. - YouTube",
+          "url": "https://www.youtube.com/watch?v=nS1UrJnncWc"
+        },
+        {
+          "rank": 20,
+          "title": "The 5 Best UI/IUX Design Skills to Get Started With - YouTube",
+          "url": "https://www.youtube.com/watch?v=bFKG9Yz-wnU"
+        }
+      ],
+      "raw_response": "1. UIUX Claude Skill: UI Design and UX Audit Rules\nhttps://hostedmcp.org/skills/marvelcollin/uiux\n\n2. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n3. GitHub - jenovauh/ui-ux-pro-max-UIUX: An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms · GitHub\nhttps://github.com/jenovauh/ui-ux-pro-max-UIUX\n\n4. Uiux Engineer (Grade A) - Claude Skill | Skills Directory\nhttps://www.skillsdirectory.com/skills/me-workspace-uiux-engineer\n\n5. Ui Ux Designer Skill by Nick: How to Install | Open Skills\nhttps://openskills.app/skills/ui-ux-designer\n\n6. uiux: Audit and redesign application screens to pixel-perfect UI/UX standards | skills.rest\nhttps://skills.rest/skill/uiux-dawitlabs\n\n7. Uiux (Grade A) - Claude Skill | Skills Directory\nhttps://www.skillsdirectory.com/skills/aibot88-uiux\n\n8. GitHub - Payoss/UIUX-high-taste-skill: Curated collection of premium UI/UX design skills for Claude Code and AI coding agents. Anti-slop, anti-generic, high-taste. · GitHub\nhttps://github.com/Payoss/UIUX-high-taste-skill\n\n9. UI/UX Design Skillset | AgentSkill.sh\nhttps://agentskill.sh/skillsets/uiux-design\n\n10. uiux: Generate design system documentation with tokens and WCAG AA accessibility criteria | skills.rest\nhttps://skills.rest/skill/uiux\n\n11. uiux: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/uiux-4dc279\n\n12. uiux: a Claude skill · Skills Library\nhttps://sokolinski.com/skille/en/s/uiux-4dc279\n\n13. Uiux Toolkit (Grade A) - Claude Skill | Skills Directory\nhttps://www.skillsdirectory.com/skills/georgekhananaev-uiux-toolkit\n\n14. Final  Version _CS_UI-UX_IT-17 April 2025.docx\nhttps://sicip.gov.bd/wp-content/uploads/2025/07/Final-Version-_CS_UI-UX_IT-17-April-2025.pdf#page=35\n\n15. <visual_element id=\"e1\">\nhttps://repo.unikadelasalle.ac.id/3464/1/Template_Laporan_Akhir_Magang_Studi_Independed_Lesthari_1802.pdf#page=39\n\n16. # Skill Report\nhttps://sanbercode.com/sertifikat/generate/ced9b8c2-7538-4e32-a892-9db6f7068354#page=2\n\n17. # Skill Report\nhttps://sanbercode.com/certificate/in/fc54c507-be1e-482d-b13e-89226d4d48cd#page=2\n\n18. Job Circular UiUX\nhttps://career.padakhep.org/uploads/1773122267936_job-circular-uiux.pdf#page=1\n\n19. 5 levels of UI skill. Only 4+ gets you hired. - YouTube\nhttps://www.youtube.com/watch?v=nS1UrJnncWc\n\n20. The 5 Best UI/IUX Design Skills to Get Started With - YouTube\nhttps://www.youtube.com/watch?v=bFKG9Yz-wnU",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-4-r1",
+      "case_id": "query-4",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:03Z",
+      "prompt": "llm ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "llm-ui | React library for LLMs",
+          "url": "https://llm-ui.com/"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - richardgill/llm-ui: The React library for LLMs · GitHot",
+          "url": "https://githot.net/projects/richardgill/llm-ui"
+        },
+        {
+          "rank": 3,
+          "title": "llm-ui｜料金・ライセンス・導入コマンド | FRONT ATLAS",
+          "url": "https://frontatlas.com/items/llm-ui/"
+        },
+        {
+          "rank": 4,
+          "title": "LanguageGUI — A UI Kit for LLMs",
+          "url": "https://languagegui.com/"
+        },
+        {
+          "rank": 5,
+          "title": "Qualitative Evaluation of LLM-Designed GUI",
+          "url": "https://arxiv.org/abs/2601.22759"
+        },
+        {
+          "rank": 6,
+          "title": "GitHub - axim2/llm-ui: Native UI for Large Language Models · GitHub",
+          "url": "https://github.com/axim2/llm-ui"
+        },
+        {
+          "rank": 7,
+          "title": "llm-ui · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/llm-ui?l=html"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted in localstorage. It has no server backend. · GitHub",
+          "url": "https://github.com/Wojtekb30/JS-LLM-UI"
+        },
+        {
+          "rank": 9,
+          "title": "User Interfaces (UI) for LLMs: a practical Overview",
+          "url": "https://aitetic.com/user-interfaces-for-llms-practical-overview.html"
+        },
+        {
+          "rank": 10,
+          "title": "LLM UI: Free UI Component Library · appsgit",
+          "url": "https://appsgit.com/templates/llm-ui"
+        },
+        {
+          "rank": 11,
+          "title": "llm-ui · richardgill/llm-ui GitHub | AI Rank",
+          "url": "https://airanks.app/repo/richardgill/llm-ui"
+        },
+        {
+          "rank": 12,
+          "title": "Quick start | llm-ui",
+          "url": "https://llm-ui.com/docs/quick-start"
+        },
+        {
+          "rank": 13,
+          "title": "GitHub - richardgill/llm-ui: The React library for LLMs · GitHub",
+          "url": "https://github.com/richardgill/llm-ui"
+        },
+        {
+          "rank": 14,
+          "title": "Generative UI: LLMs are Effective UI Generators",
+          "url": "https://generativeui.net/docs/paper.pdf#page=1"
+        },
+        {
+          "rank": 15,
+          "title": "Leveraging Multimodal LLM",
+          "url": "https://hcil.snu.ac.kr/cms/uploads/Leveraging_Multimodal_LLM_for_Inspirational_User_Interface_Search_8dc0966947.pdf?_rsc=5-1Gh2xNAndbryVo#page=1"
+        },
+        {
+          "rank": 16,
+          "title": "How I use LLMs - YouTube",
+          "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw"
+        },
+        {
+          "rank": 17,
+          "title": "ILuvUI: Instruction-tuned LangUage-Vision modeling of UIs from Machine Conversations",
+          "url": "https://amaswea.github.io/assets/iluvui/Jiang_ILuvUI_IUI_2025.pdf#page=1"
+        },
+        {
+          "rank": 18,
+          "title": "This is an electronic reprint of the original article.",
+          "url": "https://acris.aalto.fi/ws/portalfiles/portal/179292185/ILuvUI_Instruction_tuned_LangUage_Vision_modeling_of_UIs_from_Machine_Conversations.pdf#page=2"
+        },
+        {
+          "rank": 19,
+          "title": "LLM Vulnerabilities and Safety_Vivek G",
+          "url": "https://www.census.gov/fedcasic/fc2024/pdf/7bLLMVulnerabilitiesandSafety_VivekG.pdf#page=15"
+        },
+        {
+          "rank": 20,
+          "title": "UICoder: Finetuning Large Language Models to Generate User Interface Code through Automated Feedback",
+          "url": "https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2024/uicoder.pdf#page=1"
+        },
+        {
+          "rank": 21,
+          "title": "AlignUI: A Method for Designing LLM-Generated UIs Aligned with User Preferences",
+          "url": "https://arxiv.org/abs/2601.17614"
+        },
+        {
+          "rank": 22,
+          "title": "Designing Effective LLM-Assisted Interfaces for Curriculum Development",
+          "url": "https://arxiv.org/abs/2506.11767"
+        },
+        {
+          "rank": 23,
+          "title": "CrowdGenUI: Enhancing LLM-Based UI Widget Generation with a Crowdsourced Preference Library",
+          "url": "https://arxiv.org/abs/2411.03477"
+        },
+        {
+          "rank": 24,
+          "title": "Ollama UI - Your NEW Go-To Local LLM - YouTube",
+          "url": "https://www.youtube.com/watch?v=w4ERVqyMNcI"
+        },
+        {
+          "rank": 25,
+          "title": "What's the most aesthetically pleasing UI for LLM's out there for you? Here's some I like to use.",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1d8n9wr"
+        },
+        {
+          "rank": 26,
+          "title": "React Library for building LLM UIs",
+          "url": "https://www.reddit.com/r/LLMDevs/comments/1cljit8"
+        },
+        {
+          "rank": 27,
+          "title": "LLM Web-UI recommendations",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1847qt6/llm_webui_recommendations/"
+        },
+        {
+          "rank": 28,
+          "title": "What frontend do you use for writing text with local LLMs?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1b3ju0b/what_frontend_do_you_use_for_writing_text_with/"
+        },
+        {
+          "rank": 29,
+          "title": "ChatGPT can now create interactive tools instead of just answering questions",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-can-now-build-custom-apps-for-you-in-seconds-without-any-coding-i-tried-making-6-of-my-own-and-the-results-surprised-me"
+        },
+        {
+          "rank": 30,
+          "title": "Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language",
+          "url": "https://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language"
+        },
+        {
+          "rank": 31,
+          "title": "UI Library for Local LLama models",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1d78p55"
+        },
+        {
+          "rank": 32,
+          "title": "List of AI-assisted software development tools",
+          "url": "https://en.wikipedia.org/wiki/List_of_AI-assisted_software_development_tools"
+        },
+        {
+          "rank": 33,
+          "title": "Free AI running locally on your PC is only 3 easy steps away",
+          "url": "https://www.windowscentral.com/artificial-intelligence/local-ai-windows-laptop-3-easy-steps-how-to"
+        },
+        {
+          "rank": 34,
+          "title": "LLM (disambiguation)",
+          "url": "https://en.wikipedia.org/wiki/LLM_%28disambiguation%29"
+        },
+        {
+          "rank": 35,
+          "title": "I built a library for building UIs like ChatGPT",
+          "url": "https://www.reddit.com/r/SideProject/comments/1cpkxmz"
+        },
+        {
+          "rank": 36,
+          "title": "The next age of LLMs? Dev gets a small LLM running at 10 tokens a second locally on a $10 microcontroller",
+          "url": "https://www.techradar.com/pro/the-next-age-of-llms-dev-gets-a-small-llm-running-at-10-tokens-a-second-locally-on-a-usd10-microcontroller"
+        },
+        {
+          "rank": 37,
+          "title": "Emergent no-code review",
+          "url": "https://www.techradar.com/pro/software-services/emergent-no-code-review"
+        },
+        {
+          "rank": 38,
+          "title": "Thoughts on this UI for local LLM interaction",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/186fje7"
+        },
+        {
+          "rank": 39,
+          "title": "Jailbroken PS5s can now run local AI models at over 100+ tokens per second",
+          "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5s-can-now-run-local-ai-models-at-over-100-tokens-per-second-fork-of-ps5lm-goes-native-and-accesses-gpu-and-more-ram"
+        },
+        {
+          "rank": 40,
+          "title": "UI Library for LangChain output",
+          "url": "https://www.reddit.com/r/LangChain/comments/1dbo39f"
+        },
+        {
+          "rank": 41,
+          "title": "LLM web UI feedback",
+          "url": "https://www.reddit.com/r/LocalLLM/comments/1dt3w7z"
+        },
+        {
+          "rank": 42,
+          "title": "Ollama",
+          "url": "https://de.wikipedia.org/wiki/Ollama"
+        }
+      ],
+      "raw_response": "1. llm-ui | React library for LLMs\nhttps://llm-ui.com/\n\n2. GitHub - richardgill/llm-ui: The React library for LLMs · GitHot\nhttps://githot.net/projects/richardgill/llm-ui\n\n3. llm-ui｜料金・ライセンス・導入コマンド | FRONT ATLAS\nhttps://frontatlas.com/items/llm-ui/\n\n4. LanguageGUI — A UI Kit for LLMs\nhttps://languagegui.com/\n\n5. Qualitative Evaluation of LLM-Designed GUI\nhttps://arxiv.org/abs/2601.22759\n\n6. GitHub - axim2/llm-ui: Native UI for Large Language Models · GitHub\nhttps://github.com/axim2/llm-ui\n\n7. llm-ui · GitHub Topics · GitHub\nhttps://github.com/topics/llm-ui?l=html\n\n8. GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted in localstorage. It has no server backend. · GitHub\nhttps://github.com/Wojtekb30/JS-LLM-UI\n\n9. User Interfaces (UI) for LLMs: a practical Overview\nhttps://aitetic.com/user-interfaces-for-llms-practical-overview.html\n\n10. LLM UI: Free UI Component Library · appsgit\nhttps://appsgit.com/templates/llm-ui\n\n11. llm-ui · richardgill/llm-ui GitHub | AI Rank\nhttps://airanks.app/repo/richardgill/llm-ui\n\n12. Quick start | llm-ui\nhttps://llm-ui.com/docs/quick-start\n\n13. GitHub - richardgill/llm-ui: The React library for LLMs · GitHub\nhttps://github.com/richardgill/llm-ui\n\n14. Generative UI: LLMs are Effective UI Generators\nhttps://generativeui.net/docs/paper.pdf#page=1\n\n15. Leveraging Multimodal LLM\nhttps://hcil.snu.ac.kr/cms/uploads/Leveraging_Multimodal_LLM_for_Inspirational_User_Interface_Search_8dc0966947.pdf?_rsc=5-1Gh2xNAndbryVo#page=1\n\n16. How I use LLMs - YouTube\nhttps://www.youtube.com/watch?v=EWvNQjAaOHw\n\n17. ILuvUI: Instruction-tuned LangUage-Vision modeling of UIs from Machine Conversations\nhttps://amaswea.github.io/assets/iluvui/Jiang_ILuvUI_IUI_2025.pdf#page=1\n\n18. This is an electronic reprint of the original article.\nhttps://acris.aalto.fi/ws/portalfiles/portal/179292185/ILuvUI_Instruction_tuned_LangUage_Vision_modeling_of_UIs_from_Machine_Conversations.pdf#page=2\n\n19. LLM Vulnerabilities and Safety_Vivek G\nhttps://www.census.gov/fedcasic/fc2024/pdf/7bLLMVulnerabilitiesandSafety_VivekG.pdf#page=15\n\n20. UICoder: Finetuning Large Language Models to Generate User Interface Code through Automated Feedback\nhttps://www.cs.cmu.edu/~jbigham/pubs/pdfs/2024/uicoder.pdf#page=1\n\n21. AlignUI: A Method for Designing LLM-Generated UIs Aligned with User Preferences\nhttps://arxiv.org/abs/2601.17614\n\n22. Designing Effective LLM-Assisted Interfaces for Curriculum Development\nhttps://arxiv.org/abs/2506.11767\n\n23. CrowdGenUI: Enhancing LLM-Based UI Widget Generation with a Crowdsourced Preference Library\nhttps://arxiv.org/abs/2411.03477\n\n24. Ollama UI - Your NEW Go-To Local LLM - YouTube\nhttps://www.youtube.com/watch?v=w4ERVqyMNcI\n\n25. What's the most aesthetically pleasing UI for LLM's out there for you? Here's some I like to use.\nhttps://www.reddit.com/r/LocalLLaMA/comments/1d8n9wr\n\n26. React Library for building LLM UIs\nhttps://www.reddit.com/r/LLMDevs/comments/1cljit8\n\n27. LLM Web-UI recommendations\nhttps://www.reddit.com/r/LocalLLaMA/comments/1847qt6/llm_webui_recommendations/\n\n28. What frontend do you use for writing text with local LLMs?\nhttps://www.reddit.com/r/LocalLLaMA/comments/1b3ju0b/what_frontend_do_you_use_for_writing_text_with/\n\n29. ChatGPT can now create interactive tools instead of just answering questions\nhttps://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-can-now-build-custom-apps-for-you-in-seconds-without-any-coding-i-tried-making-6-of-my-own-and-the-results-surprised-me\n\n30. Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language\nhttps://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language\n\n31. UI Library for Local LLama models\nhttps://www.reddit.com/r/LocalLLaMA/comments/1d78p55\n\n32. List of AI-assisted software development tools\nhttps://en.wikipedia.org/wiki/List_of_AI-assisted_software_development_tools\n\n33. Free AI running locally on your PC is only 3 easy steps away\nhttps://www.windowscentral.com/artificial-intelligence/local-ai-windows-laptop-3-easy-steps-how-to\n\n34. LLM (disambiguation)\nhttps://en.wikipedia.org/wiki/LLM_%28disambiguation%29\n\n35. I built a library for building UIs like ChatGPT\nhttps://www.reddit.com/r/SideProject/comments/1cpkxmz\n\n36. The next age of LLMs? Dev gets a small LLM running at 10 tokens a second locally on a $10 microcontroller\nhttps://www.techradar.com/pro/the-next-age-of-llms-dev-gets-a-small-llm-running-at-10-tokens-a-second-locally-on-a-usd10-microcontroller\n\n37. Emergent no-code review\nhttps://www.techradar.com/pro/software-services/emergent-no-code-review\n\n38. Thoughts on this UI for local LLM interaction\nhttps://www.reddit.com/r/LocalLLaMA/comments/186fje7\n\n39. Jailbroken PS5s can now run local AI models at over 100+ tokens per second\nhttps://www.tomshardware.com/video-games/playstation/jailbroken-ps5s-can-now-run-local-ai-models-at-over-100-tokens-per-second-fork-of-ps5lm-goes-native-and-accesses-gpu-and-more-ram\n\n40. UI Library for LangChain output\nhttps://www.reddit.com/r/LangChain/comments/1dbo39f\n\n41. LLM web UI feedback\nhttps://www.reddit.com/r/LocalLLM/comments/1dt3w7z\n\n42. Ollama\nhttps://de.wikipedia.org/wiki/Ollama",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-5-r1",
+      "case_id": "query-5",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:05Z",
+      "prompt": "UI design skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 2,
+          "title": "UI DESIGNER",
+          "url": "https://www.imda.gov.sg/-/media/Imda/Images/Programmes/Skills-framework-for-ICT/Consolidated-Career-Maps.pdf#page=113"
+        },
+        {
+          "rank": 3,
+          "title": "Skills Framework",
+          "url": "https://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=109"
+        },
+        {
+          "rank": 4,
+          "title": "Skills Framework",
+          "url": "https://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=110"
+        },
+        {
+          "rank": 5,
+          "title": "Skills Framework",
+          "url": "https://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=111"
+        },
+        {
+          "rank": 6,
+          "title": "Skills Maps",
+          "url": "https://www.tesda.gov.ph/Uploads/File/Philippine%20Skills%20Framework/ICT/Philippine%20Skills%20Framework%20for%20Software%20Development%20and%20Security.pdf#page=29"
+        },
+        {
+          "rank": 7,
+          "title": "SynapseScope — UI Design · Skill Intelligence",
+          "url": "https://synapsescope.com/skills/ui-design"
+        },
+        {
+          "rank": 8,
+          "title": "ui-design: a Claude skill · Skills Library",
+          "url": "https://sokolinski.com/skille/en/s/ui-design-8aad48"
+        },
+        {
+          "rank": 9,
+          "title": "skills/skills/ui-ux/SKILL.md at main · notmehul/skills · GitHub",
+          "url": "https://github.com/notmehul/skills/blob/main/skills/ui-ux/SKILL.md"
+        },
+        {
+          "rank": 10,
+          "title": "ui-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/ui-design-b44912"
+        },
+        {
+          "rank": 11,
+          "title": "ui-design: a Claude skill · Skills Library",
+          "url": "https://sokolinski.com/skille/en/s/ui-design-b44912"
+        },
+        {
+          "rank": 12,
+          "title": "UI Skillbook: the field guide for building interfaces with AI",
+          "url": "https://www.uiskillbook.com/"
+        },
+        {
+          "rank": 13,
+          "title": "ui-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/ui-design-54e298"
+        },
+        {
+          "rank": 14,
+          "title": "Design & UI · Skills · MCP Field",
+          "url": "https://mcpfield.com/en/Skills?category=design"
+        },
+        {
+          "rank": 15,
+          "title": "design: a Claude skill · Skills Library",
+          "url": "https://sokolinski.com/skille/en/s/design-531e6c"
+        },
+        {
+          "rank": 16,
+          "title": "Top UI Designer Resume Skills for 2026",
+          "url": "https://www.jobscan.co/skills/ui-designer"
+        },
+        {
+          "rank": 17,
+          "title": "UI Designer Skills: What to Learn and What to List · HireMonkey",
+          "url": "https://www.hiremonkey.io/skills/ui-designer"
+        },
+        {
+          "rank": 18,
+          "title": "UI Design — UX Design skill for AI agents | SkillDB",
+          "url": "https://skilldb.dev/skills/ux-design-skills/ui-design"
+        },
+        {
+          "rank": 19,
+          "title": "Are You At Least at Level 4 of UI? - YouTube",
+          "url": "https://www.youtube.com/watch?v=JZHH0Yt5V_g"
+        },
+        {
+          "rank": 20,
+          "title": "5 levels of UI skill. Above 4 gets you hired. - YouTube",
+          "url": "https://www.youtube.com/watch?v=mJ1l0loj8aU"
+        },
+        {
+          "rank": 21,
+          "title": "UI design skill library (50+ skills)",
+          "url": "https://www.reddit.com/r/vibecoding/comments/1yhwldq/ui_design_skill_library_50_skills/"
+        },
+        {
+          "rank": 22,
+          "title": "UI design skill library with 50+ skills",
+          "url": "https://www.reddit.com/r/micro_saas/comments/1y3qobq/ui_design_skill_library_with_50_skills/"
+        },
+        {
+          "rank": 23,
+          "title": "Best skill for UI/UX designing",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1xwwree/best_skill_for_uiux_designing/"
+        },
+        {
+          "rank": 24,
+          "title": "I dug into how Microsoft is pushing Windows 11 toward fully native apps, and it could lead to major speed gains",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/i-dug-into-how-microsoft-is-pushing-windows-11-toward-fully-native-apps-and-it-could-lead-to-major-speed-gains"
+        },
+        {
+          "rank": 25,
+          "title": "User interface design",
+          "url": "https://en.wikipedia.org/wiki/User_interface_design"
+        },
+        {
+          "rank": 26,
+          "title": "User experience design",
+          "url": "https://en.wikipedia.org/wiki/User_experience_design"
+        },
+        {
+          "rank": 27,
+          "title": "Google Labs' Stitch is a design canvas that turns your voice into an app",
+          "url": "https://www.androidcentral.com/apps-software/google-labs-stitch-is-a-design-canvas-that-turns-your-voice-into-an-app"
+        },
+        {
+          "rank": 28,
+          "title": "The best graphic design software, for pros, hobbyists and everyone in between",
+          "url": "https://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039"
+        },
+        {
+          "rank": 29,
+          "title": "What's the best design skills you have found?",
+          "url": "https://www.reddit.com/r/OpenAI/comments/1uri53i/whats_the_best_design_skills_you_have_found/"
+        },
+        {
+          "rank": 30,
+          "title": "Essential tools for graphic designers",
+          "url": "https://www.creativebloq.com/graphic-design/tools-every-graphic-designer-should-have-6133208"
+        },
+        {
+          "rank": 31,
+          "title": "Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language",
+          "url": "https://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language"
+        },
+        {
+          "rank": 32,
+          "title": "Engineer Trying to Improve Design Skills",
+          "url": "https://www.reddit.com/r/web_design/comments/1cxlf7b"
+        },
+        {
+          "rank": 33,
+          "title": "How do I start learning the technical side of UI Design?",
+          "url": "https://www.reddit.com/r/UI_Design/comments/1nykftg"
+        },
+        {
+          "rank": 34,
+          "title": "As a UI/UX designer using AI, what skills should I prioritize in 2026?",
+          "url": "https://www.reddit.com/r/UIUX/comments/1wyfxn5/as_a_uiux_designer_using_ai_what_skills_should_i/"
+        },
+        {
+          "rank": 35,
+          "title": "Web design",
+          "url": "https://en.wikipedia.org/wiki/Web_design"
+        },
+        {
+          "rank": 36,
+          "title": "How to develop my UI skills",
+          "url": "https://www.reddit.com/r/UX_Design/comments/1ffbe8n"
+        },
+        {
+          "rank": 37,
+          "title": "These are the new skills creatives are learning to save their jobs from AI",
+          "url": "https://www.creativebloq.com/ai/the-new-skills-creatives-are-learning-in-2026-to-save-their-jobs-from-ai"
+        },
+        {
+          "rank": 38,
+          "title": "Need help improving my UI/UX skills! Tips/Resource/Materials",
+          "url": "https://www.reddit.com/r/UI_Design/comments/1x6tlp9/need_help_improving_my_uiux_skills/"
+        },
+        {
+          "rank": 39,
+          "title": "User interface",
+          "url": "https://en.wikipedia.org/wiki/User_interface"
+        }
+      ],
+      "raw_response": "1. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n2. UI DESIGNER\nhttps://www.imda.gov.sg/-/media/Imda/Images/Programmes/Skills-framework-for-ICT/Consolidated-Career-Maps.pdf#page=113\n\n3. Skills Framework\nhttps://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=109\n\n4. Skills Framework\nhttps://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=110\n\n5. Skills Framework\nhttps://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=111\n\n6. Skills Maps\nhttps://www.tesda.gov.ph/Uploads/File/Philippine%20Skills%20Framework/ICT/Philippine%20Skills%20Framework%20for%20Software%20Development%20and%20Security.pdf#page=29\n\n7. SynapseScope — UI Design · Skill Intelligence\nhttps://synapsescope.com/skills/ui-design\n\n8. ui-design: a Claude skill · Skills Library\nhttps://sokolinski.com/skille/en/s/ui-design-8aad48\n\n9. skills/skills/ui-ux/SKILL.md at main · notmehul/skills · GitHub\nhttps://github.com/notmehul/skills/blob/main/skills/ui-ux/SKILL.md\n\n10. ui-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/ui-design-b44912\n\n11. ui-design: a Claude skill · Skills Library\nhttps://sokolinski.com/skille/en/s/ui-design-b44912\n\n12. UI Skillbook: the field guide for building interfaces with AI\nhttps://www.uiskillbook.com/\n\n13. ui-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/ui-design-54e298\n\n14. Design & UI · Skills · MCP Field\nhttps://mcpfield.com/en/Skills?category=design\n\n15. design: a Claude skill · Skills Library\nhttps://sokolinski.com/skille/en/s/design-531e6c\n\n16. Top UI Designer Resume Skills for 2026\nhttps://www.jobscan.co/skills/ui-designer\n\n17. UI Designer Skills: What to Learn and What to List · HireMonkey\nhttps://www.hiremonkey.io/skills/ui-designer\n\n18. UI Design — UX Design skill for AI agents | SkillDB\nhttps://skilldb.dev/skills/ux-design-skills/ui-design\n\n19. Are You At Least at Level 4 of UI? - YouTube\nhttps://www.youtube.com/watch?v=JZHH0Yt5V_g\n\n20. 5 levels of UI skill. Above 4 gets you hired. - YouTube\nhttps://www.youtube.com/watch?v=mJ1l0loj8aU\n\n21. UI design skill library (50+ skills)\nhttps://www.reddit.com/r/vibecoding/comments/1yhwldq/ui_design_skill_library_50_skills/\n\n22. UI design skill library with 50+ skills\nhttps://www.reddit.com/r/micro_saas/comments/1y3qobq/ui_design_skill_library_with_50_skills/\n\n23. Best skill for UI/UX designing\nhttps://www.reddit.com/r/claudeskills/comments/1xwwree/best_skill_for_uiux_designing/\n\n24. I dug into how Microsoft is pushing Windows 11 toward fully native apps, and it could lead to major speed gains\nhttps://www.windowscentral.com/microsoft/windows-11/i-dug-into-how-microsoft-is-pushing-windows-11-toward-fully-native-apps-and-it-could-lead-to-major-speed-gains\n\n25. User interface design\nhttps://en.wikipedia.org/wiki/User_interface_design\n\n26. User experience design\nhttps://en.wikipedia.org/wiki/User_experience_design\n\n27. Google Labs' Stitch is a design canvas that turns your voice into an app\nhttps://www.androidcentral.com/apps-software/google-labs-stitch-is-a-design-canvas-that-turns-your-voice-into-an-app\n\n28. The best graphic design software, for pros, hobbyists and everyone in between\nhttps://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039\n\n29. What's the best design skills you have found?\nhttps://www.reddit.com/r/OpenAI/comments/1uri53i/whats_the_best_design_skills_you_have_found/\n\n30. Essential tools for graphic designers\nhttps://www.creativebloq.com/graphic-design/tools-every-graphic-designer-should-have-6133208\n\n31. Google unveils new 'vibe design' tool to help anyone design a high-fidelity UI using natural language\nhttps://www.techradar.com/pro/google-unveils-new-vibe-design-tool-to-help-anyone-design-a-high-fidelity-ui-using-natural-language\n\n32. Engineer Trying to Improve Design Skills\nhttps://www.reddit.com/r/web_design/comments/1cxlf7b\n\n33. How do I start learning the technical side of UI Design?\nhttps://www.reddit.com/r/UI_Design/comments/1nykftg\n\n34. As a UI/UX designer using AI, what skills should I prioritize in 2026?\nhttps://www.reddit.com/r/UIUX/comments/1wyfxn5/as_a_uiux_designer_using_ai_what_skills_should_i/\n\n35. Web design\nhttps://en.wikipedia.org/wiki/Web_design\n\n36. How to develop my UI skills\nhttps://www.reddit.com/r/UX_Design/comments/1ffbe8n\n\n37. These are the new skills creatives are learning to save their jobs from AI\nhttps://www.creativebloq.com/ai/the-new-skills-creatives-are-learning-in-2026-to-save-their-jobs-from-ai\n\n38. Need help improving my UI/UX skills! Tips/Resource/Materials\nhttps://www.reddit.com/r/UI_Design/comments/1x6tlp9/need_help_improving_my_uiux_skills/\n\n39. User interface\nhttps://en.wikipedia.org/wiki/User_interface",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-6-r1",
+      "case_id": "query-6",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:07Z",
+      "prompt": "design skill",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Introduction | Design Skill",
+          "url": "https://designskill.site/docs/"
+        },
+        {
+          "rank": 2,
+          "title": "Design Skill: Frontend Design Judgment for AI Coding Assistants",
+          "url": "https://designskill.site/"
+        },
+        {
+          "rank": 3,
+          "title": "Skill files | Design Skill",
+          "url": "https://designskill.site/docs/files/"
+        },
+        {
+          "rank": 4,
+          "title": "Design Skills for AI Coding Agents",
+          "url": "https://designskills.dev/"
+        },
+        {
+          "rank": 5,
+          "title": "Claude Design Skills: 36 Free Frontend Design Skills | Ping",
+          "url": "https://ping.design/skills/"
+        },
+        {
+          "rank": 6,
+          "title": "What is a design skill | Design Skills",
+          "url": "https://designskills.dev/what-is-a-design-skill"
+        },
+        {
+          "rank": 7,
+          "title": "Skills · Coolest Design",
+          "url": "https://coolest.design/skills"
+        },
+        {
+          "rank": 8,
+          "title": "SKILL.md | Design Skill",
+          "url": "https://designskill.site/docs/library/entry-point/"
+        },
+        {
+          "rank": 9,
+          "title": "GitHub - rikre/design-skills: List of 666 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools · GitHub",
+          "url": "https://github.com/rikre/design-skills"
+        },
+        {
+          "rank": 10,
+          "title": "Skill library | Design Skill",
+          "url": "https://designskill.site/docs/library/"
+        },
+        {
+          "rank": 11,
+          "title": "design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/design-6f48d2"
+        },
+        {
+          "rank": 12,
+          "title": "design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/design-861da9"
+        },
+        {
+          "rank": 13,
+          "title": "Carnegie Mellon University",
+          "url": "https://www.cmu.edu/career/documents/industry-guides/design-tip-sheet.pdf#page=1"
+        },
+        {
+          "rank": 14,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=35"
+        },
+        {
+          "rank": 15,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=29"
+        },
+        {
+          "rank": 16,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=39"
+        },
+        {
+          "rank": 17,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=31"
+        },
+        {
+          "rank": 18,
+          "title": "Interior Design Skills and Tools",
+          "url": "https://spot.pcc.edu/jobs/intspot/intskills.pdf#page=1"
+        },
+        {
+          "rank": 19,
+          "title": "The only 5 product design skills that matter - YouTube",
+          "url": "https://www.youtube.com/watch?v=x20QeqQOCpk"
+        },
+        {
+          "rank": 20,
+          "title": "9 EASY Design Skills to Make ANY Design (Beginner to Pro) - YouTube",
+          "url": "https://www.youtube.com/watch?v=67fz57VBFvo"
+        },
+        {
+          "rank": 21,
+          "title": "How to get your first design job",
+          "url": "https://www.creativebloq.com/professional-development/creative-careers/how-to-get-your-first-design-job"
+        },
+        {
+          "rank": 22,
+          "title": "A study of the design and documentation skills of industry-ready CS students",
+          "url": "https://arxiv.org/abs/2212.04035"
+        },
+        {
+          "rank": 23,
+          "title": "The best graphic design software, for pros, hobbyists and everyone in between",
+          "url": "https://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039"
+        },
+        {
+          "rank": 24,
+          "title": "The skills people still perform better than AI, according to workplace experts",
+          "url": "https://apnews.com/article/0ce88d448f0b7a87c72b6241305a61f2"
+        },
+        {
+          "rank": 25,
+          "title": "4 things you won't learn in design school (but you really need to know)",
+          "url": "https://www.creativebloq.com/professional-development/creative-careers/4-things-you-wont-learn-in-design-school-but-you-really-need-to-know"
+        },
+        {
+          "rank": 26,
+          "title": "Graphic design occupations",
+          "url": "https://en.wikipedia.org/wiki/Graphic_design_occupations"
+        },
+        {
+          "rank": 27,
+          "title": "'The Future of Design Lies in Looking Back': Martin Brudnizki, Nicholas Jeanes and Michal Silver on Why Craftsmanship Matters",
+          "url": "https://www.homesandgardens.com/anthology/speaking-of-christopher-farr-cloth-and-objects-wnwn2026"
+        },
+        {
+          "rank": 28,
+          "title": "Graphic designer",
+          "url": "https://en.wikipedia.org/wiki/Graphic_designer"
+        },
+        {
+          "rank": 29,
+          "title": "Cadence SKILL",
+          "url": "https://en.wikipedia.org/wiki/Cadence_SKILL"
+        },
+        {
+          "rank": 30,
+          "title": "What design skill took you the most time to really understand?",
+          "url": "https://www.reddit.com/r/learndesign/comments/1v08b9s/what_design_skill_took_you_the_most_time_to/"
+        },
+        {
+          "rank": 31,
+          "title": "\"75% of web designers now fear AI more than shrinking budgets\": How AI is reshaping web design and how web pros can adapt",
+          "url": "https://www.techradar.com/pro/website-hosting/75-percent-of-web-designers-now-fear-ai-more-than-shrinking-budgets-how-ai-is-reshaping-web-design-and-how-web-pros-can-adapt"
+        },
+        {
+          "rank": 32,
+          "title": "Skill",
+          "url": "https://en.wikipedia.org/wiki/Skill"
+        },
+        {
+          "rank": 33,
+          "title": "What skills helped you grow as a graphic designer?",
+          "url": "https://www.reddit.com/r/learndesign/comments/1yayr94/what_skills_helped_you_grow_as_a_graphic_designer/"
+        }
+      ],
+      "raw_response": "1. Introduction | Design Skill\nhttps://designskill.site/docs/\n\n2. Design Skill: Frontend Design Judgment for AI Coding Assistants\nhttps://designskill.site/\n\n3. Skill files | Design Skill\nhttps://designskill.site/docs/files/\n\n4. Design Skills for AI Coding Agents\nhttps://designskills.dev/\n\n5. Claude Design Skills: 36 Free Frontend Design Skills | Ping\nhttps://ping.design/skills/\n\n6. What is a design skill | Design Skills\nhttps://designskills.dev/what-is-a-design-skill\n\n7. Skills · Coolest Design\nhttps://coolest.design/skills\n\n8. SKILL.md | Design Skill\nhttps://designskill.site/docs/library/entry-point/\n\n9. GitHub - rikre/design-skills: List of 666 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools · GitHub\nhttps://github.com/rikre/design-skills\n\n10. Skill library | Design Skill\nhttps://designskill.site/docs/library/\n\n11. design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/design-6f48d2\n\n12. design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/design-861da9\n\n13. Carnegie Mellon University\nhttps://www.cmu.edu/career/documents/industry-guides/design-tip-sheet.pdf#page=1\n\n14. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=35\n\n15. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=29\n\n16. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=39\n\n17. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=31\n\n18. Interior Design Skills and Tools\nhttps://spot.pcc.edu/jobs/intspot/intskills.pdf#page=1\n\n19. The only 5 product design skills that matter - YouTube\nhttps://www.youtube.com/watch?v=x20QeqQOCpk\n\n20. 9 EASY Design Skills to Make ANY Design (Beginner to Pro) - YouTube\nhttps://www.youtube.com/watch?v=67fz57VBFvo\n\n21. How to get your first design job\nhttps://www.creativebloq.com/professional-development/creative-careers/how-to-get-your-first-design-job\n\n22. A study of the design and documentation skills of industry-ready CS students\nhttps://arxiv.org/abs/2212.04035\n\n23. The best graphic design software, for pros, hobbyists and everyone in between\nhttps://www.creativebloq.com/graphic-design/free-graphic-design-software-8134039\n\n24. The skills people still perform better than AI, according to workplace experts\nhttps://apnews.com/article/0ce88d448f0b7a87c72b6241305a61f2\n\n25. 4 things you won't learn in design school (but you really need to know)\nhttps://www.creativebloq.com/professional-development/creative-careers/4-things-you-wont-learn-in-design-school-but-you-really-need-to-know\n\n26. Graphic design occupations\nhttps://en.wikipedia.org/wiki/Graphic_design_occupations\n\n27. 'The Future of Design Lies in Looking Back': Martin Brudnizki, Nicholas Jeanes and Michal Silver on Why Craftsmanship Matters\nhttps://www.homesandgardens.com/anthology/speaking-of-christopher-farr-cloth-and-objects-wnwn2026\n\n28. Graphic designer\nhttps://en.wikipedia.org/wiki/Graphic_designer\n\n29. Cadence SKILL\nhttps://en.wikipedia.org/wiki/Cadence_SKILL\n\n30. What design skill took you the most time to really understand?\nhttps://www.reddit.com/r/learndesign/comments/1v08b9s/what_design_skill_took_you_the_most_time_to/\n\n31. \"75% of web designers now fear AI more than shrinking budgets\": How AI is reshaping web design and how web pros can adapt\nhttps://www.techradar.com/pro/website-hosting/75-percent-of-web-designers-now-fear-ai-more-than-shrinking-budgets-how-ai-is-reshaping-web-design-and-how-web-pros-can-adapt\n\n32. Skill\nhttps://en.wikipedia.org/wiki/Skill\n\n33. What skills helped you grow as a graphic designer?\nhttps://www.reddit.com/r/learndesign/comments/1yayr94/what_skills_helped_you_grow_as_a_graphic_designer/",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    },
+    {
+      "trial_id": "query-7-r1",
+      "case_id": "query-7",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:02:11Z",
+      "prompt": "productive-ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "context": {
+        "group": "public_search"
+      },
+      "results": [
+        {
+          "rank": 1,
+          "title": "Pricing & Plans - Productive",
+          "url": "https://productive.io/pricing/"
+        },
+        {
+          "rank": 2,
+          "title": "Productive Profile — BYO-UI",
+          "url": "https://byo-ui.com/platforms/productive/"
+        },
+        {
+          "rank": 3,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 4,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?view=Schedule"
+        },
+        {
+          "rank": 5,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?content_language=English"
+        },
+        {
+          "rank": 6,
+          "title": "Pricing & Plans - Productive",
+          "url": "https://linproxy.fan.workers.dev/https/productive.io/pricing/"
+        },
+        {
+          "rank": 7,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?wvideo=ydmtek6kzh"
+        },
+        {
+          "rank": 8,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?platform=hootsuite"
+        },
+        {
+          "rank": 9,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://digitalagencynetwork.com/wp-content/uploads/2021/11/The_Future_of_Digital_Agencies.pdf#page=12"
+        },
+        {
+          "rank": 10,
+          "title": "# Beneficiate de la tecnología",
+          "url": "https://hets.org/wp-content/uploads/2023/03/Productividad-y-manejo-de-tiempo-Co%CC%81mo-lo-logro-3052023.pdf#page=19"
+        },
+        {
+          "rank": 11,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/?fs=e"
+        },
+        {
+          "rank": 12,
+          "title": "Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive",
+          "url": "https://productive.io/blog/productive-updates-august-2024/"
+        },
+        {
+          "rank": 13,
+          "title": "AI: General Information | Productive Help Center",
+          "url": "https://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information"
+        },
+        {
+          "rank": 14,
+          "title": "Desktop and Mobile Apps | Productive Help Center",
+          "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps"
+        },
+        {
+          "rank": 15,
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://repositorio.usfq.edu.ec/jspui/bitstream/23000/11378/1/201583.pdf#page=15"
+        },
+        {
+          "rank": 16,
+          "title": "# ІСНУЮЧІ АНАЛОГИ",
+          "url": "https://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=80"
+        },
+        {
+          "rank": 17,
+          "title": "1. Проаналізовано існуючі програмні рі",
+          "url": "https://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=91"
+        },
+        {
+          "rank": 18,
+          "title": "Copyright © 2018 MakeUseOf. All Rights Reserved ®.",
+          "url": "https://www.makeuseof.com/wp-content/uploads/2018/06/25-Useful-iPhone-Productivity-Apps-That%E2%80%99ll-Help-You-Get-Things-Done.pdf#page=12"
+        }
+      ],
+      "raw_response": "1. Pricing & Plans - Productive\nhttps://productive.io/pricing/\n\n2. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n3. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n4. Agency Management & Professional Services Automation Software\nhttps://productive.io/?view=Schedule\n\n5. Agency Management & Professional Services Automation Software\nhttps://productive.io/?content_language=English\n\n6. Pricing & Plans - Productive\nhttps://linproxy.fan.workers.dev/https/productive.io/pricing/\n\n7. Agency Management & Professional Services Automation Software\nhttps://productive.io/?wvideo=ydmtek6kzh\n\n8. Agency Management & Professional Services Automation Software\nhttps://productive.io/?platform=hootsuite\n\n9. <visual_element id=\"e1\">\nhttps://digitalagencynetwork.com/wp-content/uploads/2021/11/The_Future_of_Digital_Agencies.pdf#page=12\n\n10. # Beneficiate de la tecnología\nhttps://hets.org/wp-content/uploads/2023/03/Productividad-y-manejo-de-tiempo-Co%CC%81mo-lo-logro-3052023.pdf#page=19\n\n11. Agency Management & Professional Services Automation Software\nhttps://productive.io/?fs=e\n\n12. Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive\nhttps://productive.io/blog/productive-updates-august-2024/\n\n13. AI: General Information | Productive Help Center\nhttps://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information\n\n14. Desktop and Mobile Apps | Productive Help Center\nhttps://help.productive.io/en/articles/2179640-desktop-and-mobile-apps\n\n15. <visual_element id=\"e1\">\nhttps://repositorio.usfq.edu.ec/jspui/bitstream/23000/11378/1/201583.pdf#page=15\n\n16. # ІСНУЮЧІ АНАЛОГИ\nhttps://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=80\n\n17. 1. Проаналізовано існуючі програмні рі\nhttps://ela.kpi.ua/server/api/core/bitstreams/18acdfc3-28ae-46a0-a70f-0813db286115/content#page=91\n\n18. Copyright © 2018 MakeUseOf. All Rights Reserved ®.\nhttps://www.makeuseof.com/wp-content/uploads/2018/06/25-Useful-iPhone-Productivity-Apps-That%E2%80%99ll-Help-You-Get-Things-Done.pdf#page=12",
+      "capture_notes": "UTC request time. Complete ordered list of result titles and URLs. Publisher snippets omitted."
+    }
+  ]
+}

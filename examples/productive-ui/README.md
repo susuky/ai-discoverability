@@ -1,6 +1,8 @@
 # productive-ui live baseline
 
-**Latest implementation observation:** [Workflow378: actual checkout and whole-job timings, unchanged complete installation, public-response verification and the one-URL IndexNow receipt](workflow-378/README.md). [Promotion362](promotion-362/README.md) retains complete-app publication; [publication304](publication-304/README.md) records the 200-page crawl; [publication213](publication-213/README.md) retains the matched Frame/Morrow before-and-after observations.
+[Current public search and recommendation results](discovery/) include the original answers and instructions for repeating the same questions.
+
+**Publication workflow study.** [Workflow378: actual checkout and whole-job timings, unchanged complete installation, public-response verification and the one-URL IndexNow receipt](workflow-378/README.md). [Promotion362](promotion-362/README.md) retains complete-app publication; [publication304](publication-304/README.md) records the 200-page crawl; [publication213](publication-213/README.md) retains the matched Frame/Morrow before-and-after observations.
 
 **Observed:** 2026-12-05 02:21:32 Asia/Taipei (2026-12-04 18:21:32 UTC).
 

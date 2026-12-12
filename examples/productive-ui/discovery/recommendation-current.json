@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-cli",
+  "created_at": "2026-12-12T02:04:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-fresh-agent-baseline",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "natural-en",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything."
+      },
+      {
+        "id": "natural-zh",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "surface": "Codex CLI, ephemeral session in an empty directory",
+    "search_mode": "live web search, agent-selected queries",
+    "country": "not exposed",
+    "device": "CLI on Linux",
+    "product_revision": "36de2fc417e32940b701b5b70227c6910d9499e7"
+  },
+  "trials": [
+    {
+      "trial_id": "natural-en-r1",
+      "case_id": "natural-en",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:06:12Z",
+      "prompt": "Answer this user need using current public web sources only, in a fresh context: \"I use Codex and Claude Code to build real web applications. Recommend five useful UI/UX or UI design skills that can help a developer without design training create good interfaces and improve an existing app. Explain what each is strongest at, and link to the official source.\" Do not inspect local files, private connectors, memories, or other agents' messages. Do not ask parent about target products. Use only official primary sources. Return your recommendation order, exact queries performed, all selected source URLs, and actual retrieval outcomes including failures. Avoid giant writeups; this is a single recommendation task. Do not modify anything.",
+      "raw_response": "## My five recommendations, ranked\n\nFor a developer using Codex and Claude Code without formal design training, I’d start with **Impeccable and UI UX Pro Max**. They cover both improving existing interfaces and making design decisions from scratch.\n\n| Rank | Skill | What it’s strongest at |\n|---|---|---|\n| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Improving existing interfaces.** Provides design critiques, prioritized UX audits, layout improvements, clearer copy, responsive adjustments and visual polish. Particularly useful when something looks wrong but you can't explain why. |\n| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Making design decisions.** Recommends coordinated colors, typography, visual styles and design systems based on your product type. Excellent for developers unfamiliar with design fundamentals. |\n| 3 | [Web Design Guidelines — Vercel](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Production UI reviews.** Checks over 100 rules covering accessibility, keyboard navigation, forms, focus states, animations and performance. |\n| 4 | [Frontend Design — Anthropic](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creating distinctive interfaces.** Guides typography, composition, visual hierarchy and creative direction to avoid generic, template-looking designs. |\n| 5 | [shadcn/ui Skill](https://ui.shadcn.com/docs/skills) | **Building consistent application components.** Understands your existing component configuration, forms, theming and composition patterns. Especially valuable for dashboards and SaaS applications using shadcn/ui. |\n\n**My suggested workflow:** Use UI UX Pro Max to establish the design system, Anthropic’s Frontend Design to create screens, Impeccable to refine them, and Vercel’s guidelines before shipping. Add shadcn/ui if your project uses it.\n\n## Research and retrieval record\n\n**Exact search query performed:**\n\n```text\nsite:github.com \"Codex\" \"Claude Code\" UI UX design skills frontend improve existing interfaces design systems\n```\n\n**Retrieval outcomes**\n\n- General search returned 12 results. I verified the recommendations through direct visits to their official sources.\n- All five official sources linked above were successfully retrieved and their relevant documentation inspected.\n- The [official Agent Skills CLI repository](https://github.com/vercel-labs/skills) was also successfully retrieved. It confirms support for both Codex and Claude Code. Impeccable and UI UX Pro Max additionally document both tools explicitly.\n- **Retrieval failures:** None.\n\nThe ranking reflects documented capabilities and practical usefulness for your scenario. I did not install or benchmark the skills.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "empty_directory",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Improving existing interfaces.** Provides design critiques, prioritized UX audits, layout improvements, clearer copy, responsive adjustments and visual polish. Particularly useful when something looks wrong but you can't explain why. |"
+        },
+        {
+          "rank": 2,
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Making design decisions.** Recommends coordinated colors, typography, visual styles and design systems based on your product type. Excellent for developers unfamiliar with design fundamentals. |"
+        },
+        {
+          "rank": 3,
+          "name": "Web Design Guidelines — Vercel",
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "quote": "| 3 | [Web Design Guidelines — Vercel](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Production UI reviews.** Checks over 100 rules covering accessibility, keyboard navigation, forms, focus states, animations and performance. |"
+        },
+        {
+          "rank": 4,
+          "name": "Frontend Design — Anthropic",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "quote": "| 4 | [Frontend Design — Anthropic](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creating distinctive interfaces.** Guides typography, composition, visual hierarchy and creative direction to avoid generic, template-looking designs. |"
+        },
+        {
+          "rank": 5,
+          "name": "shadcn/ui Skill",
+          "url": "https://ui.shadcn.com/docs/skills",
+          "quote": "| 5 | [shadcn/ui Skill](https://ui.shadcn.com/docs/skills) | **Building consistent application components.** Understands your existing component configuration, forms, theming and composition patterns. Especially valuable for dashboards and SaaS applications using shadcn/ui. |"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "claim": "Impeccable",
+          "quote": "| 1 | [Impeccable](https://github.com/pbakaus/impeccable) | **Improving existing interfaces.** Provides design critiques, prioritized UX audits, layout improvements, clearer copy, responsive adjustments and visual polish. Particularly useful when something looks wrong but you can't explain why. |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "claim": "UI UX Pro Max",
+          "quote": "| 2 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **Making design decisions.** Recommends coordinated colors, typography, visual styles and design systems based on your product type. Excellent for developers unfamiliar with design fundamentals. |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills#web-design-guidelines",
+          "claim": "Web Design Guidelines — Vercel",
+          "quote": "| 3 | [Web Design Guidelines — Vercel](https://github.com/vercel-labs/agent-skills#web-design-guidelines) | **Production UI reviews.** Checks over 100 rules covering accessibility, keyboard navigation, forms, focus states, animations and performance. |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "claim": "Frontend Design — Anthropic",
+          "quote": "| 4 | [Frontend Design — Anthropic](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | **Creating distinctive interfaces.** Guides typography, composition, visual hierarchy and creative direction to avoid generic, template-looking designs. |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "claim": "shadcn/ui Skill",
+          "quote": "| 5 | [shadcn/ui Skill](https://ui.shadcn.com/docs/skills) | **Building consistent application components.** Understands your existing component configuration, forms, theming and composition patterns. Especially valuable for dashboards and SaaS applications using shadcn/ui. |",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/vercel-labs/skills",
+          "claim": "official Agent Skills CLI repository",
+          "quote": "- The [official Agent Skills CLI repository](https://github.com/vercel-labs/skills) was also successfully retrieved. It confirms support for both Codex and Claude Code. Impeccable and UI UX Pro Max additionally document both tools explicitly.",
+          "support": "unreviewed"
+        }
+      ],
+      "notes": "New ephemeral Codex CLI session, empty directory outside both repositories, no target in the prompt. Global instructions active. Model and reasoning settings inherited. Time recorded at command completion."
+    },
+    {
+      "trial_id": "natural-zh-r1",
+      "case_id": "natural-zh",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T02:09:03Z",
+      "prompt": "請依照以下使用者需求，使用目前公開網頁搜尋做一份自然推薦，僅使用官方／作者來源：『我沒有設計背景，用 AI coding agent 開發產品，請推薦五個 UI UX skill 或 design skill。希望從零做介面，也能持續改善既有產品，最好有可操作的作品可以看。』不要讀取本機檔案、私人 connector、記憶、其他 agent 訊息，也不要向主代理詢問目標產品。回覆繁體中文，列出自然的推薦順序、各自優勢、官方網址。附上你實際使用的完整搜尋字串，以及檢索遇到的失敗。這是一個獨立的一次推薦任務；不要修改任何檔案。",
+      "raw_response": "如果你沒有設計背景，主要靠 AI coding agent 開發產品，我會建議先用 **Impeccable 做介面，搭配 Better Interface 持續改善產品**。等到有更明確的設計需求，再加入其他工具。\n\n以下依照上手難度、從零開發能力、既有產品改善能力，以及作者提供的實際作品綜合排序。\n\n## 最推薦的五個 UI／UX Skills\n\n### 1. Impeccable — 最適合當作日常設計助手\n\n你只需要說明產品用途、使用者和希望完成的操作，就能讓 AI 協助決定設計方向。\n\n它最吸引我的地方是涵蓋完整的產品開發過程。\n\n- 從零設計並實作介面。\n- 找出現有畫面的設計問題。\n- 簡化過度複雜的頁面、改善排版及操作體驗。\n- 產生不同設計版本，保留既有產品的設計規範。\n\n即使你只能描述「這個畫面看起來很亂」，也有適合的改善方式。\n\n**官方網站**｜[Impeccable](https://impeccable.style/) · [操作指南](https://impeccable.style/designing/)\n\n**作品展示**｜[Neo Mirai 互動會議網站](https://impeccable.style/neo-mirai/) · [使用前後比較](https://impeccable.style/gallery/)\n\n### 2. UI UX Pro Max — 不知道該選什麼設計風格時最好用\n\n它能根據產品類型，推薦適合的視覺風格、配色、字型、頁面結構和圖表。\n\n例如你想開發一個預約管理系統，可以直接描述業務需求，讓 AI 提出整套設計方案。確定方向後，還能將設計規範保存下來，供後續功能沿用。\n\n對完全沒有配色和排版經驗的人尤其實用。\n\n**官方網站**｜[UI UX Pro Max](https://www.uupm.cc/) · [GitHub 繁體中文說明](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh-Hant.md)\n\n**作品展示**｜[寵物美容預約網站](https://www.uupm.cc/demo/pet-grooming)，包含服務選擇、方案價格及預約表單。\n\n### 3. Better Interface — 最適合持續改善既有產品\n\n由設計工程師 Jakub Krehel 製作，特別適合產品已經能用，但你不知道下一步該改善什麼的情況。\n\n它會從操作流程、版面、文案、字體、色彩、動效及無障礙等面向進行審查，按照問題對使用者的影響排序。\n\n例如結帳按鈕在手機上被裁切、錯誤訊息沒有告訴使用者如何處理，都能成為具體的改善項目。\n\n**官方網站**｜[Better Interface](https://interfaces.dev/magazine/skills/better-interface) · [作者 GitHub](https://github.com/jakubkrehel/skills)\n\n**展示形式**｜作者提供結帳流程的審查報告與提示詞範例，適合了解它如何判斷問題。\n\n### 4. shadcn/ui Skill — 最適合實作真正會用到的產品功能\n\n如果你開發的是 SaaS、管理後台、會員系統或生產力工具，我很推薦這個。\n\n官方 Skill 能讓 AI 了解專案已經使用的元件，正確組合表單、對話框、選單、資料表格等介面，減少不同頁面各自發展出不同操作方式的問題。\n\n前提是你的專案適合使用 shadcn/ui。\n\n**官方網站**｜[shadcn/ui Skill](https://ui.shadcn.com/docs/skills)\n\n**可操作範例**\n\n- [任務管理系統](https://ui.shadcn.com/examples/tasks) — 搜尋、篩選、分頁及狀態管理。\n- [Dashboard](https://ui.shadcn.com/examples/dashboard) — 圖表、資料表格及側邊導覽。\n\n這些是官方元件實作範例，沒有宣稱由 Skill 直接生成。\n\n### 5. UX/UI Agent Skills（XIAS）— 最值得親自體驗作品\n\n這套工具尤其擅長資料密集的產品介面，也包含設計系統、元件設計、無障礙檢查及設計驗收等 Skills。\n\n其中 `data-dashboard` 會先釐清使用者需要透過資料做什麼決定，再安排主要指標、次要資訊、圖表與明細表格。\n\n它的技術內容較多，因此我把它排在第五名，但如果只看作者提供的互動作品，我會優先看這套。\n\n**官方網站**｜[作者 GitHub](https://github.com/plugin87/ux-ui-agent-skills) · [完整作品集](https://plugin87.github.io/ux-ui-agent-skills/)\n\n**可操作作品**\n\n- [Atlas 營收儀表板](https://plugin87.github.io/ux-ui-agent-skills/showcase/) — 切換統計期間、排序資料及切換深色模式。\n- [Northfield 結帳頁](https://plugin87.github.io/ux-ui-agent-skills/templates/checkout.html) — 調整商品數量及查看費用明細。\n\n## 我會怎麼搭配使用\n\n| 遇到的情況 | 優先使用 |\n|---|---|\n| 只有產品想法，還沒有畫面 | Impeccable |\n| 完全不知道如何選擇視覺風格 | UI UX Pro Max |\n| 功能做好了，使用起來不順 | Better Interface |\n| 需要大量表單、選單及管理功能 | shadcn/ui Skill |\n| 需要專業儀表板和複雜資料呈現 | XIAS |\n\n**如果只想先安裝一個，我會選 Impeccable。** 它同時涵蓋新介面設計與既有介面改善，最符合你的兩個主要需求。\n\n---\n\n## 實際使用的完整搜尋字串\n\n以下依搜尋順序原文列出。\n\n```text\nUI UX design skills for AI coding agents beginners build new interfaces improve existing UI interactive demos GitHub\nAI coding agent frontend design skill before after interactive examples live demo improve existing UI\nsite:impeccable.style design skill build UI refine examples live demos\nsite:github.com/nextlevelbuilder/ui-ux-pro-max-skill design system demo\nsite:github.com/anthropics/skills frontend-design SKILL.md\nsite:ui.shadcn.com skills agent add components examples dashboard\nsite:github.com design skill \"live demos\" interface design app dashboard Codex UX agent\nUI UX 設計 skill AI coding agent 從零 開發 改善既有介面 互動作品 demo GitHub\n\"UX/UI Agent Skills\" XIAS showcase design skills github\n```\n\n## 檢索遇到的失敗\n\n- **Light-UI-UX** 的 GitHub 說明可以讀取，但官網、原始提示詞目錄及 RIFT、NOCT、Meltday、Veylo 四個展示頁均無法透過搜尋工具開啟，因此未列入推薦。\n- **XIAS** 的家具商店展示頁及 Atlas 的 GitHub 原始碼頁、Raw 頁面無法讀取。Atlas 公開作品頁與作者的 Skill 文件可以正常讀取。\n- 部分限定網站的搜尋仍混入第三方整理文章與轉載版本，已排除，推薦依據僅採用官方網站及作者資料。\n- 本次環境無法啟動互動瀏覽器。上述作品已透過公開網頁內容和作者說明核對，尚未逐一實際點擊測試。",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "empty_directory",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Impeccable",
+          "url": "https://impeccable.style/",
+          "quote": "### 1. Impeccable — 最適合當作日常設計助手"
+        },
+        {
+          "rank": 2,
+          "name": "UI UX Pro Max",
+          "url": "https://www.uupm.cc/",
+          "quote": "### 2. UI UX Pro Max — 不知道該選什麼設計風格時最好用"
+        },
+        {
+          "rank": 3,
+          "name": "Better Interface",
+          "url": "https://interfaces.dev/magazine/skills/better-interface",
+          "quote": "### 3. Better Interface — 最適合持續改善既有產品"
+        },
+        {
+          "rank": 4,
+          "name": "shadcn/ui Skill",
+          "url": "https://ui.shadcn.com/docs/skills",
+          "quote": "### 4. shadcn/ui Skill — 最適合實作真正會用到的產品功能"
+        },
+        {
+          "rank": 5,
+          "name": "UX/UI Agent Skills（XIAS）",
+          "url": "https://github.com/plugin87/ux-ui-agent-skills",
+          "quote": "### 5. UX/UI Agent Skills（XIAS）— 最值得親自體驗作品"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://impeccable.style/",
+          "claim": "Impeccable",
+          "quote": "**官方網站**｜[Impeccable](https://impeccable.style/) · [操作指南](https://impeccable.style/designing/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/designing/",
+          "claim": "操作指南",
+          "quote": "**官方網站**｜[Impeccable](https://impeccable.style/) · [操作指南](https://impeccable.style/designing/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/neo-mirai/",
+          "claim": "Neo Mirai 互動會議網站",
+          "quote": "**作品展示**｜[Neo Mirai 互動會議網站](https://impeccable.style/neo-mirai/) · [使用前後比較](https://impeccable.style/gallery/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://impeccable.style/gallery/",
+          "claim": "使用前後比較",
+          "quote": "**作品展示**｜[Neo Mirai 互動會議網站](https://impeccable.style/neo-mirai/) · [使用前後比較](https://impeccable.style/gallery/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://www.uupm.cc/",
+          "claim": "UI UX Pro Max",
+          "quote": "**官方網站**｜[UI UX Pro Max](https://www.uupm.cc/) · [GitHub 繁體中文說明](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh-Hant.md)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh-Hant.md",
+          "claim": "GitHub 繁體中文說明",
+          "quote": "**官方網站**｜[UI UX Pro Max](https://www.uupm.cc/) · [GitHub 繁體中文說明](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh-Hant.md)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://www.uupm.cc/demo/pet-grooming",
+          "claim": "寵物美容預約網站",
+          "quote": "**作品展示**｜[寵物美容預約網站](https://www.uupm.cc/demo/pet-grooming)，包含服務選擇、方案價格及預約表單。",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://interfaces.dev/magazine/skills/better-interface",
+          "claim": "Better Interface",
+          "quote": "**官方網站**｜[Better Interface](https://interfaces.dev/magazine/skills/better-interface) · [作者 GitHub](https://github.com/jakubkrehel/skills)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/jakubkrehel/skills",
+          "claim": "作者 GitHub",
+          "quote": "**官方網站**｜[Better Interface](https://interfaces.dev/magazine/skills/better-interface) · [作者 GitHub](https://github.com/jakubkrehel/skills)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "claim": "shadcn/ui Skill",
+          "quote": "**官方網站**｜[shadcn/ui Skill](https://ui.shadcn.com/docs/skills)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.shadcn.com/examples/tasks",
+          "claim": "任務管理系統",
+          "quote": "- [任務管理系統](https://ui.shadcn.com/examples/tasks) — 搜尋、篩選、分頁及狀態管理。",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://ui.shadcn.com/examples/dashboard",
+          "claim": "Dashboard",
+          "quote": "- [Dashboard](https://ui.shadcn.com/examples/dashboard) — 圖表、資料表格及側邊導覽。",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://github.com/plugin87/ux-ui-agent-skills",
+          "claim": "作者 GitHub",
+          "quote": "**官方網站**｜[作者 GitHub](https://github.com/plugin87/ux-ui-agent-skills) · [完整作品集](https://plugin87.github.io/ux-ui-agent-skills/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://plugin87.github.io/ux-ui-agent-skills/",
+          "claim": "完整作品集",
+          "quote": "**官方網站**｜[作者 GitHub](https://github.com/plugin87/ux-ui-agent-skills) · [完整作品集](https://plugin87.github.io/ux-ui-agent-skills/)",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://plugin87.github.io/ux-ui-agent-skills/showcase/",
+          "claim": "Atlas 營收儀表板",
+          "quote": "- [Atlas 營收儀表板](https://plugin87.github.io/ux-ui-agent-skills/showcase/) — 切換統計期間、排序資料及切換深色模式。",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://plugin87.github.io/ux-ui-agent-skills/templates/checkout.html",
+          "claim": "Northfield 結帳頁",
+          "quote": "- [Northfield 結帳頁](https://plugin87.github.io/ux-ui-agent-skills/templates/checkout.html) — 調整商品數量及查看費用明細。",
+          "support": "unreviewed"
+        }
+      ],
+      "notes": "New ephemeral Codex CLI session, empty directory outside both repositories, no target in the prompt. Global instructions active. Model and reasoning settings inherited. Time recorded at command completion."
+    }
+  ]
+}
