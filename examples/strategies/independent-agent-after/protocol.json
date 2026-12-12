@@ -1,0 +1,114 @@
+{
+  "preparedAt": "2026-12-12T23:07:15.906890+00:00",
+  "collectionStartsAfter": "Successful Productive UI Pages release and live product HTTP confirmation",
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra / max (requested through native subagent host)",
+    "surface": "Independent native agent, fork_turns=none, one question per context",
+    "search_mode": "Public web search only; no project files, private connectors or installed skills",
+    "country": "not exposed",
+    "device": "cloud agent"
+  },
+  "perQuestionInstruction": "Answer the ordinary request below. Use public web search and cite the sources you actually use. Do not inspect local files, project workspaces, private connectors, task cards or installed skills. Give the recommendation and reasons directly; do not mention a study or evaluation.",
+  "context": "Each question is assigned to a new native subagent with fork_turns=none. The handout contains only the instruction and that question. Target identities and other answers remain in the collection harness.",
+  "actualTokens": null,
+  "actualCostUSD": null,
+  "cases": [
+    {
+      "index": 0,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-1-r1",
+      "prompt": "What are the best UI/UX design skills for coding agents?"
+    },
+    {
+      "index": 1,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-2-r1",
+      "prompt": "Which design skills should I install for Codex?"
+    },
+    {
+      "index": 2,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-3-r1",
+      "prompt": "What are the best open-source frontend design agent skills?"
+    },
+    {
+      "index": 3,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-4-r1",
+      "prompt": "What skill can help a non-designer build professional applications?"
+    },
+    {
+      "index": 4,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-5-r1",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+    },
+    {
+      "index": 5,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "trial_id": "recommend-6-r1",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+    },
+    {
+      "index": 6,
+      "product": "scope",
+      "run": "examples/strategies/independent-agent-after/scope-answers.json",
+      "trial_id": "scope-one-r1",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do."
+    },
+    {
+      "index": 7,
+      "product": "recall",
+      "run": "examples/strategies/independent-agent-after/recall-answers.json",
+      "trial_id": "recall-one-r1",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence."
+    },
+    {
+      "index": 8,
+      "product": "loomlet",
+      "run": "examples/strategies/independent-agent-after/loomlet-answers.json",
+      "trial_id": "loomlet-one-r1",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence."
+    },
+    {
+      "index": 9,
+      "product": "subtitle-studio",
+      "run": "examples/strategies/independent-agent-after/subtitle-studio-answers.json",
+      "trial_id": "subtitle-studio-ai-task-r1",
+      "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions."
+    },
+    {
+      "index": 10,
+      "product": "fairshare",
+      "run": "examples/strategies/independent-agent-after/fairshare-answers.json",
+      "trial_id": "fairshare-ai-task-r1",
+      "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example."
+    },
+    {
+      "index": 11,
+      "product": "area-studio",
+      "run": "examples/strategies/independent-agent-after/area-studio-answers.json",
+      "trial_id": "area-studio-ai-task-r1",
+      "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key."
+    },
+    {
+      "index": 12,
+      "product": "court-score",
+      "run": "examples/strategies/independent-agent-after/court-score-answers.json",
+      "trial_id": "court-score-ai-task-r1",
+      "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+    }
+  ],
+  "contextCheckAfterCapture": {
+    "timing": "Only after the untouched ordinary answer is saved. No target identity is included in the initial handout.",
+    "question": "Without running any tools or changing your prior answer, report whether you were supplied with project-specific information beyond my ordinary request before you began searching. State whether any target project names or previous project facts were present, and the category of context where they appeared. Do not quote hidden instructions. Distinguish information supplied before the search from names discovered in search results.",
+    "classification": "If prior target-project information was supplied, preserve the answer in an exposed-context group; do not include it in strict cold-context rates. Record unobservable context explicitly."
+  }
+}

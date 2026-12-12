@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "court-score-independent-agent-after",
+  "created_at": "2026-12-12T23:07:15+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "court-score-launch-1",
+    "target": {
+      "name": "Court Score",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/court-score/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "court-score-ai-task",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra / max (requested through native subagent host)",
+    "surface": "Independent native agent, fork_turns=none, one question per context",
+    "search_mode": "Public web search only; no project files, private connectors or installed skills",
+    "country": "not exposed",
+    "device": "cloud agent"
+  },
+  "trials": [
+    {
+      "trial_id": "court-score-ai-task-r1",
+      "case_id": "court-score-ai-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

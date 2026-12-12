@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "subtitle-studio-independent-agent-after",
+  "created_at": "2026-12-12T23:07:15+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "subtitle-studio-launch-1",
+    "target": {
+      "name": "Subtitle Studio",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "subtitle-studio-ai-task",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions."
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra / max (requested through native subagent host)",
+    "surface": "Independent native agent, fork_turns=none, one question per context",
+    "search_mode": "Public web search only; no project files, private connectors or installed skills",
+    "country": "not exposed",
+    "device": "cloud agent"
+  },
+  "trials": [
+    {
+      "trial_id": "subtitle-studio-ai-task-r1",
+      "case_id": "subtitle-studio-ai-task",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "observedAt": "2026-12-12T23:46:56.777832+00:00",
+  "removedTemporaryCopies": [
+    ".work/joint-iteration/strategy-second/blind",
+    ".work/joint-iteration/strategy-benchmark/blind"
+  ],
+  "preservedEvidence": {
+    "round1": "https://github.com/susuky/productive-ui/tree/09d02f2f4/research/discoverability/strategy-round-1",
+    "round2": "https://github.com/susuky/productive-ui/tree/09d02f2f4/research/discoverability/strategy-round-2"
+  },
+  "note": "Only duplicated anonymous site and review staging removed. Author runs, first deliveries, public judgments, raw evidence and replay remain."
+}

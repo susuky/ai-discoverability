@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-independent-agent-after",
+  "created_at": "2026-12-12T23:07:15+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-one",
+        "kind": "ai",
+        "language": "en",
+        "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra / max (requested through native subagent host)",
+    "surface": "Independent native agent, fork_turns=none, one question per context",
+    "search_mode": "Public web search only; no project files, private connectors or installed skills",
+    "country": "not exposed",
+    "device": "cloud agent"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-one-r1",
+      "case_id": "scope-one",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

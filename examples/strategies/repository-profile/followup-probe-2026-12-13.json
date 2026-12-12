@@ -1,0 +1,338 @@
+{
+  "purpose": "Development probe after repository-profile update; website release has not occurred. Keep outside the fixed full after-release series.",
+  "method": "Same literal GitHub API repository search; default best match, first page of 20.",
+  "observedAt": "2026-12-12T23:31:02.862362+00:00",
+  "queries": [
+    {
+      "query": "productive-ui",
+      "observedAt": "2026-12-12T23:31:04.047844+00:00",
+      "exit": 0,
+      "totalCount": 217,
+      "incompleteResults": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "async-labs/saas",
+          "url": "https://github.com/async-labs/saas"
+        },
+        {
+          "rank": 2,
+          "title": "cmzf/android-inspector",
+          "url": "https://github.com/cmzf/android-inspector"
+        },
+        {
+          "rank": 3,
+          "title": "BungeeDEV/hytale-ui-plugin",
+          "url": "https://github.com/BungeeDEV/hytale-ui-plugin"
+        },
+        {
+          "rank": 4,
+          "title": "GeVic/Visitor-Management-System-Mobile-application",
+          "url": "https://github.com/GeVic/Visitor-Management-System-Mobile-application"
+        },
+        {
+          "rank": 5,
+          "title": "TamasSomi/productiveapp-ui",
+          "url": "https://github.com/TamasSomi/productiveapp-ui"
+        },
+        {
+          "rank": 6,
+          "title": "nlp-champs/job-description-classifier",
+          "url": "https://github.com/nlp-champs/job-description-classifier"
+        },
+        {
+          "rank": 7,
+          "title": "nylo-core/error-stack",
+          "url": "https://github.com/nylo-core/error-stack"
+        },
+        {
+          "rank": 8,
+          "title": "yohasebe/fastmail-plus",
+          "url": "https://github.com/yohasebe/fastmail-plus"
+        },
+        {
+          "rank": 9,
+          "title": "IMGIITRoorkee/Taskly",
+          "url": "https://github.com/IMGIITRoorkee/Taskly"
+        },
+        {
+          "rank": 10,
+          "title": "vmware-archive/cloud-director-ext-emulators",
+          "url": "https://github.com/vmware-archive/cloud-director-ext-emulators"
+        },
+        {
+          "rank": 11,
+          "title": "yt-focus/yt-focus",
+          "url": "https://github.com/yt-focus/yt-focus"
+        },
+        {
+          "rank": 12,
+          "title": "lucat1/o2-old",
+          "url": "https://github.com/lucat1/o2-old"
+        },
+        {
+          "rank": 13,
+          "title": "mohdsibrahim43-rgb/Productive-_ui",
+          "url": "https://github.com/mohdsibrahim43-rgb/Productive-_ui"
+        },
+        {
+          "rank": 14,
+          "title": "susuky/productive-ui",
+          "url": "https://github.com/susuky/productive-ui"
+        },
+        {
+          "rank": 15,
+          "title": "vmr2323/TaskFlow-Manager",
+          "url": "https://github.com/vmr2323/TaskFlow-Manager"
+        },
+        {
+          "rank": 16,
+          "title": "Faraz-The-Engineer/BeProductivePlus-UI",
+          "url": "https://github.com/Faraz-The-Engineer/BeProductivePlus-UI"
+        },
+        {
+          "rank": 17,
+          "title": "dan-kruk/pyselenium",
+          "url": "https://github.com/dan-kruk/pyselenium"
+        },
+        {
+          "rank": 18,
+          "title": "katya201165/TASK-Flowing",
+          "url": "https://github.com/katya201165/TASK-Flowing"
+        },
+        {
+          "rank": 19,
+          "title": "al1khxn07/BeProductive-iOS-SwiftUI",
+          "url": "https://github.com/al1khxn07/BeProductive-iOS-SwiftUI"
+        },
+        {
+          "rank": 20,
+          "title": "PitterL/QTouchTestTool",
+          "url": "https://github.com/PitterL/QTouchTestTool"
+        }
+      ],
+      "targetRank": 14
+    },
+    {
+      "query": "UI design skill",
+      "observedAt": "2026-12-12T23:31:05.115955+00:00",
+      "exit": 0,
+      "totalCount": 13962,
+      "incompleteResults": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "rank": 2,
+          "title": "ibelick/ui-skills",
+          "url": "https://github.com/ibelick/ui-skills"
+        },
+        {
+          "rank": 3,
+          "title": "LottieFiles/motion-design-skill",
+          "url": "https://github.com/LottieFiles/motion-design-skill"
+        },
+        {
+          "rank": 4,
+          "title": "dickwu/apple-design-skill",
+          "url": "https://github.com/dickwu/apple-design-skill"
+        },
+        {
+          "rank": 5,
+          "title": "Owl-Listener/designer-skills",
+          "url": "https://github.com/Owl-Listener/designer-skills"
+        },
+        {
+          "rank": 6,
+          "title": "dominikmartn/nothing-design-skill",
+          "url": "https://github.com/dominikmartn/nothing-design-skill"
+        },
+        {
+          "rank": 7,
+          "title": "heydamir/unslop",
+          "url": "https://github.com/heydamir/unslop"
+        },
+        {
+          "rank": 8,
+          "title": "plugin87/ux-ui-agent-skills",
+          "url": "https://github.com/plugin87/ux-ui-agent-skills"
+        },
+        {
+          "rank": 9,
+          "title": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev"
+        },
+        {
+          "rank": 10,
+          "title": "oil-oil/oil-ui",
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "rank": 11,
+          "title": "abdiraimov-otabek/dashboard-design-skill",
+          "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill"
+        },
+        {
+          "rank": 12,
+          "title": "ceorkm/mobile-app-ui-design",
+          "url": "https://github.com/ceorkm/mobile-app-ui-design"
+        },
+        {
+          "rank": 13,
+          "title": "skydashnet/material-design-3-ui-skill",
+          "url": "https://github.com/skydashnet/material-design-3-ui-skill"
+        },
+        {
+          "rank": 14,
+          "title": "carmahhawwari/ui-design-brain",
+          "url": "https://github.com/carmahhawwari/ui-design-brain"
+        },
+        {
+          "rank": 15,
+          "title": "edisonmbli/refactoring-ui-skill",
+          "url": "https://github.com/edisonmbli/refactoring-ui-skill"
+        },
+        {
+          "rank": 16,
+          "title": "uizze/uizze",
+          "url": "https://github.com/uizze/uizze"
+        },
+        {
+          "rank": 17,
+          "title": "ancoleman/ai-design-components",
+          "url": "https://github.com/ancoleman/ai-design-components"
+        },
+        {
+          "rank": 18,
+          "title": "s0xDk/refactoring-ui-skill",
+          "url": "https://github.com/s0xDk/refactoring-ui-skill"
+        },
+        {
+          "rank": 19,
+          "title": "jasonku09/grill-with-ui",
+          "url": "https://github.com/jasonku09/grill-with-ui"
+        },
+        {
+          "rank": 20,
+          "title": "guiguiyan930-source/game-ui-design-workflow",
+          "url": "https://github.com/guiguiyan930-source/game-ui-design-workflow"
+        }
+      ],
+      "targetRank": null
+    },
+    {
+      "query": "Codex UI skill",
+      "observedAt": "2026-12-12T23:31:06.184274+00:00",
+      "exit": 0,
+      "totalCount": 1483,
+      "incompleteResults": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "rank": 2,
+          "title": "twostraws/SwiftUI-Agent-Skill",
+          "url": "https://github.com/twostraws/SwiftUI-Agent-Skill"
+        },
+        {
+          "rank": 3,
+          "title": "dickwu/apple-design-skill",
+          "url": "https://github.com/dickwu/apple-design-skill"
+        },
+        {
+          "rank": 4,
+          "title": "plugin87/ux-ui-agent-skills",
+          "url": "https://github.com/plugin87/ux-ui-agent-skills"
+        },
+        {
+          "rank": 5,
+          "title": "oil-oil/oil-ui",
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "rank": 6,
+          "title": "HaichaoLihc/create-photo-flipbook-ui",
+          "url": "https://github.com/HaichaoLihc/create-photo-flipbook-ui"
+        },
+        {
+          "rank": 7,
+          "title": "HuangYuChuh/ComfyUI_Skills_OpenClaw",
+          "url": "https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw"
+        },
+        {
+          "rank": 8,
+          "title": "borghei/Claude-Skills",
+          "url": "https://github.com/borghei/Claude-Skills"
+        },
+        {
+          "rank": 9,
+          "title": "Brandon030722/ark-ui-skill",
+          "url": "https://github.com/Brandon030722/ark-ui-skill"
+        },
+        {
+          "rank": 10,
+          "title": "oil-oil/draw-ui",
+          "url": "https://github.com/oil-oil/draw-ui"
+        },
+        {
+          "rank": 11,
+          "title": "originaleric/dig-ui-skill",
+          "url": "https://github.com/originaleric/dig-ui-skill"
+        },
+        {
+          "rank": 12,
+          "title": "zimo-xiao-zheng/godot-ui-integration",
+          "url": "https://github.com/zimo-xiao-zheng/godot-ui-integration"
+        },
+        {
+          "rank": 13,
+          "title": "KyrieCheungYep/ky-design-to-html-skill",
+          "url": "https://github.com/KyrieCheungYep/ky-design-to-html-skill"
+        },
+        {
+          "rank": 14,
+          "title": "teng-lin/notebooklm-py",
+          "url": "https://github.com/teng-lin/notebooklm-py"
+        },
+        {
+          "rank": 15,
+          "title": "uizze/uizze",
+          "url": "https://github.com/uizze/uizze"
+        },
+        {
+          "rank": 16,
+          "title": "felipebasurto/unslop-ui",
+          "url": "https://github.com/felipebasurto/unslop-ui"
+        },
+        {
+          "rank": 17,
+          "title": "Jason904/ui-skill-lab",
+          "url": "https://github.com/Jason904/ui-skill-lab"
+        },
+        {
+          "rank": 18,
+          "title": "educlopez/ui-craft",
+          "url": "https://github.com/educlopez/ui-craft"
+        },
+        {
+          "rank": 19,
+          "title": "pmlaowangba-lab/laowangba-pmprototype-skill",
+          "url": "https://github.com/pmlaowangba-lab/laowangba-pmprototype-skill"
+        },
+        {
+          "rank": 20,
+          "title": "touchine-ojo/OJO-Design-Skills",
+          "url": "https://github.com/touchine-ojo/OJO-Design-Skills"
+        }
+      ],
+      "targetRank": null
+    }
+  ],
+  "finishedAt": "2026-12-12T23:31:06.185483+00:00"
+}
