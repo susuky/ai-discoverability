@@ -123,5 +123,31 @@
         ]
       }
     ]
+  },
+  "release_verification": {
+    "product_revision": "a5efbd2695d4f373f7ee6fd114e175ec9165c1de",
+    "deployment": "https://github.com/susuky/productive-ui/actions/runs/48920799187",
+    "audited_at": "2026-12-12T02:44:37.335801+00:00",
+    "sitemap_entries_fetched": 30,
+    "sitemap_http_200": 30,
+    "sitemap_self_canonical": 30,
+    "sitemap_googlebot_noindex": 0,
+    "sitemap_bingbot_noindex": 0,
+    "browser": "Chromium 159.0.8154.6",
+    "desktop": "1440 × 900. Copied the install command. Matched the 30 linked scores to the published queue trials. Opened Productive UI run 1 (11/11) and Stitch attempt 1 (service unavailable, no score). Exported one vote after switching the preview to phone.",
+    "phone": "390 × 844. Entered 報價 before the catalog script loaded and found two products. Filtered by Tools and 接案提案, reloaded and opened Scope. Entered 2.5 and 0.5 hours at USD 19.99. Reloaded, exported and imported in a separate desktop context. Client preview and A4 PDF showed USD 49.98 and 10.00, total 59.98.",
+    "indexnow": {
+      "receipt": "https://github.com/susuky/productive-ui/actions/runs/48920994919",
+      "observedAt": "2026-12-12T02:44:36.002356+00:00",
+      "httpStatus": 200,
+      "outcome": "received",
+      "urls": [
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/compare/",
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://susuky.github.io/productive-ui/apps/scope/"
+      ]
+    }
   }
 }

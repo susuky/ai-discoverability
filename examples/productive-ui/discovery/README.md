@@ -19,7 +19,11 @@ Three [retrieval checks](access-current.json) were outside the seven-query suite
 
 The first two [workspace answers](recommendation-project.json) are separate. Both respondents confirmed that the working directory and project instructions disclosed the name before search. Each [outside-project answer](recommendation-current.json) came from a separate ephemeral Codex CLI session with live search and only the original prompt in an empty directory. Global instructions remained active and memory settings were unknown. Neither collection qualifies for the strict cold-session subset. No target citation was available to review.
 
-The web search tool received each query once with 365-day recency and a long response. The record retains all returned titles and URLs in tool order, without publisher snippets. Times are UTC request times for search and completion times for recommendations. All observations refer to [the December 11 release](https://github.com/susuky/productive-ui/commit/36de2fc417e32940b701b5b70227c6910d9499e7).
+The web search tool received each query once with 365-day recency and a long response. The record retains all returned titles and URLs in tool order, without publisher snippets. Times are UTC request times for search and completion times for recommendations. These search and recommendation observations refer to [the December 11 release](https://github.com/susuky/productive-ui/commit/36de2fc417e32940b701b5b70227c6910d9499e7).
+
+### Published product check
+
+On the [December 12 release](https://github.com/susuky/productive-ui/commit/a5efbd2695d4f373f7ee6fd114e175ec9165c1de), all 30 sitemap pages returned HTTP 200 with matching canonical URLs. Each score in the [comparison](https://susuky.github.io/productive-ui/compare/) led to its recorded trial. A phone search for 接案提案 led to Scope, where a two-line quote kept its USD 59.98 total through reload, transfer and PDF export. [Public checks and notification receipt](access-current.json) cover delivery only. Search and recommendation figures above predate this release.
 
 ## December 11, 2026
 
