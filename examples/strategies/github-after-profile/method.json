@@ -1,0 +1,10 @@
+{
+  "recordedBeforeCollection": "2026-12-12T22:08:27.320331+00:00",
+  "surface": "GitHub REST API, search/repositories",
+  "queries": "Exact prompts copied from the four existing search runs",
+  "ordering": "GitHub default best match; first page, per_page=20",
+  "request": "Configured gh CLI account. No conversation or project files are sent.",
+  "capture": "Raw API response plus all returned titles and URLs in API order.",
+  "rankInterpretation": "GitHub API repository results, separate from browser GitHub and all other platforms.",
+  "blocked": "Keep the raw failure and exclude unavailable observations from ranking denominators."
+}

@@ -1,0 +1,3467 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "github-api-after-profile-productive-ui",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "query-1-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-1",
+          "prompt": "productive ui",
+          "observed_at": "2026-12-12T22:08:27.377407+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "async-labs/saas",
+              "url": "https://github.com/async-labs/saas",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "area9innovation/flow9",
+              "url": "https://github.com/area9innovation/flow9",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "AnirudhGoel/Productive-Calender",
+              "url": "https://github.com/AnirudhGoel/Productive-Calender",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "skywind3000/vim-quickui",
+              "url": "https://github.com/skywind3000/vim-quickui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "cmzf/android-inspector",
+              "url": "https://github.com/cmzf/android-inspector",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "BungeeDEV/hytale-ui-plugin",
+              "url": "https://github.com/BungeeDEV/hytale-ui-plugin",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "GeVic/Visitor-Management-System-Mobile-application",
+              "url": "https://github.com/GeVic/Visitor-Management-System-Mobile-application",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "akshaykanherkar7/productive-frog-3801",
+              "url": "https://github.com/akshaykanherkar7/productive-frog-3801",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "TamasSomi/productiveapp-ui",
+              "url": "https://github.com/TamasSomi/productiveapp-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "nlp-champs/job-description-classifier",
+              "url": "https://github.com/nlp-champs/job-description-classifier",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "nylo-core/error-stack",
+              "url": "https://github.com/nylo-core/error-stack",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "yohasebe/fastmail-plus",
+              "url": "https://github.com/yohasebe/fastmail-plus",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "mitch-b/ui5-model-inspector",
+              "url": "https://github.com/mitch-b/ui5-model-inspector",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "IMGIITRoorkee/Taskly",
+              "url": "https://github.com/IMGIITRoorkee/Taskly",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "vmware-archive/cloud-director-ext-emulators",
+              "url": "https://github.com/vmware-archive/cloud-director-ext-emulators",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "dorkodu/soda",
+              "url": "https://github.com/dorkodu/soda",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "yt-focus/yt-focus",
+              "url": "https://github.com/yt-focus/yt-focus",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "lucat1/o2-old",
+              "url": "https://github.com/lucat1/o2-old",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "mohdsibrahim43-rgb/Productive-_ui",
+              "url": "https://github.com/mohdsibrahim43-rgb/Productive-_ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "susuky/productive-ui",
+              "url": "https://github.com/susuky/productive-ui",
+              "host": "github.com",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "query-2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-2",
+          "prompt": "ui agent skill",
+          "observed_at": "2026-12-12T22:08:29.288640+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "twostraws/SwiftUI-Agent-Skill",
+              "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "plugin87/ux-ui-agent-skills",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "AvdLee/SwiftUI-Agent-Skill",
+              "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "LottieFiles/motion-design-skill",
+              "url": "https://github.com/LottieFiles/motion-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "oil-oil/oil-ui",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Owl-Listener/designer-skills",
+              "url": "https://github.com/Owl-Listener/designer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Jakubantalik/transitions.dev",
+              "url": "https://github.com/Jakubantalik/transitions.dev",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "majidmanzarpour/threejs-game-skills",
+              "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "uizze/uizze",
+              "url": "https://github.com/uizze/uizze",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "HuangYuChuh/ComfyUI_Skills_OpenClaw",
+              "url": "https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "leeguooooo/wechat-use",
+              "url": "https://github.com/leeguooooo/wechat-use",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "jasonku09/grill-with-ui",
+              "url": "https://github.com/jasonku09/grill-with-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "superdesigndev/superdesign-skill",
+              "url": "https://github.com/superdesigndev/superdesign-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "educlopez/ui-craft",
+              "url": "https://github.com/educlopez/ui-craft",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "skydashnet/material-design-3-ui-skill",
+              "url": "https://github.com/skydashnet/material-design-3-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "teng-lin/notebooklm-py",
+              "url": "https://github.com/teng-lin/notebooklm-py",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "JPeetz/Hermes-Studio",
+              "url": "https://github.com/JPeetz/Hermes-Studio",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "borghei/Claude-Skills",
+              "url": "https://github.com/borghei/Claude-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "liangdabiao/ecom-details-image-ui",
+              "url": "https://github.com/liangdabiao/ecom-details-image-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "marcelocruzrpa/uipath-ai-skills",
+              "url": "https://github.com/marcelocruzrpa/uipath-ai-skills",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-3",
+          "prompt": "uiux skill",
+          "observed_at": "2026-12-12T22:08:30.902126+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Ormus-Solutions/LibreUIUX-Claude-Code",
+              "url": "https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "anastasiaprh/product-design-roadmap",
+              "url": "https://github.com/anastasiaprh/product-design-roadmap",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "yuanfu8899/uiuxskillProMax",
+              "url": "https://github.com/yuanfu8899/uiuxskillProMax",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "prakharbhanu88-star/uiux-pro-max-skill",
+              "url": "https://github.com/prakharbhanu88-star/uiux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "frhscopex/design-skill-os",
+              "url": "https://github.com/frhscopex/design-skill-os",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "pedrojaques99/visant-skills-public",
+              "url": "https://github.com/pedrojaques99/visant-skills-public",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Payoss/UIUX-high-taste-skill",
+              "url": "https://github.com/Payoss/UIUX-high-taste-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "ca-who-codes/ultimate.UIUX.design.skills",
+              "url": "https://github.com/ca-who-codes/ultimate.UIUX.design.skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "pacb9148/uiux-promax-skill",
+              "url": "https://github.com/pacb9148/uiux-promax-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "noumanzindani/mobile-app-uiux-pro-max-skill",
+              "url": "https://github.com/noumanzindani/mobile-app-uiux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "dungnotnull/silver-uiux-elderly-design-agent-skill",
+              "url": "https://github.com/dungnotnull/silver-uiux-elderly-design-agent-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "dungnotnull/uiux-code-auditor-agent-skill",
+              "url": "https://github.com/dungnotnull/uiux-code-auditor-agent-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "Aiminnotes/UIUX-Demo-Design",
+              "url": "https://github.com/Aiminnotes/UIUX-Demo-Design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "aryangole07-hub/claude-useful-skills",
+              "url": "https://github.com/aryangole07-hub/claude-useful-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "luuthanhdinh/uiux-pro-max-system-explorer",
+              "url": "https://github.com/luuthanhdinh/uiux-pro-max-system-explorer",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "DrB0rk/Borks-uiux-skill",
+              "url": "https://github.com/DrB0rk/Borks-uiux-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "YeJe-cpu/web-learning-github",
+              "url": "https://github.com/YeJe-cpu/web-learning-github",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "WangZetian-IVERSON/uiux-demo-skill",
+              "url": "https://github.com/WangZetian-IVERSON/uiux-demo-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "harshi1819/skill-swap-uiux",
+              "url": "https://github.com/harshi1819/skill-swap-uiux",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "draaujpeg/solana-uiux-onboarding-kit",
+              "url": "https://github.com/draaujpeg/solana-uiux-onboarding-kit",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-4-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-4",
+          "prompt": "llm ui",
+          "observed_at": "2026-12-12T22:08:32.577981+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "jakobhoeg/nextjs-ollama-llm-ui",
+              "url": "https://github.com/jakobhoeg/nextjs-ollama-llm-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "richardgill/llm-ui",
+              "url": "https://github.com/richardgill/llm-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "lxe/simple-llm-finetuner",
+              "url": "https://github.com/lxe/simple-llm-finetuner",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "langchain-ai/agent-chat-ui",
+              "url": "https://github.com/langchain-ai/agent-chat-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Troyanovsky/Local-LLM-Comparison-Colab-UI",
+              "url": "https://github.com/Troyanovsky/Local-LLM-Comparison-Colab-UI",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "huggingface/chat-ui",
+              "url": "https://github.com/huggingface/chat-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "iOfficeAI/AionUi",
+              "url": "https://github.com/iOfficeAI/AionUi",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "a2ui-project/a2ui",
+              "url": "https://github.com/a2ui-project/a2ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "MCP-UI-Org/mcp-ui",
+              "url": "https://github.com/MCP-UI-Org/mcp-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "thesysdev/openui",
+              "url": "https://github.com/thesysdev/openui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "richawo/minimal-llm-ui",
+              "url": "https://github.com/richawo/minimal-llm-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "JShollaj/awesome-llm-web-ui",
+              "url": "https://github.com/JShollaj/awesome-llm-web-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "victordibia/autogen-ui",
+              "url": "https://github.com/victordibia/autogen-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "ServiceStack/llms",
+              "url": "https://github.com/ServiceStack/llms",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "unslothai/unsloth",
+              "url": "https://github.com/unslothai/unsloth",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "Chainlit/chainlit",
+              "url": "https://github.com/Chainlit/chainlit",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "run-llama/chat-ui",
+              "url": "https://github.com/run-llama/chat-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "CopilotKit/CopilotKit",
+              "url": "https://github.com/CopilotKit/CopilotKit",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "Jpisnice/shadcn-ui-mcp-server",
+              "url": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "MANMAY01-bug/local-llm-chat-ui",
+              "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-5-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-5",
+          "prompt": "UI design skill",
+          "observed_at": "2026-12-12T22:08:34.552316+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "ibelick/ui-skills",
+              "url": "https://github.com/ibelick/ui-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "LottieFiles/motion-design-skill",
+              "url": "https://github.com/LottieFiles/motion-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "dickwu/apple-design-skill",
+              "url": "https://github.com/dickwu/apple-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Owl-Listener/designer-skills",
+              "url": "https://github.com/Owl-Listener/designer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "dominikmartn/nothing-design-skill",
+              "url": "https://github.com/dominikmartn/nothing-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "heydamir/unslop",
+              "url": "https://github.com/heydamir/unslop",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "plugin87/ux-ui-agent-skills",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Jakubantalik/transitions.dev",
+              "url": "https://github.com/Jakubantalik/transitions.dev",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "oil-oil/oil-ui",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "abdiraimov-otabek/dashboard-design-skill",
+              "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "ceorkm/mobile-app-ui-design",
+              "url": "https://github.com/ceorkm/mobile-app-ui-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "skydashnet/material-design-3-ui-skill",
+              "url": "https://github.com/skydashnet/material-design-3-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "carmahhawwari/ui-design-brain",
+              "url": "https://github.com/carmahhawwari/ui-design-brain",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "edisonmbli/refactoring-ui-skill",
+              "url": "https://github.com/edisonmbli/refactoring-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "uizze/uizze",
+              "url": "https://github.com/uizze/uizze",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "ancoleman/ai-design-components",
+              "url": "https://github.com/ancoleman/ai-design-components",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "s0xDk/refactoring-ui-skill",
+              "url": "https://github.com/s0xDk/refactoring-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "jasonku09/grill-with-ui",
+              "url": "https://github.com/jasonku09/grill-with-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "guiguiyan930-source/game-ui-design-workflow",
+              "url": "https://github.com/guiguiyan930-source/game-ui-design-workflow",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-6-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-6",
+          "prompt": "design skill",
+          "observed_at": "2026-12-12T22:08:35.973740+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "elayadesign/ai-design-skills",
+              "url": "https://github.com/elayadesign/ai-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "kaankiziltug/logo-design-skill",
+              "url": "https://github.com/kaankiziltug/logo-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "dickwu/apple-design-skill",
+              "url": "https://github.com/dickwu/apple-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Owl-Listener/designer-skills",
+              "url": "https://github.com/Owl-Listener/designer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "isjiamu/gzh-design-skill",
+              "url": "https://github.com/isjiamu/gzh-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "ibelick/ui-skills",
+              "url": "https://github.com/ibelick/ui-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "LottieFiles/motion-design-skill",
+              "url": "https://github.com/LottieFiles/motion-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "bergside/awesome-design-skills",
+              "url": "https://github.com/bergside/awesome-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "ConardLi/garden-skills",
+              "url": "https://github.com/ConardLi/garden-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "dominikmartn/nothing-design-skill",
+              "url": "https://github.com/dominikmartn/nothing-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "Nutlope/hallmark",
+              "url": "https://github.com/Nutlope/hallmark",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "abdiraimov-otabek/dashboard-design-skill",
+              "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "andreasbm/web-skills",
+              "url": "https://github.com/andreasbm/web-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "google-labs-code/stitch-skills",
+              "url": "https://github.com/google-labs-code/stitch-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "alchaincyf/huashu-design",
+              "url": "https://github.com/alchaincyf/huashu-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "SeanJ1ang/design-judge-skills",
+              "url": "https://github.com/SeanJ1ang/design-judge-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "Memento-Teams/Memento-Skills",
+              "url": "https://github.com/Memento-Teams/Memento-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "Besty0728/Unity-Skills",
+              "url": "https://github.com/Besty0728/Unity-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "heydamir/unslop",
+              "url": "https://github.com/heydamir/unslop",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-7-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-7",
+          "prompt": "productive-ui",
+          "observed_at": "2026-12-12T22:08:37.444096+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "async-labs/saas",
+              "url": "https://github.com/async-labs/saas",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "cmzf/android-inspector",
+              "url": "https://github.com/cmzf/android-inspector",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "BungeeDEV/hytale-ui-plugin",
+              "url": "https://github.com/BungeeDEV/hytale-ui-plugin",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "GeVic/Visitor-Management-System-Mobile-application",
+              "url": "https://github.com/GeVic/Visitor-Management-System-Mobile-application",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "TamasSomi/productiveapp-ui",
+              "url": "https://github.com/TamasSomi/productiveapp-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "nlp-champs/job-description-classifier",
+              "url": "https://github.com/nlp-champs/job-description-classifier",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "nylo-core/error-stack",
+              "url": "https://github.com/nylo-core/error-stack",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "yohasebe/fastmail-plus",
+              "url": "https://github.com/yohasebe/fastmail-plus",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "IMGIITRoorkee/Taskly",
+              "url": "https://github.com/IMGIITRoorkee/Taskly",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "vmware-archive/cloud-director-ext-emulators",
+              "url": "https://github.com/vmware-archive/cloud-director-ext-emulators",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "yt-focus/yt-focus",
+              "url": "https://github.com/yt-focus/yt-focus",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "lucat1/o2-old",
+              "url": "https://github.com/lucat1/o2-old",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "mohdsibrahim43-rgb/Productive-_ui",
+              "url": "https://github.com/mohdsibrahim43-rgb/Productive-_ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "susuky/productive-ui",
+              "url": "https://github.com/susuky/productive-ui",
+              "host": "github.com",
+              "target": true
+            },
+            {
+              "rank": 15,
+              "title": "vmr2323/TaskFlow-Manager",
+              "url": "https://github.com/vmr2323/TaskFlow-Manager",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "Faraz-The-Engineer/BeProductivePlus-UI",
+              "url": "https://github.com/Faraz-The-Engineer/BeProductivePlus-UI",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "dan-kruk/pyselenium",
+              "url": "https://github.com/dan-kruk/pyselenium",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "katya201165/TASK-Flowing",
+              "url": "https://github.com/katya201165/TASK-Flowing",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "al1khxn07/BeProductive-iOS-SwiftUI",
+              "url": "https://github.com/al1khxn07/BeProductive-iOS-SwiftUI",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "PitterL/QTouchTestTool",
+              "url": "https://github.com/PitterL/QTouchTestTool",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-8-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-8",
+          "prompt": "frontend design skill",
+          "observed_at": "2026-12-12T22:08:38.773209+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+              "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "helloianneo/awesome-claude-code-skills",
+              "url": "https://github.com/helloianneo/awesome-claude-code-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Ilm-Alan/frontend-design",
+              "url": "https://github.com/Ilm-Alan/frontend-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "superdesigndev/superdesign-skill",
+              "url": "https://github.com/superdesigndev/superdesign-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "edisonmbli/refactoring-ui-skill",
+              "url": "https://github.com/edisonmbli/refactoring-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "oil-oil/oil-ui",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "uxpilot-ai/frontend-design-skill",
+              "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "ihlamury/design-skills",
+              "url": "https://github.com/ihlamury/design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "mistyhx/frontend-design-audit",
+              "url": "https://github.com/mistyhx/frontend-design-audit",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "ethanplusai/designtaste",
+              "url": "https://github.com/ethanplusai/designtaste",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "h3nryprod01/design-taste",
+              "url": "https://github.com/h3nryprod01/design-taste",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "MickeyAlton33/web-designer-plugin",
+              "url": "https://github.com/MickeyAlton33/web-designer-plugin",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "dembrandt/dembrandt-skills",
+              "url": "https://github.com/dembrandt/dembrandt-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "madebymustafa/design-taste",
+              "url": "https://github.com/madebymustafa/design-taste",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "arvindrk/extract-design-system",
+              "url": "https://github.com/arvindrk/extract-design-system",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "colbymchenry/frontend-audit-skill",
+              "url": "https://github.com/colbymchenry/frontend-audit-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "feature-sliced/skills",
+              "url": "https://github.com/feature-sliced/skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "onepixelaway/frontend-textbooks",
+              "url": "https://github.com/onepixelaway/frontend-textbooks",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "educlopez/ui-craft",
+              "url": "https://github.com/educlopez/ui-craft",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "AbdulBasit313/practical-reactjs-coding-challenges",
+              "url": "https://github.com/AbdulBasit313/practical-reactjs-coding-challenges",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-9-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-9",
+          "prompt": "AI design skill",
+          "observed_at": "2026-12-12T22:08:40.666057+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "elayadesign/ai-design-skills",
+              "url": "https://github.com/elayadesign/ai-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "kaankiziltug/logo-design-skill",
+              "url": "https://github.com/kaankiziltug/logo-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Owl-Listener/designer-skills",
+              "url": "https://github.com/Owl-Listener/designer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Nutlope/hallmark",
+              "url": "https://github.com/Nutlope/hallmark",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "LottieFiles/motion-design-skill",
+              "url": "https://github.com/LottieFiles/motion-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "bergside/awesome-design-skills",
+              "url": "https://github.com/bergside/awesome-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "isjiamu/gzh-design-skill",
+              "url": "https://github.com/isjiamu/gzh-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "heydamir/unslop",
+              "url": "https://github.com/heydamir/unslop",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Besty0728/Unity-Skills",
+              "url": "https://github.com/Besty0728/Unity-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "minhnv0807/ai-business-skills",
+              "url": "https://github.com/minhnv0807/ai-business-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "julianoczkowski/designer-skills",
+              "url": "https://github.com/julianoczkowski/designer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "bergside/design-md-chrome",
+              "url": "https://github.com/bergside/design-md-chrome",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "Owl-Listener/ai-design-skills",
+              "url": "https://github.com/Owl-Listener/ai-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "ancoleman/ai-design-components",
+              "url": "https://github.com/ancoleman/ai-design-components",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "ZeroZ-lab/cc-design",
+              "url": "https://github.com/ZeroZ-lab/cc-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "LeoYeAI/agent-master-skills",
+              "url": "https://github.com/LeoYeAI/agent-master-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "aipoch/medical-research-skills",
+              "url": "https://github.com/aipoch/medical-research-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "ZSeven-W/craft-skills",
+              "url": "https://github.com/ZSeven-W/craft-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "haidrrrry/claude-remotion-skill",
+              "url": "https://github.com/haidrrrry/claude-remotion-skill",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-10-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-10",
+          "prompt": "UI UX agent skill",
+          "observed_at": "2026-12-12T22:08:42.460795+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "plugin87/ux-ui-agent-skills",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Jakubantalik/transitions.dev",
+              "url": "https://github.com/Jakubantalik/transitions.dev",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "skydashnet/material-design-3-ui-skill",
+              "url": "https://github.com/skydashnet/material-design-3-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "smokeeaasd/flawless-ui-ux",
+              "url": "https://github.com/smokeeaasd/flawless-ui-ux",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "borghei/Claude-Skills",
+              "url": "https://github.com/borghei/Claude-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "erkamyaman/unslop-anything",
+              "url": "https://github.com/erkamyaman/unslop-anything",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "thiientv/godmode",
+              "url": "https://github.com/thiientv/godmode",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "touchine-ojo/OJO-Design-Skills",
+              "url": "https://github.com/touchine-ojo/OJO-Design-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Seokwoooo/lucian-uxui",
+              "url": "https://github.com/Seokwoooo/lucian-uxui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "sergekostenchuk/ui-ux-agent-skill-system",
+              "url": "https://github.com/sergekostenchuk/ui-ux-agent-skill-system",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Ormus-Solutions/LibreUIUX-Claude-Code",
+              "url": "https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "krishnakanthb13/antigravity_global_skills",
+              "url": "https://github.com/krishnakanthb13/antigravity_global_skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "Ludi-Herry/b-end-design-system-skill",
+              "url": "https://github.com/Ludi-Herry/b-end-design-system-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "ddruids/mobbin-skill",
+              "url": "https://github.com/ddruids/mobbin-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "uxuiprinciples/agent-skills",
+              "url": "https://github.com/uxuiprinciples/agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "hueyexe/frontend-agent-skills",
+              "url": "https://github.com/hueyexe/frontend-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "master5d/claude-design-skills",
+              "url": "https://github.com/master5d/claude-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "PyModel/designer-skill",
+              "url": "https://github.com/PyModel/designer-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "Ludi-Herry/mobile-design-system-skill",
+              "url": "https://github.com/Ludi-Herry/mobile-design-system-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "frhscopex/design-skill-os",
+              "url": "https://github.com/frhscopex/design-skill-os",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-11-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-11",
+          "prompt": "Codex UI skill",
+          "observed_at": "2026-12-12T22:08:44.111656+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "twostraws/SwiftUI-Agent-Skill",
+              "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "dickwu/apple-design-skill",
+              "url": "https://github.com/dickwu/apple-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "plugin87/ux-ui-agent-skills",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "oil-oil/oil-ui",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "HaichaoLihc/create-photo-flipbook-ui",
+              "url": "https://github.com/HaichaoLihc/create-photo-flipbook-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "HuangYuChuh/ComfyUI_Skills_OpenClaw",
+              "url": "https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "borghei/Claude-Skills",
+              "url": "https://github.com/borghei/Claude-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Brandon030722/ark-ui-skill",
+              "url": "https://github.com/Brandon030722/ark-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "oil-oil/draw-ui",
+              "url": "https://github.com/oil-oil/draw-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "originaleric/dig-ui-skill",
+              "url": "https://github.com/originaleric/dig-ui-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "zimo-xiao-zheng/godot-ui-integration",
+              "url": "https://github.com/zimo-xiao-zheng/godot-ui-integration",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "KyrieCheungYep/ky-design-to-html-skill",
+              "url": "https://github.com/KyrieCheungYep/ky-design-to-html-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "teng-lin/notebooklm-py",
+              "url": "https://github.com/teng-lin/notebooklm-py",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "uizze/uizze",
+              "url": "https://github.com/uizze/uizze",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "felipebasurto/unslop-ui",
+              "url": "https://github.com/felipebasurto/unslop-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "Jason904/ui-skill-lab",
+              "url": "https://github.com/Jason904/ui-skill-lab",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "educlopez/ui-craft",
+              "url": "https://github.com/educlopez/ui-craft",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "pmlaowangba-lab/laowangba-pmprototype-skill",
+              "url": "https://github.com/pmlaowangba-lab/laowangba-pmprototype-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "touchine-ojo/OJO-Design-Skills",
+              "url": "https://github.com/touchine-ojo/OJO-Design-Skills",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-12-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-12",
+          "prompt": "Claude Code design skill",
+          "observed_at": "2026-12-12T22:08:45.917563+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Nutlope/hallmark",
+              "url": "https://github.com/Nutlope/hallmark",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "dickwu/apple-design-skill",
+              "url": "https://github.com/dickwu/apple-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+              "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "dominikmartn/nothing-design-skill",
+              "url": "https://github.com/dominikmartn/nothing-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "helloianneo/awesome-claude-code-skills",
+              "url": "https://github.com/helloianneo/awesome-claude-code-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "google-labs-code/stitch-skills",
+              "url": "https://github.com/google-labs-code/stitch-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "howseen-ai/claude-motion-design",
+              "url": "https://github.com/howseen-ai/claude-motion-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "haidrrrry/claude-remotion-skill",
+              "url": "https://github.com/haidrrrry/claude-remotion-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "borghei/Claude-Skills",
+              "url": "https://github.com/borghei/Claude-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "xiaopu-ai/web-design",
+              "url": "https://github.com/xiaopu-ai/web-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "boraoztunc/skills",
+              "url": "https://github.com/boraoztunc/skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "abdiraimov-otabek/dashboard-design-skill",
+              "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "DenisSergeevitch/agents-best-practices",
+              "url": "https://github.com/DenisSergeevitch/agents-best-practices",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "ceorkm/mobile-app-ui-design",
+              "url": "https://github.com/ceorkm/mobile-app-ui-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "OneWave-AI/claude-skills",
+              "url": "https://github.com/OneWave-AI/claude-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "hamen/material-3-skill",
+              "url": "https://github.com/hamen/material-3-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "tw93/Waza",
+              "url": "https://github.com/tw93/Waza",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "geekjourneyx/claude-design-card",
+              "url": "https://github.com/geekjourneyx/claude-design-card",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "adaptyvbio/protein-design-skills",
+              "url": "https://github.com/adaptyvbio/protein-design-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "plugin87/ux-ui-agent-skills",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-13-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-13",
+          "prompt": "best UI UX skills",
+          "observed_at": "2026-12-12T22:08:47.732666+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "szilu/ux-designer-skill",
+              "url": "https://github.com/szilu/ux-designer-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "awesome-skills/mobile-app-design",
+              "url": "https://github.com/awesome-skills/mobile-app-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "jonasxwebdev/best-ui-ux-skills",
+              "url": "https://github.com/jonasxwebdev/best-ui-ux-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "farrhan-uc/Best-UI-UX-Repos-Collected",
+              "url": "https://github.com/farrhan-uc/Best-UI-UX-Repos-Collected",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "IMZX8000/UI-UX-maxi",
+              "url": "https://github.com/IMZX8000/UI-UX-maxi",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "smaroc/best-skills-marketplace",
+              "url": "https://github.com/smaroc/best-skills-marketplace",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "orgershoni/orgersh-skills",
+              "url": "https://github.com/orgershoni/orgersh-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "nazarenogracequeje-bot/claude-skill-ui-ux",
+              "url": "https://github.com/nazarenogracequeje-bot/claude-skill-ui-ux",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "dudezki/ux-engineering-skills",
+              "url": "https://github.com/dudezki/ux-engineering-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Arqonsoftware/com.arqonsoftware.claude-skill.pm-ux",
+              "url": "https://github.com/Arqonsoftware/com.arqonsoftware.claude-skill.pm-ux",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "sthbryan/design-atlas",
+              "url": "https://github.com/sthbryan/design-atlas",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "Vecesta-co/Design-O-Skills",
+              "url": "https://github.com/Vecesta-co/Design-O-Skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "frnirobsohel/routed-skills",
+              "url": "https://github.com/frnirobsohel/routed-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "idankars/super-design",
+              "url": "https://github.com/idankars/super-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "TheUnshackled1/Static-Website-Profe-2",
+              "url": "https://github.com/TheUnshackled1/Static-Website-Profe-2",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "aliiashraf777/0.react-portfolio-projects",
+              "url": "https://github.com/aliiashraf777/0.react-portfolio-projects",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "Tayomide/tesla-clone",
+              "url": "https://github.com/Tayomide/tesla-clone",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "wuchrchi/my-tailwind-app",
+              "url": "https://github.com/wuchrchi/my-tailwind-app",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "mohamed-eslam/My-portfolio",
+              "url": "https://github.com/mohamed-eslam/My-portfolio",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "VishakhaParmarM/Student-Hub",
+              "url": "https://github.com/VishakhaParmarM/Student-Hub",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-14-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-14",
+          "prompt": "AI frontend engineering skill",
+          "observed_at": "2026-12-12T22:08:49.387099+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 20,
+              "unique_urls": 20,
+              "hosts": {
+                "github.com": 20
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "educlopez/ui-craft",
+              "url": "https://github.com/educlopez/ui-craft",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "indrazm/personal-skills",
+              "url": "https://github.com/indrazm/personal-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "HsienW/ai-agent-engineering-playbook",
+              "url": "https://github.com/HsienW/ai-agent-engineering-playbook",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "yassirHam/frontend-skills",
+              "url": "https://github.com/yassirHam/frontend-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "eghamat24/frontend-skills",
+              "url": "https://github.com/eghamat24/frontend-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "ViviBeri/webcraft-pro",
+              "url": "https://github.com/ViviBeri/webcraft-pro",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "reddygopalkrishna/developer-agent-skills",
+              "url": "https://github.com/reddygopalkrishna/developer-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Emmraan/agent-skills",
+              "url": "https://github.com/Emmraan/agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "geevarghesekthomas84-sys/android-ai-engineering-system",
+              "url": "https://github.com/geevarghesekthomas84-sys/android-ai-engineering-system",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "ma401-lang/product-site-engineering-skill",
+              "url": "https://github.com/ma401-lang/product-site-engineering-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "rschuft/ai-frontend-skill-packs",
+              "url": "https://github.com/rschuft/ai-frontend-skill-packs",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "danielteles/awesome-agent-skills",
+              "url": "https://github.com/danielteles/awesome-agent-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 13,
+              "title": "wwewtech/anti-slop-design",
+              "url": "https://github.com/wwewtech/anti-slop-design",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 14,
+              "title": "aks-builds/quality-skills",
+              "url": "https://github.com/aks-builds/quality-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 15,
+              "title": "aidevlib/aidevlib",
+              "url": "https://github.com/aidevlib/aidevlib",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 16,
+              "title": "Kin9Zeus/senior-engineer-skills",
+              "url": "https://github.com/Kin9Zeus/senior-engineer-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 17,
+              "title": "developerammar382/frontend-master-skill",
+              "url": "https://github.com/developerammar382/frontend-master-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 18,
+              "title": "SHIHAOZOU/ai-frontend-engineering-skills",
+              "url": "https://github.com/SHIHAOZOU/ai-frontend-engineering-skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 19,
+              "title": "jihnma/skills",
+              "url": "https://github.com/jihnma/skills",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 20,
+              "title": "adiprmx/atlys",
+              "url": "https://github.com/adiprmx/atlys",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-after-profile-scope",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-task",
+          "prompt": "offline freelance proposal builder PDF JSON export no account",
+          "observed_at": "2026-12-12T22:08:51.500552+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        },
+        {
+          "trial_id": "scope-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-branded",
+          "prompt": "Scope offline proposal builder freelancer productive ui",
+          "observed_at": "2026-12-12T22:08:52.486498+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-after-profile-recall",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recall-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-task",
+          "prompt": "offline flashcards CSV import spaced repetition phone no account",
+          "observed_at": "2026-12-12T22:08:53.638582+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        },
+        {
+          "trial_id": "recall-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-branded",
+          "prompt": "Recall offline flashcards CSV productive ui",
+          "observed_at": "2026-12-12T22:08:54.792609+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-after-profile-loomlet",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-task",
+          "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+          "observed_at": "2026-12-12T22:08:56.182120+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        },
+        {
+          "trial_id": "loomlet-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-branded",
+          "prompt": "Loomlet bead loom patterns productive ui",
+          "observed_at": "2026-12-12T22:08:57.305287+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "results": []
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {
+    "https://github.com/async-labs/saas": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://github.com/cmzf/android-inspector": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://github.com/BungeeDEV/hytale-ui-plugin": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://github.com/GeVic/Visitor-Management-System-Mobile-application": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://github.com/TamasSomi/productiveapp-ui": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://github.com/nlp-champs/job-description-classifier": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 10,
+        "rank": 10
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "https://github.com/nylo-core/error-stack": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ],
+    "https://github.com/yohasebe/fastmail-plus": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      }
+    ],
+    "https://github.com/IMGIITRoorkee/Taskly": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 14,
+        "rank": 14
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      }
+    ],
+    "https://github.com/vmware-archive/cloud-director-ext-emulators": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 10,
+        "rank": 10
+      }
+    ],
+    "https://github.com/yt-focus/yt-focus": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 17,
+        "rank": 17
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      }
+    ],
+    "https://github.com/lucat1/o2-old": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 18,
+        "rank": 18
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      }
+    ],
+    "https://github.com/mohdsibrahim43-rgb/Productive-_ui": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 19,
+        "rank": 19
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 13,
+        "rank": 13
+      }
+    ],
+    "https://github.com/susuky/productive-ui": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 14,
+        "rank": 14
+      }
+    ],
+    "https://github.com/twostraws/SwiftUI-Agent-Skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://github.com/plugin87/ux-ui-agent-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      }
+    ],
+    "https://github.com/LottieFiles/motion-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "https://github.com/oil-oil/oil-ui": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 10,
+        "rank": 10
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://github.com/Owl-Listener/designer-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://github.com/Jakubantalik/transitions.dev": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://github.com/uizze/uizze": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 16,
+        "rank": 16
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      }
+    ],
+    "https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 10,
+        "rank": 10
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ],
+    "https://github.com/jasonku09/grill-with-ui": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 19,
+        "rank": 19
+      }
+    ],
+    "https://github.com/superdesigndev/superdesign-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 13,
+        "rank": 13
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://github.com/educlopez/ui-craft": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 14,
+        "rank": 14
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 19,
+        "rank": 19
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 18,
+        "rank": 18
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-14-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://github.com/skydashnet/material-design-3-ui-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 13,
+        "rank": 13
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://github.com/teng-lin/notebooklm-py": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 16,
+        "rank": 16
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 14,
+        "rank": 14
+      }
+    ],
+    "https://github.com/borghei/Claude-Skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-2-r1",
+        "role": "results",
+        "entry": 18,
+        "rank": 18
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      }
+    ],
+    "https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      }
+    ],
+    "https://github.com/frhscopex/design-skill-os": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      }
+    ],
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://github.com/ibelick/ui-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ],
+    "https://github.com/dickwu/apple-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://github.com/dominikmartn/nothing-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://github.com/heydamir/unslop": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      }
+    ],
+    "https://github.com/abdiraimov-otabek/dashboard-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 13,
+        "rank": 13
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      }
+    ],
+    "https://github.com/ceorkm/mobile-app-ui-design": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 14,
+        "rank": 14
+      }
+    ],
+    "https://github.com/edisonmbli/refactoring-ui-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://github.com/ancoleman/ai-design-components": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 17,
+        "rank": 17
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      }
+    ],
+    "https://github.com/elayadesign/ai-design-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://github.com/kaankiziltug/logo-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://github.com/isjiamu/gzh-design-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      }
+    ],
+    "https://github.com/bergside/awesome-design-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ],
+    "https://github.com/Nutlope/hallmark": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 12,
+        "rank": 12
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://github.com/google-labs-code/stitch-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 15,
+        "rank": 15
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "https://github.com/Besty0728/Unity-Skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 19,
+        "rank": 19
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 10,
+        "rank": 10
+      }
+    ],
+    "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://github.com/helloianneo/awesome-claude-code-skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-8-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://github.com/haidrrrry/claude-remotion-skill": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-12-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      }
+    ],
+    "https://github.com/touchine-ojo/OJO-Design-Skills": [
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-10-r1",
+        "role": "results",
+        "entry": 8,
+        "rank": 8
+      },
+      {
+        "run_id": "github-api-after-profile-productive-ui",
+        "trial_id": "intent-11-r1",
+        "role": "results",
+        "entry": 20,
+        "rank": 20
+      }
+    ]
+  }
+}

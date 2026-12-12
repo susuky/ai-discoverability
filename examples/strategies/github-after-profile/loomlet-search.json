@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "run_id": "github-api-after-profile-loomlet",
+  "created_at": "2026-12-12T22:08:56+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+        "language": "en"
+      },
+      {
+        "id": "loomlet-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Loomlet bead loom patterns productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "GitHub",
+    "model": "not applicable",
+    "surface": "GitHub REST repository search API",
+    "search_mode": "Literal query, best match, first page of 20",
+    "country": "not exposed",
+    "device": "gh CLI on Linux"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-task-r1",
+      "case_id": "loomlet-task",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+      "observed_at": "2026-12-12T22:08:56.182120+00:00",
+      "response_url": "https://api.github.com/search/repositories?q=bead+loom+bracelet+pattern+maker+repeat+color+count+row+tracker&per_page=20",
+      "notes": "All first-page repository titles and URLs in API order; raw response in loomlet-loomlet-task-r1.provider.json",
+      "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+      "capture_complete": true,
+      "results_exhausted": true,
+      "results": []
+    },
+    {
+      "trial_id": "loomlet-branded-r1",
+      "case_id": "loomlet-branded",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Loomlet bead loom patterns productive ui",
+      "observed_at": "2026-12-12T22:08:57.305287+00:00",
+      "response_url": "https://api.github.com/search/repositories?q=Loomlet+bead+loom+patterns+productive+ui&per_page=20",
+      "notes": "All first-page repository titles and URLs in API order; raw response in loomlet-loomlet-branded-r1.provider.json",
+      "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+      "capture_complete": true,
+      "results_exhausted": true,
+      "results": []
+    }
+  ]
+}

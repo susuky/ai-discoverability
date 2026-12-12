@@ -1,0 +1,123 @@
+{
+  "strategy": "Align public repository identity and concrete use cases with the tested package, products and research.",
+  "startedAt": "2026-12-12T22:05:26.052806+00:00",
+  "scope": "Only the two authorized repositories; description and topics.",
+  "hypothesis": "Clear task wording and relevant existing ecosystem terms can improve product identification in repository search. Follow-up uses the unchanged 20-query GitHub series.",
+  "repositories": [
+    {
+      "repository": "susuky/productive-ui",
+      "before": {
+        "full_name": "susuky/productive-ui",
+        "description": "UI design skill for coding agents. Build and improve usable apps, explore working products, and compare UI/UX skills in Arena.",
+        "homepage": "https://susuky.github.io/productive-ui/",
+        "topics": [
+          "accessibility",
+          "agent-skills",
+          "anti-slop",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-engineering",
+          "design-skill",
+          "design-systems",
+          "llm-ui",
+          "playwright",
+          "productivity",
+          "ui-agent",
+          "ui-design",
+          "ui-ux",
+          "uiux-skill"
+        ],
+        "updated_at": "2026-12-12T09:50:05Z",
+        "pushed_at": "2026-12-12T21:45:28Z"
+      },
+      "startedAt": "2026-12-12T22:05:27.010309+00:00",
+      "plannedDescription": "UI/UX design and frontend engineering skill for Codex, Claude Code and other coding agents. Build or improve complete products, use working apps, and compare design skills in blind Arena trials.",
+      "addedTopics": [
+        "design-agent",
+        "frontend-design",
+        "frontend-engineering",
+        "uiux"
+      ],
+      "after": {
+        "full_name": "susuky/productive-ui",
+        "description": "UI/UX design and frontend engineering skill for Codex, Claude Code and other coding agents. Build or improve complete products, use working apps, and compare design skills in blind Arena trials.",
+        "homepage": "https://susuky.github.io/productive-ui/",
+        "topics": [
+          "accessibility",
+          "agent-skills",
+          "anti-slop",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-agent",
+          "design-engineering",
+          "design-skill",
+          "design-systems",
+          "frontend-design",
+          "frontend-engineering",
+          "llm-ui",
+          "playwright",
+          "productivity",
+          "ui-agent",
+          "ui-design",
+          "ui-ux",
+          "uiux",
+          "uiux-skill"
+        ],
+        "updated_at": "2026-12-12T22:05:28Z",
+        "pushed_at": "2026-12-12T21:45:28Z"
+      },
+      "completedAt": "2026-12-12T22:05:30.029307+00:00",
+      "verified": true
+    },
+    {
+      "repository": "susuky/ai-discoverability",
+      "before": {
+        "full_name": "susuky/ai-discoverability",
+        "description": "Measure how public search and AI recommendations find your product. Offline evaluation, technical SEO audits, original answers, and citation evidence.",
+        "homepage": null,
+        "topics": [
+          "agent-skills",
+          "ai-evaluation",
+          "ai-search",
+          "discoverability",
+          "geo",
+          "llmo",
+          "seo"
+        ],
+        "updated_at": "2026-12-11T08:49:29Z",
+        "pushed_at": "2026-12-12T21:41:13Z"
+      },
+      "startedAt": "2026-12-12T22:05:30.879586+00:00",
+      "plannedDescription": "AI discoverability skill: diagnose how people find a product, trace competitors' sources, improve public pages and working examples, and measure search, recommendations and citation quality.",
+      "addedTopics": [
+        "aeo",
+        "citation-analysis",
+        "content-strategy"
+      ],
+      "after": {
+        "full_name": "susuky/ai-discoverability",
+        "description": "AI discoverability skill: diagnose how people find a product, trace competitors' sources, improve public pages and working examples, and measure search, recommendations and citation quality.",
+        "homepage": null,
+        "topics": [
+          "aeo",
+          "agent-skills",
+          "ai-evaluation",
+          "ai-search",
+          "citation-analysis",
+          "content-strategy",
+          "discoverability",
+          "geo",
+          "llmo",
+          "seo"
+        ],
+        "updated_at": "2026-12-12T22:05:32Z",
+        "pushed_at": "2026-12-12T21:41:13Z"
+      },
+      "completedAt": "2026-12-12T22:05:33.539225+00:00",
+      "verified": true
+    }
+  ],
+  "completedAt": "2026-12-12T22:05:33.539663+00:00"
+}

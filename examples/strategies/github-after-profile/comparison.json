@@ -1,0 +1,313 @@
+{
+  "before": "../github-before/report.json",
+  "after": "report.json",
+  "strategy": "../repository-profile/release-2026-12-13.json",
+  "planned": 20,
+  "beforeObserved": 20,
+  "afterObserved": 20,
+  "beforeOfficialHits": 2,
+  "afterOfficialHits": 2,
+  "changedObservedRanks": 0,
+  "rows": [
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "productive ui",
+      "stratum": "branded",
+      "before": {
+        "status": "observed",
+        "rank": 20,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": 20,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "ui agent skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "uiux skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "llm ui",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "UI design skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "design skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "productive-ui",
+      "stratum": "branded",
+      "before": {
+        "status": "observed",
+        "rank": 14,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": 14,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "frontend design skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "AI design skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "UI UX agent skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "Codex UI skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "Claude Code design skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "best UI UX skills",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "productive-ui-14-search-6-recommendation",
+      "query": "AI frontend engineering skill",
+      "stratum": "category",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 20
+      }
+    },
+    {
+      "suite": "scope-offline-proposals",
+      "query": "offline freelance proposal builder PDF JSON export no account",
+      "stratum": "task",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    },
+    {
+      "suite": "scope-offline-proposals",
+      "query": "Scope offline proposal builder freelancer productive ui",
+      "stratum": "branded",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    },
+    {
+      "suite": "recall-work",
+      "query": "offline flashcards CSV import spaced repetition phone no account",
+      "stratum": "task",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    },
+    {
+      "suite": "recall-work",
+      "query": "Recall offline flashcards CSV productive ui",
+      "stratum": "branded",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    },
+    {
+      "suite": "loomlet-work",
+      "query": "bead loom bracelet pattern maker repeat color count row tracker",
+      "stratum": "task",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    },
+    {
+      "suite": "loomlet-work",
+      "query": "Loomlet bead loom patterns productive ui",
+      "stratum": "branded",
+      "before": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      },
+      "after": {
+        "status": "observed",
+        "rank": null,
+        "inspected_count": 0
+      }
+    }
+  ]
+}
