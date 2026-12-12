@@ -42,6 +42,14 @@ The web search tool received each query once with 365-day recency and a long res
 
 On the [December 12 release](https://github.com/susuky/productive-ui/commit/a5efbd2695d4f373f7ee6fd114e175ec9165c1de), all 30 sitemap pages returned HTTP 200 with matching canonical URLs. Each score in the [comparison](https://susuky.github.io/productive-ui/compare/) led to its recorded trial. A phone search for 接案提案 led to Scope, where a two-line quote kept its USD 59.98 total through reload, transfer and PDF export. [Public checks and notification receipt](access-current.json) cover delivery only. Search and recommendation figures above predate this release.
 
+### What a reader can retrieve
+
+The [Work and Arena release](https://github.com/susuky/productive-ui/commit/6240a578510f9b9566ec4736b475f5b57009283d) passed the same check on 32 sitemap URLs. We fetched all 24 new submissions and their records, compared the six anonymous assessments and tried installation, search, a filtered export, offline return and data transfer. The [receipt](access-current.json) records the nine updated URLs accepted by IndexNow. Receipt only establishes that the service received them.
+
+The web retrieval tool could not open six supplied Pages URLs. It could read all six tested raw GitHub files. Its copy of the README on main still showed an older introduction, even though a direct HTTP client received the updated document. The [revision-specific README](https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/README.md), [skill](https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/skills/productive-ui/SKILL.md), [comparison](https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/docs/arena/review.md) and [catalog](https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/docs/work/catalog.json) were all readable through the tool. Supplied URLs test retrieval only.
+
+The initial HTML review found an empty flashcard workspace and unavailable controls for stage managers. With JavaScript disabled, [Recall](https://susuky.github.io/productive-ui/apps/recall/) now offers three cards with English and Traditional Chinese translations. [Cue Desk](https://susuky.github.io/productive-ui/apps/cue-desk/) offers a blank handoff sheet. We opened a card and downloaded the sheet at 320, 390 and 1440 pixels on the [published revision](https://github.com/susuky/productive-ui/commit/b72170322e2d91566b4ceccf32852288139f1fb7). The [second audit](access-current.json) recorded HTTP 200 and matching canonicals on all 32 sitemap entries. The extra query variants pointed to their base pages. The archived measurement page kept its indexing exclusion.
+
 ## December 11, 2026
 
 | Observation | Before publication | After publication |

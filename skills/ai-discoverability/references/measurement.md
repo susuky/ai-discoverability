@@ -176,6 +176,12 @@ Start with the exact prompt and surface. For each complete trial, compare the re
 2. **Trace the evidence.** Follow the author's page, directory entry, comparison, ranking or discussion. Check who supplied each claim. Compare a published test's task, revision, tools, baseline and failures with the user's need. A copied README has one underlying source across listings. Keep the original citation judgments intact.
 3. **Fix the gap.** Pair the strongest relevant alternative's evidence with a specific reader action on the target. If readers can install both products but can verify only one outcome, link the missing input, working result and reproduction steps. Test that path and repeat the original observation when comparing exposure.
 
+### When two readers disagree
+
+Give the same public URL to a browser, an HTTP client and the answering tool. Record each result and the wording that identifies the release. If the answering tool shows an older introduction or cannot open the site, try a public, revision-specific source link for the claim. Retain both readings. Report the accessible version and the affected reader separately. A supplied link tests direct retrieval only and stays out of spontaneous recommendation counts.
+
+When a page needs JavaScript, inspect what a visitor can actually do before the app starts. Try a sample, read instructions or download a usable form. Then enable scripts and complete the same task with real data. Record any difference in available actions alongside the HTTP result.
+
 ## Read the denominators
 
 The report provides complete-answer rates separately for each collection label, derived context class, language and stratum, plus a strict cold-session subset.

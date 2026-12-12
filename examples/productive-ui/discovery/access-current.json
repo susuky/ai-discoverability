@@ -149,5 +149,130 @@
         "https://susuky.github.io/productive-ui/apps/scope/"
       ]
     }
+  },
+  "work_and_arena": {
+    "product_revision": "6240a578510f9b9566ec4736b475f5b57009283d",
+    "deployment": "https://github.com/susuky/productive-ui/actions/runs/48927224151",
+    "audited_at": "2026-12-12T03:50:53.403394+00:00",
+    "sitemap_entries_fetched": 32,
+    "sitemap_http_200": 32,
+    "sitemap_self_canonical": 32,
+    "sitemap_googlebot_noindex": 0,
+    "sitemap_bingbot_noindex": 0,
+    "reader": {
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Taipei",
+      "surface": "Codex web.run open, supplied public URLs",
+      "pages": [
+        "URL https://susuky.github.io/productive-ui/ is not accessible via this tool.",
+        "URL https://susuky.github.io/productive-ui/work/ is not accessible via this tool.",
+        "URL https://susuky.github.io/productive-ui/apps/recall/ is not accessible via this tool.",
+        "URL https://susuky.github.io/productive-ui/apps/fieldwork/ is not accessible via this tool.",
+        "URL https://susuky.github.io/productive-ui/arena/ is not accessible via this tool.",
+        "URL https://susuky.github.io/productive-ui/compare/ is not accessible via this tool."
+      ],
+      "raw_main": [
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/README.md",
+          "first_line": "# Productive UI"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/skills/productive-ui/SKILL.md",
+          "first_line": "---"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/docs/arena/review.md",
+          "first_line": "# Building a check-in list and extending a release queue"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/docs/apps/fieldwork/README.md",
+          "first_line": "# Loomlet"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/main/docs/apps/recall/README.md",
+          "first_line": "# Recall"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/ai-discoverability/main/README.md",
+          "first_line": "# AI Discoverability"
+        }
+      ],
+      "pinned": [
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/README.md",
+          "first_line": "# Productive UI"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/skills/productive-ui/SKILL.md",
+          "first_line": "---"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/docs/arena/review.md",
+          "first_line": "# Building a check-in list and extending a release queue"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/susuky/productive-ui/6240a578510f9b9566ec4736b475f5b57009283d/docs/work/catalog.json",
+          "first_line": "{"
+        }
+      ],
+      "observation": "The tool could read the raw repository files. For main/README.md it returned the older introduction without the owner. The pinned README identified susuky. Plain HTTP clients and Chromium reached the Pages entries. No ranking or causal inference."
+    },
+    "browser": [
+      "Copied the homepage installation command, followed original queue scores and exported an anonymous handoff vote in Chromium.",
+      "On a 390 × 640 viewport, handed off two filtered releases, opened a different submission with unchanged original owners, then returned to the first with both changed owners intact. Checked the corrected phone score and the original result.",
+      "Checked in Anya Bell by tapping (278, 227), reloaded, undid the check-in and exported a filtered list containing all six attendees.",
+      "Created, reloaded and transferred a USD 59.98 Scope proposal with a PDF preview. Imported Loomlet progress into a 320-pixel workspace, continued weaving and reopened a row offline. Restarted Recall offline, undid a grade and exported the deck."
+    ],
+    "public_files": {
+      "matched_runs": 24,
+      "working_submissions_fetched": 24,
+      "anonymous_assessments": 6
+    },
+    "indexnow": {
+      "receipt": "https://github.com/susuky/productive-ui/actions/runs/48927408073",
+      "observedAt": "2026-12-12T03:51:01.632239+00:00",
+      "urls": [
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://susuky.github.io/productive-ui/compare/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://susuky.github.io/productive-ui/ui-design-skill/",
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://susuky.github.io/productive-ui/apps/fieldwork/"
+      ],
+      "httpStatus": 200,
+      "outcome": "received"
+    }
+  },
+  "initial_html": {
+    "product_revision": "b72170322e2d91566b4ceccf32852288139f1fb7",
+    "deployment": "https://github.com/susuky/productive-ui/actions/runs/48927785494",
+    "audited_at": "2026-12-12T03:57:00.534367+00:00",
+    "sitemap_entries_fetched": 32,
+    "sitemap_http_200": 32,
+    "sitemap_self_canonical": 32,
+    "sitemap_googlebot_noindex": 0,
+    "sitemap_bingbot_noindex": 0,
+    "server_text_characters_before": {
+      "https://susuky.github.io/productive-ui/apps/cue-desk/": 71,
+      "https://susuky.github.io/productive-ui/apps/recall/": 62
+    },
+    "server_text_characters_after": {
+      "https://susuky.github.io/productive-ui/apps/cue-desk/": 203,
+      "https://susuky.github.io/productive-ui/apps/recall/": 214
+    },
+    "browser": "Chromium, JavaScript disabled at 320, 390 and 1440 CSS pixels. Revealed a French flashcard with English and Traditional Chinese translations and downloaded a blank stage handoff. With scripts enabled, opened the show editor, downloaded a complete handoff and operated Recall through a cold offline restart.",
+    "indexnow": {
+      "receipt": "https://github.com/susuky/productive-ui/actions/runs/48927974181",
+      "observedAt": "2026-12-12T03:57:15.638561+00:00",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/cue-desk/",
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      "httpStatus": 200,
+      "outcome": "received"
+    }
   }
 }
