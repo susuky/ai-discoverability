@@ -39,6 +39,6 @@ Release readiness follows successful CLI operation, reliable calculations, origi
 
 ## Current observation and next decision
 
-The [current case](examples/productive-ui/discovery/) retains the December 11 before/after observations and the December 12 follow-up. The latest search found no official link in 195 positions across seven queries. Neither the English nor the Traditional Chinese recommendation included Productive UI. Google returned a challenge. Keep the search and recommendation surfaces separate and collect the same prompts outside the target workspace on subsequent dates. The outcome remains open.
+The [current case](examples/productive-ui/discovery/) retains the December 11 before/after observations and the December 12 follow-up. GitHub repository search placed the two brand queries at 14 and 20. All five category searches missed the first 30. The web search tool returned no official link in 195 positions across seven queries. Neither the English nor the Traditional Chinese recommendation included Productive UI. Google returned a challenge. Keep the search and recommendation surfaces separate and collect the same prompts outside the target workspace on subsequent dates. The outcome remains open.
 
 The next product decision follows the failure stage: access failures lead to page/access fixes; missing discovery leads to clearer public identity, useful linked work and source-backed comparisons; retrieved but unselected products lead to stronger task fit and evidence.

@@ -1,14 +1,17 @@
 # Productive UI discovery observations
 
-The target is the [official repository](https://github.com/susuky/productive-ui) or [website](https://susuky.github.io/productive-ui/), including their subpages. Both observation dates used the same seven queries and two five-skill recommendation prompts. The search tools and answering sessions differ by date, so the [report](RESULTS.md) keeps them separate.
+The target is the [official repository](https://github.com/susuky/productive-ui) or [website](https://susuky.github.io/productive-ui/), including their subpages. Both observation dates used the same seven queries and two five-skill recommendation prompts. The [report](RESULTS.md) keeps each search tool and answering session separate.
 
 ## December 12, 2026
 
 | Observation | Result | Original records |
 | --- | --- | --- |
-| Public search, two brand queries and five category queries | 0/2 brand and 0/5 category, 195 returned positions | [Ordered titles and URLs](search-current.json) |
+| GitHub repository search, 30 results per query | `productive-ui` ranked 14th and `productive ui` ranked 20th. No category query returned the repository in its first 30 results. | [GitHub names and URLs](github-current.json) |
+| Public web search, two brand queries and five category queries | 0/2 brand and 0/5 category, 195 returned positions | [Ordered titles and URLs](search-current.json) |
 | Five recommendations from an empty working directory | English 0/1, Traditional Chinese 0/1 | [Prompts, answers and links](recommendation-current.json) |
 | Google Search for `productive-ui`, English, Taiwan, signed out | Traffic challenge before any results. Rank unknown. | [Access observations](access-current.json) |
+
+The GitHub REST API used authenticated repository search with default sorting, one page per query. Repeat with `gh api -X GET search/repositories -f q="productive-ui" -F per_page=30` and substitute the other six prompts verbatim. All seven responses reported complete searches. Only the first 30 positions per response were inspected.
 
 All 30 pages in the published sitemap returned HTTP 200 to the auditor. With the URLs supplied, the web tool could read the [raw README](https://raw.githubusercontent.com/susuky/productive-ui/main/README.md) and [skill source](https://github.com/susuky/productive-ui/blob/main/skills/productive-ui/SKILL.md). Its repository view showed an older sixteen-project catalog. The homepage, design guide and installation page were inaccessible through the same tool. This makes the repository itself an important place to show installation, working examples and the evidence behind them.
 
@@ -16,7 +19,7 @@ Three [retrieval checks](access-current.json) were outside the seven-query suite
 
 The first two [workspace answers](recommendation-project.json) are separate. Both respondents confirmed that the working directory and project instructions disclosed the name before search. Each [outside-project answer](recommendation-current.json) came from a separate ephemeral Codex CLI session with live search and only the original prompt in an empty directory. Global instructions remained active and memory settings were unknown. Neither collection qualifies for the strict cold-session subset. No target citation was available to review.
 
-The search tool received each query once with 365-day recency and a long response. The record retains all returned titles and URLs in tool order, without publisher snippets. Times are UTC request times for search and completion times for recommendations. All observations refer to [the December 11 release](https://github.com/susuky/productive-ui/commit/36de2fc417e32940b701b5b70227c6910d9499e7).
+The web search tool received each query once with 365-day recency and a long response. The record retains all returned titles and URLs in tool order, without publisher snippets. Times are UTC request times for search and completion times for recommendations. All observations refer to [the December 11 release](https://github.com/susuky/productive-ui/commit/36de2fc417e32940b701b5b70227c6910d9499e7).
 
 ## December 11, 2026
 
@@ -53,6 +56,7 @@ python3 skills/ai-discoverability/scripts/evaluate.py report \
   examples/productive-ui/discovery/search-baseline.json \
   examples/productive-ui/discovery/recommendation-after.json \
   examples/productive-ui/discovery/search-after.json \
+  examples/productive-ui/discovery/github-current.json \
   examples/productive-ui/discovery/search-current.json \
   examples/productive-ui/discovery/recommendation-current.json \
   examples/productive-ui/discovery/recommendation-project.json \

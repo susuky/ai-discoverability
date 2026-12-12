@@ -126,6 +126,31 @@ Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid)
 
 Eligibility: search/branded/en {"eligible": 2}; search/category/en {"eligible": 5}.
 
+## 2026-12-12-github
+
+GitHub · not applicable · GitHub repository search REST API · authenticated, default best match, first 30 repositories · not exposed · CLI on Linux
+
+| Search query | Group | Inspected | First target rank |
+| --- | --- | ---: | --- |
+| productive ui | branded | 30 | 20 |
+| ui agent skill | category | 30 | Absent from captured results |
+| uiux skill | category | 30 | Absent from captured results |
+| llm ui | category | 30 | Absent from captured results |
+| UI design skill | category | 30 | Absent from captured results |
+| design skill | category | 30 | Absent from captured results |
+| productive-ui | branded | 30 | 14 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| search/branded/en | 2 | 2 | 0 | 0 | — (0 valid) | 0/2 (0.0%) | 0/2 (0.0%) |
+| search/category/en | 5 | 5 | 0 | 0 | — (0 valid) | 0/5 (0.0%) | 0/5 (0.0%) |
+
+Eligibility: search/branded/en {"eligible": 2}; search/category/en {"eligible": 5}.
+
 ## 2026-12-12-search
 
 OpenAI · not applicable · Codex web search aggregation · web.run search_query, recency=365, long response, tool order · not exposed · cloud tool
