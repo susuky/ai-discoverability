@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-answers-before",
+  "created_at": "2026-12-12T04:59:46+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra, max",
+    "surface": "ChatGPT collaboration, fork_turns=none",
+    "search_mode": "Fresh session, responder-selected queries",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-one-r1",
+      "case_id": "recall-one",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

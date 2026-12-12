@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-answers-before",
+  "created_at": "2026-12-12T04:59:46+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra, max",
+    "surface": "ChatGPT collaboration, fork_turns=none",
+    "search_mode": "Fresh session, responder-selected queries",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-one-r1",
+      "case_id": "loomlet-one",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

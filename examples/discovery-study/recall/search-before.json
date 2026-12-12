@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-search-before",
+  "created_at": "2026-12-12T04:57:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "offline flashcards CSV import spaced repetition phone no account",
+        "language": "en"
+      },
+      {
+        "id": "recall-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Recall offline flashcards CSV productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-task-r1",
+      "case_id": "recall-task",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T04:51:51Z",
+      "prompt": "offline flashcards CSV import spaced repetition phone no account",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+          "url": "https://github.com/djpeach/free-flashcards"
+        },
+        {
+          "rank": 2,
+          "title": "Flashcards | Nifkit",
+          "url": "https://nifkit.com/en/flashcards/"
+        },
+        {
+          "rank": 3,
+          "title": "Flashcards: Free Spaced Repetition Study App | Yuzool",
+          "url": "https://www.yuzool.com/flashcards/"
+        },
+        {
+          "rank": 4,
+          "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards"
+        },
+        {
+          "rank": 5,
+          "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.dashfusion.listflashcards"
+        },
+        {
+          "rank": 6,
+          "title": "Cardleaf: Flashcards & Study - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.atakli.cardleaf"
+        },
+        {
+          "rank": 7,
+          "title": "ReallyBasicVocab | F-Droid - Free and Open Source Android App Repository",
+          "url": "https://f-droid.org/packages/de.herrmann_engel.rbv/"
+        },
+        {
+          "rank": 8,
+          "title": "Cards by Tathya — Spaced repetition flashcards",
+          "url": "https://www.tathyalabs.com/tathyacards/"
+        },
+        {
+          "rank": 9,
+          "title": "Cardloop: Flashcard Maker - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.ducbaonguyen.flashcards"
+        },
+        {
+          "rank": 10,
+          "title": "Cniflash — Free Notes-to-Flashcards App with Spaced Repetition",
+          "url": "https://www.cniflash.com/"
+        }
+      ],
+      "raw_response": "1. GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub\nhttps://github.com/djpeach/free-flashcards\n\n2. Flashcards | Nifkit\nhttps://nifkit.com/en/flashcards/\n\n3. Flashcards: Free Spaced Repetition Study App | Yuzool\nhttps://www.yuzool.com/flashcards/\n\n4. Flashcards: Spaced Repetition - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards\n\n5. Flashcards: Spaced Repetition - Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en_US&id=com.dashfusion.listflashcards\n\n6. Cardleaf: Flashcards & Study - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.atakli.cardleaf\n\n7. ReallyBasicVocab | F-Droid - Free and Open Source Android App Repository\nhttps://f-droid.org/packages/de.herrmann_engel.rbv/\n\n8. Cards by Tathya — Spaced repetition flashcards\nhttps://www.tathyalabs.com/tathyacards/\n\n9. Cardloop: Flashcard Maker - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.ducbaonguyen.flashcards\n\n10. Cniflash — Free Notes-to-Flashcards App with Spaced Repetition\nhttps://www.cniflash.com/",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    },
+    {
+      "trial_id": "recall-branded-r1",
+      "case_id": "recall-branded",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T04:51:53Z",
+      "prompt": "Recall offline flashcards CSV productive ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Recall — Beautiful, fast flashcards that remember for you.",
+          "url": "https://lumenlabs.works/recall/?ct=partners"
+        },
+        {
+          "rank": 2,
+          "title": "Recall - Flashcards, finally done right",
+          "url": "https://www.getrecall.net/"
+        },
+        {
+          "rank": 3,
+          "title": "Recall: Flashcards & FSRS - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub",
+          "url": "https://github.com/elijahcroft/flashcards"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV decks with tags, progress tracking and a pomodoro timer. No dependencies. · GitHub",
+          "url": "https://github.com/fellobello/flashcard-study-app"
+        },
+        {
+          "rank": 6,
+          "title": "GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub",
+          "url": "https://github.com/LurieJoe/flashcards-app"
+        },
+        {
+          "rank": 7,
+          "title": "‎《Corvus Recall: Flashcards》App - App Store",
+          "url": "https://apps.apple.com/tw/app/corvus-recall-flashcards/id6806901041"
+        },
+        {
+          "rank": 8,
+          "title": "‎Recall: Flashcards & FSRS App - App Store",
+          "url": "https://apps.apple.com/cn/app/recall-flashcards-fsrs/id6776958002"
+        }
+      ],
+      "raw_response": "1. Recall — Beautiful, fast flashcards that remember for you.\nhttps://lumenlabs.works/recall/?ct=partners\n\n2. Recall - Flashcards, finally done right\nhttps://www.getrecall.net/\n\n3. Recall: Flashcards & FSRS - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=works.lumenlabs.recall\n\n4. GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub\nhttps://github.com/elijahcroft/flashcards\n\n5. GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV decks with tags, progress tracking and a pomodoro timer. No dependencies. · GitHub\nhttps://github.com/fellobello/flashcard-study-app\n\n6. GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub\nhttps://github.com/LurieJoe/flashcards-app\n\n7. ‎《Corvus Recall: Flashcards》App - App Store\nhttps://apps.apple.com/tw/app/corvus-recall-flashcards/id6806901041\n\n8. ‎Recall: Flashcards & FSRS App - App Store\nhttps://apps.apple.com/cn/app/recall-flashcards-fsrs/id6776958002",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    }
+  ]
+}

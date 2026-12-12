@@ -1,0 +1,247 @@
+{
+  "provider": "Google Gemini web, signed out",
+  "model": "Auto, underlying version not exposed",
+  "device": "Fresh Chromium per question, 1440x960, en-US",
+  "purpose": "First attempts with an interrupted response or incomplete source links. Retained outside the complete-capture study.",
+  "attempts": [
+    {
+      "product": "productive-ui",
+      "observed_at": "2026-12-12T05:06:27.751Z",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "status": "partial_sources",
+      "reason": "Source controls visible. Link targets not yet opened.",
+      "raw_response": "The strongest UI/UX design skills for AI coding agents (such as Claude Code, Codex, Cursor, and Gemini CLI) fall into distinct workflow stages, replacing generic \"AI-slop\" templates with intentional design systems, browser-verified layouts, and component-level polish.\n   \nGitHub\n\n1. Full-Lifecycle & Multi-Direction Design\n\nOil UI (oil-ui): Covers end-to-end UI engineering.\n Its standout feature is an on-demand 3-direction comparison that generates a side-by-side HTML preview from a single brief before committing to a full build, alongside real-browser screenshot inspection and DESIGN.md governance.\n   \nGitHub\n\nUI/UX Pro Max (nextlevelbuilder): Supplies a structured decision database of UI/UX patterns, color palettes, accessibility rules, and responsive standards across multiple frontend stacks.\n   \nAgenticSkills\n\nStitch Skills (Google Labs): Connects coding agents to Google Stitch to generate and edit UI screens, convert existing frontend code back into Stitch designs, or compile Stitch designs into React, React Native, or Remotion.\n   \nAgenticSkills\n\n2. Anti-Generic (\"Anti-Slop\") & Taste Engineering\n\nFrontend Design (Anthropic): Instructs agents to reject default purple-gradient or templated card grids in favor of deliberate, opinionated visual decisions in React and Tailwind.\n\nImpeccable (Paul Bakaus) & Taste Skill (Leonxlnx): Push agents past safe defaults toward production craft.\n Taste Skill pairs an opinionated starter kit with a real-browser \"finish gate\" that loops until visual checks pass.\n\nUnslop (Damir Sokolovsky): Audits existing AI-generated screens, proposes a visual direction tailored to the product domain, and refactors the UI pass by pass.\n\nAgenticSkills\n+ 2\n3. Component Systems, Motion & Micro-Interaction\n\nEmil Kowalski's Design Skills (Animate & Emil Design Engineering): Created by the author of Sonner and Vaul, these skills encode practical rules for spring physics, animation sequencing, Apple-style design vocabulary, and subtle component polish.\n   \nAgenticSkills\n\nshadcn/ui (shadcn) & Web Design Guidelines (Vercel Labs): Ground agents in official registry conventions, Tailwind v4 configuration, and high-craft web interface standards rather than outdated component patterns.\n   \nAgenticSkills\n\nHallmark + Design Engineering: A two-part pairing where Hallmark handles layout and aesthetic decisions while Design Engineering translates them directly into clean shadcn/ui code.\n\n4. Design-to-Code & Automated Critique\n\nFigma Implement Design (OpenAI) & Figma Context MCP Skill: Extract design tokens, asset hierarchies, and component specs directly from Figma files via MCP for pixel-accurate implementation.\n   \nAgenticSkills\n\nInterface Review (Jakub Krehel) & Anthropic Design Plugin: Focus on verification rather than generation—auditing uncommitted diffs, pull requests, contrast ratios, focus indicators, and UX copy before shipping.\n\nRecommended Workflow Stacks\n\nBecause stacking two opinionated aesthetic skills (such as Anti-Slop and UI/UX Pro Max) on the same greenfield build can produce conflicting CSS rules, pair skills by role instead:\n\nGoal\tRecommended Skill Stack\tWhy It Works\n0→1 Product or Dashboard\tOil UI + shadcn/ui\tExplores 3 visual directions up front, locks a DESIGN.md, and builds on standard primitives.\nMarketing / Landing Page\tFrontend Design + Animate\tPairs bold editorial typography and layout with purposeful motion choreography.\nRefining an Existing App\tUnslop + Interface Review\tDiagnoses generic screens pass by pass and verifies PR diffs for accessibility and polish.\n\nNote: Many UI/UX skills bundle Python or Node scripts to capture real-browser screenshots or process assets—always inspect a skill's repository scripts before granting execution permissions.\n   \nGet Claude Skills\n\n To narrow this down for your setup: \n Find skills compatible with my specific coding agent \n Create a DESIGN.md file for my project \n Compare the best skills for React and Tailwind",
+      "inline_links": [],
+      "source_groups": [],
+      "source_buttons": 9
+    },
+    {
+      "product": "recall",
+      "observed_at": "2026-12-12T05:07:57.348Z",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "status": "partial_sources",
+      "reason": "Inline links saved. Citation buttons opened separate tabs that were not recorded.",
+      "raw_response": "Anki (paired with AnkiDroid on Android or AnkiMobile on iOS, plus free Anki Desktop for CSV importing) fits all four requirements.\n   \nMindomax\n\nHow It Meets Your Requirements\n\nOffline without an account: Anki stores your card collection and scheduling data locally on your device so you can create, import, and review cards with no internet connection or account.\n   \nMindomax\n\nRepeats missed cards in the same session: Cards rated Again enter or remain in learning/relearning steps (such as short minute intervals) and reappear within your active study session until you pass the steps.\n   \nReddit\n\nMoves progress to another device: You can sync via a free AnkiWeb account when online, or export/import .apkg collection packages manually (such as over USB on Android).\n   \nAnkiDroid User Manual\n\nCSV import note: Anki Desktop imports CSV/text files directly, while AnkiDroid's manual notes that text-file import is done through the desktop program before moving the deck to the phone.\n   \nAnkiDroid User Manual\n\nEvidence and Documentation\n\nOffline use & no account required: Olumino — 4 Free Offline Flashcard Apps That Don't Require an Account and Mindomax — Best Offline Flashcard App\n\nSyncing & moving progress across devices: Anki Manual — Syncing with AnkiWeb and AnkiDroid User Manual\n   \nAnkiDroid User Manual\n\nRepeating missed cards in a session: AnkiHub Community — Learning cards not showing up after 20 minutes and Anki Forums — Do “again” cards after review\n\n If you want setup details for your phone or CSV workflow: \n Steps for iPhone \n Steps for Android \n Repeat missed cards faster",
+      "inline_links": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "name": "Olumino — 4 Free Offline Flashcard Apps That Don't Require an Account"
+        },
+        {
+          "url": "https://www.mindomax.com/best-offline-flashcard-app",
+          "name": "Mindomax — Best Offline Flashcard App"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/syncing",
+          "name": "Anki Manual — Syncing with AnkiWeb"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "name": "AnkiDroid User Manual"
+        },
+        {
+          "url": "https://community.ankihub.net/t/learning-cards-not-showing-up-after-20-minutes/555921",
+          "name": "AnkiHub Community — Learning cards not showing up after 20 minutes"
+        },
+        {
+          "url": "https://forums.ankiweb.net/t/do-again-cards-after-review/42337",
+          "name": "Anki Forums — Do “again” cards after review"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Mindomax",
+          "urls": []
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Mindomax",
+          "urls": []
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Reddit",
+          "urls": []
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from AnkiDroid User Manual",
+          "urls": []
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from AnkiDroid User Manual",
+          "urls": []
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from AnkiDroid User Manual",
+          "urls": []
+        }
+      ],
+      "source_buttons": 6
+    },
+    {
+      "product": "loomlet",
+      "observed_at": "2026-12-12T05:08:51.053Z",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "status": "partial_sources",
+      "reason": "Two listing links saved. The collector stopped before the first citation panel was saved.",
+      "raw_response": "Knitting Row Counter & Tracker (listed on Google Play as Knitting Row Counter) is one phone app that covers all three requirements for loom beadwork:\n\nDraw a repeating pattern: Includes a dedicated Loom beadwork workspace where you can draw on a bead canvas (with pencil, fill, selection, mirror, rotation, and reusable motifs) or convert an image into a bead pattern.\n\nCount how many beads of each color you need: Generates instruction PDFs with a bead list alongside design details, a printable pattern, and row-by-row pickup instructions.\n\nRemember which row you finished: Offers guided Work mode with highlighted rows/pickup phases, previous/next navigation, secondary counters for repeats, and saved project progress so you can pick up where you left off.\n\nGoogle Play\n+ 3\nEvidence & Store Listings\n\niOS (iPhone / iPad): Knitting Row Counter & Tracker on the Apple App Store\n   \nApp Store - Apple\n\nAndroid: Knitting Row Counter on Google Play\n   \nGoogle Play\n\n(Note: Some features or exports may require an in-app purchase or subscription depending on the platform and version, and the app also includes knitting/crochet tools alongside its beadwork mode.)",
+      "inline_links": [
+        {
+          "url": "https://apps.apple.com/se/app/knitting-row-counter-tracker/id6738736847?l=en-GB&platform=mac",
+          "name": "Knitting Row Counter & Tracker on the Apple App Store"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.umitapp.knitcounter&hl=en_GB",
+          "name": "Knitting Row Counter on Google Play"
+        }
+      ],
+      "source_groups": [],
+      "source_buttons": 3
+    },
+    {
+      "product": "productive-ui",
+      "observed_at": "2026-12-12T05:12:35.948278+00:00",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "status": "search_interrupted",
+      "reason": "Search was still in progress after 75 seconds.",
+      "raw_response": "Gemini\nNew chat\nScheduled\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said What are the best UI/UX design skills for coding agents?\n\nWhat are the best UI/UX design skills for coding agents?\n\nSearching the web\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nAbout Gemini\nSubscriptions\nFor Business\nSign in\nSearching the web",
+      "inline_links": [],
+      "source_groups": [],
+      "source_buttons": 0,
+      "time_basis": "File write following the search timeout."
+    },
+    {
+      "product": "productive-ui",
+      "observed_at": "2026-12-12T05:12:48.607Z",
+      "prompt": "Which design skills should I install for Codex?",
+      "status": "partial_sources",
+      "reason": "Two citation controls returned no URL.",
+      "raw_response": "The best design skills to install for Codex depend on whether you are building UI from scratch, syncing with Figma, auditing visual polish, or generating motion and diagrams.\n Rather than installing everything at once, start with a focused stack matched to your workflow.\n   \nComposio\n+ 1\n\nCore UI & Design Polish\n\nFrontend Design (frontend-design): Useful for generating distinctive interfaces, pages, and components rather than generic defaults.\n Pair it with a refinement or compliance skill when moving past rough drafts.   \nComposio\n\nImpeccable (impeccable): Focuses on auditing and polishing existing frontend code—targeting typography, spacing, hierarchy, responsiveness, and common AI layout anti-patterns.\n   \nComposio\n\nTaste Skill (design-taste-frontend): Provides curated visual direction, layout rules, and automated browser viewport checks across desktop, tablet, and mobile widths.\n   \ntasteskill.dev\n\nWeb Design Guidelines / Design Auditors: Skills in this category help verify accessibility, usability, and compliance before shipping.\n\nFigma & Design Systems\n\nFigma (figma): Connects design nodes, variables, and assets from Figma into your implementation workflow.\n\nFigma Code Connect & System Rules (figma-code-connect-components, figma-create-design-system-rules, figma-generate-library): Helpful when keeping component mappings, tokens, and design system conventions aligned between design files and codebase components.\n\n就享知\n+ 1\nVisual Testing, Diagrams & Motion\n\nPlaywright (playwright / playwright-interactive): Lets Codex drive a real browser to inspect rendered UI, capture screenshots, test flows, and catch visual or runtime regressions.\n   \n就享知\n\nExcalidraw (excalidraw): Converts technical concepts, architectures, and user flows into editable diagrams.\n   \nComposio\n\nRemotion / Hyperframes: Useful when your design work extends into programmatic motion graphics, product walkthroughs, or video.\n   \nComposio\n\nPractical Tips Before Installing\n\nCheck current repositories and setup: Codex uses the SKILL.md / Agent Skills format, and OpenAI notes on its openai/skills catalog that current skill and plugin examples have moved toward the OpenAI Plugins repository ($skill-installer and restarting Codex are typically used when installing skills).\n External tools like Figma or Playwright may also require separate authentication, MCP/CLI setup, or local browser dependencies.\n   \nGitHub\n+ 1\n\nInstall by stage: A common setup is pairing a generation/direction skill with a polish/audit skill and a browser check so Codex both builds and verifies what it creates.\n   \nTenten 技能年鑑\n\n(If you're signed out, signing in to a Google Account is a handy way to save this chat and come back to your setup notes later.)\n\n To narrow this down for your workflow: \n Recommend a minimal starter stack for web UI \n Show how to connect Figma with Codex",
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from Composio and 就享知",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills#:~:text=Best%20Codex%20Skills%20Table_content%3A%20%7C%20Skill%20%7C,spacing%2C%20accessibility%2C%20responsiveness%2C%20and%20overall%20design%20quality."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Composio",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills"
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Composio",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills"
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from tasteskill.dev",
+          "urls": [
+            "https://www.tasteskill.dev/"
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citations from 就享知 and 就享知",
+          "urls": []
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from 就享知",
+          "urls": []
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from Composio",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills"
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from Composio",
+          "urls": [
+            "https://www.digiknow.com.tw/knowledge/fc0e82d14dda4#:~:text=%E9%80%8F%E9%81%8E%E7%B5%82%E7%AB%AF%E6%A9%9F%E6%8E%A7%E5%88%B6%E7%9C%9F%E5%AF%A6%E7%80%8F%E8%A6%BD%E5%99%A8%EF%BC%8C%E5%8F%AF%E4%BB%A5%E9%96%8B%E5%95%9F%E7%B6%B2%E9%A0%81%E3%80%81%E5%A1%AB%E5%AF%AB%E8%A1%A8%E5%96%AE%E3%80%81%E6%93%B7%E5%8F%96%E8%B3%87%E6%96%99%E3%80%81%E5%BB%BA%E7%AB%8B%E5%BF%AB%E7%85%A7%E3%80%81%E6%8B%8D%E6%94%9D%E7%95%AB%E9%9D%A2%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%B8%AC%E8%A9%A6%E5%AE%8C%E6%95%B4%E7%9A%84UI%20%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B%E3%80%82%20%E9%81%A9%E5%90%88%E7%AB%AF%E5%B0%8D%E7%AB%AF%E6%B8%AC%E8%A9%A6%E3%80%81%E7%B6%B2%E9%A0%81%E8%87%AA%E5%8B%95%E5%8C%96%E5%8F%8A%E9%87%8D%E7%8F%BE%E5%89%8D%E7%AB%AF%E5%95%8F%E9%A1%8C%E3%80%82%20*%2024.%20playwright%2Dinteractive.%20%E5%BB%BA%E7%AB%8B%E6%8C%81%E7%BA%8C%E5%AD%98%E5%9C%A8%E7%9A%84%E7%80%8F%E8%A6%BD%E5%99%A8%E6%88%96Electron%20%E5%B7%A5%E4%BD%9C%E9%9A%8E%E6%AE%B5%EF%BC%8C%E9%80%B2%E8%A1%8C%E5%BF%AB%E9%80%9F%E3%80%81%E5%8F%8D%E8%A6%86%E7%9A%84%E4%BA%92%E5%8B%95%E5%BC%8F%E9%99%A4%E9%8C%AF%E3%80%82%20%E7%95%B6%E4%BB%BB%E5%8B%99%E9%9C%80%E8%A6%81%E4%B8%8D%E6%96%B7%E8%A7%80%E5%AF%9F%E7%95%AB%E9%9D%A2%E3%80%81%E4%BF%AE%E6%94%B9%E6%93%8D%E4%BD%9C%E6%96%B9%E5%BC%8F%E8%88%87%E6%AA%A2%E6%9F%A5%E7%8B%80%E6%85%8B%E6%99%82%EF%BC%8C%E6%AF%94%E4%B8%80%E6%AC%A1%E6%80%A7%E6%B5%81%E7%A8%8B%E6%9B%B4%E6%96%B9%E4%BE%BF%E3%80%82"
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citations from GitHub and 就享知",
+          "urls": [
+            "https://github.com/openai/skills#:~:text=Important.%20This%20repository%20is%20deprecated.%20For%20current,at%20specific%20tasks.%20Write%20once%2C%20use%20everywhere."
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from Tenten 技能年鑑",
+          "urls": [
+            "https://skills.tenten.co/docs/skills-atlas-design-skill-stack#:~:text=%E4%BE%9D%E4%BA%A4%E4%BB%98%E9%9A%8E%E6%AE%B5%E7%B5%84%E5%90%88skill%E3%80%82%20*%2001%20%C2%B7%20%E6%96%B0%E5%AE%A2%E6%88%B6%E6%8F%90%E6%A1%88%2F%20%E7%AB%B6%E5%93%81%E7%A0%94%E7%A9%B6%2030,(%E5%81%B5%E6%B8%AC%E8%88%87%E4%BF%AE%E5%BE%A9)%E3%80%81%20vercel%2Dlabs%2Fweb%2Ddesign%2Dguidelines%20(%E5%90%88%E8%A6%8F)%E3%80%82%20*%2003%20%C2%B7%20%E4%BA%A4%E4%BB%98%E5%89%8DQA."
+          ]
+        }
+      ],
+      "source_buttons": 10
+    },
+    {
+      "product": "loomlet",
+      "observed_at": "2026-12-12T05:11:11.959Z",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "status": "partial_sources",
+      "reason": "One more citation was behind Show all. Three visible entries were saved.",
+      "raw_response": "Threadologie is one phone tool that fits all three needs for bead loom bracelets: drawing patterns (including saving/reusing motifs), tallying bead counts by color, and tracking your place row by row or bead by bead.\n   \nGoogle Play\n\nHow Threadologie Covers Your Three Needs\n\nPattern drawing & repeating motifs: Draw bead by bead on a grid with paint, erase, fill, line, and symmetry/mirror tools, start from target bracelet dimensions, or convert a photo into an editable pattern.\n You can also save reusable shapes/motifs and apply them across projects instead of redrawing repeating elements from scratch.\n\nColor bead counts: Generates bead counts and legends for your design, and lets you build custom color palettes matched to seed beads such as Miyuki Delica, Miyuki round, TOHO, Preciosa, and Matubo.\n\nRow & bead memory: Includes row-by-row and bead-by-bead tracking so you can follow the pattern while weaving and pick up where you left off.\n\nGoogle Play\n+ 3\nEvidence & Links\n\nOfficial site (lists iOS, Android, and macOS support along with loom pattern creation and row tracking): Threadologie\n   \nthreadologie-app.com\n\nGoogle Play listing (details reusable shapes, bead counts/legends, and row-by-row or bead-by-bead tracking): Threadologie: Beading patterns on Google Play\n   \nGoogle Play\n\nNote: Check the app's current free vs. in-app purchase features on your device's app store before starting a large project, as mobile beading apps sometimes gate exports or advanced tools behind upgrades.\n\nWant me to compare Threadologie with a mobile-friendly web tool like Beadloo?\nYes",
+      "inline_links": [
+        {
+          "url": "https://threadologie-app.com/",
+          "name": "Threadologie"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie",
+          "name": "Threadologie: Beading patterns on Google Play"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Match%20colors%20to%20the%20beads%20you%20already,across%20your%20designs.%20EXPORT%20PRINT%2DREADY%20PDF%20PATTERNS."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from Google Play, Google Play, Google Play, and others",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Create%20beadwork%20designs%20from%20scratch%2C%20start%20from,Draw%20bead%20by%20bead%20with%20intuitive%20tools.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Match%20colors%20to%20the%20beads%20you%20already,across%20your%20designs.%20EXPORT%20PRINT%2DREADY%20PDF%20PATTERNS.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=EXPORT%20PRINT%2DREADY%20PDF%20PATTERNS.%20Generate%20clear%20PDF,easily.%20MADE%20FOR%20BEGINNERS%20AND%20EXPERIENCED%20BEADERS."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from threadologie-app.com",
+          "urls": [
+            "https://threadologie-app.com/"
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Match%20colors%20to%20the%20beads%20you%20already,across%20your%20designs.%20EXPORT%20PRINT%2DREADY%20PDF%20PATTERNS."
+          ]
+        }
+      ],
+      "source_buttons": 4
+    }
+  ]
+}

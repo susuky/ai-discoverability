@@ -1,0 +1,59 @@
+[
+  {
+    "url": "https://susuky.github.io/productive-ui/",
+    "http": 200,
+    "final_url": "https://susuky.github.io/productive-ui/",
+    "last_modified": "Sat, 12 Dec 2026 03:56:31 GMT",
+    "retrieved_at": "2026-12-12T04:51:09.702852+00:00",
+    "title": "Productive UI — UI Design Skill for Coding Agents",
+    "description": "An open-source UI/UX design engineering skill for Codex, Claude Code and Cursor. Build distinctive interfaces, improve real workflows, and inspect browser-tested results.",
+    "canonical": "https://susuky.github.io/productive-ui/",
+    "robots": "index,follow,max-image-preview:large",
+    "h1": "Make it feel right."
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/install/",
+    "http": 200,
+    "final_url": "https://susuky.github.io/productive-ui/install/",
+    "last_modified": "Sat, 12 Dec 2026 03:56:31 GMT",
+    "retrieved_at": "2026-12-12T04:51:09.746951+00:00",
+    "title": "Install Productive UI — Codex, Claude Code and Cursor",
+    "description": "Install the Productive UI skill with one command. Use ordinary-language prompts to build a new product, improve an existing app, or refine a design you like.",
+    "canonical": "https://susuky.github.io/productive-ui/install/",
+    "robots": "index,follow,max-image-preview:large",
+    "h1": "Install Productive UI"
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/scope/",
+    "http": 200,
+    "final_url": "https://susuky.github.io/productive-ui/apps/scope/",
+    "last_modified": "Sat, 12 Dec 2026 03:56:32 GMT",
+    "retrieved_at": "2026-12-12T04:51:09.914852+00:00",
+    "title": "Scope — Offline proposal builder for freelancers",
+    "description": "Price client work without an account. Save proposals offline, print to PDF or move editable quotes between devices with a JSON file.",
+    "canonical": "https://susuky.github.io/productive-ui/apps/scope/",
+    "h1": "Scope — Offline proposal builder"
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "http": 200,
+    "final_url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "last_modified": "Sat, 12 Dec 2026 03:56:32 GMT",
+    "retrieved_at": "2026-12-12T04:51:09.701119+00:00",
+    "title": "Recall — Daily flashcards",
+    "description": "Make flashcard decks, import CSV, and review on your phone. Repeat tricky cards and schedule the rest. Works offline in English and Traditional Chinese.",
+    "canonical": "https://susuky.github.io/productive-ui/apps/recall/",
+    "h1": "Recall"
+  },
+  {
+    "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "http": 200,
+    "final_url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "last_modified": "Sat, 12 Dec 2026 03:56:31 GMT",
+    "retrieved_at": "2026-12-12T04:51:10.134816+00:00",
+    "title": "Loomlet · Bead loom patterns",
+    "description": "Draw a bracelet repeat, count beads by color and weave one row at a time. Save your pattern and place on this device.",
+    "canonical": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+    "h1": "No patterns Patterns New pattern Edit color Export pattern"
+  }
+]

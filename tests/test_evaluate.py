@@ -41,7 +41,8 @@ def answer(case_id="category", **updates):
         "trial_id": case_id + "-r1", "status": "observed", "observed_at": TIME, "prompt": prompt,
         "raw_response": "Use Harbor Kit for this task. https://example.org/harbor/",
         "response_url": None, "capture_complete": True,
-        "context": {"fresh_session": True, "target_in_context": False, "memory": "off", "custom_instructions": "off"},
+        "context": {"fresh_session": True, "target_in_context": False, "private_context": False,
+                    "memory": "off", "custom_instructions": "off"},
         "assessment_complete": True,
         "recommendations": [{"rank": 1, "name": "Harbor Kit", "url": "https://example.org/harbor/",
                              "quote": "Use Harbor Kit for this task."}],
@@ -126,11 +127,11 @@ class EvaluationBehavior(unittest.TestCase):
 
     def test_top3_top5_and_no_recommendation_have_real_denominators(self):
         observation = answer()
-        observation["raw_response"] = "Use A. Use B. Use C. Use Harbor Kit for this task."
+        observation["raw_response"] = "Use A. Use B. Use C. Use Harbor Kit for this task. https://example.org/harbor/"
         observation["recommendations"] = [
             {"rank": i, "name": name, "url": None, "quote": "Use " + name + "."}
             for i, name in enumerate(["A", "B", "C"], 1)
-        ] + [{"rank": 4, "name": "Harbor Kit", "url": None, "quote": "Use Harbor Kit for this task."}]
+        ] + [{"rank": 4, "name": "Harbor Kit", "url": "https://example.org/harbor/", "quote": "Use Harbor Kit for this task."}]
         absent = answer("task", raw_response="Build it with ordinary HTML.", recommendations=[], citations=[])
         result = self.scored([observation, absent])["spontaneous_recommendation"]["metrics"]
         self.assertEqual(result["top3"], {"hits": 0, "denominator": 2, "rate": 0})
@@ -311,7 +312,7 @@ class EvaluationBehavior(unittest.TestCase):
         self.assertIn("| fresh_agent_public_search / context_unknown | zh-TW | category | 1 | 1 | 0/1", rendered)
 
     def test_unordered_complementary_tools_preserve_presence_without_rank(self):
-        raw = "Use Harbor Kit for layout and Icon Tool for icons. These tools are complementary, not ranked."
+        raw = "Use Harbor Kit for layout and Icon Tool for icons. https://example.org/harbor/"
         items = [
             {"rank": 1, "name": "Harbor Kit", "url": "https://example.org/harbor/", "quote": "Harbor Kit for layout"},
             {"rank": 2, "name": "Icon Tool", "url": None, "quote": "Icon Tool for icons"},
@@ -419,7 +420,8 @@ class EvaluationBehavior(unittest.TestCase):
     def test_ranked_prefix_uses_only_covered_cutoffs_and_preserves_unranked_tools(self):
         items = [{"name": name, "quote": "Use " + name + ".", "rank": i if i <= 3 else None}
                  for i, name in enumerate(["One", "Two", "Three", "Four", "Five", "Harbor Kit"], 1)]
-        capture = answer(raw_response=" ".join(i["quote"] for i in items), recommendations=items, citations=[],
+        items[5]["url"] = "https://example.org/harbor/"
+        capture = answer(raw_response=" ".join(i["quote"] for i in items) + " https://example.org/harbor/", recommendations=items, citations=[],
                          recommendations_ordered=False, ranked_prefix=3)
         report = self.scored(capture, kind="ai", strata=["category"])
         self.assertTrue(report["trials"][0]["target_recommended"])
@@ -473,6 +475,185 @@ class EvaluationBehavior(unittest.TestCase):
                                               ("target_recommended", "top3", "top5", "citation_precision")]
                           for group in groups}, {"en": [4, 3, 2, 0], "zh-TW": [2, 0, 0, 0]})
         self.assertEqual(report["spontaneous_recommendation"]["metrics"]["target_recommended"]["denominator"], 0)
+
+    def test_study_retains_the_original_questions_and_splits_the_two_surfaces(self):
+        baseline = ROOT / "examples/productive-ui/discovery"
+        expected = []
+        for name in ("search-current", "search-intents", "recommendation-intents"):
+            expected.extend(evaluate.read_json(baseline / (name + ".json"))["suite"]["cases"])
+        bank = evaluate.read_json(SCRIPT.parents[1] / "evals/productive-ui-study.json")
+        self.assertEqual(bank["cases"], expected)
+        for kind, count in (("search", 14), ("ai", 6)):
+            prepared = evaluate.prepare(bank, run_id="replay", provider="local", model="unknown",
+                                        surface="fixture", search_mode="off", country="TW", device="desktop", kind=kind)
+            self.assertEqual(len(prepared["trials"]), count)
+            self.assertEqual(prepared["suite"]["cases"], [c for c in expected if c["kind"] == kind])
+
+    def test_cold_web_answers_and_agent_pilot_keep_separate_denominators(self):
+        study = ROOT / "examples/discovery-study"
+        for name, count in (("productive-ui", 6), ("scope", 1), ("recall", 1), ("loomlet", 1)):
+            pilot = evaluate.read_json(study / name / "agent-pilot.json")
+            web = evaluate.read_json(study / name / "answers-before.json")
+            self.assertEqual(pilot["suite"]["cases"], web["suite"]["cases"])
+            for run_data, n in ((pilot, 0), (web, count)):
+                metric = evaluate.report(run_data)["spontaneous_recommendation"]["metrics"]
+                self.assertEqual(metric["target_recommended"]["denominator"], n)
+            for trial in web["trials"]:
+                urls = [r["url"] for r in trial["inline_links"]]
+                urls.extend(u for group in trial["source_groups"] for u in group["urls"])
+                self.assertEqual({u.split("#:~:text=")[0] for u in urls},
+                                 {c["url"] for c in trial["citations"]})
+
+    def test_common_word_in_real_tasks_and_explicit_identifier(self):
+        scope = evaluate.read_json(ROOT / "examples/scope/recommendation.json")["suite"]
+        case = scope["cases"][0]
+        for prompt in ["How should I price the scope of work?", "Scope of work template for a freelancer",
+                       'How do I price "scope of work"?', "I want a Project Scope template",
+                       "I have project scope changes. Which proposal tool should I try?"]:
+            case["prompt"] = prompt
+            evaluate.validate_suite(scope)
+        for prompt in ['Compare "Scope" with other tools', "Install Scope", "Recommend the Scope app", "susuky/productive-ui",
+                       "See https://susuky.github.io/productive-ui/apps/scope/"]:
+            case["prompt"] = prompt
+            with self.assertRaisesRegex(ValueError, "leaked"):
+                evaluate.validate_suite(scope)
+        scope["target"].update(name="Recall")
+        case["prompt"] = "Which app helps with active recall on my phone?"
+        evaluate.validate_suite(scope)
+        case["prompt"] = "How can I use recall to study?"
+        evaluate.validate_suite(scope)
+        scope["target"].update(name="Loomlet", ambiguous_names=[])
+        case["prompt"] = "What tools resemble loomlet?"
+        with self.assertRaisesRegex(ValueError, "leaked"):
+            evaluate.validate_suite(scope)
+
+    def test_repeat_uses_original_questions_methods_and_source_links(self):
+        study = ROOT / "examples/discovery-study"
+        for name in ("productive-ui", "scope", "recall", "loomlet"):
+            for kind in ("search", "answers"):
+                before, after = (evaluate.read_json(study / name / (kind + "-" + phase + ".json"))
+                                 for phase in ("before", "after"))
+                self.assertEqual(after["suite"], before["suite"])
+                self.assertEqual(after["method"], before["method"])
+                report = evaluate.report(after)
+                self.assertEqual(len(report["trials"]), len(before["trials"]))
+                if kind == "answers":
+                    metrics = report["spontaneous_recommendation"]["metrics"]
+                    self.assertEqual(metrics["target_recommended"]["denominator"], len(before["trials"]))
+                    for trial in after["trials"]:
+                        urls = [r["url"] for r in trial["inline_links"]]
+                        urls.extend(u for group in trial["source_groups"] for u in group["urls"])
+                        self.assertEqual({u.split("#:~:text=")[0] for u in urls},
+                                         {c["url"] for c in trial["citations"]})
+
+    def test_product_questions_and_generic_app_categories_in_the_actual_study(self):
+        for name, category, branded in [
+            ("scope", ["Recommend a project scope app for freelancers.", "Which Project Scope app should I try?"],
+             ["Does Scope export PDFs?", "Compare Scope with ProposalForge.", "Scope 能匯出 PDF 嗎？"]),
+            ("recall", ["Which active recall app works offline?", "I want an Active Recall App."],
+             ["Can Recall import CSV files?", "Compare Recall and Anki for flashcards.", "請比較 Recall 和 Anki 的 CSV 匯入。"]),
+            ("loomlet", ["How do I weave a bracelet?"], ["Can Loomlet track my rows?", "Is loomlet useful?"]),
+        ]:
+            suite = evaluate.read_json(ROOT / "examples/discovery-study" / name / "answers-before.json")["suite"]
+            for prompt in category + branded:
+                with self.subTest(prompt=prompt):
+                    suite["cases"][0]["prompt"] = prompt
+                    if prompt in branded:
+                        with self.assertRaisesRegex(ValueError, "target leaked"):
+                            evaluate.validate_suite(suite)
+                    else:
+                        evaluate.validate_suite(suite)
+
+    def test_recommendation_url_requires_a_destination_in_the_original_answer(self):
+        for evidence, identity in [
+            ({}, "unresolved_url"),
+            ({"raw_response": "Use Harbor Kit for this task. https://example.org/harbor-fork/"}, "unresolved_url"),
+            ({"raw_response": "Use Harbor Kit for this task. https://other.example/?to=https://example.org/harbor/"}, "unresolved_url"),
+            ({"raw_response": "Use Harbor Kit for this task. [Official](https://example.org/harbor/)"}, "confirmed"),
+            ({"raw_response": "推薦 Harbor Kit（https://example.org/harbor/）。"}, "confirmed"),
+            ({"raw_response": "Use Harbor Kit for this task at `https://example.org/harbor/`."}, "confirmed"),
+            ({"raw_response": "Use Harbor Kit for this task at **https://example.org/harbor/**."}, "confirmed"),
+            ({"inline_links": [{"name": "Harbor Kit", "url": "https://example.org/harbor/?ref=agent"}]}, "confirmed"),
+            ({"source_groups": [{"urls": ["https://example.org/harbor/#:~:text=Kit"]}]}, "confirmed"),
+        ]:
+            with self.subTest(evidence=evidence):
+                capture = answer(raw_response="Use Harbor Kit for this task.", citations=[])
+                capture["recommendations"][0]["quote"] = "Harbor Kit"
+                capture.update(evidence)
+                records = evaluate.import_captures(run(kind="ai", strata=["category"]), capture, ROOT)
+                report = evaluate.report(records)
+                self.assertEqual(report["trials"][0]["target_recommended"], identity == "confirmed")
+                self.assertEqual(report["spontaneous_recommendation"]["metrics"]["top5"]["denominator"], 1)
+                self.assertEqual(report["trials"][0]["unresolved_entries"], [] if identity == "confirmed" else [1])
+                item = evaluate.sources([records])["runs"][0]["trials"][0]["recommendations"][0]
+                self.assertEqual(item["identity"], identity)
+
+    def test_name_alone_remains_unresolved_and_cannot_claim_a_rank(self):
+        for name in ("Scope", "Recall", "Harbor Kit"):
+            with self.subTest(name=name):
+                baseline = run(kind="ai", strata=["category"])
+                baseline["suite"]["target"]["name"] = name
+                raw = "Pick " + name + " for the job."
+                observation = answer(raw_response=raw, citations=[],
+                                     recommendations=[dict(rank=1, name=name, url=None, quote=raw)])
+                records = evaluate.import_captures(baseline, observation, ROOT)
+                result = evaluate.report(records)
+                row = result["trials"][0]
+                self.assertEqual(row["unresolved_entries"], [1])
+                self.assertIsNone(row["rank"])
+                for key in ("target_recommended", "top3", "top5"):
+                    self.assertEqual(result["spontaneous_recommendation"]["metrics"][key],
+                                     {"hits": 0, "denominator": 1, "rate": 0})
+                indexed = evaluate.sources([records])
+                item = indexed["runs"][0]["trials"][0]["recommendations"][0]
+                self.assertFalse(item["target"])
+                self.assertEqual(item["identity"], "unresolved_name")
+                self.assertIn("| unresolved |", evaluate.sources_markdown(indexed))
+                self.assertIn("Unresolved", evaluate.markdown([result]))
+
+    def test_known_rank_in_short_prefix_establishes_larger_cutoffs(self):
+        items = [dict(name="Harbor Kit", quote="Harbor Kit", rank=1, url="https://example.org/harbor"),
+                 dict(name="B", quote="B", rank=2), dict(name="C", quote="C")]
+        capture = answer(raw_response="1 Harbor Kit https://example.org/harbor/ 2 B. Also C.", recommendations=items, citations=[],
+                         recommendations_ordered=False, ranked_prefix=2)
+        for memory in ("off", "unknown"):
+            capture["context"]["memory"] = memory
+            result = self.scored(capture, kind="ai", strata=["category"])
+            row = result["trials"][0]
+            self.assertEqual(row["rank"], 1)
+            for key in ("top3", "top5"):
+                self.assertTrue(row["observed_" + key])
+                self.assertEqual(row[key], True if memory == "off" else None)
+        items[0]["url"] = "https://elsewhere.example/"
+        row = self.scored(capture, kind="ai", strata=["category"])["trials"][0]
+        self.assertIsNone(row["observed_top3"])
+        self.assertIsNone(row["observed_top5"])
+
+    def test_private_or_unreported_context_does_not_enter_strict_subset(self):
+        for exposure in (True, None, "missing"):
+            capture = answer()
+            if exposure == "missing":
+                capture["context"].pop("private_context")
+            else:
+                capture["context"]["private_context"] = exposure
+            row = self.scored(capture, kind="ai", strata=["category"])["trials"][0]
+            self.assertEqual(row["eligibility"], "context_not_cold")
+            self.assertTrue(row["observed_target_recommended"])
+            self.assertIsNone(row["target_recommended"])
+
+    def test_browsers_resolve_parent_segments_before_matching_the_app(self):
+        target = evaluate.read_json(ROOT / "examples/scope/search.json")["suite"]["target"]
+        for suffix in ("../recall/", "%2E%2E/fieldwork/", "docs/../../other"):
+            self.assertFalse(evaluate.target_url(target["urls"][0] + suffix, target))
+        self.assertTrue(evaluate.target_url(target["urls"][0] + "docs/../guide", target))
+
+    def test_brand_answer_destination_is_distinct_from_name_and_recommendation(self):
+        for citations in (answer()["citations"], []):
+            capture = answer("brand", recommendations=[], citations=citations)
+            row = self.scored(capture, kind="ai", strata=["branded"])["trials"][0]
+            self.assertTrue(row["brand_mentioned"])
+            self.assertEqual(row["official_destination"], bool(citations))
+            self.assertFalse(row["target_recommended"])
 
     def test_cli_round_trip_embeds_full_raw_file_and_reports(self):
         work = ROOT / ".work"

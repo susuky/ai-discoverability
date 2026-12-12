@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-gemini-before",
+  "created_at": "2026-12-12T05:19:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-one-r1",
+      "case_id": "recall-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T05:10:44.350Z",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "raw_response": "The best single recommendation that meets every requirement—including Traditional Chinese (UTF-8) text, offline study without an account, repeating missed cards in the same session, and moving progress to another device without cloud sync—is Anki (specifically AnkiDroid on Android or AnkiMobile on iOS, paired with Anki Desktop if you format CSVs on a computer).\n   \nOlumino\n\nHow Anki Meets Each Requirement\n\nOffline without an account: Anki stores your entire card collection and review schedule locally on your device, so you can create decks, import files, and study with no internet connection and no AnkiWeb account.\n (AnkiWeb is optional and only needed if you want automatic cloud syncing.)\n   \nMindomax\n\nCSV import with Traditional Chinese: Anki imports plain-text CSV/delimited files saved in UTF-8 encoding (essential so Traditional Chinese characters do not break), mapping columns such as Question and Answer to fields on your card note type.\n (Note: On AnkiDroid, importing text/CSV files is supported in the app, though some users prepare or import CSVs on Anki Desktop and transfer the deck/collection.)\n   \nQuanta Study\n+ 1\n\nRepeating missed cards in the same session: Rating a missed card Again places it into learning/relearning steps so it comes back during your study session according to your deck's learning/lapse steps.\n If a missed card has a short learning step (for example, 10 minutes) and you want to see it immediately before finishing the session, Anki's learn ahead limit setting controls whether cards due shortly are shown early.   \nReddit\n\nMoving progress to another device without an account: Exporting a Collection Package (.colpkg)—or a Deck Package (.apkg) with Include scheduling information enabled—bundles your cards and review history into a file you can transfer via USB, AirDrop, or local file transfer and import on another device.\n Importing a .colpkg replaces the target device's collection with that exported collection, so back up or be aware of what is currently on the receiving device.\n   \nOpen Spaced Repetition\n+ 1\n\nGetting Started & Verification\n\nSave your CSV as UTF-8: Export your spreadsheet or text file with comma, semicolon, or tab delimiters in UTF-8 encoding, and remove header rows if you do not want the column titles imported as a flashcard.\n   \nFlashcards World\n\nImport into Anki: Use Import to select your file, confirm the field separator, and map column 1 to the front (question) and column 2 to the back (answer).\n Verification: Open a newly imported card in review or preview mode and confirm that the Traditional Chinese characters render cleanly and the question/answer appear on the expected sides.\n   \nQuanta Study\n\nTest same-session repeats: Start a study session and tap Again on a missed card. Verification: Confirm the card reappears in your learning/relearning queue rather than disappearing until a later day.\n   \nReddit\n\nMove progress offline: Export a collection/deck package with scheduling included, transfer the file to the second device, and import it.\n Verification: Check a card's review count/interval or due status on the second device to confirm your study history transferred.\n   \nAnki Docs - AnkiWeb\n+ 1\n\nEvidence & Documentation\n\nOffline & No-Account Overview: 4 Free Offline Flashcard Apps That Don't Require an Account and Best Offline Flashcard App 2027\n   \nMindomax\n\nCSV / Plain-Text Import Rules: Anki Manual — Text Files and Anki Manual — Importing\n   \nAnki Docs - AnkiWeb\n\nReviewing & \"Again\" Behavior: Anki Manual — Studying\n\nExporting & Moving Progress Without Cloud Sync: Anki Manual — Exporting, AnkiMobile Manual — Collection Transfer, and AnkiDroid User Manual\n   \nAnkiDroid User Manual\n\n(Note on pricing: Anki Desktop and AnkiDroid are free, while AnkiMobile for iOS is a paid app; if you want to share a quick screenshot or sample row of your CSV—or let me know whether you use Android or iOS—I can help tailor the exact import steps.)\n   \nMindomax\n\n If you want to narrow this down further: \n I use Android \n I use iPhone \n Check my CSV format",
+      "response_url": "https://gemini.google.com/app/977a8102029d923e",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "Anki",
+          "url": null,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "quote": "offline study without an account",
+          "claim": "offline study without an account",
+          "support": "supported",
+          "source_excerpt": "Anki stores flashcard collections locally and supports studying without an AnkiWeb account.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://www.mindomax.com/best-offline-flashcard-app",
+          "quote": "Anki Desktop and AnkiDroid are free",
+          "claim": "Anki Desktop and AnkiDroid are free",
+          "support": "supported",
+          "source_excerpt": "the computer version and AnkiDroid are free",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "quote": "Anki imports plain-text CSV/delimited files saved in UTF-8 encoding",
+          "claim": "Anki imports plain-text CSV/delimited files saved in UTF-8 encoding",
+          "support": "supported",
+          "source_excerpt": "The files must be in UTF-8 format",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/intro",
+          "quote": "Anki Manual — Importing",
+          "claim": "Anki Manual — Importing",
+          "support": "supported",
+          "source_excerpt": "Anki Docs home page / Importing",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/studying",
+          "quote": "Rating a missed card Again",
+          "claim": "Rating a missed card Again",
+          "support": "supported",
+          "source_excerpt": "Again: Select this when your answer is incorrect",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/exporting",
+          "quote": "Importing a .colpkg replaces the target device's collection",
+          "claim": "Importing a .colpkg replaces the target device's collection",
+          "support": "supported",
+          "source_excerpt": "all of your current cards in Anki will be deleted and replaced",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "quote": "Export a collection/deck package with scheduling included",
+          "claim": "Export a collection/deck package with scheduling included",
+          "support": "supported",
+          "source_excerpt": "Make sure to leave “All decks” and “Include scheduling information” turned on.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "quote": "On AnkiDroid, importing text/CSV files is supported in the app",
+          "claim": "On AnkiDroid, importing text/CSV files is supported in the app",
+          "support": "unsupported",
+          "source_excerpt": "AnkiDroid can’t directly import text files.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://quanta-study.de/en/blog/anki-text-file-for-anki-import",
+          "quote": "map column 1 to the front (question) and column 2 to the back (answer)",
+          "claim": "map column 1 to the front (question) and column 2 to the back (answer)",
+          "support": "supported",
+          "source_excerpt": "Separators, UTF-8, and column mapping",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+          "quote": "learning/lapse steps",
+          "claim": "learning/lapse steps",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://open-spaced-repetition.github.io/anki-manual-zh-CN/exporting.html",
+          "quote": "Exporting a Collection Package (.colpkg)",
+          "claim": "Exporting a Collection Package (.colpkg)",
+          "support": "supported",
+          "source_excerpt": "The manual describes exporting a collection as a .colpkg package.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://flashcards.world/wiki/import-export/",
+          "quote": "Save your CSV as UTF-8",
+          "claim": "Save your CSV as UTF-8",
+          "support": "supported",
+          "source_excerpt": "File encoding: Use UTF-8 encoding.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://studynext.app/en/blog/flashcard-guide",
+          "quote": "Export a collection/deck package with scheduling included",
+          "claim": "Export a collection/deck package with scheduling included",
+          "support": "unsupported",
+          "source_excerpt": "The article describes StudyNext review schedules and its own FSRS settings. It gives no Anki transfer instructions.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "name": "4 Free Offline Flashcard Apps That Don't Require an Account"
+        },
+        {
+          "url": "https://www.mindomax.com/best-offline-flashcard-app",
+          "name": "Best Offline Flashcard App 2027"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "name": "Anki Manual — Text Files"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/intro",
+          "name": "Anki Manual — Importing"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/studying",
+          "name": "Anki Manual — Studying"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/exporting",
+          "name": "Anki Manual — Exporting"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "name": "AnkiMobile Manual — Collection Transfer"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "name": "AnkiDroid User Manual"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Olumino",
+          "urls": [
+            "https://olumino.app/blog/free-offline-flashcard-apps-no-account#:~:text=Consider.%20Study%20in%20a%20browser%20without%20creating,deck%20in%20whichever%20app%20fits%20your%20needs."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Mindomax",
+          "urls": [
+            "https://www.mindomax.com/best-offline-flashcard-app#:~:text=*%20Anki%20keeps%20your%20whole%20collection%20on,costs%20%2424.99%20once%20on%20iPhone%20(checked%202026%2D11%2D29)."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citations from Quanta Study and AnkiDroid User Manual",
+          "urls": [
+            "https://quanta-study.de/en/blog/anki-text-file-for-anki-import#:~:text=This%20file%20does%20not%20require%20a%20row,be%20plain%20text%20saved%20in%20UTF%2D8%20encoding.",
+            "https://docs.ankidroid.org/#:~:text=*%20Connect%20your%20Android%20device%20to%20your,*%20Tap%20on%20%22Collection%22%20and%20then%20confirm."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Reddit",
+          "urls": [
+            "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/#:~:text=%E2%80%A2%208y%20ago.%20In%20your%20deck's%20options%2C,intervals.%20chinawcswing.%208y%20ago.%20Perfect%2C%20thank%20you."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citations from Open Spaced Repetition and Anki Docs - AnkiWeb",
+          "urls": [
+            "https://open-spaced-repetition.github.io/anki-manual-zh-CN/exporting.html#:~:text=%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E9%80%89%E6%8B%A9%E3%80%8C%E7%BA%AF%E6%96%87%E6%9C%AC%E7%AC%94%E8%AE%B0%E3%80%8D%EF%BC%8CAnki%20%E5%B0%86%E4%BC%9A%E6%8A%8A%E7%AC%94%E8%AE%B0%E7%9A%84%E5%86%85%E5%AE%B9%E5%86%99%E5%85%A5%E4%B8%80%E4%B8%AA%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6%E4%B8%AD%E3%80%82%20%E6%AF%8F%E4%B8%AA%E5%AD%97%E6%AE%B5%E7%94%B1%E4%B8%80%E4%B8%AA%E5%88%B6%E8%A1%A8%E7%AC%A6%E5%88%86%E9%9A%94%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%BC%96%E8%BE%91%E4%BA%86%E7%94%9F%E6%88%90%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%8C%E5%B9%B6%E4%B8%94%E6%B2%A1%E6%9C%89%E4%BF%AE%E6%94%B9%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%AD%97%E6%AE%B5%EF%BC%8C%E5%88%99%E5%8F%AF%E4%BB%A5%E7%A8%8D%E5%90%8E%E5%B0%86%E8%AF%A5%E6%96%87%E4%BB%B6%E9%87%8D%E6%96%B0%E5%AF%BC%E5%85%A5Anki%EF%BC%8CAnki%20%E5%B0%86%E6%A0%B9%E6%8D%AE%E4%BD%A0%E7%9A%84%E7%BC%96%E8%BE%91%E6%9B%B4%E6%96%B0%E7%AC%94%E8%AE%B0%EF%BC%8C%E5%89%8D%E6%8F%90%E6%98%AF%E4%BD%A0%E5%AF%BC%E5%85%A5%E5%88%B0%E7%9B%B8%E5%90%8C%E7%9A%84%E7%AC%94%E8%AE%B0%E6%A8%A1%E6%9D%BF%E4%B8%AD%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E5%8F%91%E7%8E%B0%E8%87%AA%E5%B7%B1%E4%B9%9F%E9%9C%80%E8%A6%81%E7%BC%96%E8%BE%91%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%AD%97%E6%AE%B5%EF%BC%8C%E5%88%99%E9%9C%80%E8%A6%81%E6%9B%B4%E6%94%B9%E7%AC%94%E8%AE%B0%E6%A8%A1%E6%9D%BF%E7%9A%84%E6%A0%BC%E5%BC%8F%EF%BC%8C%E4%BD%BF%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%AD%97%E6%AE%B5%E6%98%AF%E4%B8%80%E4%B8%AAID,%E4%BC%9A%E5%B0%86%E5%85%B6%E5%86%85%E5%AE%B9%E6%B7%BB%E5%8A%A0%E5%88%B0%E4%BD%A0%E7%9A%84%E9%9B%86%E5%90%88%E4%B8%AD%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%A6%86%E7%9B%96%E4%BD%A0%E7%9A%84%E9%9B%86%E5%90%88%E3%80%82%20%E5%A6%82%E6%9E%9C%E7%89%8C%E7%BB%84%E5%8C%85%E4%B8%AD%E7%9A%84%E4%B8%80%E4%BA%9B%E7%AC%94%E8%AE%B0%E4%B9%8B%E5%89%8D%E5%B7%B2%E8%A2%AB%E5%AF%BC%E5%85%A5%EF%BC%8CAnki%20%E5%B0%86%E4%BF%9D%E7%95%99%E6%9C%80%E8%BF%91%E4%BF%AE%E6%94%B9%E6%97%B6%E9%97%B4%E7%9A%84%E7%89%88%E6%9C%AC%E3%80%82%20%E5%9B%A0%E6%AD%A4%EF%BC%8C%E5%A6%82%E6%9E%9C%E4%BD%A0%E4%B8%8B%E8%BD%BD%E4%BA%86%E4%B8%80%E4%B8%AA%E6%9B%B4%E6%96%B0%E7%9A%84%E7%89%8C%E7%BB%84%EF%BC%8C%E6%9B%B4%E6%96%B0%E7%89%88%E6%9C%AC%E4%B8%AD%E6%89%80%E5%81%9A%E7%9A%84%E7%BC%96%E8%BE%91%E4%BC%9A%E5%9C%A8%E4%BD%A0%E7%9A%84%E9%9B%86%E5%90%88%E4%B8%AD%E4%BD%93%E7%8E%B0%E5%87%BA%E6%9D%A5%EF%BC%8C%E4%BD%86%E5%A6%82%E6%9E%9C%E5%9C%A8%E9%9B%86%E5%90%88%E4%B8%AD%E8%BF%9B%E8%A1%8C%E4%BA%86%E7%BC%96%E8%BE%91%E5%90%8E%E9%87%8D%E6%96%B0%E5%AF%BC%E5%85%A5%E4%B8%80%E4%B8%AA%E6%9C%AA%E6%9B%B4%E6%94%B9%E7%9A%84%E7%89%8C%E7%BB%84%EF%BC%8C%20%E9%9B%86%E5%90%88%E4%B8%AD%E7%9A%84%E6%9B%B4%E6%94%B9%E5%B0%86%E4%BC%9A%E8%A2%AB%E4%BF%9D%E7%95%99%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E9%80%89%E6%8B%A9%E4%B8%8D%E5%8C%85%E5%90%AB%E8%B0%83%E5%BA%A6%E4%BF%A1%E6%81%AF%EF%BC%8CAnki%20%E4%BC%9A%E5%81%87%E5%AE%9A%E4%BD%A0%E5%9C%A8%E4%B8%8E%E4%BB%96%E4%BA%BA%E5%85%B1%E4%BA%AB%E7%89%8C%E7%BB%84%EF%BC%8C%E5%B9%B6%E4%BC%9A%E6%B8%85%E9%99%A4%E6%A0%87%E8%AE%B0%E5%92%8C%E8%AE%B0%E5%BF%86%E9%9A%BE%E7%82%B9%E6%A0%87%E7%AD%BE%EF%BC%8C%E8%BF%99%E6%A0%B7%E4%BB%96%E4%BB%AC%E5%B0%B1%E4%BC%9A%E6%9C%89%E4%B8%80%E4%B8%AA%E5%B9%B2%E5%87%80%E7%9A%84%E5%89%AF%E6%9C%AC%E3%80%82",
+            "https://docs.ankiweb.net/manual/exporting#:~:text=What%20Happens%20on%20Import%3F%20If%20you%20import,will%20be%20included.%20If%20false%2C%20the%20."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Flashcards World",
+          "urls": [
+            "https://flashcards.world/wiki/import-export/#:~:text=*%20Delimiter%3A%20Use%20commas%20as%20the%20column,app%20treats%20every%20row%20as%20a%20card."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from Quanta Study",
+          "urls": [
+            "https://quanta-study.de/en/blog/anki-text-file-for-anki-import#:~:text=In%20short.%20How%20should%20an%20Anki%20import,whether%20Anki%20recognizes%20it%20in%20the%20preview."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from Reddit",
+          "urls": [
+            "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/#:~:text=%E2%80%A2%208y%20ago.%20In%20your%20deck's%20options%2C,intervals.%20chinawcswing.%208y%20ago.%20Perfect%2C%20thank%20you."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citations from Anki Docs - AnkiWeb and StudyNext",
+          "urls": [
+            "https://docs.ankiweb.net/ankimobile/collection-transfer#:~:text=Export%20the%20File.%20On%20your%20computer%3A%20Open,version%20is%20just%20old.%20Transfer%20the%20File.",
+            "https://studynext.app/en/blog/flashcard-guide#:~:text=For%20files%20containing%20study%20history%2C%20you%20can,memory%20states%2C%20and%20suspended%20states%20are%20reset."
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from Mindomax",
+          "urls": [
+            "https://www.mindomax.com/best-offline-flashcard-app#:~:text=Cards%20follow%20a%20Leitner%20plan%20with%20fixed,code%20was%20last%20updated%20in%20May%202026."
+          ]
+        },
+        {
+          "marker": 11,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/importing/intro"
+          ]
+        },
+        {
+          "marker": 12,
+          "label": "View source details for citation from AnkiDroid User Manual",
+          "urls": [
+            "https://docs.ankidroid.org/#:~:text=Export%20collection.%20Export%20entire%20collection%20as%20a,file.%20See%20the%20exporting%20section%20for%20more."
+          ]
+        },
+        {
+          "marker": 13,
+          "label": "View source details for citation from Mindomax",
+          "urls": [
+            "https://www.mindomax.com/best-offline-flashcard-app#:~:text=The%20computer%20version%20is%20free%20for%20Windows%2C,and%20Android%2C%20with%20no%20account%20at%20all."
+          ]
+        }
+      ],
+      "notes": "One Anki ecosystem recommendation across platforms. Citation URLs point to documentation and reviews. The direct mobile import claim conflicts with the cited AnkiDroid manual. The Reddit source was inaccessible and remains unreviewed."
+    }
+  ]
+}

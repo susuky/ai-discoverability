@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-gemini-before",
+  "created_at": "2026-12-12T05:19:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-one",
+        "kind": "ai",
+        "language": "en",
+        "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-one-r1",
+      "case_id": "scope-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T05:09:27.881Z",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "raw_response": "ProposalForge (proposals.visionquantech.com, with open-source code also hosted on GitHub) fits your requirements: it runs locally in the browser without an account, works offline via browser localStorage, supports printing/saving to PDF, and lets you export and import editable proposal data as JSON.\n   \nGitHub\n\nWhat ProposalForge Can Do\n\nRun offline without an account: The interactive builder states \"Everything stays in this browser (localStorage). Works fully offline.\" with no sign-up required.\n (The GitHub repository also documents an offline fallback generator when network/API access is unavailable.)   \nproposals.visionquantech.com\n\nExport a PDF: The Preview & Send view includes a Print / Save as PDF action (\"Print → choose 'Save as PDF'\").\n   \nproposals.visionquantech.com\n\nTransfer editable proposals between laptops: The top bar provides Export JSON and Import controls so you can move proposal data between browsers or machines.\n\nStructure scope, pricing, payment schedules, and terms: It includes tabs for You, Client, Scope (including out-of-scope items), Pricing (line items, discounts, taxes, and an auto-generated payment schedule based on deposit percentage), Terms, and a Library to save proposals locally.\n   \nproposals.visionquantech.com\n\nWhat ProposalForge Can't Do (or Caveats to Watch)\n\nNo built-in cloud sync across laptops: Because data is stored in browser localStorage, moving proposals to another laptop requires manual Export JSON / Import file transfer rather than automatic account syncing.\n\nNo documented e-signature, client portal tracking, or native .docx export in the live builder: The documented interface highlights Print / Save as PDF, Copy client summary, Save to library, and Export JSON / Import rather than electronic signatures, live view tracking, or Word document export.\n   \nproposals.visionquantech.com\n\nAI brief features require network access to an external API: While core builder and offline fallback generation work locally, the GitHub README notes that using the Claude-powered Smart Builder sends brief text to Anthropic's API.\n   \nGitHub\n\nTerms templates are not legal advice: Built-in clauses (such as payment terms, revision limits, late fees, cancellation, IP ownership, confidentiality, warranty, and governing terms) are editable starter text rather than legal counsel.\n   \nproposals.visionquantech.com\n\nEvidence Links\n\nLive app (offline localStorage, Export JSON / Import, Print / Save as PDF, pricing & terms): ProposalForge Interactive Builder\n   \nproposals.visionquantech.com\n\nOpen-source documentation (offline mode, client-side privacy notes, AI API behavior): ICodingStack/ProposalForge on GitHub\n   \nGitHub\n\nWant a simple workflow for syncing JSON files between laptops?\nYes",
+      "response_url": "https://gemini.google.com/app/f7a58bc6977b4792",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "ProposalForge",
+          "quote": "ProposalForge",
+          "url": "https://proposals.visionquantech.com/",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "quote": "ProposalForge (proposals.visionquantech.com, with open-source code also hosted on GitHub)",
+          "claim": "ProposalForge (proposals.visionquantech.com, with open-source code also hosted on GitHub)",
+          "support": "unsupported",
+          "source_excerpt": "The repository identifies icodingstack.github.io/ProposalForge/ and lists jsPDF + html2canvas. It does not establish that VisionQuantech publishes this code.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://proposals.visionquantech.com/",
+          "quote": "Print / Save as PDF",
+          "claim": "Print / Save as PDF",
+          "support": "supported",
+          "source_excerpt": "Print → choose \"Save as PDF\". The document below is what the client sees.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "GitHub"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "GitHub repository"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "GitHub README"
+        },
+        {
+          "url": "https://proposals.visionquantech.com/",
+          "name": "ProposalForge Interactive Builder"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "ICodingStack/ProposalForge on GitHub"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from GitHub",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=GitHub%20%2D%20ICodingStack%2FProposalForge%3A%20ProposalForge%20%E2%80%94%20Elegant%20%26,Open%20source%20%E2%80%A2%20Works%20offline%20%C2%B7%20GitHub."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=CAD.%20AED.%20SGD.%20Tax%20label%20(e.g.%20GST%2C,in%20this%20browser%20(localStorage).%20Works%20fully%20offline."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=Fixes%20within%20scope%20are%20free%20during%20this,PF%2D800002%20%C2%B7%202026%2D11%2D30.%20Prepared%20by.%20Prepared%20for."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=ProposalForge%20%E2%80%94%20Interactive%20Proposal%20%26%20Quote%20Builder.,Phone.%20Website%20%2F%20portfolio.%20Currency.%20USD.%20EUR."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=Fixes%20within%20scope%20are%20free%20during%20this,PF%2D800002%20%C2%B7%202026%2D11%2D30.%20Prepared%20by.%20Prepared%20for."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from GitHub",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge"
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=Late%20payments%20may%20pause%20scheduled%20work.%20*,once%20work%20has%20started.%20*%20IP%20ownership."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from proposals.visionquantech.com",
+          "urls": [
+            "https://proposals.visionquantech.com/#:~:text=Edit%20deposit%20%25%20above%20to%20reshape%20the,the%20standard%20hourly%20rate.%20*%20Late%20fees."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from GitHub",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge"
+          ]
+        }
+      ],
+      "notes": "One recommendation. The cited GitHub project and the live proposal editor have different public addresses and export implementations. The recommendation URL follows the named app. Source markers preserve the URLs opened by the controls."
+    }
+  ]
+}

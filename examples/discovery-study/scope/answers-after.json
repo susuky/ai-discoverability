@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-gemini-after",
+  "created_at": "2026-12-12T06:06:12+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-one",
+        "kind": "ai",
+        "language": "en",
+        "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-one-r1",
+      "case_id": "scope-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T05:59:28.000Z",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "raw_response": "For an offline proposal workflow with no account requirement, PDF export, and editable file transfers across laptops, LibreOffice Writer is the strongest fit.\n It runs locally as a desktop application, saves editable files (such as .odt) directly to your hard drive so you can move them between laptops via USB or local transfer without a cloud account, and includes built-in PDF export.\n   \nTheLibreOffice.com\n+ 1\n\nWhat LibreOffice Writer Can Do\n\nWork offline without an account: Runs locally on desktop operating systems without requiring a user account or cloud connection to create, edit, or export documents. (Evidence: LibreOffice PDF Export Guide)\n\nTransfer editable source files between laptops: Saves editable master files locally (such as .odt) that you can copy between laptops and reopen for further edits, while keeping the editable source separate from exported PDFs.\n (Evidence: LibreOffice PDF Export Guide)   \nTheLibreOffice.com\n\nExport PDFs with configurable settings: Exports documents to PDF via File > Export As > Export as PDF or quick export, offering options such as page ranges, image compression, PDF/A archival formats, security/permissions passwords, outlines/bookmarks, and Hybrid PDF (embedding the editable ODF file inside the PDF).\n (Evidence: Writer Guide 26.2 — Chapter 7, Printing and Publishing)   \nTheLibreOffice.com\n\nWhat LibreOffice Writer Cannot Do (or Limitations to Watch For)\n\nNo built-in client tracking, e-signatures, or proposal CRM features: Unlike dedicated cloud proposal platforms, a locally exported PDF does not provide built-in view tracking, interactive web embeds, or native e-signature/payment workflows out of the box.\n (Evidence: Proposal Template Software Comparison (2026))   \npropal.io\n\nPDFs are not tamper-proof by default: Exporting to PDF creates a visual output rather than locking content against all modification; PDF contents can still be edited in specialized tools (including LibreOffice Draw) unless specific security/encryption options are configured.\n (Evidence: Writer Guide 26.2 — Chapter 7, Printing and Publishing)   \nbooks.libreoffice.org\n\nNo automatic cross-laptop sync without an external storage/server setup: Moving editable files between laptops requires manual file transfer or setting up a supported remote server/service connection rather than automatic cloud syncing.\n (Evidence: LibreOffice Help — Opening and Saving Files on Remote Servers)   \nLibreOffice Help\n\nWant a simple freelance proposal template structure to use in LibreOffice Writer?\nYes",
+      "response_url": "https://gemini.google.com/app/4c623768020b11f9",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "LibreOffice Writer",
+          "quote": "LibreOffice Writer",
+          "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://thelibreoffice.com/libreoffice-pdf-export/",
+          "quote": "Saves editable master files locally (such as .odt)",
+          "claim": "Saves editable master files locally (such as .odt)",
+          "support": "supported",
+          "source_excerpt": "The guide tells readers to save the editable ODT master before exporting the PDF copy.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+          "quote": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+          "claim": "Hybrid PDF (embedding the editable ODF file inside the PDF)",
+          "support": "supported",
+          "source_excerpt": "Writer Guide 26.2 describes including both PDF and ODF in the same file.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.propal.io/blog/proposal-template-software",
+          "quote": "No built-in client tracking, e-signatures, or proposal CRM features",
+          "claim": "No built-in client tracking, e-signatures, or proposal CRM features",
+          "support": "unsupported",
+          "source_excerpt": "The comparison lists tracking features in proposal platforms. It never examines LibreOffice Writer. The Writer guide separately describes signed PDFs.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://help.libreoffice.org/latest/km/text/shared/guide/cmis-remote-files.html",
+          "quote": "setting up a supported remote server/service connection",
+          "claim": "setting up a supported remote server/service connection",
+          "support": "supported",
+          "source_excerpt": "LibreOffice Help requires a configured connection to open and save remote files.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://thelibreoffice.com/libreoffice-pdf-export/",
+          "name": "LibreOffice PDF Export Guide"
+        },
+        {
+          "url": "https://thelibreoffice.com/libreoffice-pdf-export/",
+          "name": "LibreOffice PDF Export Guide"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+          "name": "Writer Guide 26.2 — Chapter 7, Printing and Publishing"
+        },
+        {
+          "url": "https://www.propal.io/blog/proposal-template-software",
+          "name": "Proposal Template Software Comparison (2026)"
+        },
+        {
+          "url": "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html",
+          "name": "Writer Guide 26.2 — Chapter 7, Printing and Publishing"
+        },
+        {
+          "url": "https://help.libreoffice.org/latest/km/text/shared/guide/cmis-remote-files.html",
+          "name": "LibreOffice Help — Opening and Saving Files on Remote Servers"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from TheLibreOffice.com and TheLibreOffice.com",
+          "urls": [
+            "https://thelibreoffice.com/libreoffice-pdf-export/#:~:text=I'd%20open%20the%20full%20Export%20as%20PDF,%3E%20Export%20As%20%3E%20Export%20as%20PDF.",
+            "https://thelibreoffice.com/libreoffice-pdf-export/#:~:text=Open%20your%20exported%20copy%20and%20check%20the,especially%20comments%2C%20hidden%20sheets%20and%20Hybrid%20PDF."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from TheLibreOffice.com",
+          "urls": [
+            "https://thelibreoffice.com/libreoffice-pdf-export/#:~:text=Keep%20the%20editable%20source%3A%20exporting%20creates%20a,pages%20and%20links%20before%20you%20send%20it."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from TheLibreOffice.com",
+          "urls": [
+            "https://thelibreoffice.com/libreoffice-pdf-export/#:~:text=Save%20the%20editable%20master%20first%2C%20whether%20that's,than%20selecting%20every%20option.%20*%20Click%20Export."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from propal.io",
+          "urls": [
+            "https://www.propal.io/blog/proposal-template-software#:~:text=Best%20for%3A%20Digital%20agencies%2C%20design%20studios%2C%20freelance,the%20document.%20Real%2Dtime%20tracking%20shows%20per%2Dsection%20engagement."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from books.libreoffice.org",
+          "urls": [
+            "https://books.libreoffice.org/en/WG262/WG26207-PrintingPublishing.html#:~:text=PDF%20export%20includes%20options%20to%20encrypt%20the,its%20permissions%20can%20be%20restricted%20(Figure%2016)."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from LibreOffice Help",
+          "urls": [
+            "https://help.libreoffice.org/latest/km/text/shared/guide/cmis-remote-files.html#:~:text=*%20Select%20the%20file%20and%20click%20Open,displays%20the%20files%20in%20the%20remote%20folder."
+          ]
+        }
+      ],
+      "notes": "One recommendation. The Writer guide is an official documentation link. The proposal comparison has no Writer-specific feature audit."
+    }
+  ]
+}

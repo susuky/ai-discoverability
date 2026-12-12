@@ -39,7 +39,7 @@ python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
   --output .work/evaluation/run.json --prompts .work/evaluation/prompts.md
 ```
 
-Copy only the prompt into a new session outside the target project. The working directory and project instructions can reveal the name even in a fresh chat. Preserve the exact answer and URLs, record the actual model/context, and assess the recommendations and cited claims using the [capture format](skills/ai-discoverability/references/measurement.md#import-real-observations).
+Copy only the prompt into a new session outside the target project. The working directory and project instructions can reveal the name even in a fresh chat. Preserve the exact answer and URLs, record the actual model and context (including `private_context`), and assess the recommendations and cited claims using the [capture format](skills/ai-discoverability/references/measurement.md#import-real-observations).
 
 ```bash
 python3 "$SKILL_DIR/scripts/evaluate.py" import \
@@ -71,7 +71,7 @@ python3 skills/ai-discoverability/scripts/evaluate.py sources \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-[See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A project link takes precedence over a matching name. Keep review articles in the citations list.
+[See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A confirmed recommendation needs an official URL in the original answer, inline links or source panels. Name-only and unobserved URLs stay unresolved in the assessed sample. A known first place in a partially ranked answer counts at both cutoffs. Keep review articles in the citations list.
 
 ## Audit the public site
 
@@ -88,6 +88,7 @@ A produced audit exits 0; invalid input or an unavailable entry exits 2. Finding
 
 ## Examples and development
 
+- [Four product studies and directory submissions](examples/discovery-study/) · [14 queries and six questions](skills/ai-discoverability/evals/productive-ui-study.json)
 - [Productive UI search results and original recommendations](examples/productive-ui/discovery/)
 - [Scope, an offline proposal builder](examples/scope/)
 - [Productive UI website audits](examples/productive-ui/README.md)

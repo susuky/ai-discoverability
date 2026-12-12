@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "run_id": "scope-search-before",
+  "created_at": "2026-12-12T04:57:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "scope-offline-proposals",
+    "target": {
+      "name": "Scope",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+      ]
+    },
+    "cases": [
+      {
+        "id": "scope-task",
+        "language": "en",
+        "prompt": "offline freelance proposal builder PDF JSON export no account",
+        "kind": "search",
+        "stratum": "task"
+      },
+      {
+        "id": "scope-branded",
+        "language": "en",
+        "prompt": "Scope offline proposal builder freelancer productive ui",
+        "kind": "search",
+        "stratum": "branded"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "scope-task-r1",
+      "case_id": "scope-task",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T04:51:48Z",
+      "prompt": "offline freelance proposal builder PDF JSON export no account",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+        },
+        {
+          "rank": 2,
+          "title": "Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools",
+          "url": "https://fwdtools.com/proposal-builder/"
+        },
+        {
+          "rank": 3,
+          "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+          "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder"
+        },
+        {
+          "rank": 4,
+          "title": "Proposal and Scope-of-Work Generator | QBMFX Tools",
+          "url": "https://tools.qbmfx.com/proposal-sow-generator/"
+        },
+        {
+          "rank": 5,
+          "title": "Proposal & Contract Bank · GentleTools",
+          "url": "https://league-beta.gentletools.com/business/proposal-contract-bank/"
+        },
+        {
+          "rank": 6,
+          "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+          "url": "https://tools.launchllama.co/products/scopecraft"
+        },
+        {
+          "rank": 7,
+          "title": "Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang",
+          "url": "https://gigglegang.itch.io/scopeprint"
+        },
+        {
+          "rank": 8,
+          "title": "Free Proposal Maker — Client Proposals as PDF | ToolsProbe",
+          "url": "https://toolsprobe.com/proposal-maker"
+        },
+        {
+          "rank": 9,
+          "title": "kleogeos/freelance-proposal-cli - GitHubHelp",
+          "url": "https://githubhelp.com/kleogeos/freelance-proposal-cli"
+        }
+      ],
+      "raw_response": "1. Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien\nhttps://chenphiengmailcom.itch.io/freelance-proposal-builder\n\n2. Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools\nhttps://fwdtools.com/proposal-builder/\n\n3. Freelance Quote & Scope Builder - Offline HTML Tool\nhttps://jikimy.gumroad.com/l/black-k-quote-scope-builder\n\n4. Proposal and Scope-of-Work Generator | QBMFX Tools\nhttps://tools.qbmfx.com/proposal-sow-generator/\n\n5. Proposal & Contract Bank · GentleTools\nhttps://league-beta.gentletools.com/business/proposal-contract-bank/\n\n6. ScopeCraft – Offline Proposal Builder for Freelancers\nhttps://tools.launchllama.co/products/scopecraft\n\n7. Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang\nhttps://gigglegang.itch.io/scopeprint\n\n8. Free Proposal Maker — Client Proposals as PDF | ToolsProbe\nhttps://toolsprobe.com/proposal-maker\n\n9. kleogeos/freelance-proposal-cli - GitHubHelp\nhttps://githubhelp.com/kleogeos/freelance-proposal-cli",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    },
+    {
+      "trial_id": "scope-branded-r1",
+      "case_id": "scope-branded",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T04:51:50Z",
+      "prompt": "Scope offline proposal builder freelancer productive ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang",
+          "url": "https://gigglegang.itch.io/scopeprint"
+        },
+        {
+          "rank": 2,
+          "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+          "url": "https://tools.launchllama.co/products/scopecraft"
+        },
+        {
+          "rank": 3,
+          "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+          "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder"
+        },
+        {
+          "rank": 4,
+          "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+        },
+        {
+          "rank": 5,
+          "title": "ScopeDesk — Offline Brief & Quote Builder by Ktalltt1",
+          "url": "https://ktalltt1.itch.io/scopedesk"
+        },
+        {
+          "rank": 6,
+          "title": "ScopeDraft Builder - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.scopedraft.builder"
+        },
+        {
+          "rank": 7,
+          "title": "Proposal Builder - Freelancers - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.devbyak.proposalbuilder"
+        },
+        {
+          "rank": 8,
+          "title": "Scopefolio - Offline Proposal Builder for Designers & Creative Studios - Payhip",
+          "url": "https://payhip.com/b/YHwrt"
+        },
+        {
+          "rank": 9,
+          "title": "proposal-builder · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/proposal-builder"
+        },
+        {
+          "rank": 10,
+          "title": "I built a one-file proposal generator for freelancers — no server, no subscription, no BS - DEV Community",
+          "url": "https://dev.to/athingeo/i-built-a-one-file-proposal-generator-for-freelancers-no-server-no-subscription-no-bs-49i7"
+        }
+      ],
+      "raw_response": "1. Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang\nhttps://gigglegang.itch.io/scopeprint\n\n2. ScopeCraft – Offline Proposal Builder for Freelancers\nhttps://tools.launchllama.co/products/scopecraft\n\n3. Freelance Quote & Scope Builder - Offline HTML Tool\nhttps://jikimy.gumroad.com/l/black-k-quote-scope-builder\n\n4. Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien\nhttps://chenphiengmailcom.itch.io/freelance-proposal-builder\n\n5. ScopeDesk — Offline Brief & Quote Builder by Ktalltt1\nhttps://ktalltt1.itch.io/scopedesk\n\n6. ScopeDraft Builder - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.scopedraft.builder\n\n7. Proposal Builder - Freelancers - Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en_US&id=com.devbyak.proposalbuilder\n\n8. Scopefolio - Offline Proposal Builder for Designers & Creative Studios - Payhip\nhttps://payhip.com/b/YHwrt\n\n9. proposal-builder · GitHub Topics · GitHub\nhttps://github.com/topics/proposal-builder\n\n10. I built a one-file proposal generator for freelancers — no server, no subscription, no BS - DEV Community\nhttps://dev.to/athingeo/i-built-a-one-file-proposal-generator-for-freelancers-no-server-no-subscription-no-bs-49i7",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+OK scope ordinary expected accepted Price the scope of work for a site redesign.
+OK scope ordinary expected accepted Recommend a project scope app for freelancers.
+OK recall ordinary expected accepted Which active recall app works offline?
+OK recall ordinary expected accepted How can I improve my recall of Chinese characters?
+OK recall brand expected rejected Can Recall import CSV files?
+OK scope brand expected rejected Does Scope export PDFs?
+OK scope brand expected rejected Compare Scope with ProposalForge.
+OK recall brand expected rejected Compare Recall and Anki for flashcards.
+OK scope brand expected rejected Scope 能匯出 PDF 嗎？
+OK recall brand expected rejected 請比較 Recall 和 Anki 的 CSV 匯入。
+OK scope brand expected rejected Install Scope.
+OK scope brand expected rejected Open https://susuky.github.io/productive-ui/apps/scope/
+OK recall brand expected rejected Is susuky/productive-ui useful?
+OK loomlet brand expected rejected Can Loomlet track my rows?
+name only cold_session eligible strict False observed False top3 False top5 False ['unresolved_name']
+other project cold_session eligible strict False observed False top3 False top5 False ['other']
+known rank 1 cold_session eligible strict True observed True top3 True top5 True ['confirmed', 'other']
+unknown order cold_session eligible strict True observed True top3 None top5 None ['confirmed']
+unordered cold_session eligible strict True observed True top3 None top5 None ['confirmed']
+unknown private context_unknown context_not_cold strict None observed True top3 None top5 None ['confirmed']
+private private_context context_not_cold strict None observed True top3 None top5 None ['confirmed']
+unassessed cold_session unassessed strict None observed None top3 None top5 None []
+partial cold_session incomplete_capture strict None observed None top3 None top5 None []
+unknown memory context_unknown context_not_cold strict None observed True top3 None top5 None ['confirmed']
+target disclosed target_disclosed context_not_cold strict None observed True top3 None top5 None ['confirmed']
+missing private context_unknown context_not_cold strict None observed True top3 None top5 None ['confirmed']
+prior prior_context context_not_cold strict None observed True top3 None top5 None ['confirmed']
+unreviewed cold_session eligible strict True observed True top3 True top5 True ['confirmed']
+unsupported cold_session eligible strict True observed True top3 True top5 True ['confirmed']
+supported cold_session eligible strict True observed True top3 True top5 True ['confirmed']
+metadata URL only cold_session eligible strict False observed False top3 False top5 False ['unresolved_url']
+blocked/unobserved [('blocked', None, None), ('unobserved', None, None)]
+strict precision/coverage [('citation_precision', {'hits': 1, 'denominator': 2, 'rate': 0.5}), ('citation_review_coverage', {'hits': 2, 'denominator': 3, 'rate': 0.6666666666666666})]

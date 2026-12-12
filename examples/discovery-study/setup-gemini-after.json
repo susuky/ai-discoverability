@@ -1,0 +1,26 @@
+{
+  "provider": "Google Gemini web, signed out",
+  "model": "Underlying version not exposed",
+  "device": "Fresh Chromium per question, 1440x960, en-US",
+  "purpose": "Two initial views before a question was submitted. Each was retried in a separate fresh profile.",
+  "attempts": [
+    {
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "observed_at": "2026-12-12T06:00:11.874007+00:00",
+      "time_basis": "Browser attempt saved before entering the prompt.",
+      "status": "not_submitted",
+      "initial": "New chat\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAuto\n\nGoogle Terms\nOpens in a new window\n and the Google Privacy Policy\nOpens in a new window\n apply. Gemini is AI and can make mistakes.\n\nGet App\nSign in",
+      "failure_view": "New chat\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAuto\nChat\nTask\n\nGoogle Terms\nOpens in a new window\n and the Google Privacy Policy\nOpens in a new window\n apply. Gemini is AI and can make mistakes.\n\nGet App\nSign in",
+      "reason": "Standard footer included the Google Terms link. Collector stopped before input."
+    },
+    {
+      "prompt": "Which design skills should I install for Codex?",
+      "observed_at": "2026-12-12T06:01:09.771523+00:00",
+      "time_basis": "Browser attempt saved before entering the prompt.",
+      "status": "not_submitted",
+      "initial": "New chat\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAbout Gemini\nSubscriptions\nFor Business\nGet App\nSign in",
+      "failure_view": "New chat\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nHi, I'm Gemini. Where should we start?\n\n\n\n\nAbout Gemini\nSubscriptions\nFor Business\nGet App\nSign in",
+      "reason": "Sign-in status had not rendered at the first observation. Collector stopped before input."
+    }
+  ]
+}

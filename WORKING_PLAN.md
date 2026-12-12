@@ -46,3 +46,16 @@ Use small independent samples during development and the full bank for release. 
 Compare actual recommendations with repositories, directories, rankings, third-party articles and community discussions. Examine which job each source names, what makes it credible and where a reader can operate the example. Use public evidence to repair the weakest step, then try the revised journey in a fresh session. Apply the method to useful Work products in other categories as well.
 
 The [case](examples/productive-ui/discovery/) keeps prior observations and current results in stable files. Retain the original research ambitions in the joint agreement. External rankings and repeat dates have no role in deciding whether the release works.
+
+## Pro development acceptance
+
+The approved current round follows the [joint acceptance table](https://github.com/susuky/productive-ui/blob/main/WORKING_PLAN.md#10-acceptance). Complete the full agreed work before closing the existing parent card. Keep working through implementation, independent exploration, fixes and rechecks while authorized work remains. Do not close the task because a batch finished or a report was written.
+
+- Resolve the three observed evaluator errors: ordinary uses of an ambiguous name in nonbrand prompts, a same-name recommendation without evidence identifying the target, and a known positive rank within a partial ordered prefix.
+- Preserve historical captures and calculations. New strict identity results distinguish a confirmed target URL from unresolved name-only identity; report changed evaluator semantics explicitly.
+- Run the actual prepare/import/report workflow from the fixed fourteen-query and six-question bank. Capture answers and complete returned source/order information and classify the actual session context.
+- Complete before/after discovery cases for Productive UI, Scope, Recall and Loomlet. Connect each public change to an observed failure and repeat the same prompt/query after publication. Keep negative results and unobserved surfaces.
+- Check recommendation citations against the supported claim, keep eligible denominators explicit and prepare at least three concrete third-party submission packages without posting them.
+- Obtain fresh independent review against the original requirements, repair every valid finding, replay relevant paths and publish a clean installable skill with a checkout below 50 MiB.
+
+The joint plan's model-token efficiency and visual-comparison gates remain mandatory for Productive UI. Missing host measurements remain unresolved evidence, never inferred from document word counts. Use the explicitly requested `gpt-6.3-astra` with `max` reasoning for this round's collaboration agents.

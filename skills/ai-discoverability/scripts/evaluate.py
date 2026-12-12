@@ -7,9 +7,10 @@ from datetime import datetime, timezone
 from html import escape
 import json
 from pathlib import Path
+import posixpath
 import re
 import sys
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 SCHEMA_VERSION = 1
 STRATA = {"branded", "category", "task"}
@@ -55,7 +56,8 @@ def valid_url(value):
         return False
     try:
         parsed = urlsplit(value)
-        return parsed.scheme in {"http", "https"} and bool(parsed.hostname) and not parsed.username
+        return (parsed.scheme in {"http", "https"} and bool(parsed.hostname) and parsed.username is None
+                and parsed.port != 0 and not re.search(r"\s", parsed.netloc))
     except ValueError:
         return False
 
@@ -66,7 +68,9 @@ def url_parts(value):
     host = parsed.hostname.lower()
     if port and not ((parsed.scheme == "https" and port == 443) or (parsed.scheme == "http" and port == 80)):
         host += ":" + str(port)
-    return parsed.scheme.lower(), host, parsed.path.rstrip("/") or "/"
+    # A browser resolves dot segments before requesting the page. Keep the raw URL in the capture.
+    path = posixpath.normpath(re.sub("%2e", ".", parsed.path or "/", flags=re.I))
+    return parsed.scheme.lower(), host, path
 
 
 def target_url(value, target):
@@ -102,17 +106,67 @@ def target_name(value, target):
     return any(contains_name(value, name) for name in [target["name"]] + target.get("aliases", []))
 
 
-def matches_recommendation(item, target):
+def answer_links(trial):
+    """Observed destinations only. Analyst annotations do not supply missing answer links."""
+    urls = [u.rstrip(".,!?:;`*）】》」』”’") for u in re.findall(r"""https?://[^\s<>"')\]。，、！？]+""",
+                                                  trial["raw_response"], re.I)]
+    urls.extend(link["url"] for link in trial.get("inline_links", []))
+    urls.extend(url for group in trial.get("source_groups", []) for url in group["urls"])
+    return {url_parts(url) for url in urls if valid_url(url)}
+
+
+def recommendation_identity(item, target, links):
     if item.get("url"):
-        return target_url(item["url"], target)
+        if not target_url(item["url"], target):
+            return "other"
+        return "confirmed" if url_parts(item["url"]) in links else "unresolved_url"
     names = [target["name"]] + target.get("aliases", [])
-    return normalized(item["name"]) in {normalized(name) for name in names}
+    if normalized(item["name"]) in {normalized(name) for name in names}:
+        return "unresolved_name"
+    return "other"
 
 
 def leaked_prompt(prompt, target):
-    identifiers = [target["name"]] + target.get("aliases", [])
-    identifiers += [urlsplit(url).netloc + urlsplit(url).path.rstrip("/") for url in target["urls"]]
-    return any(contains_name(prompt, token) for token in identifiers)
+    # URLs and owner/repo references identify a project even if its name is an ordinary word.
+    for url in target["urls"]:
+        parsed = urlsplit(url)
+        path = parsed.path.strip("/")
+        if contains_name(unquote(prompt), parsed.netloc + "/" + path):
+            return True
+        if parsed.hostname in {"github.com", "gitlab.com"} and "/" in path:
+            repo = "/".join(path.split("/")[:2])
+            if re.search(r"(?<![\w-])" + re.escape(repo) + r"(?![\w-])", unquote(prompt), re.I):
+                return True
+
+    names = [target["name"]] + target.get("aliases", [])
+    # A single ordinary word in prose is ambiguous. Set ambiguous_names explicitly
+    # for a distinctive one-word brand ([]) or a common phrase in any language.
+    ambiguous = target.get("ambiguous_names", [n for n in names if re.fullmatch(r"[A-Za-z]+", n)])
+    ambiguous = {normalized(n) for n in ambiguous}
+    for name in names:
+        if not contains_name(prompt, name):
+            continue
+        token = normalized(name)
+        if token not in ambiguous or normalized(prompt) == token:
+            return True
+        pattern = r"(?<![^\W\u3400-\u9fff])" + re.escape(name) + r"(?![^\W\u3400-\u9fff])"
+        for match in re.finditer(pattern, prompt, re.I):
+            before, after = prompt[:match.start()], prompt[match.end():]
+            if before.endswith(('"', "'", '“', '「')) and after.startswith(('"', "'", '”', '」')):
+                return True
+            if re.search(r"(?:@|\b(?:install|download|called|named)\s+|(?:安裝|下載)\s*)$", before, re.I):
+                return True
+            # A modifier can turn even a title-cased word into a generic category.
+            if re.search(r"\b(?:active|project|work|spaced|free|delayed)[ -]+$", before, re.I):
+                continue
+            if re.match(r"\s*(?:(?:app|software|plugin|skill|repository|repo)\b|這個|這款)", after, re.I):
+                return True
+            if match.group()[0].isupper():
+                if re.search(r"(?:\b(?:use|try|recommend|compare|can|does|will|has|is)\s+|比較\s*)$", before, re.I):
+                    return True
+                if re.match(r"\s*(?:能|可以|有沒有|支援|是否|會|vs\.?\b)", after, re.I):
+                    return True
+    return False
 
 
 def validate_suite(suite):
@@ -121,6 +175,10 @@ def validate_suite(suite):
     target = suite.get("target", {})
     require(isinstance(target, dict) and nonempty(target.get("name")), "target.name is required")
     require(isinstance(target.get("aliases", []), list) and all(nonempty(x) for x in target.get("aliases", [])), "target.aliases must be strings")
+    if "ambiguous_names" in target:
+        names = [target["name"]] + target.get("aliases", [])
+        require(isinstance(target["ambiguous_names"], list) and all(n in names for n in target["ambiguous_names"]),
+                "target.ambiguous_names must list configured names or aliases")
     require(isinstance(target.get("urls"), list) and bool(target["urls"]) and all(valid_url(x) for x in target["urls"]), "target.urls must contain HTTP(S) URLs")
     cases = suite.get("cases")
     require(isinstance(cases, list) and bool(cases), "suite.cases is empty")
@@ -180,7 +238,7 @@ def validate_capture(capture, case):
         results = capture.get("results")
         require(isinstance(results, list), "search capture requires results, including an empty list")
         for index, result in enumerate(results, 1):
-            require(isinstance(result, dict) and result.get("rank") == index, "search results must preserve consecutive ranks starting at 1")
+            require(isinstance(result, dict) and type(result.get("rank")) is int and result["rank"] == index, "search results must preserve consecutive ranks starting at 1")
             require(nonempty(result.get("title")) and valid_url(result.get("url")), "each search result needs title and URL")
         require(isinstance(capture.get("results_exhausted"), bool), "results_exhausted must be true or false")
     else:
@@ -188,6 +246,9 @@ def validate_capture(capture, case):
         require(isinstance(context, dict), "AI capture requires context")
         for key in ("fresh_session", "target_in_context"):
             require(key in context and (context[key] is None or isinstance(context[key], bool)), "context." + key + " must be boolean or null")
+        if "private_context" in context:
+            require(context["private_context"] is None or isinstance(context["private_context"], bool),
+                    "context.private_context must be boolean or null")
         for key in ("memory", "custom_instructions"):
             require(context.get(key) in {"off", "on", "unknown", "not_applicable"}, "invalid context." + key)
         require(isinstance(capture.get("assessment_complete"), bool), "assessment_complete must be true or false")
@@ -196,6 +257,12 @@ def validate_capture(capture, case):
         ordered = capture.get("recommendations_ordered", True)
         require(ordered is None or isinstance(ordered, bool), "recommendations_ordered must be boolean or null")
         require(isinstance(recommendations, list) and isinstance(citations, list), "AI capture requires recommendations and citations lists")
+        links, groups = capture.get("inline_links", []), capture.get("source_groups", [])
+        require(isinstance(links, list) and all(isinstance(link, dict) and valid_url(link.get("url")) for link in links),
+                "inline_links must be objects with HTTP(S) URLs")
+        require(isinstance(groups, list) and all(isinstance(g, dict) and isinstance(g.get("urls"), list)
+                and all(valid_url(url) for url in g["urls"]) for g in groups),
+                "source_groups must contain lists of HTTP(S) URLs")
         prefix = capture.get("ranked_prefix", 0)
         if "ranked_prefix" in capture:
             require(ordered is False and type(prefix) is int and 0 < prefix < len(recommendations),
@@ -203,7 +270,7 @@ def validate_capture(capture, case):
         for index, item in enumerate(recommendations, 1):
             require(isinstance(item, dict), "recommendation must be an object")
             if ordered is True or index <= prefix:
-                require(item.get("rank") == index, "ordered recommendations must preserve consecutive ranks starting at 1")
+                require(type(item.get("rank")) is int and item["rank"] == index, "ordered recommendations must preserve consecutive ranks starting at 1")
             elif prefix:
                 require(item.get("rank") is None, "omit rank after the ranked_prefix")
             require(nonempty(item.get("name")), "recommendation name is required")
@@ -262,6 +329,7 @@ def import_captures(run, captures, base):
 
 def cold_context(context):
     return (context.get("fresh_session") is True and context.get("target_in_context") is False
+            and context.get("private_context") is False
             and context.get("memory") in {"off", "not_applicable"}
             and context.get("custom_instructions") in {"off", "not_applicable"})
 
@@ -273,6 +341,8 @@ def context_class(context, stratum):
         return "target_disclosed"
     if context.get("fresh_session") is False:
         return "prior_context"
+    if context.get("private_context") is True:
+        return "private_context"
     if cold_context(context):
         return "cold_session"
     if context.get("memory") == "on" or context.get("custom_instructions") == "on":
@@ -316,7 +386,11 @@ def trial_score(trial, case, target):
     if not trial["assessment_complete"]:
         row["eligibility"] = "unassessed"
         return row
-    recommended = next((r for r in trial["recommendations"] if matches_recommendation(r, target)), None)
+    links = answer_links(trial)
+    identified = [(item, recommendation_identity(item, target, links)) for item in trial["recommendations"]]
+    recommended = next((item for item, identity in identified if identity == "confirmed"), None)
+    row["unresolved_entries"] = [i for i, (_, identity) in enumerate(identified, 1)
+                                 if identity.startswith("unresolved_")]
     row["recommendations_inspected"] = len(trial["recommendations"])
     row["recommendations_ordered"] = trial.get("recommendations_ordered", True)
     row["observed_target_recommended"] = recommended is not None
@@ -326,10 +400,14 @@ def trial_score(trial, case, target):
     if row["recommendations_ordered"] is True or prefix:
         row["rank"] = recommended.get("rank") if recommended else None
         for cutoff in (3, 5):
-            if row["recommendations_ordered"] is True or prefix >= cutoff:
-                row["observed_top" + str(cutoff)] = row["rank"] is not None and row["rank"] <= cutoff
+            if row["rank"] is not None and row["rank"] <= cutoff:
+                row["observed_top" + str(cutoff)] = True
+            elif row["recommendations_ordered"] is True or prefix >= cutoff:
+                row["observed_top" + str(cutoff)] = False
     cited = [c for c in trial["citations"] if target_url(c["url"], target)]
     row["observed_target_cited"] = bool(cited)
+    if case["stratum"] == "branded":
+        row["official_destination"] = recommended is not None or any(url_parts(c["url"]) in links for c in cited)
     row["observed_target_citation_counts"] = {
         support: sum(c["support"] == support for c in cited)
         for support in ("supported", "unsupported", "unreviewed")
@@ -370,6 +448,8 @@ def summarize(rows, observed=False):
     metrics["citation_review_coverage"] = ratio(reviewed, sum(counts.values()))
     return {
         "planned": len(rows),
+        "unresolved_answers": sum(bool(r.get("unresolved_entries")) for r in rows
+                                  if r[prefix + "target_recommended"] is not None),
         "status_counts": {state: sum(r["status"] == state for r in rows) for state in sorted(STATES)},
         "eligibility_counts": {state: sum(r["eligibility"] == state for r in rows) for state in sorted({r["eligibility"] for r in rows})},
         "target_citation_counts": counts,
@@ -433,6 +513,7 @@ def sources(runs):
                 row["recommendations_ordered"] = score["recommendations_ordered"]
                 if "ranked_prefix" in score:
                     row["ranked_prefix"] = score["ranked_prefix"]
+                links = answer_links(trial)
                 roles = ["recommendations", "citations"]
             row["summary"] = {}
             for role in roles:
@@ -442,7 +523,8 @@ def sources(runs):
                     ref = {"run_id": run_id, "trial_id": row["trial_id"], "role": role, "entry": index}
                     record = dict(item, host=urlsplit(url).hostname if url else None)
                     if role == "recommendations":
-                        record["target"] = matches_recommendation(item, target)
+                        record["identity"] = recommendation_identity(item, target, links)
+                        record["target"] = record["identity"] == "confirmed"
                         if row["recommendations_ordered"] is not True and index > row.get("ranked_prefix", 0):
                             record["rank"] = None
                         labels[item["name"]].append(ref)
@@ -479,7 +561,7 @@ def sources_markdown(output):
         return "<" + quote(url, safe=":/?#[]@!$&'()*+,;=%") + ">" if url else "—"
 
     lines = ["# Recommendations, citations and search results", "",
-             "Counts refer to entries in one trial. Recommendations match by project URL, or by name when no URL is supplied. "
+             "Counts refer to entries in one trial. A confirmed recommendation needs a project URL in the original answer links. A name or analyst-supplied URL alone remains unresolved. "
              "Search results and citations match by URL. In the index, results[2] identifies a row and #2 marks a recorded rank.", ""]
     matches, repeats = {}, {}
     for url, refs in output["repeated_urls"].items():
@@ -524,7 +606,10 @@ def sources_markdown(output):
                 lines += ["| Entry | Target | URL | " + " | ".join(k.replace("_", " ").title() for k in columns) + " |",
                           "|" + " --- |" * (len(columns) + 3)]
                 for i, item in enumerate(row[role], 1):
-                    cells = [str(i), "yes" if item["target"] else "no", link(item.get("url"))]
+                    identity = "yes" if item["target"] else "no"
+                    if item.get("identity", "").startswith("unresolved_"):
+                        identity = "unresolved"
+                    cells = [str(i), identity, link(item.get("url"))]
                     if role == "citations" and valid_url(item.get("checked_url")):
                         cells[2] += " · checked " + link(item["checked_url"])
                     cells += [cell(str(item.get(k) or "—")) for k in columns]
@@ -561,7 +646,14 @@ def markdown(reports):
         method = item["method"]
         lines += ["## " + item["run_id"], "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
         if any("ranked_prefix" in row for row in item["trials"]):
-            lines += ["A partially ranked answer contributes only to cutoffs covered by its explicit ranks.", ""]
+            lines += ["An explicit rank establishes every cutoff it meets. A miss requires ranking through the cutoff or a fully ordered answer.", ""]
+        unresolved = [row["trial_id"] for row in item["trials"] if row.get("unresolved_entries")]
+        if unresolved:
+            lines += ["Unresolved recommendations (name only or URL absent from answer links) in " + ", ".join(unresolved)
+                      + ". These remain in the assessed sample and contribute no confirmed hit.", ""]
+        branded = [r for r in item["trials"] if "official_destination" in r]
+        if branded:
+            lines += ["Branded answers with an official destination " + rate_text(metric(branded, "official_destination")) + ".", ""]
         searches = [row for row in item["trials"] if row["kind"] == "search"]
         if searches:
             lines += ["| Search query | Group | Inspected | First target rank |",

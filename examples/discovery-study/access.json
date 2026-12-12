@@ -1,0 +1,82 @@
+{
+  "device": "Fresh signed-out Chromium, 1440x960, en-US",
+  "purpose": "Availability checks. No account, settings or terms acceptance changes.",
+  "attempts": [
+    {
+      "surface": "ChatGPT",
+      "observed_at": "2026-12-12T05:01:49.460Z",
+      "url": "https://chatgpt.com/",
+      "final_url": "https://chatgpt.com/",
+      "http": 403,
+      "visible": "",
+      "submitted_prompt": false,
+      "outcome": "Verification screen"
+    },
+    {
+      "surface": "Perplexity",
+      "observed_at": "2026-12-12T05:01:54.440Z",
+      "url": "https://www.perplexity.ai/",
+      "final_url": "https://www.perplexity.ai/",
+      "http": 403,
+      "visible": "www.perplexity.ai\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "submitted_prompt": false,
+      "outcome": "Verification screen"
+    },
+    {
+      "surface": "Duck.ai",
+      "observed_at": "2026-12-12T05:02:00.559Z",
+      "url": "https://duck.ai/",
+      "final_url": "https://duck.ai/",
+      "http": 200,
+      "visible": "DuckDuckGo anonymizes your chats. By clicking 'Ask' you agree to our Privacy Policy and Terms of Service.",
+      "submitted_prompt": false,
+      "outcome": "Ask required acceptance of terms"
+    },
+    {
+      "surface": "Copilot",
+      "observed_at": "2026-12-12T05:02:59.614Z",
+      "url": "https://copilot.microsoft.com/",
+      "final_url": "https://copilot.com/",
+      "http": 200,
+      "visible": "Sign into Copilot",
+      "submitted_prompt": false,
+      "outcome": "Sign-in page"
+    },
+    {
+      "surface": "Brave Search",
+      "observed_at": "2026-12-12T05:00:59.169Z",
+      "http": 429,
+      "url": "https://search.brave.com/search?q=What%20are%20the%20best%20UI%2FUX%20design%20skills%20for%20coding%20agents%3F",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "visible": "Verifying you're not a bot\nQuick check before you continue searching.\nDrag the slider",
+      "outcome": "Challenge"
+    },
+    {
+      "surface": "DuckDuckGo Search",
+      "observed_at": "2026-12-12T05:01:22.810Z",
+      "http": 200,
+      "url": "https://duckduckgo.com/?q=What%20are%20the%20best%20UI%2FUX%20design%20skills%20for%20coding%20agents%3F",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "visible": "SEARCH\nHomepage\nThemes\nSettings\nDOWNLOADS\niOS Browser\nAndroid Browser\nMac Browser\nWindows Browser\nBrowser Extensions\nMORE FROM DUCKDUCKGO\nDuck.ai\nEmail Protection\nNewsletter\nBlog\nPodcast\nCollaborations\nNEW\nLEARN MORE\nWhat’s New\nCompare Privacy\nAbout Our Browser\nAbout DuckDuckGo\nOTHER RESOURCES\nHelp\nCommunity\nCareers\nPrivacy Policy\nTerms of Service\nPress Kit\nAdvertise on Search\n\nUnexpected error. Please try again.\n\nIf error persists, please email us.\n\n\n\n\nNote: Our support email address includes an anonymized error code that helps us understand the context of your search.",
+      "outcome": "Service error before an answer"
+    },
+    {
+      "surface": "Bing AI Mode",
+      "observed_at": "2026-12-12T05:02:31.071Z",
+      "http": 200,
+      "url": "https://www.bing.com/copilotsearch?q=What%20are%20the%20best%20UI%2FUX%20design%20skills%20for%20coding%20agents%3F",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "visible": "AI Mode\nAll\nWeb Mode\nImages\nMore\nWhat are the best UI/UX design skills for coding agents?\nAn unexpected error occurred. Please try again later.\nAn unexpected error occurred. Please try again later.\nReferences\n\nNo references to show\n\nAI Mode answered this from its own knowledge",
+      "outcome": "Service error before an answer"
+    },
+    {
+      "surface": "Bing AI Mode",
+      "observed_at": "2026-12-12T05:03:09.226Z",
+      "http": 200,
+      "url": "https://www.bing.com/copilotsearch?q=I%20study%20Traditional%20Chinese%20on%20my%20phone.%20I%20have%20a%20CSV%20of%20questions%20and%20answers.%20Recommend%20one%20flashcard%20app%20that%20works%20offline%20without%20an%20account%2C%20repeats%20missed%20cards%20in%20the%20same%20session%20and%20lets%20me%20move%20my%20progress%20to%20another%20device.%20Please%20link%20to%20the%20evidence.",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "visible": "AI Mode\nAll\nWeb Mode\nImages\nMore\nI study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.\nAn unexpected error occurred. Please try again later.\nAn unexpected error occurred. Please try again later.\nReferences\n\nNo references to show\n\nAI Mode answered this from its own knowledge",
+      "outcome": "Service error before an answer"
+    }
+  ]
+}

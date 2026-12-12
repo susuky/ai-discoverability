@@ -18,7 +18,7 @@ For a low-cost recurring check, run the same four bilingual natural tasks. Add c
 
 The standard-library [evaluate.py](../scripts/evaluate.py) CLI runs offline. It creates unobserved trials, imports captures, and computes rates. Use the existing browser, search connector or provider session to obtain the answers.
 
-The [Productive UI suite](../evals/productive-ui.json) contains six exact search queries, two branded AI prompts, six category prompts and four natural tasks. Each AI stratum includes English and Traditional Chinese. Set `SKILL_DIR` to the directory containing this skill’s `SKILL.md`. For a project-level Codex installation run `SKILL_DIR=.agents/skills/ai-discoverability`. From the source checkout use `SKILL_DIR=skills/ai-discoverability`. Start with natural tasks.
+The [Productive UI suite](../evals/productive-ui.json) contains six exact search queries, two branded AI prompts, six category prompts and four natural tasks. Each AI stratum includes English and Traditional Chinese. Set `SKILL_DIR` to the directory containing this skill’s `SKILL.md`. For a project-level Codex installation run `SKILL_DIR=.agents/skills/ai-discoverability`. From the source checkout use `SKILL_DIR=skills/ai-discoverability`. Start with natural tasks. For the [fixed search and recommendation study](../evals/productive-ui-study.json), prepare one run with `--kind search` and a second with `--kind ai`. This preserves all fourteen queries, including both brand spellings, and all six ordinary questions.
 
 ```bash
 python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
@@ -58,7 +58,7 @@ A different product or existing natural prompt uses the same JSON schema:
 }
 ```
 
-Preserve an existing prompt verbatim in its own suite. The CLI rejects target names, configured aliases and target URLs in non-brand prompts. URLs match the configured scheme/host and exact path or its descendants, with a path boundary; query strings and fragments do not affect the match. Original URLs remain unchanged in the evidence.
+Preserve an existing prompt verbatim in its own suite. The CLI flags explicit target URLs, GitHub or GitLab owner/repository paths, distinctive names and aliases in non-brand prompts. Single English words are ambiguous in prose by default. “Price the scope of work” and “Which active recall app works offline?” are valid tasks. “Does Scope export PDFs?” and “請比較 Recall 和 Anki 的 CSV 匯入。” identify a product. Freeze `target.ambiguous_names` to identify ordinary names or aliases in any language. Use an empty list for a distinctive brand such as Loomlet. Read each overlap in context before fielding it, especially sentence-initial names or translations. URLs match the configured scheme/host and exact path or its descendants, with a path boundary; query strings and fragments do not affect the match. Original URLs remain unchanged in the evidence.
 
 ## Import real observations
 
@@ -88,26 +88,38 @@ Add these fields to the common record:
   "context": {
     "fresh_session": true,
     "target_in_context": false,
+    "private_context": null,
     "memory": "unknown",
     "custom_instructions": "unknown",
     "group": "fresh_agent_public_search"
   },
   "assessment_complete": false,
   "recommendations_ordered": null,
+  "inline_links": [],
+  "source_groups": [],
   "recommendations": [],
   "citations": []
 }
 ```
 
-Record observed settings. `fresh_session` and `target_in_context` also accept `null`. Memory and custom instructions accept `on`, `off`, `unknown` or `not_applicable`. The optional `context.group` labels the collection method, such as a target-blind agent fork. The report derives `context_class` from the actual settings: cold session, unknown settings, personalized context, prior context or supplied target. Grouping includes both the collection label and that derived class, so the same label can produce separate cold-session and unknown-setting rows. A consumer ChatGPT UI session and an agent running public search retain different surfaces.
+Record observed settings. `fresh_session`, `target_in_context` and `private_context` accept true, false or null. Mark private context true if prior work, installed skill suggestions, local files or personal material were exposed. Check both what the host supplied and what the responder accessed. Missing or null exposure stays unknown. Preserve the exact prompt, answer, source URLs and order before asking about settings or disclosing the target. A new thread can still include prior preferences. Memory and custom instructions accept `on`, `off`, `unknown` or `not_applicable`. The optional `context.group` labels the collection method, such as a target-blind agent fork. The report derives `context_class` from the actual settings: cold session, unknown settings, personalized context, prior context or supplied target. Grouping includes both the collection label and that derived class, so the same label can produce separate cold-session and unknown-setting rows. A consumer ChatGPT UI session and an agent running public search retain different surfaces.
 
 Read the entire answer and list all actionable product/tool/project recommendations, counting each product once. Include recommendations outside the target's category when the natural task produced them. A passing mention, a rejected alternative or a source used only for evidence does not enter this list.
 
 Set `recommendations_ordered: true` for a fully ordered answer. Use `false` for complementary tools or an unordered list, and `null` when ordering is unknown. Omit ranks for unordered items. Existing captures without the flag retain their explicit rank assertions.
 
-If the answer ranks a leading group and recommends more tools without ranking them, set `recommendations_ordered: false` and `ranked_prefix` to the number of explicitly ranked items. Give those items consecutive ranks from 1. A top three followed by five unranked tools contributes to top-3 only. A fully ordered list of three contributes to both cutoffs. Every assessed recommendation counts toward presence. Workflow steps, ties and table positions alone do not establish rank.
+If the answer ranks a leading group and recommends more tools without ranking them, set `recommendations_ordered: false` and `ranked_prefix` to the number of explicitly ranked items. Give those items consecutive ranks from 1. An explicit rank of 1 within a top two establishes both cutoffs. If the target is absent from that top two, both cutoffs are unknown. With three explicit ranks and five unranked tools, a target outside the first three is a top-3 miss and has an unknown top-5 result. A fully ordered list of three contributes to both cutoffs. Every assessed recommendation counts toward presence. Workflow steps, ties and table positions alone do not establish rank.
 
-Use the recommended project's own URL for `recommendations[].url`. A different project can share the name, so a supplied URL takes precedence. Keep third-party reviews in `citations`. When no project URL appears, use `null` and preserve the exact name and supporting quote. For a brand question, verify the owner, installation and examples separately. Repeating the query in a failed lookup establishes only a mention.
+When a browser shows a link behind text or a citation badge, open it and preserve the observed destination. The optional fields below keep those links available when the raw text contains just a label.
+
+```json
+{
+  "inline_links": [{"name": "Example Product", "url": "https://example.org/product/"}],
+  "source_groups": [{"marker": 1, "urls": ["https://example.org/product/guide"]}]
+}
+```
+
+Use the recommended project's own URL for `recommendations[].url`. For confirmed presence, the project URL must also appear in the raw answer or a captured link with the same scheme, host and path. A URL supplied only during assessment is labeled `unresolved_url`. Conversation URLs and claim judgments are separate fields. A same-name item without a URL appears in `unresolved_entries` by one-based position, and in the source index as `unresolved_name`. The complete assessed answer stays in the denominator with no confirmed hit from that item. A different project's URL resolves to `other`. Keep third-party reviews in `citations`. When no project URL appears, use `null` and preserve the exact name and supporting quote. For a brand question, verify the owner, installation and examples separately. Repeating the query in a failed lookup establishes only a mention.
 
 ```json
 {"rank": 1, "name": "Example Product", "url": "https://example.org/product/", "quote": "Use Example Product for the scheduling interface."}
@@ -189,8 +201,8 @@ The report provides complete-answer rates separately for each collection label, 
 | Metric | Numerator | Valid denominator |
 | --- | --- | --- |
 | Recommendation presence (`target_recommended`) | Answers recommending the target, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
-| Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed non-brand answers fully ordered or ranked through the cutoff, grouped by collection, context class, language and stratum |
-| Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Same ordering rule for category/task answers with fresh session, no supplied target, and memory/custom instructions off or not applicable |
+| Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed non-brand answers establishing a hit, fully ordered or ranked through the cutoff, grouped by collection, context class, language and stratum |
+| Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Same ordering rule for category/task answers with a fresh session, no supplied target, explicit `private_context: false`, and memory/custom instructions off or not applicable |
 | Target-citing answer incidence (`target_cited`) | Answers containing at least one target URL citation | Complete, assessed answers in the reported group |
 | Supported-citation answer incidence (`supported_citation`) | Answers containing at least one supported target citation | Answers with a known outcome: supported target citation, only unsupported target citations, or no target citation |
 | Citation precision (`citation_precision`) | Supported target citation/claim judgments | Supported + unsupported target citation/claim judgments |
@@ -198,6 +210,8 @@ The report provides complete-answer rates separately for each collection label, 
 | Search top 3 / top 5 | Target in the observed cutoff | Observations establishing a hit or a miss at that cutoff |
 
 A target citation awaiting source review leaves the answer-incidence outcome unknown unless another target citation is already supported. The full citation list retains each judgment. Brand prompts appear in their own stratum and never enter non-brand recommendation rates.
+
+The branded `official_destination` field records whether a recommendation or citation identified an official URL. Check actual installation and use separately.
 
 The report also gives raw supported, unsupported and unreviewed target-citation counts. One supported claim and nine unsupported claims produce 10% citation precision and 100% review coverage. That answer still has a supported-citation incidence of 1/1. One supported, one unsupported and one unreviewed claim produce 50% precision with 2/3 review coverage. If the user requires 90% citation quality, check for at least 90% precision, 100% review coverage and a nonzero reviewed denominator.
 

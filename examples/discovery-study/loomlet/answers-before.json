@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-gemini-before",
+  "created_at": "2026-12-12T05:19:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-one-r1",
+      "case_id": "loomlet-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T05:13:18.190Z",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "raw_response": "Try Threadologie on your phone.\n It is available for both iOS and Android, supports bead loom bracelet patterns, and covers all three requirements:\n   \nGoogle Play\n+ 1\n\nPattern drawing & repeats: Lets you draw bead-by-bead on a grid, reuse/copy shapes across a pattern, or convert photos into editable loom patterns.\n\nColor bead counts: Generates legends and bead counts for your project across popular seed bead lines (such as Miyuki Delica, Miyuki round, TOHO, Preciosa, and Matubo).\n\nRow & bead tracking: Includes row-by-row and bead-by-bead tracking so you can keep your place while weaving and return to where you stopped.\n\nGoogle Play\n+ 2\n\nEvidence:\n\nOfficial app site: Threadologie by Lu\n\nGoogle Play listing: Threadologie: Beading patterns on Google Play\n   \nGoogle Play\n\n(Note: App pricing, free-tier limits, and exact feature availability can change over time, so check the listing in your app store before committing to a paid tier.)\n\nWant tips on setting up a repeating motif in Threadologie?\nYes",
+      "response_url": "https://gemini.google.com/app/c526f461e561aa30",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Threadologie",
+          "quote": "Threadologie",
+          "url": "https://threadologie-app.com/",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://threadologie-app.com/",
+          "quote": "row-by-row and bead-by-bead tracking",
+          "claim": "row-by-row and bead-by-bead tracking",
+          "support": "supported",
+          "source_excerpt": "Follow your pattern bead by bead or row by row.",
+          "checked_at": "2026-12-12T05:18:53Z"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie",
+          "quote": "Generates legends and bead counts",
+          "claim": "Generates legends and bead counts",
+          "support": "supported",
+          "source_excerpt": "Export color charts, word charts, bead counts, legends, and QR codes",
+          "checked_at": "2026-12-12T05:18:53Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://threadologie-app.com/",
+          "name": "Threadologie by Lu"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lululab.threadologie",
+          "name": "Threadologie: Beading patterns on Google Play"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from Google Play and threadologie-app.com",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=About%20this%20app.%20arrow_forward.%20Threadologie%20is%20a,and%20export%20your%20projects%20in%20one%20app.",
+            "https://threadologie-app.com/"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from Google Play, Google Play, and Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Create%20beadwork%20designs%20from%20scratch%2C%20start%20from,Draw%20bead%20by%20bead%20with%20intuitive%20tools.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Work%20faster%2C%20create%20variations%2C%20and%20keep%20a,a%20shared%20pattern%20and%20continue%20working%20digitally.",
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=Create%20fringe%20patterns%20directly%20in%20the%20app.,losing%20your%20progress.%20SAVE%20AND%20REUSE%20SHAPES."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Google Play",
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.lululab.threadologie#:~:text=About%20this%20app.%20arrow_forward.%20Threadologie%20is%20a,and%20export%20your%20projects%20in%20one%20app."
+          ]
+        }
+      ],
+      "notes": "Threadologie was the only pick. The Beadloo offer appeared in a separate incomplete capture in setup-gemini.json."
+    }
+  ]
+}

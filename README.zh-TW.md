@@ -39,7 +39,7 @@ python3 "$SKILL_DIR/scripts/evaluate.py" prepare \
   --output .work/evaluation/run.json --prompts .work/evaluation/prompts.md
 ```
 
-每一題都在目標專案外開新對話，只送出題目本身。工作目錄與專案指引可能已經透露產品名稱。保存完整回答與網址，記錄實際模型及上下文，按[匯入格式](skills/ai-discoverability/references/measurement.md#import-real-observations)判讀推薦與引用。
+每一題都在目標專案外開新對話，只送出題目本身。工作目錄與專案指引可能已經透露產品名稱。保存完整回答與網址，記錄實際模型及上下文，包含是否帶入私人資料（`private_context`），按[匯入格式](skills/ai-discoverability/references/measurement.md#import-real-observations)判讀推薦與引用。
 
 ```bash
 python3 "$SKILL_DIR/scripts/evaluate.py" import \
@@ -71,7 +71,7 @@ python3 skills/ai-discoverability/scripts/evaluate.py sources \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。若答案有提供專案網址，優先用網址辨認同名專案。第三方評測文章歸入引用來源。
+[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。推薦的官方網址需能從原始回答、行內連結或來源面板核對才計入命中。僅同名或僅在判讀時補上的網址會標為身分未明，完整回答保留在分母。若答案只排出前兩名，第一名已能計入前 3 和前 5。第三方評測文章歸入引用來源。
 
 ## 檢查公開網站
 
@@ -88,6 +88,7 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 
 ## 案例與開發
 
+- [四個產品實驗與目錄投稿材料](examples/discovery-study/) · [14 組搜尋與六道推薦題](skills/ai-discoverability/evals/productive-ui-study.json)
 - [Productive UI 搜尋結果與推薦原文](examples/productive-ui/discovery/)
 - [Scope 離線提案工具的搜尋與推薦案例](examples/scope/)
 - [Productive UI 網站檢查](examples/productive-ui/README.md)

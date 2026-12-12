@@ -1,0 +1,15 @@
+Joint plan matched 14 search strings and 6 prompts exactly
+Temporary .agents install replayed 12 runs, including unused pilot slots. All imported trials equal original observations.
+loomlet/agent-pilot.json {'unobserved': 1} 
+loomlet/answers-before.json {'strict': 1, 'rankable': 1, 'recommendations': 1} supported=2
+loomlet/search-before.json {'lists': 2, 'ordered_entries': 16} 
+productive-ui/agent-pilot.json {'private': 1, 'rankable': 0, 'recommendations': 8, 'unobserved': 5} supported=10
+productive-ui/answers-before.json {'strict': 6, 'rankable': 0, 'recommendations': 48} supported=16 unsupported=1
+productive-ui/search-before.json {'lists': 14, 'ordered_entries': 141} 
+recall/agent-pilot.json {'unobserved': 1} 
+recall/answers-before.json {'strict': 1, 'rankable': 1, 'recommendations': 1} supported=10 unreviewed=1 unsupported=2
+recall/search-before.json {'lists': 2, 'ordered_entries': 18} 
+scope/agent-pilot.json {'unobserved': 1} 
+scope/answers-before.json {'strict': 1, 'rankable': 1, 'recommendations': 1} supported=1 unsupported=1
+scope/search-before.json {'lists': 2, 'ordered_entries': 19} 
+All search and recommendation hits = 0. No target citation judgments. Google blocked

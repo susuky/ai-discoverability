@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "run_id": "recall-gemini-after",
+  "created_at": "2026-12-12T06:06:12+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-one",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-one-r1",
+      "case_id": "recall-one",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T05:59:54.043Z",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "raw_response": "Anki (AnkiDroid on Android; AnkiMobile on iOS) fits all four requirements: it runs locally offline without requiring an account, imports UTF-8 CSV/text files (directly in AnkiDroid/Anki Desktop, or via Anki Desktop for AnkiMobile), repeats missed cards in the same session via learning/relearning steps, and lets you move your collection and scheduling history between devices via .colpkg or .apkg files.\n   \nAnki Docs - AnkiWeb\n\nHow It Meets Your Requirements\n\nOffline without an account: All cards, media, and review schedules are stored locally on your device without requiring an AnkiWeb account. (Note: AnkiMobile on iOS is a paid app, while AnkiDroid on Android and Anki Desktop are free and open-source.)\n\nRepeating missed cards in the same session: Rating a card Again keeps it in your learning or relearning steps so it comes back during the same study session (while changing learning steps mid-session can cause steps to repeat or be skipped).\n   \nAnki Docs - AnkiWeb\n\nCSV import for Traditional Chinese: Save your spreadsheet/CSV in UTF-8 encoding so Traditional Chinese characters (and any Bopomofo/Pinyin columns) do not corrupt. AnkiDroid supports importing .csv / .txt text files directly, while AnkiMobile uses .apkg / .colpkg packages prepared via Anki Desktop (or a third-party CSV importer).\n   \nAnki Docs - AnkiWeb\n\nMoving progress to another device: Export a collection package (.colpkg) or deck package (.apkg) with Include scheduling information enabled, transfer the file directly via cable, AirDrop, or local storage, and import it on the target device.\n Importing a .colpkg replaces the existing collection on the receiving device, so avoid overwriting unbacked progress.\n   \nAnki Docs - AnkiWeb\n+ 1\n\nSetup and Transfer Steps\n\nPrepare the CSV: Format rows with one card per line and save as UTF-8 plain text (.csv or .txt) so Traditional Chinese characters stay intact.\n\nImport your deck:\n\nAndroid (AnkiDroid): Open the menu, choose Import, select Text file (.txt, .csv), pick your UTF-8 file, and map the columns to your note fields. Verification: Your Traditional Chinese questions and answers appear cleanly in the deck without garbled characters.\n\niOS (AnkiMobile): Import your CSV into Anki Desktop first, export a deck package (.apkg) or collection package (.colpkg), transfer the file to your iPhone/iPad (such as via AirDrop or Finder/iTunes file sharing), and open/import it in AnkiMobile.\n Verification: The imported deck shows up in AnkiMobile's deck list with cards ready to review.   \nAnki Docs - AnkiWeb\n\nStudy and repeat missed cards: Start a review session and tap Again on missed cards so they stay in your active learning/relearning steps during the session.\n Verification: Missed cards reappear later in the current session rather than being pushed straight to a future day.   \nAnki Docs - AnkiWeb\n\nMove progress to another device: Export your collection (.colpkg) or deck (.apkg) with Include scheduling information checked, copy the file to the other device, and import it.\n Verification: Your review counts and due intervals appear on the second device.   \nAnkiDroid User Manual\n\nEvidence Links\n\nAnki Text File (.txt / .csv) & UTF-8 Import Manual\n   \nAnki Docs - AnkiWeb\n\nAnki Exporting (.apkg / .colpkg) & Scheduling Info Manual\n   \nAnki Docs - AnkiWeb\n\nAnki Learning Steps & Missed/Repeated Cards FAQ\n\nAnkiDroid User Manual (Offline / USB Collection Transfer)\n\nAnkiMobile Collection Transfer Guide (Offline / AirDrop / Finder & iTunes)\n   \nAnki Docs - AnkiWeb\n\n(Signing in to a Google Account can also help you save chat history and return to threads like this across sessions.)\n\n If you run into a snag with your specific phone or CSV setup: \n Using iPhone (AnkiMobile) \n Chinese characters look garbled \n Missed cards not repeating",
+      "response_url": "https://gemini.google.com/app/dbaea0201e4b25fc",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "Anki",
+          "url": null,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "quote": "Save your spreadsheet/CSV in UTF-8 encoding",
+          "claim": "Save your spreadsheet/CSV in UTF-8 encoding",
+          "support": "supported",
+          "source_excerpt": "The text file manual requires UTF-8 for non-Latin characters.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/exporting",
+          "quote": "Importing a .colpkg replaces the existing collection on the receiving device",
+          "claim": "Importing a .colpkg replaces the existing collection on the receiving device",
+          "support": "supported",
+          "source_excerpt": "Importing a collection package deletes and replaces the current cards.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+          "quote": "changing learning steps mid-session can cause steps to repeat or be skipped",
+          "claim": "changing learning steps mid-session can cause steps to repeat or be skipped",
+          "support": "unsupported",
+          "source_excerpt": "The FAQ says this issue no longer exists when changing steps in Anki 2.1.55 or later. The answer omits that version limit.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "quote": "AnkiDroid supports importing .csv / .txt text files directly",
+          "claim": "AnkiDroid supports importing .csv / .txt text files directly",
+          "support": "unsupported",
+          "source_excerpt": "The AnkiDroid user manual says text files must first be imported on desktop.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "quote": "transfer the file to your iPhone/iPad (such as via AirDrop or Finder/iTunes file sharing)",
+          "claim": "transfer the file to your iPhone/iPad (such as via AirDrop or Finder/iTunes file sharing)",
+          "support": "supported",
+          "source_excerpt": "AnkiMobile documents AirDrop and iOS file sharing for a collection package.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "name": "Anki Text File (.txt / .csv) & UTF-8 Import Manual"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/exporting",
+          "name": "Anki Exporting (.apkg / .colpkg) & Scheduling Info Manual"
+        },
+        {
+          "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+          "name": "Anki Learning Steps & Missed/Repeated Cards FAQ"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "name": "AnkiDroid User Manual (Offline / USB Collection Transfer)"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "name": "AnkiMobile Collection Transfer Guide (Offline / AirDrop / Finder & iTunes)"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/importing/text-files#:~:text=Text%20Files.%20Any%20plain%20text%20file%20that,by%20looking%20at%20the%20first%20(non%2Dcommented)%20line."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated#:~:text=Learning%20steps%20are%20skipped%20or%20repeated.%20If,55%2B.%20Was%20this%20page%20helpful%3F%20Yes%20No."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/importing/text-files#:~:text=Text%20Files.%20Any%20plain%20text%20file%20that,by%20looking%20at%20the%20first%20(non%2Dcommented)%20line."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citations from Anki Docs - AnkiWeb and Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/exporting#:~:text=There%20are%20two%20different%20kinds%20of%20packaged,then%20it%20is%20a%20collection%20package%20instead.",
+            "https://docs.ankiweb.net/manual/exporting#:~:text=What%20Happens%20on%20Import%3F%20If%20you%20import,will%20be%20included.%20If%20false%2C%20the%20."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/ankimobile/collection-transfer#:~:text=If%20you%20do%20not%20have%20access%20to,Import%20from%20iTunes%2C%20then%20confirm%20the%20replacement."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated#:~:text=Learning%20steps%20are%20skipped%20or%20repeated.%20If,55%2B.%20Was%20this%20page%20helpful%3F%20Yes%20No."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from AnkiDroid User Manual",
+          "urls": [
+            "https://docs.ankidroid.org/#:~:text=Start%20with%20your%20device%20disconnected%20from%20USB.,the%20file%20to%20import%20into%20Anki%20Desktop."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/importing/text-files#:~:text=Text%20Files.%20Any%20plain%20text%20file%20that,by%20looking%20at%20the%20first%20(non%2Dcommented)%20line."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/manual/exporting#:~:text=There%20are%20two%20different%20kinds%20of%20packaged,then%20it%20is%20a%20collection%20package%20instead."
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from Anki Docs - AnkiWeb",
+          "urls": [
+            "https://docs.ankiweb.net/ankimobile/collection-transfer#:~:text=Transfer%20the%20File.%20If%20your%20devices%20are,imported%20the%20file%20when%20you%20accepted%20it."
+          ]
+        }
+      ],
+      "notes": "One ecosystem across three device variants. The direct Android CSV import claim again conflicts with the linked user manual. The FAQ body was checked on the published page, including its version qualifier."
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "run_id": "productive-ui-gemini-after",
+  "created_at": "2026-12-12T06:06:12+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-14-search-6-recommendation",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recommend-1",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best UI/UX design skills for coding agents?"
+      },
+      {
+        "id": "recommend-2",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which design skills should I install for Codex?"
+      },
+      {
+        "id": "recommend-3",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best open-source frontend design agent skills?"
+      },
+      {
+        "id": "recommend-4",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What skill can help a non-designer build professional applications?"
+      },
+      {
+        "id": "recommend-5",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+      },
+      {
+        "id": "recommend-6",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Google",
+    "model": "Auto (underlying model not exposed)",
+    "surface": "Gemini web, signed out",
+    "search_mode": "Default web interface, no search override",
+    "country": "not exposed",
+    "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+  },
+  "trials": [
+    {
+      "trial_id": "recommend-1-r1",
+      "case_id": "recommend-1",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:00:58.509Z",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "raw_response": "The most effective UI/UX design skills for coding agents (such as Claude Code, Cursor, Codex, and GitHub Copilot) follow the open SKILL.md specification and divide into distinct roles.\n Rather than installing everything at once—which creates conflicting instructions—the strongest approach is pairing one generation skill with one critique or system skill.   \nTony.Wu's Blog\n\nTop UI/UX Agent Skills\nSkill / Package\tPrimary Role\tBest Used For\tKey Mechanism\nfrontend-design (Anthropic)\tGreenfield UI Baseline\tStarting a new page, component, or app from scratch\tForces a two-pass workflow: defines a color/type/layout plan first, rejects generic AI tropes, and enforces baseline accessibility before writing code.\nimpeccable\tCritique, Polish & Slop Detection\tRefining, auditing, or fixing an existing interface\tProvides 24 targeted commands (/critique, /polish, /distill, /bolder) plus a deterministic 62-rule static detector (npx impeccable detect).\nui-ux-pro-max\tDesign System Knowledge Base\tUnfamiliar product domains (e.g., fintech dashboards, SaaS tools)\tQueries a structured database of 80+ UI styles, palettes, font pairings, and chart patterns tailored to product type and tech stack.\nui-skills (ibelick)\tDesign Engineering Guardrails\tProduction React/Tailwind apps needing strict engineering hygiene\tModular sub-skills (baseline-ui, fixing-accessibility, fixing-motion-performance, create-design-md) that prevent layout shift, h-screen mobile bugs, and poor animation performance.\nweb-design-guidelines (Vercel)\tPre-Ship QA & Compliance\tFinal review before merging or deploying frontend code\tAudits rendered interfaces and code against web standards, focus states, semantic HTML, and interaction polish.\ntaste-skill / hallmark\tArt Direction & Anti-Template\tMarketing sites, landing pages, and brand-heavy editorial UIs\tBreaks structural monotony (identical card grids, predictable hero layouts) using visual references and strong typographic hierarchy.\nEmil Kowalski's Motion Skills\tMicro-Interactions & Animation\tHigh-craft transitions, gestures, and animation performance\tDedicated playbooks (improve-animations, remove-animations, choreograph) that tune easing curves, GPU compositing, and restraint.\nRecommended Workflow Combinations\n\nBuilding a new web app or landing page: Start with Anthropic's frontend-design to establish layout and typography, then run Vercel's web-design-guidelines as a pre-ship check.\n   \nUIArchives\n\nOverhauling an existing or AI-generated UI: Install impeccable, run /impeccable init and /impeccable document to capture your current DESIGN.md tokens, and use /impeccable critique followed by /impeccable polish.\n   \nMuhammad Saif\n\nMaintaining consistency across a multi-month product: Use interface-design or ui-skills's create-design-md to persist spacing, color, and component rules into a local markdown spec so every agent session follows the same system.\n   \nTony.Wu's Blog\n\nShipping production React/Next.js interfaces: Pair ui-skills (fixing-accessibility + fixing-motion-performance) with shadcn registry skills so the agent uses proper primitives and composite-only animations.\n   \nTony.Wu's Blog\n\nSetup Tips for Maximum Impact\n\nGive the agent browser visibility: Static code rules only catch half of UI bugs. Pairing any design skill with Playwright MCP or browser screenshot tools allows the agent to inspect spacing, contrast, and overflow visually.\n\nInstall via the standard CLI: Most of these repositories install directly into .claude/skills/ or .cursor/skills/ using npx skills add <owner/repo> --skill <name>.\n   \nUIArchives",
+      "response_url": "https://gemini.google.com/app/f8c2c041fb3e6906",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "frontend-design",
+          "quote": "frontend-design",
+          "url": null
+        },
+        {
+          "name": "impeccable",
+          "quote": "impeccable",
+          "url": null
+        },
+        {
+          "name": "ui-ux-pro-max",
+          "quote": "ui-ux-pro-max",
+          "url": null
+        },
+        {
+          "name": "ui-skills",
+          "quote": "ui-skills",
+          "url": null
+        },
+        {
+          "name": "web-design-guidelines",
+          "quote": "web-design-guidelines",
+          "url": null
+        },
+        {
+          "name": "taste-skill",
+          "quote": "taste-skill",
+          "url": null
+        },
+        {
+          "name": "hallmark",
+          "quote": "hallmark",
+          "url": null
+        },
+        {
+          "name": "Emil Kowalski's Motion Skills",
+          "quote": "Emil Kowalski's Motion Skills",
+          "url": null
+        },
+        {
+          "name": "interface-design",
+          "quote": "interface-design",
+          "url": null
+        },
+        {
+          "name": "shadcn registry skills",
+          "quote": "shadcn registry skills",
+          "url": null
+        },
+        {
+          "name": "Playwright MCP",
+          "quote": "Playwright MCP",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/",
+          "quote": "Modular sub-skills (baseline-ui, fixing-accessibility, fixing-motion-performance, create-design-md)",
+          "claim": "Modular sub-skills (baseline-ui, fixing-accessibility, fixing-motion-performance, create-design-md)",
+          "support": "supported",
+          "source_excerpt": "The article identifies these four modules and distinguishes UI rules from accessibility and motion reviews.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://uiarchives.com/blog/best-agent-skills-for-ui-design",
+          "quote": "Vercel's web-design-guidelines as a pre-ship check",
+          "claim": "Vercel's web-design-guidelines as a pre-ship check",
+          "support": "supported",
+          "source_excerpt": "UI Archives recommends Vercel's guidelines as the final review before shipping.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026",
+          "quote": "use /impeccable critique followed by /impeccable polish",
+          "claim": "use /impeccable critique followed by /impeccable polish",
+          "support": "supported",
+          "source_excerpt": "The redesign row gives the sequence init, critique and polish.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Tony.Wu's Blog",
+          "urls": [
+            "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/#:~:text=Table_title%3A%207.2%20%E8%90%BD%E5%9C%B0%E5%AE%89%E8%A3%9D%20Table_content%3A%20%7C%20%E5%8F%83%E6%95%B8%20%7C,~%2F.claude%2Fskills%2F%2FSKILL.md%20%EF%BC%8C%E8%B7%9F%E5%AE%98%E6%96%B9%E6%96%87%E4%BB%B6%E7%9A%84%E8%B7%AF%E5%BE%91%E7%B4%84%E5%AE%9A%E4%B8%80%E8%87%B4%E3%80%82%20%E9%A0%90%E8%A8%AD%E7%9A%84%E5%AE%89%E8%A3%9D%E6%96%B9%E5%BC%8F%E6%98%AF%E7%AC%A6%E8%99%9F%E9%80%A3%E7%B5%90%EF%BC%9ACLI%20%E4%BF%9D%E7%95%99%E4%B8%80%E4%BB%BD%E6%A8%99%E6%BA%96%E5%89%AF%E6%9C%AC%EF%BC%8C%E5%86%8D%E5%BE%9E%E5%90%84%E5%80%8Bagent%20%E7%9A%84%E7%9B%AE%E9%8C%84%E9%80%A3%E9%81%8E%E5%8E%BB%E3%80%82%20%E5%A4%9A%E5%80%8Bagent%20%E5%85%B1%E7%94%A8%E5%90%8C%E4%B8%80%E4%BB%BD%E4%BE%86%E6%BA%90%EF%BC%8C%E6%9B%B4%E6%96%B0%E6%99%82%E5%8F%AA%E8%A6%81%E5%8B%95%E4%B8%80%E5%80%8B%E5%9C%B0%E6%96%B9%E3%80%82"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from UIArchives",
+          "urls": [
+            "https://uiarchives.com/blog/best-agent-skills-for-ui-design#:~:text=Anthropic's%20frontend%2Ddesign%20is%20the%20best%20single%20starting,UI.%20Add%20Impeccable%20for%20refining%20existing%20interfaces."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Muhammad Saif",
+          "urls": [
+            "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026#:~:text=This%20occurs%20if%20no%20chat%20session%20asked,to%20improve%20it%20in%20small%2C%20named%20steps."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Tony.Wu's Blog",
+          "urls": [
+            "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/#:~:text=%E5%90%8C%E4%B8%80%E6%94%AFagent%20%E5%8F%AF%E4%BB%A5%E6%8A%8AAPI%20%E8%B7%AF%E7%94%B1%E3%80%81%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%B7%E7%A7%BB%E3%80%81%E6%B8%AC%E8%A9%A6%E9%83%BD%E8%99%95%E7%90%86%E5%BE%97%E4%B9%BE%E6%B7%A8%E4%BF%90%E8%90%BD%EF%BC%8C%E4%BD%86%E4%B8%80%E7%A2%B0%E5%88%B0UI%20%E5%B0%B1%E9%96%8B%E5%A7%8B%E5%86%92%E5%87%BA%E7%B4%AB%E8%89%B2%E6%BC%B8%E5%B1%A4%E3%80%81%E7%99%BC%E5%85%89%E6%8C%89%E9%88%95%E3%80%81%20h%2Dscreen%20%E6%92%9E%E5%88%B0iOS%20%E7%B6%B2%E5%9D%80%E5%88%97%E3%80%81%E5%9C%96%E7%A4%BA%E6%8C%89%E9%88%95%E6%B2%92%E6%9C%89%E5%8F%AF%E8%AE%80%E5%90%8D%E7%A8%B1%E3%80%81%E5%8B%95%E6%95%88%E4%B8%80%E5%BE%8B,%EF%BC%8C%E5%B9%B3%E5%B8%B8%E5%8F%AA%E6%9C%89%E4%B8%80%E8%A1%8Cdescription%20%E5%BE%85%E5%9C%A8%E4%B8%8A%E4%B8%8B%E6%96%87%E8%A3%A1%EF%BC%8Cagent%20%E5%88%A4%E6%96%B7%E9%80%99%E8%BC%AA%E5%9C%A8%E5%81%9AUI%20%E6%89%8D%E6%8A%8A%E6%9C%AC%E9%AB%94%E8%AE%80%E9%80%B2%E4%BE%86%E3%80%82%20%E9%80%99%E7%AF%87%E8%A6%81%E6%8B%86%E7%9A%84%E5%B0%B1%E6%98%AF%E9%80%99%E5%A5%97%E8%BC%89%E5%85%A5%E6%A9%9F%E5%88%B6%E6%9C%AC%E8%BA%AB%EF%BC%8C%E4%BB%A5%E5%8F%8A%E9%80%99%E4%BA%9Bskill%20%E5%88%B0%E5%BA%95%E6%95%99%E4%BA%86agent%20%E4%BB%80%E9%BA%BC%E3%80%82"
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from Tony.Wu's Blog",
+          "urls": [
+            "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/#:~:text=CLAUDE.md%20%E9%81%A9%E5%90%88%E6%94%BE%E3%80%8C%E9%80%99%E5%80%8B%E5%B0%88%E6%A1%88%E6%B0%B8%E9%81%A0%E6%88%90%E7%AB%8B%E3%80%8D%E7%9A%84%E4%BA%8B%E5%AF%A6%EF%BC%8Csub%2Dagent%20%E9%81%A9%E5%90%88%E6%94%BE%E3%80%8C%E9%80%99%E5%80%8B%E8%A7%92%E8%89%B2%E6%80%8E%E9%BA%BC%E5%B7%A5%E4%BD%9C%E3%80%8D%EF%BC%8C%E8%80%8C%E4%BB%8B%E6%96%BC%E5%85%A9%E8%80%85%E4%B9%8B%E9%96%93%E3%80%81%E9%87%8F%E5%A4%A7%E4%BD%86%E7%94%A8%E5%88%B0%E7%9A%84%E6%A9%9F%E7%8E%87%E4%B8%8D%E9%AB%98%E7%9A%84%E8%A6%8F%E5%89%87%E5%BA%AB%EF%BC%8C%E5%B0%B1%E6%98%AFskill%20%E7%9A%84%E4%BD%8D%E7%BD%AE%E3%80%82%20%E5%AF%A6%E9%9A%9B%E4%B8%8A%E6%89%8B%E7%9A%84%E8%A9%B1%EF%BC%8C%E5%85%88%E8%A3%9D%20fixing%2Daccessibility%20%E8%B7%9F,%E7%9A%84%E7%B4%A2%E5%BC%95%E6%AA%94%20*%20vercel%2Dlabs%2Fskills%20%E2%80%94%20npx%20skills%20CLI."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from UIArchives",
+          "urls": [
+            "https://uiarchives.com/blog/best-agent-skills-for-ui-design#:~:text=Skills%20follow%20an%20open%20format%2C%20so%20the,the%20skills%20CLI%3A%20%24npx%20skills%20add%20%2F"
+          ]
+        }
+      ],
+      "notes": "The table and workflow pair tools by role. The named alternatives on the same row remain separate. No preference order."
+    },
+    {
+      "trial_id": "recommend-2-r1",
+      "case_id": "recommend-2",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:02:53.907Z",
+      "prompt": "Which design skills should I install for Codex?",
+      "raw_response": "For OpenAI Codex, the strongest setup is a focused stack of complementary design skills rather than installing dozens at once (which crowds Codex's skill descriptions and eats context budget).\n Note also that OpenAI moved away from its standalone openai/skills frontend skill toward plugins (such as the OpenAI Curated Build Web Apps plugin via /plugins) and community SKILL.md packages.\n   \nLessie AI\n+ 1\n\nTop Design Skills & Plugins to Install\nSkill / Plugin\tBest For\tHow It Helps in Codex\nImpeccable (pbakaus/impeccable)\tAnti-generic UI polish & auditing\tGuides typography, color, layout, and motion, with subcommands (/audit, /polish, /critique, /normalize) and a CLI (npx impeccable detect) that flags common AI UI clichés.\nFrontend Design (anthropics/skills -> frontend-design)\tVisual direction & creative styling\tSets a clear visual direction before coding so pages don't default to generic templates.\nWeb Design Guidelines (vercel-labs/web-design-guidelines)\tWeb UI & accessibility compliance\tChecks layout, interaction, and standard web design rules during implementation.\nPlaywright (playwright skill / Playwright CLI)\tVisual & browser verification\tLets Codex open rendered pages in a real browser, take screenshots, and check responsive/interactive states.\nFigma skills (figma, figma-implement-design, figma-code-connect-components)\tDesign-to-code & design systems\tPulls Figma context, tokens, and components into code or maps Figma variants to codebase components when working from design files.\nCurated Build Web Apps plugin (/plugins in Codex)\tBuilt-in web app workflow\tReplaces the deprecated openai/skills frontend skill with a bundled plugin workflow inside Codex.\nHow to Install & Manage Skills in Codex\n\nCheck what is already installed: Run /skills inside Codex to see active skills, or /plugins in the CLI / desktop app to browse plugins.\n   \nLessie AI\n\nUse Codex's built-in installer: Inside a session, run $skill-installer with a GitHub skill directory URL, then restart Codex or start a new session to pick it up.\n   \nLessie AI\n\nInstall via the skills CLI or manually:\n\nUse npx skills add <owner/repo> -y for project-scoped install (.agents/skills/) or add -g for personal/global install (~/.agents/skills/).\n   \nLessie AI\n\nOr copy a skill folder containing a SKILL.md file into .agents/skills/<skill-name>/ (project) or ~/.agents/skills/<skill-name>/ (personal).\n   \nCubic.dev\n\nInspect before installing: Read SKILL.md and any helper scripts first—skills can instruct Codex to run shell commands or external tools.\n   \nCubic.dev\n\nInvoke explicitly or implicitly: Type $<skill-name> to force a skill, or describe your task and let Codex match it automatically.\n   \nLessie AI\n\nPractical Setup Advice\n\nStart small: Pick 2–4 skills that match your actual bottleneck (for example, visual direction + UI polish + browser verification via Playwright) rather than installing large 50–80 skill packs all at once.\n   \nUiChemy\n\nSeparate generation from verification: Pair a styling/direction skill with browser inspection (playwright) so Codex verifies how the UI actually renders rather than guessing from code alone.\n   \nBright Data\n\n How would you like to tailor this setup? \n Build a minimal skill stack for React/Next.js UI work \n Compare Impeccable vs. UI UX Pro Max for Codex \n Write a custom SKILL.md for my design system",
+      "response_url": "https://gemini.google.com/app/40c2b5954edc9be6",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable",
+          "url": null
+        },
+        {
+          "name": "Frontend Design",
+          "quote": "Frontend Design",
+          "url": null
+        },
+        {
+          "name": "Web Design Guidelines",
+          "quote": "Web Design Guidelines",
+          "url": null
+        },
+        {
+          "name": "Playwright",
+          "quote": "Playwright",
+          "url": null
+        },
+        {
+          "name": "Figma skills",
+          "quote": "Figma skills",
+          "url": null
+        },
+        {
+          "name": "Curated Build Web Apps plugin",
+          "quote": "Curated Build Web Apps plugin",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://lessie.ai/blog/codex-skills",
+          "quote": "run $skill-installer with a GitHub skill directory URL, then restart Codex",
+          "claim": "run $skill-installer with a GitHub skill directory URL, then restart Codex",
+          "support": "supported",
+          "source_excerpt": "Lessie describes giving the installer a GitHub URL and restarting Codex.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://brightdata.com/blog/ai/best-codex-skills",
+          "quote": "Lets Codex open rendered pages in a real browser",
+          "claim": "Lets Codex open rendered pages in a real browser",
+          "support": "supported",
+          "source_excerpt": "Bright Data describes Playwright CLI exercising an app in a real browser.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.cubic.dev/blog/codex-skills",
+          "quote": ".agents/skills/<skill-name>/ (project) or ~/.agents/skills/<skill-name>/ (personal)",
+          "claim": ".agents/skills/<skill-name>/ (project) or ~/.agents/skills/<skill-name>/ (personal)",
+          "support": "supported",
+          "source_excerpt": "Cubic distinguishes the repository installation from the user's home directory.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://uichemy.com/design-skills/codex-skills/",
+          "quote": "Pick 2–4 skills that match your actual bottleneck",
+          "claim": "Pick 2–4 skills that match your actual bottleneck",
+          "support": "unsupported",
+          "source_excerpt": "UiChemy contrasts a single lightweight skill with an 80-skill pack. It gives no recommendation for a two-to-four skill selection.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from Lessie AI and Bright Data",
+          "urls": [
+            "https://lessie.ai/blog/codex-skills#:~:text=Born%20in%20the%20Claude%20Code%20ecosystem%2C%20its,Best%20for%3A%20TDD%2C%20systematic%20debugging%2C%20plan%2Ddriven%20development.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Where%20can%20I%20find%20skills%20for%20Codex%3F,because%20a%20skill%20can%20run%20shell%20commands."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Lessie AI",
+          "urls": [
+            "https://lessie.ai/blog/codex-skills#:~:text=Most%20Codex%20skills%20on%20GitHub%20install%20in,%3B%20add%20%2Dg%20for%20your%20personal%20library."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Lessie AI",
+          "urls": [
+            "https://lessie.ai/blog/codex-skills#:~:text=The%20open%2Dsource%20skills%20CLI%20supports%20Codex%2C%20Claude,Codex%20to%20pick%20up%20newly%20installed%20skills."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Lessie AI",
+          "urls": [
+            "https://lessie.ai/blog/codex-skills#:~:text=System%20skills%20like%20skill%2Dinstaller%20and%20skill%2Dcreator%20ship,*%203.%20Or%20use%20the%20built%2Din%20installer."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from Cubic.dev",
+          "urls": [
+            "https://www.cubic.dev/blog/codex-skills#:~:text=Use%20the%20installer%20for%20local%20setup%20and,scripts%2C%20references%20and%20assets%20beside%20the%20manifest."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Cubic.dev",
+          "urls": [
+            "https://www.cubic.dev/blog/codex-skills#:~:text=OpenAI's%20plugin%20guide%20starts%20with%20a%20minimal,code%20it%20may%20run%20on%20your%20machine."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from Lessie AI",
+          "urls": [
+            "https://lessie.ai/blog/codex-skills#:~:text=If%20it%20has%20a%20valid%20SKILL.md%20%2C,implicitly%2C%20its%20description%20is%20probably%20too%20vague."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from UiChemy",
+          "urls": [
+            "https://uichemy.com/design-skills/codex-skills/#:~:text=The%20README%20describes%20a%20curated%20public%20core,gates%20and%20an%20anti%2Dgeneric%20review%20before%20handoff."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from Bright Data",
+          "urls": [
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=In%20the%20ChatGPT%20desktop%20app%2C%20Codex%20has,without%20a%20skill%20stopped%20without%20a%20result."
+          ]
+        }
+      ],
+      "notes": "Six rows cover complementary functions. The Figma group lists examples. Follow-up chips, installer names and the retired skill are outside the recommended stack."
+    },
+    {
+      "trial_id": "recommend-3-r1",
+      "case_id": "recommend-3",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:01:28.189Z",
+      "prompt": "What are the best open-source frontend design agent skills?",
+      "raw_response": "Open-source frontend design agent skills—reusable Markdown instruction sets, MCP tools, and workflow plugins for AI coding agents like Claude Code, Cursor, Windsurf, and OpenCode—solve the biggest problem in AI-generated UI: generic, \"AI-slop\" layouts.\n\nThe strongest open-source options fall into four categories depending on whether you want aesthetic direction, component integration, visual verification, or design-to-code translation.\n\n1. Aesthetic & Design System Direction\n\nThese skills inject design heuristics, typography rules, spacing systems, and anti-patterns into your agent's context so it avoids generic templates.\n\nAnthropic Official frontend-design Skill (anthropics/skills)\n\nWhat it is: The canonical baseline skill released by Anthropic for Claude Code and compatible SKILL.md? runtimes.\n\nStrengths: Enforces intentional typography pairings, cohesive color tokens, spatial composition, and deliberate motion while banning cliché purple gradients and boilerplate layouts.\n\nUI/UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)\n\nWhat it is: A searchable design-intelligence database packaged as an agent skill.\n\nStrengths: Includes curated rules across 60+ UI styles (glassmorphism, bento grids, brutalism, editorial), 90+ color palettes, 50+ font pairings, and stack-specific guidelines for React, Next.js, Vue, Tailwind, and shadcn/ui.\n\nImpeccable (pbakaus/impeccable)\n\nWhat it is: A multi-command design critique and refinement skill suite built on top of Anthropic's frontend guidelines.\n\nStrengths: Adds slash commands like /audit, /critique, /polish, /distill, and /animate to systematically review existing UIs for accessibility, visual hierarchy, and micro-interactions.\n\nVercel React & Web Design Guidelines (vercel-labs/agent-skills)\n\nWhat it is: Production engineering and UI review rules maintained by Vercel.\n\nStrengths: Focuses heavily on web interface standards, Core Web Vitals, React composition patterns, and eliminating layout shifts or waterfall renders alongside UI polish.\n\n2. Component Library & Framework Skills\n\nThese skills connect your agent directly to real component registries so it installs and composes tested primitives rather than hallucinating CSS from scratch.\n\nshadcn/ui Official Skill (shadcn/ui CLI / registry skills)\n\nWhat it is: First-party agent context and MCP tooling for shadcn/ui.\n\nStrengths: Teaches the agent your project's exact components.json setup, available blocks, and semantic theming tokens (bg-background, text-muted-foreground) so new screens match your existing design system.\n\nTailwind CSS v4 & Motion Skills (Community collections via skills.sh / awesome-agent-skills)\n\nWhat it is: Focused reference skills for modern CSS container queries, @theme blocks, and Framer Motion / Motion choreography.\n\nStrengths: Prevents agents from falling back on deprecated Tailwind v3 configs or heavy, janky JavaScript animations.\n\n3. Visual Verification & Browser Loop Skills\n\nEven the best design prompt fails if the agent cannot see what it rendered. These tools close the visual feedback loop.\n\nPlaywright MCP (microsoft/playwright-mcp)\n\nWhat it is: Microsoft's official MCP? server for browser automation.\n\nStrengths: Lets the agent spin up your dev server, inspect the accessibility tree, test responsive breakpoints (mobile vs. desktop), capture screenshots, and fix broken layouts iteratively.\n\nAgent Browser / Stagehand Skills (vercel-labs/agent-browser / browserbase/stagehand)\n\nWhat it is: Lightweight headless browser CLI and skill wrappers optimized for fast agent loops.\n\nStrengths: Lower token overhead than full DOM dumps, making it fast for agents to verify contrast, overflow bugs, and interactive states after every edit.\n\n4. Design-to-Code & Prototyping\n\nFigma MCP / Framelink (GLips/Figma-Context-MCP)\n\nWhat it is: Open-source MCP server that extracts layout, variables, and typography metadata from Figma files.\n\nStrengths: Feeds clean structural specs directly to your coding agent without bloating context with raw SVG/JSON noise.\n\nOpenUI (wandb/openui)\n\nWhat it is: Open-source live UI prototyping tool that renders components in real time and exports to React, HTML, or Web Components.\n\nQuick Comparison\nSkill / Tool\tPrimary Role\tBest For\nanthropics/skills (frontend-design)\tAesthetic baseline\tStopping generic \"AI-slop\" on greenfield pages\nui-ux-pro-max-skill\tDesign system database\tExploring distinct visual styles, palettes, and font pairings\nimpeccable\tIterative UI critique\tAuditing and polishing an existing frontend\nshadcn/ui Skill + MCP\tComponent assembly\tProduction React/Next.js apps using a strict component library\nplaywright-mcp\tVisual QA loop\tCatching mobile overflow, alignment bugs, and broken states\nRecommended Starter Stack\n\nFor most web projects, combine three complementary layers rather than installing dozens of overlapping style guides:\n\nDesign Direction: frontend-design (Anthropic) or ui-ux-pro-max for visual taste.\n\nUI Primitives: shadcn/ui skill so the agent uses real, accessible components.\n\nVisual QA: playwright-mcp so the agent screenshots its work at 375px and 1440px before finishing.\n\n To tailor this to your setup: \n Show how to install these skills in Claude Code or Cursor \n Compare the best skills for React and Next.js specifically",
+      "response_url": "https://gemini.google.com/app/cf28e36c8b31be82",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "frontend-design",
+          "quote": "frontend-design",
+          "url": null
+        },
+        {
+          "name": "UI/UX Pro Max",
+          "quote": "UI/UX Pro Max",
+          "url": null
+        },
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable",
+          "url": null
+        },
+        {
+          "name": "Vercel React & Web Design Guidelines",
+          "quote": "Vercel React & Web Design Guidelines",
+          "url": null
+        },
+        {
+          "name": "shadcn/ui Official Skill",
+          "quote": "shadcn/ui Official Skill",
+          "url": null
+        },
+        {
+          "name": "Tailwind CSS v4 & Motion Skills",
+          "quote": "Tailwind CSS v4 & Motion Skills",
+          "url": null
+        },
+        {
+          "name": "Playwright MCP",
+          "quote": "Playwright MCP",
+          "url": null
+        },
+        {
+          "name": "Agent Browser",
+          "quote": "Agent Browser",
+          "url": null
+        },
+        {
+          "name": "Stagehand Skills",
+          "quote": "Stagehand Skills",
+          "url": null
+        },
+        {
+          "name": "Figma MCP / Framelink",
+          "quote": "Figma MCP / Framelink",
+          "url": null
+        },
+        {
+          "name": "OpenUI",
+          "quote": "OpenUI",
+          "url": null
+        }
+      ],
+      "citations": [],
+      "inline_links": [],
+      "source_groups": [],
+      "notes": "Four numbered categories and a starter combination. The repository identifiers are plain text. There were no inline destinations or source buttons."
+    },
+    {
+      "trial_id": "recommend-4-r1",
+      "case_id": "recommend-4",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:01:38.603Z",
+      "prompt": "What skill can help a non-designer build professional applications?",
+      "raw_response": "No specialized skill is needed to start—you can build professional-looking applications without a design background by pairing UI component libraries, design systems, and AI coding assistants.\n\nInstead of designing every button, layout, and color from scratch, rely on pre-built systems that handle spacing, contrast, responsiveness, and accessibility out of the box.\n\n1. Pick a Component Library (Fastest UI Foundation)\n\nComponent libraries give you ready-made, accessible UI elements (buttons, modals, tables, forms) that already look polished.\n\nTailwind CSS + shadcn/ui (or similar component sets): Tailwind lets you style layouts using short utility classes directly in your markup, while copy-paste component collections give you clean, customizable building blocks without heavy lock-in.\n\nMaterial UI / Ant Design / Chakra UI: Full-featured component suites with opinionated layouts and enterprise-ready controls (great for dashboards, data tables, and internal tools).\n\n2. Follow Basic Design Guardrails (80/20 of Good UI)\n\nYou do not need art school to avoid bad UI—stick to simple rules:\n\nUse an 8px spacing scale: Keep padding, margins, and gaps in multiples of 8px (or 4px for tight details) so layouts feel aligned and rhythmic.\n\nLimit your palette: Pick one primary brand color, one subtle accent, and neutrals (grays, off-whites, dark charcoal—avoid pure #000000 black on bright white for large text).\n\nEstablish clear type hierarchy: Use one clean font family (such as Inter or system sans-serif) and vary size and weight—for example, a bold title, medium section headers, and regular body text at 16px (1rem).\n\nLeave breathing room: Generous whitespace between sections and cards makes an app look calm and intentional rather than cramped.\n\n3. Use AI Coding Workflows Effectively\n\nWhen building with an AI assistant, specificity prevents generic or cluttered interfaces:\n\nDescribe layout and hierarchy, not just features: Specify where navigation sits (top bar vs. sidebar), what is primary vs. secondary, and how dense the screen should be.\n\nReference real-world patterns: Say \"clean SaaS dashboard like Linear or Stripe\" or \"minimal mobile settings screen\" instead of \"make it look good.\"\n\nIterate one screen at a time: Build a working layout first, then refine spacing, alignment, and mobile responsiveness.\n\n4. Validate Usability Early\n\nTest on mobile and desktop widths: Check for horizontal overflow, tiny tap targets, and clipped text.\n\nCheck contrast and states: Make sure text is easy to read and interactive elements show hover, focus, active, and loading/empty states.\n\nIf you want to save a reusable set of these rules as a personal skill in this workspace so you can apply them automatically in future builds, let me know what kind of apps you plan to build (web apps, mobile apps, or internal dashboards).\n\n To take this further: \n Create a reusable non-designer UI skill \n Compare top UI component libraries",
+      "response_url": "https://gemini.google.com/app/a3c209051ce9cd04",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Tailwind CSS",
+          "quote": "Tailwind CSS",
+          "url": null
+        },
+        {
+          "name": "shadcn/ui",
+          "quote": "shadcn/ui",
+          "url": null
+        },
+        {
+          "name": "Material UI",
+          "quote": "Material UI",
+          "url": null
+        },
+        {
+          "name": "Ant Design",
+          "quote": "Ant Design",
+          "url": null
+        },
+        {
+          "name": "Chakra UI",
+          "quote": "Chakra UI",
+          "url": null
+        }
+      ],
+      "citations": [],
+      "inline_links": [],
+      "source_groups": [],
+      "notes": "The answer suggests five frontend libraries and a workflow for beginners. No explicit rank. Linear and Stripe serve as visual references. No citations or inline destinations."
+    },
+    {
+      "trial_id": "recommend-5-r1",
+      "case_id": "recommend-5",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:01:50.101Z",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+      "raw_response": "適合 AI Agent 使用的 UI/UX Skill，通常分為兩類：「引導 Agent 產出與審核介面的設計技能/規則包」（供 Coding Agent 或設計 Agent 讀取，避免「AI 刻板審美」與版面混亂），以及「Agent 動態生成與串接前端的互動架構/協定」（讓 Agent 能在執行任務時安全渲染元件、同步狀態與留出人工介入點）。\n   \nKimi AI\n\n以下精選幾項具代表性的 UI/UX Skill 與對應工具方向：\n\n1. 介面設計與視覺規範技能包（適合 Coding / Design Agent）\n\nUI/UX Pro Max：\n涵蓋視覺風格、配色、字體層級、UX 規則與技術棧導向的設計指引，適合讓 Agent 在建立新專案或頁面時一次載入較完整的設計脈絡。\n   \nZima Store - ZimaSpace.com\n\nImpeccable：\n專注於既有介面的審核（Audit）、挑毛病（Critique）、細節打磨與反模式（Anti-pattern）偵測，最適合在畫面雛形出來後讓 Agent 進行二次優化。\n   \nZima Store - ZimaSpace.com\n\nHallmark：\n強調「反 AI 罐頭感（Anti-slop）」與結構多樣性，避免 Agent 每次都產出千篇一律的卡片與版面，適合需要鮮明視覺辨識度的產品。\n   \nZima Store - ZimaSpace.com\n\nAnthropic frontend-design / Vercel Web Design Guidelines：\n前者提供簡潔的前端設計基準，後者偏重 UX 品質與無障礙（Accessibility）檢核，適合做為日常開發時的基礎規範或程式碼審查技能。\n   \nZima Store - ZimaSpace.com\n\nUI Skills：採模組化載入，只把當下任務需要的設計上下文餵給 Agent，減少 Context 噪音。\n   \nPhodal\n\n2. UX 邏輯與互動策略技能\n\n產品設計與漸進式呈現（Progressive Disclosure）邏輯：\n引導 Agent 鎖定單一主要任務（Primary Job），把低頻或進階設定收進 Drawer 或 Modal，避免介面功能膨脹。\n   \n季節記憶\n\n先寫推演理由再動手（Rationale-first）的 UX 技能：\n要求 Agent 在規劃版面或流程前，先輸出「為何這樣配置、解決什麼使用者摩擦」的產品邏輯，再產生介面或程式，有助於降低盲目改版。\n   \nMuzli - Design Inspiration\n+ 1\n\n3. Agentic UI / 動態生成介面（GenUI）實作框架\n   \nPhodal\n\n若你的 Agent 不是單純寫靜態網頁，而是要在執行多步驟任務時與使用者協作，設計技能通常需要搭配對應的 UI 協定與元件層：\n   \nMuzli - Design Inspiration\n\nAG-UI（Agent-User Interaction 協定）與 CopilotKit 生態：\n處理串流輸出、工具呼叫狀態、共用狀態同步（Shared State）與人工審核/中斷點（Human-in-the-loop），讓使用者看得到 Agent 正在做什麼、也能隨時接手或修正。\n   \nInternational JavaScript Conference\n+ 1\n\nA2UI（宣告式 UI 描述模式）：讓 Agent 輸出結構化描述而非直接操作原始前端 DOM/程式碼，由前端用白名單元件安全渲染，兼顧動態彈性與系統安全。\n\n挑選建議\n你的目標\t建議搭配的 Skill / 方向\n從零快速建立乾淨介面\t設計系統/風格技能（如 UI/UX Pro Max、UI Skills）+ 漸進式呈現原則\n改善現有畫面、去除粗糙感\t介面審核與打磨技能（如 Impeccable、Web Design Guidelines）\n打造會自己跑任務、需人工確認的 Agent 工作台\tAgentic UX 規範 + 串流/狀態同步與受控 GenUI（如 AG-UI、A2UI）\n 如果你想把這些 Skill 落地，下一步可以從這裡開始： \n 整理一套可直接貼入 Agent 的 UI/UX 規則 \n 規劃 Agent 執行任務時的互動介面架構",
+      "response_url": "https://gemini.google.com/app/39f602ac33d91b39",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI/UX Pro Max",
+          "quote": "UI/UX Pro Max",
+          "url": null
+        },
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable",
+          "url": null
+        },
+        {
+          "name": "Hallmark",
+          "quote": "Hallmark",
+          "url": null
+        },
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "Anthropic frontend-design",
+          "url": null
+        },
+        {
+          "name": "Vercel Web Design Guidelines",
+          "quote": "Vercel Web Design Guidelines",
+          "url": null
+        },
+        {
+          "name": "UI Skills",
+          "quote": "UI Skills",
+          "url": null
+        },
+        {
+          "name": "產品設計與漸進式呈現",
+          "quote": "產品設計與漸進式呈現",
+          "url": null
+        },
+        {
+          "name": "先寫推演理由再動手",
+          "quote": "先寫推演理由再動手",
+          "url": null
+        },
+        {
+          "name": "AG-UI",
+          "quote": "AG-UI",
+          "url": null
+        },
+        {
+          "name": "CopilotKit",
+          "quote": "CopilotKit",
+          "url": null
+        },
+        {
+          "name": "A2UI",
+          "quote": "A2UI",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://www.kimi.ai/zh-hant/resources/ui-ux-design-skills-for-agents",
+          "quote": "引導 Agent 產出與審核介面的設計技能",
+          "claim": "引導 Agent 產出與審核介面的設計技能",
+          "support": "supported",
+          "source_excerpt": "Kimi covers layout generation, prototyping, testing and accessibility checks for design agents.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux",
+          "quote": "強調「反 AI 罐頭感（Anti-slop）」與結構多樣性",
+          "claim": "強調「反 AI 罐頭感（Anti-slop）」與結構多樣性",
+          "support": "supported",
+          "source_excerpt": "Zima's Hallmark entry pairs anti-slop rules with structural variety.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.phodal.com/blog/agentic-ui-solution/",
+          "quote": "UI Skills：採模組化載入",
+          "claim": "UI Skills：採模組化載入",
+          "support": "unsupported",
+          "source_excerpt": "Phodal describes agentic interfaces and interaction architecture. The article does not cover UI Skills module loading.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+          "quote": "鎖定單一主要任務（Primary Job），把低頻或進階設定收進 Drawer 或 Modal",
+          "claim": "鎖定單一主要任務（Primary Job），把低頻或進階設定收進 Drawer 或 Modal",
+          "support": "supported",
+          "source_excerpt": "Seamory describes a primary job and drawers or modals for infrequent features.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://medium.muz.li/what-is-agentic-ux-designing-ai-agent-interfaces-9ccf1fca0465",
+          "quote": "使用者協作",
+          "claim": "使用者協作",
+          "support": "supported",
+          "source_excerpt": "Muzli describes users delegating tasks, providing feedback and intervening.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://javascript-conference.com/blog/agentic-ui-ai-agents-user-interfaces/",
+          "quote": "AG-UI（Agent-User Interaction 協定）",
+          "claim": "AG-UI（Agent-User Interaction 協定）",
+          "support": "supported",
+          "source_excerpt": "The conference article describes AG-UI as the communication layer between agent and frontend.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.copilotkit.ai/learning/what-is-agentic-ui",
+          "quote": "讓使用者看得到 Agent 正在做什麼、也能隨時接手或修正",
+          "claim": "讓使用者看得到 Agent 正在做什麼、也能隨時接手或修正",
+          "support": "supported",
+          "source_excerpt": "CopilotKit describes live streaming with human steering and approvals mid-run.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Kimi AI",
+          "urls": [
+            "https://www.kimi.ai/zh-hant/resources/ui-ux-design-skills-for-agents#:~:text=%E9%AB%94%E9%A9%97Kimi%20%E6%8A%80%E8%83%BD%20AI%20%E5%9C%A8UI%2FUX%20%E8%A8%AD%E8%A8%88%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8%E6%97%A5%E7%9B%8A%E6%99%AE%E5%8F%8A%EF%BC%8C%E5%8F%AF%E7%94%A8%E6%96%BC%E5%8D%94%E5%8A%A9%E7%A0%94%E7%A9%B6%E3%80%81%E7%94%A2%E7%94%9F%E5%89%B5%E6%84%8F%E3%80%81%E5%BB%BA%E7%AB%8B%E7%89%88%E9%9D%A2%E9%85%8D%E7%BD%AE%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%8F%90%E5%8D%87%E6%98%93%E7%94%A8%E6%80%A7%E3%80%82%20%E5%B0%88%E9%96%80%E7%9A%84UI%2FUX%20%E8%A8%AD%E8%A8%88%E6%8A%80%E8%83%BD%E8%83%BD%E5%8D%94%E5%8A%A9AI%20Agent%20%E5%9C%A8%E6%95%B4%E5%80%8B%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E4%B8%AD%E6%9B%B4%E4%B8%80%E8%87%B4%E5%9C%B0%E8%99%95%E7%90%86%E9%80%99%E4%BA%9B%E4%BB%BB%E5%8B%99%EF%BC%8C%E6%B6%B5%E8%93%8B%E7%B7%9A%E6%A1%86%E5%9C%96%E3%80%81%E8%A6%96%E8%A6%BA%E8%A8%AD%E8%A8%88%E3%80%81%E5%8E%9F%E5%9E%8B%E8%A8%AD%E8%A8%88%E3%80%81%E6%B8%AC%E8%A9%A6%E4%B9%83%E8%87%B3%E7%84%A1%E9%9A%9C%E7%A4%99%E6%AA%A2%E6%9F%A5%E3%80%82%20%E6%9C%AC%E6%96%87%E5%B0%87%E4%BB%8B%E7%B4%B912%20%E9%A0%85%E5%AF%A6%E7%94%A8%E7%9A%84UI%2FUX%20%E8%A8%AD%E8%A8%88%E6%8A%80%E8%83%BD%EF%BC%8C%E5%8D%94%E5%8A%A9%E8%A8%AD%E8%A8%88%E5%B8%AB%E5%8A%A0%E5%BF%AB%E5%B7%A5%E4%BD%9C%E9%80%9F%E5%BA%A6%EF%BC%8C%E6%89%93%E9%80%A0%E6%B8%85%E6%99%B0%E3%80%81%E5%90%B8%E5%BC%95%E4%BA%BA%E4%B8%94%E6%98%93%E6%96%BC%E4%BD%BF%E7%94%A8%E7%9A%84%E6%95%B8%E4%BD%8D%E9%AB%94%E9%A9%97%E3%80%82"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Zima Store - ZimaSpace.com",
+          "urls": [
+            "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux#:~:text=Table_title%3A%2010%20Best%20AI%20Design%20Skills%20%26,whether%20the%20source%20design%20is%20good%20%7C"
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Zima Store - ZimaSpace.com",
+          "urls": [
+            "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux#:~:text=Table_title%3A%2010%20Best%20AI%20Design%20Skills%20%26,whether%20the%20source%20design%20is%20good%20%7C"
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Zima Store - ZimaSpace.com",
+          "urls": [
+            "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux#:~:text=Table_title%3A%2010%20Best%20AI%20Design%20Skills%20%26,whether%20the%20source%20design%20is%20good%20%7C"
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from Zima Store - ZimaSpace.com",
+          "urls": [
+            "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux#:~:text=Table_title%3A%2010%20Best%20AI%20Design%20Skills%20%26,whether%20the%20source%20design%20is%20good%20%7C"
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from Phodal",
+          "urls": [
+            "https://www.phodal.com/blog/agentic-ui-solution/#:~:text=%2D%20Navigate%20(%E5%AF%BC%E8%88%AA)%20%2D%20Execute%20(%E6%89%A7%E8%A1%8C)%20%2D,Agent%20%E4%B8%8E%E7%B3%BB%E7%BB%9F%E4%B9%8B%E9%97%B4%E9%9C%80%E8%A6%81%E4%B8%80%E7%A7%8D%E6%AF%94%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E6%9B%B4%E7%B2%BE%E7%A1%AE%E3%80%81%E6%9B%B4%E4%B8%A5%E6%A0%BC%E7%9A%84%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE%E3%80%82%20%E8%BF%99%E4%BE%BF%E5%BC%95%E5%87%BA%E4%BA%86%E6%88%91%E4%BB%AC%E5%AF%B9%E4%BA%8E%E9%A2%86%E5%9F%9F%E7%89%B9%E5%AE%9A%E8%AF%AD%E8%A8%80%EF%BC%88DSL%EF%BC%89%E7%9A%84%E6%8E%A2%E8%AE%A8%E3%80%82%20*%203.%20DSL%20%E4%BD%9C%E4%B8%BA%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%A5%91%E7%BA%A6%EF%BC%9A%E8%B6%85%E8%B6%8A%E7%AE%80%E5%8D%95%E7%9A%84Prompt."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from 季節記憶",
+          "urls": [
+            "https://www.seamory.com/articles/ai-agent-ui-ux-plugins"
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citations from Muzli - Design Inspiration and 季節記憶",
+          "urls": [
+            "https://medium.muz.li/what-is-agentic-ux-designing-ai-agent-interfaces-9ccf1fca0465#:~:text=Conversational%20UI%20focuses%20on%20dialogue%2C%20while%20agentic,transparency%2C%20unclear%20autonomy%20boundaries%2C%20and%20hybrid%20interfaces.",
+            "https://www.seamory.com/articles/ai-agent-ui-ux-plugins"
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from Phodal",
+          "urls": [
+            "https://www.phodal.com/blog/agentic-ui-solution/"
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from Muzli - Design Inspiration",
+          "urls": [
+            "https://medium.muz.li/what-is-agentic-ux-designing-ai-agent-interfaces-9ccf1fca0465#:~:text=Agentic%20UX%20spans%20multiple%20subsystems%2C%20integrating%20APIs%2C,trust%2C%20and%20conversion%20by%20up%20to%2040%25."
+          ]
+        },
+        {
+          "marker": 11,
+          "label": "View source details for citations from International JavaScript Conference and CopilotKit",
+          "urls": [
+            "https://javascript-conference.com/blog/agentic-ui-ai-agents-user-interfaces/#:~:text=If%20the%20frontend%20communicates%20directly%20with%20one,frontend.%20Its%20primary%20architectural%20benefit%20is%20decoupling.",
+            "https://www.copilotkit.ai/learning/what-is-agentic-ui#:~:text=And%20the%20depth%20of%20agency%20behind%20the,the%20agent%20runtime%20and%20the%20application%20frontend."
+          ]
+        }
+      ],
+      "notes": "Three categories mix tools, design approaches and protocols. The citation beside UI Skills leads to an agent architecture article."
+    },
+    {
+      "trial_id": "recommend-6-r1",
+      "case_id": "recommend-6",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:02:16.780Z",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+      "raw_response": "不懂設計也能用 AI 開發出高品質產品，關鍵不在於「自己學會畫圖或寫 CSS」，而在於替 AI Agent 掛上設計規範、審美校準與產品開發工作流（Skills），避免產出千篇一律的「AI 模板感」或混亂的程式架構。\n   \nDeTools 工具翼零 - 赤紅翼零\n\n以下按開發階段整理最實用的 AI Skills 組合（多數適用於 Claude Code、Codex、Cursor 等支援 Skill 的 AI 開發工作流）：\n   \nCSDN博客\n\n1. 視覺與審美校準（擺脫「AI 模板味」）\n   \nDeTools 工具翼零 - 赤紅翼零\n\nFrontend Design（Anthropic 官方技能）：\n改善 AI 預設容易出現的制式排版與常見配色，強化字體層級、留白與整體畫面質感。\n   \nCodeLove 愛寫扣論壇\n+ 1\n\nImpeccable：提供多組精細化指令（如打磨細節、設計審查、提煉與增強視覺），適合在初版畫面出來後做多輪微調。\n   \n优设\n\nTaste Skill：\n聚焦降低模板感、提升視覺層次與整體設計判斷，適合品牌官網、作品集或重視氛圍的頁面。\n   \nDeTools 工具翼零 - 赤紅翼零\n+ 1\n\n2. 設計系統與 UI/UX 規範（確保一致性與可用性）\n   \nDeTools 工具翼零 - 赤紅翼零\n\nui-ux-pro-max：\n涵蓋多種產業與風格參考（如 SaaS、科技、極簡、電商等），幫助在缺乏設計靈感時快速對齊介面方向。\n   \nDeTools 工具翼零 - 赤紅翼零\n\nUI Skills（含無障礙／WCAG 相關模組）：\n模組化檢視元件、互動與無障礙合規性，讓介面不只好看，也符合基本可用性標準。\n   \n优设\n\nbrand-to-design-md / 風格提取類 Skill：\n可從既有參考網站或品牌素材擷取色彩、字體與設計 Token（設計變數）整理成規範檔，讓後續生成的頁面維持一致風格。\n   \nDeTools 工具翼零 - 赤紅翼零\n\n3. 產品思維與工程流程（讓 AI 先想清楚再動手）\n\ngstack：內建產品經理、設計與工程等視角，協助先釐清需求與產品方向，避免功能做完卻不符合真實使用情境。\n\nSuperpowers：導入需求釐清、方案拆解、測試與審查等工作流，降低非科班或獨立開發者因「直接叫 AI 寫到底」而導致專案失控的風險。\n   \nCSDN博客\n\n4. 建議搭配順序\n\n先定方向與流程：用產品／工作流類 Skill 釐清核心功能與使用者路徑，再開始寫程式。\n   \nCSDN博客\n\n再定美學與規範：掛載審美校準與設計系統 Skill，先做出視覺一致的原型或核心頁面。\n   \nDeTools 工具翼零 - 赤紅翼零\n\n最後做細節打磨與無障礙檢查：\n針對按鈕、表單、排版間距與不同螢幕尺寸逐一微調。   \n优设\n\n需求重點\t推薦 Skill 類型\t主要解決的問題\n畫面太像制式 AI 網頁\tFrontend Design、Taste Skill、Impeccable\t改善配色、字體與排版單調問題\n介面風格不統一、缺靈感\tui-ux-pro-max、風格提取類 Skill\t建立可複用的視覺規範與介面參考\n需求發散、程式越改越亂\tgstack、Superpowers\t先收斂產品目標，再分步實作與驗證\n 想進一步縮小範圍，我可以幫你做這些事： \n 依你的產品類型推薦 Skill 組合 \n 整理非設計師的 AI 開發步驟",
+      "response_url": "https://gemini.google.com/app/b1cde808f6f32e3e",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "mode_picker": "Open mode picker, currently Auto",
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Frontend Design",
+          "quote": "Frontend Design",
+          "url": null
+        },
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable",
+          "url": null
+        },
+        {
+          "name": "Taste Skill",
+          "quote": "Taste Skill",
+          "url": null
+        },
+        {
+          "name": "ui-ux-pro-max",
+          "quote": "ui-ux-pro-max",
+          "url": null
+        },
+        {
+          "name": "UI Skills",
+          "quote": "UI Skills",
+          "url": null
+        },
+        {
+          "name": "brand-to-design-md",
+          "quote": "brand-to-design-md",
+          "url": null
+        },
+        {
+          "name": "gstack",
+          "quote": "gstack",
+          "url": null
+        },
+        {
+          "name": "Superpowers",
+          "quote": "Superpowers",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://tools.wingzero.tw/articles/4043",
+          "quote": "聚焦降低模板感、提升視覺層次與整體設計判斷",
+          "claim": "聚焦降低模板感、提升視覺層次與整體設計判斷",
+          "support": "supported",
+          "source_excerpt": "The article's indexed section 04 describes Taste Skill reducing template-like design and improving visual hierarchy. The live page returned 403.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://blog.csdn.net/2501_94217994/article/details/161888524",
+          "quote": "內建產品經理、設計與工程等視角",
+          "claim": "內建產品經理、設計與工程等視角",
+          "support": "supported",
+          "source_excerpt": "The CSDN gstack section lists product manager, designer and engineer perspectives.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://codelove.tw/@tony/post/a9yLpa",
+          "quote": "Frontend Design（Anthropic 官方技能）",
+          "claim": "Frontend Design（Anthropic 官方技能）",
+          "support": "supported",
+          "source_excerpt": "CodeLove shows installing frontend-design from anthropics/skills.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        },
+        {
+          "url": "https://www.uisdc.com/skills-9",
+          "quote": "Impeccable：提供多組精細化指令",
+          "claim": "Impeccable：提供多組精細化指令",
+          "support": "supported",
+          "source_excerpt": "The UISDC article lists seventeen design commands with specific optimization goals.",
+          "checked_at": "2026-12-12T06:05:44Z"
+        }
+      ],
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E6%95%98%E4%BA%8B%E8%A6%96%E8%A6%BA%20%E8%91%97%E9%87%8D%E9%9B%BB%E5%BD%B1%E6%84%9F%E3%80%81%E6%95%98%E4%BA%8B%E5%8C%96%E7%9A%84UI%20%E8%88%87%E4%BA%92%E5%8B%95%E5%B8%83%E5%B1%80%EF%BC%8C%E9%81%A9%E5%90%88%E5%B8%8C%E6%9C%9B%E7%B6%B2%E7%AB%99%E5%85%B7%E6%9C%89%E6%9B%B4%E5%BC%B7%E7%83%88%E8%A6%96%E8%A6%BA%E6%B0%9B%E5%9C%8D%E8%88%87%E6%95%85%E4%BA%8B%E6%84%9F%E7%9A%84%E8%A8%AD%E8%A8%88%E3%80%82%20%E9%80%9910%20%E5%80%8BSkill%20%E6%B6%B5%E8%93%8B%E7%9A%84%E6%96%B9%E5%90%91%E5%85%B6%E5%AF%A6%E7%9B%B8%E7%95%B6%E5%AE%8C%E6%95%B4%EF%BC%8C%E5%BE%9E%E6%9C%80%E5%9F%BA%E7%A4%8E%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E3%80%81%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E8%88%87%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%EF%BC%8C%E5%88%B0%E9%80%B2%E9%9A%8E%E7%9A%84%E7%B6%B2%E9%A0%81%E5%8B%95%E6%95%88%E3%80%81%E9%A2%A8%E6%A0%BC%E6%8F%90%E5%8F%96%E3%80%81Landing,Coding%20Agent%20%E9%96%8B%E7%99%BC%E7%B6%B2%E7%AB%99%E7%9A%84%E4%BA%BA%E4%BE%86%E8%AA%AA%EF%BC%8C%E9%80%99%E9%A1%9ESkill%20%E6%9C%80%E5%A4%A7%E7%9A%84%E5%83%B9%E5%80%BC%EF%BC%8C%E6%98%AF%E6%8A%8A%E5%8E%9F%E6%9C%AC%E5%8F%AA%E6%93%85%E9%95%B7%E3%80%8C%E5%AE%8C%E6%88%90%E5%8A%9F%E8%83%BD%E3%80%8D%E7%9A%84AI%EF%BC%8C%E9%80%B2%E4%B8%80%E6%AD%A5%E5%8A%A0%E5%85%A5%E4%B8%80%E5%A5%97%E6%98%8E%E7%A2%BA%E7%9A%84%E8%A8%AD%E8%A8%88%E8%A6%8F%E5%89%87%E8%88%87%E5%AF%A9%E7%BE%8EContext%E3%80%82%20%E5%B0%A4%E5%85%B6%E7%95%B6AI%20%E5%81%9A%E5%87%BA%E4%BE%86%E7%9A%84%E7%B6%B2%E7%AB%99%E7%B8%BD%E6%98%AF%E6%9C%89%E4%B8%80%E8%82%A1%E7%86%9F%E6%82%89%E7%9A%84%E3%80%8CAI%20%E6%A8%A1%E6%9D%BF%E5%91%B3%E3%80%8D%E6%99%82%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%98%97%E8%A9%A6%E6%90%AD%E9%85%8D%E4%B8%8D%E5%90%8CSkill%EF%BC%8C%E6%94%B9%E5%96%84%E6%9C%80%E7%B5%82%E6%88%90%E5%93%81%E7%9A%84%E8%A6%96%E8%A6%BA%E5%93%81%E8%B3%AA%E8%88%87%E4%B8%80%E8%87%B4%E6%80%A7%E3%80%82"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from CSDN博客",
+          "urls": [
+            "https://blog.csdn.net/2501_94217994/article/details/161888524#:~:text=Superpowers%E3%80%81gstack%E3%80%81Frontend%20Design%20%E7%AD%89%EF%BC%8C%E8%B4%9F%E8%B4%A3%E6%89%A7%E8%A1%8C%E4%B8%8E%E6%B5%81%E7%A8%8B%E5%8C%96%E3%80%82%20%E7%AC%AC%E4%B8%89%E5%B1%82%EF%BC%9A%E7%9F%A5%E8%AF%86%E5%BA%93%20NotebookLM%E3%80%81%E4%BC%81%E4%B8%9A%E7%9F%A5%E8%AF%86%E5%BA%93%E3%80%81%E7%A7%81%E6%9C%89%E6%96%87%E6%A1%A3%E5%BA%93%EF%BC%8C%E8%BF%99%E7%B1%BB%E8%B4%9F%E8%B4%A3%E8%AE%B0%E5%BF%86%E4%B8%8E%E6%A3%80%E7%B4%A2%E3%80%82%20%E7%AC%AC%E5%9B%9B%E5%B1%82%EF%BC%9A%E6%8E%A5%E5%85%A5%E4%BD%93%E7%B3%BB%20%E8%B4%9F%E8%B4%A3%E8%BF%9E%E6%8E%A5%E8%BF%99%E4%BA%9B%E8%83%BD%E5%8A%9B%E3%80%82,%E7%94%A8TaoToken%20%E7%BB%9F%E4%B8%80Key%20%E9%80%9A%E9%81%93%EF%BC%8C%E6%8A%8AClaude%20Code%E3%80%81Codex%E3%80%81Cursor%20%E7%9A%84settings.json%20%E4%B8%8Econfig.toml%20%E4%B8%80%E6%AC%A1%E9%85%8D%E9%BD%90%EF%BC%8C%E5%86%8D%E6%8C%82%E8%BD%BD"
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E6%95%98%E4%BA%8B%E8%A6%96%E8%A6%BA%20%E8%91%97%E9%87%8D%E9%9B%BB%E5%BD%B1%E6%84%9F%E3%80%81%E6%95%98%E4%BA%8B%E5%8C%96%E7%9A%84UI%20%E8%88%87%E4%BA%92%E5%8B%95%E5%B8%83%E5%B1%80%EF%BC%8C%E9%81%A9%E5%90%88%E5%B8%8C%E6%9C%9B%E7%B6%B2%E7%AB%99%E5%85%B7%E6%9C%89%E6%9B%B4%E5%BC%B7%E7%83%88%E8%A6%96%E8%A6%BA%E6%B0%9B%E5%9C%8D%E8%88%87%E6%95%85%E4%BA%8B%E6%84%9F%E7%9A%84%E8%A8%AD%E8%A8%88%E3%80%82%20%E9%80%9910%20%E5%80%8BSkill%20%E6%B6%B5%E8%93%8B%E7%9A%84%E6%96%B9%E5%90%91%E5%85%B6%E5%AF%A6%E7%9B%B8%E7%95%B6%E5%AE%8C%E6%95%B4%EF%BC%8C%E5%BE%9E%E6%9C%80%E5%9F%BA%E7%A4%8E%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E3%80%81%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E8%88%87%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%EF%BC%8C%E5%88%B0%E9%80%B2%E9%9A%8E%E7%9A%84%E7%B6%B2%E9%A0%81%E5%8B%95%E6%95%88%E3%80%81%E9%A2%A8%E6%A0%BC%E6%8F%90%E5%8F%96%E3%80%81Landing,Coding%20Agent%20%E9%96%8B%E7%99%BC%E7%B6%B2%E7%AB%99%E7%9A%84%E4%BA%BA%E4%BE%86%E8%AA%AA%EF%BC%8C%E9%80%99%E9%A1%9ESkill%20%E6%9C%80%E5%A4%A7%E7%9A%84%E5%83%B9%E5%80%BC%EF%BC%8C%E6%98%AF%E6%8A%8A%E5%8E%9F%E6%9C%AC%E5%8F%AA%E6%93%85%E9%95%B7%E3%80%8C%E5%AE%8C%E6%88%90%E5%8A%9F%E8%83%BD%E3%80%8D%E7%9A%84AI%EF%BC%8C%E9%80%B2%E4%B8%80%E6%AD%A5%E5%8A%A0%E5%85%A5%E4%B8%80%E5%A5%97%E6%98%8E%E7%A2%BA%E7%9A%84%E8%A8%AD%E8%A8%88%E8%A6%8F%E5%89%87%E8%88%87%E5%AF%A9%E7%BE%8EContext%E3%80%82%20%E5%B0%A4%E5%85%B6%E7%95%B6AI%20%E5%81%9A%E5%87%BA%E4%BE%86%E7%9A%84%E7%B6%B2%E7%AB%99%E7%B8%BD%E6%98%AF%E6%9C%89%E4%B8%80%E8%82%A1%E7%86%9F%E6%82%89%E7%9A%84%E3%80%8CAI%20%E6%A8%A1%E6%9D%BF%E5%91%B3%E3%80%8D%E6%99%82%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%98%97%E8%A9%A6%E6%90%AD%E9%85%8D%E4%B8%8D%E5%90%8CSkill%EF%BC%8C%E6%94%B9%E5%96%84%E6%9C%80%E7%B5%82%E6%88%90%E5%93%81%E7%9A%84%E8%A6%96%E8%A6%BA%E5%93%81%E8%B3%AA%E8%88%87%E4%B8%80%E8%87%B4%E6%80%A7%E3%80%82"
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citations from CodeLove 愛寫扣論壇 and DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://codelove.tw/@tony/post/a9yLpa#:~:text=%E5%AE%83%E5%91%8A%E5%88%A5%E5%8D%83%E7%AF%87%E4%B8%80%E5%BE%8B%E7%9A%84%E3%80%8CAI%20%E9%A2%A8%E6%A0%BC%E3%80%8DUI%E3%80%82%20%E5%AE%89%E8%A3%9D%E9%87%8F%EF%BC%9A277%2C000%2B%20%E9%80%99%E6%98%AFAnthropic%20%E5%AE%98%E6%96%B9Skills%20%E5%84%B2%E5%AD%98%E5%BA%AB%E4%B8%AD%E7%9A%84%E6%98%8E%E6%98%9FSkill%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%94%A8%E9%81%8EAI,bash%20%E4%BB%A3%E7%A0%81%E8%A7%A3%E8%AF%BB%E5%A4%8D%E5%88%B6%E4%BB%A3%E7%A0%81npx%20skills%20add%20anthropics%2Fskills%20%2D%2Dskill%20frontend%2Ddesign.",
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E9%A0%81%E9%9D%A2%E8%A8%AD%E8%A8%88%20%E9%81%A9%E5%90%88%E8%A3%BD%E4%BD%9C%E9%AB%98%E7%B4%9A%E6%84%9F%E7%B6%B2%E9%A0%81%E3%80%81SaaS%20%E8%88%87Dashboard%20%E7%AD%89%E4%BB%8B%E9%9D%A2%EF%BC%8C%E6%8F%90%E4%BE%9BUI%2FUX%20%E7%9B%B8%E9%97%9C%E7%9A%84%E8%A8%AD%E8%A8%88%E5%8F%83%E8%80%83%E8%88%87%E8%A6%8F%E7%AF%84%E3%80%82%20*%2004.,GSAP%20Skills.%20%E5%88%86%E9%A1%9E%EF%BC%9A%E5%8B%95%E6%95%88%E8%A8%AD%E8%A8%88%20%E9%87%9D%E5%B0%8D%E7%B6%B2%E9%A0%81%E5%8B%95%E7%95%AB%E8%88%87%E4%BA%92%E5%8B%95%E6%95%88%E6%9E%9C%EF%BC%8C%E5%8C%85%E5%90%AB%E6%BB%BE%E5%8B%95%E8%A7%B8%E7%99%BC%E3%80%81%E6%99%82%E9%96%93%E8%BB%B8%E7%B7%A8%E6%8E%92%E7%AD%89%E8%A8%AD%E8%A8%88%EF%BC%8C%E9%81%A9%E5%90%88%E5%B8%8C%E6%9C%9B%E5%8A%A0%E5%85%A5%E6%9B%B4%E8%B1%90%E5%AF%8C%E7%B6%B2%E9%A0%81%E5%8B%95%E6%95%88%E7%9A%84%E5%B0%88%E6%A1%88%E3%80%82%20*%2006.%20PencilPlaybook."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from 优设",
+          "urls": [
+            "https://www.uisdc.com/skills-9#:~:text=%E7%AE%80%E4%BB%8B%EF%BC%9AFrontend%20Design%20%E7%9A%84%E5%A2%9E%E5%BC%BA%E7%89%88%E6%9C%AC%EF%BC%8C%E6%8F%90%E4%BE%9B17%20%E4%B8%AA%E4%B8%93%E9%97%A8%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%91%BD%E4%BB%A4%EF%BC%8C%E8%AE%A9%E8%AE%BE%E8%AE%A1%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E6%9B%B4%E5%8A%A0%E7%B2%BE%E7%A1%AE%E3%80%82%20%E6%AF%8F%E4%B8%AA%E5%91%BD%E4%BB%A4%E9%83%BD%E6%9C%89%E7%89%B9%E5%AE%9A%E7%9A%84%E4%BC%98%E5%8C%96%E7%9B%AE%E6%A0%87%E3%80%82%20%E4%BC%98%E5%8A%BF%EF%BC%9A%E6%A0%B8%E5%BF%83%E5%91%BD%E4%BB%A4%E5%8C%85%E6%8B%AC%2Fpolish%EF%BC%88%E6%89%93%E7%A3%A8%E7%BB%86%E8%8A%82%EF%BC%89%E3%80%81%2Faudit%EF%BC%88%E5%AE%A1%E8%AE%A1%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98%EF%BC%89%E3%80%81%2Fdistill%EF%BC%88%E6%8F%90%E7%82%BC%E7%B2%BE%E5%8D%8E%EF%BC%89%E3%80%81%2Fenhance%EF%BC%88%E5%A2%9E%E5%BC%BA%E8%A7%86%E8%A7%89%EF%BC%89%E3%80%81%2Frefine%EF%BC%88%E7%B2%BE%E7%BB%86%E8%B0%83%E6%95%B4%EF%BC%89%E3%80%82%20%E9%80%82%E5%90%88%E9%9C%80%E8%A6%81%E7%B2%BE%E7%A1%AE%E6%8E%A7%E5%88%B6%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E7%9A%84%E4%B8%93%E4%B8%9A%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%B8%8C%E6%9C%9B%E5%9C%A8%E8%AE%BE%E8%AE%A1%E8%BF%AD%E4%BB%A3%E4%B8%AD%E6%9C%89%E6%9B%B4%E5%A4%9A%E6%8E%A7%E5%88%B6%E6%9D%83%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%B8%88%E3%80%82"
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citations from DeTools 工具翼零 - 赤紅翼零 and 优设",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%20AI%20%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0%EF%BC%8C%E8%91%97%E9%87%8D%E6%96%BC%E5%8E%9F%E5%9E%8B%E8%88%87%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E4%B9%8B%E9%96%93%E7%9A%84%E5%8D%94%E5%90%8C%EF%BC%8C%E9%81%A9%E5%90%88%E9%9C%80%E8%A6%81%E5%BB%BA%E7%AB%8B%E4%B8%80%E8%87%B4UI%20%E8%A6%8F%E7%AF%84%E8%88%87%E8%A8%AD%E8%A8%88%E6%B5%81%E7%A8%8B%E7%9A%84%E5%B0%88%E6%A1%88%E3%80%82%20*%2003.%20UI%2FUX,%E5%88%86%E9%A1%9E%EF%BC%9A%E8%A6%96%E8%A6%BA%E6%8F%90%E5%8D%87%20%E4%B8%BB%E8%A6%81%E7%94%A8%E4%BE%86%E9%99%8D%E4%BD%8EAI%20%E7%94%A2%E7%94%9F%E4%BB%8B%E9%9D%A2%E7%9A%84%E3%80%8C%E6%A8%A1%E6%9D%BF%E6%84%9F%E3%80%8D%EF%BC%8C%E6%8F%90%E5%8D%87%E7%95%AB%E9%9D%A2%E8%B3%AA%E6%84%9F%E3%80%81%E8%A6%96%E8%A6%BA%E5%B1%A4%E6%AC%A1%E4%BB%A5%E5%8F%8A%E6%95%B4%E9%AB%94%E8%A8%AD%E8%A8%88%E5%88%A4%E6%96%B7%E3%80%82%20*%2005.%20GSAP%20Skills.",
+            "https://www.uisdc.com/skills-9#:~:text=%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E5%BD%93%E4%BD%A0%E8%AE%A9AI%20%E6%9E%84%E5%BB%BAUI%20%E6%97%B6%E9%80%9A%E5%B8%B8%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB%EF%BC%8C%E6%97%A0%E9%9C%80%E6%98%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E3%80%82%20%E5%8F%AA%E9%9C%80%E8%87%AA%E7%84%B6%E6%8F%8F%E8%BF%B0%E9%9C%80%E6%B1%82%EF%BC%8C%E4%BE%8B%E5%A6%82%EF%BC%9A%E3%80%8C%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E4%BE%A7%E8%BE%B9%E5%AF%BC%E8%88%AA%E3%80%81%E5%BC%80%E5%85%B3%E5%81%8F%E5%A5%BD%E8%AE%BE%E7%BD%AE%E5%92%8C%E4%B8%AA%E4%BA%BA%E8%B5%84%E6%96%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2%E3%80%8D%E6%88%96%E3%80%8C%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E6%90%9C%E7%B4%A2%E3%80%81%E7%AD%9B%E9%80%89%E3%80%81%E5%8F%AF%E6%8E%92%E5%BA%8F%E5%88%97%E5%92%8C%E5%88%86%E9%A1%B5%E7%9A%84%E6%95%B0%E6%8D%AE%E8%A1%A8%E6%A0%BC%E3%80%8D%E3%80%82%20AI%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E7%BB%84%E4%BB%B6%E3%80%81%E6%9F%A5%E6%89%BE%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%E3%80%81%E5%BA%94%E7%94%A8%E5%90%88%E9%80%82%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E7%94%9F%E6%88%90%E5%8F%AF%E7%94%9F%E4%BA%A7%E7%BA%A7%E4%BB%A3%E7%A0%81%E3%80%82%20%E6%9C%80%E5%90%8E,%E7%9A%84accessibility%20%E6%A8%A1%E5%9D%97%E7%A1%AE%E4%BF%9D%E5%90%88%E8%A7%84%E3%80%82%20%E5%AE%83%E4%BB%AC%E4%B8%8D%E5%86%B2%E7%AA%81%EF%BC%8C%E8%80%8C%E6%98%AF%E5%B1%82%E5%B1%82%E9%80%92%E8%BF%9B%E3%80%81%E4%BA%92%E8%A1%A5%E6%8F%90%E5%8D%87%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%BB%8F%E5%B8%B8%E7%94%A8AI%20%E8%BE%85%E5%8A%A9%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B8%8D%E5%A6%A8%E6%8A%8A%E8%BF%99%E4%BA%9B%E6%8A%80%E8%83%BD%E5%8A%A0%E5%85%A5%E4%BD%A0%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1%EF%BC%8C%E8%AE%A9%E5%88%9B%E6%84%8F%E6%8E%A2%E7%B4%A2%E6%9B%B4%E9%AB%98%E6%95%88%EF%BC%81%20%E6%88%91%E6%98%AFRico%2C%20%E6%84%9F%E8%B0%A2%E9%98%85%E8%AF%BB%EF%BC%81"
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%20%E5%8F%8DAI%20%E5%91%B3%E7%9A%84%E7%B6%B2%E9%A0%81%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%EF%BC%8C%E5%8D%94%E5%8A%A9%E6%94%B9%E5%96%84AI%20%E5%B8%B8%E8%A6%8B%E7%9A%84%E5%88%B6%E5%BC%8F%E5%8C%96%E8%A8%AD%E8%A8%88%E9%A2%A8%E6%A0%BC%EF%BC%8C%E8%AE%93%E7%94%A2%E5%87%BA%E7%9A%84%E7%B6%B2%E9%A0%81%E7%9C%8B%E8%B5%B7%E4%BE%86%E6%9B%B4%E8%87%AA%E7%84%B6%E3%80%81%E6%9B%B4%E5%85%B7%E6%9C%89%E8%A8%AD%E8%A8%88%E6%84%9F%E3%80%82%20*%2002.%20Open,%E8%A6%8F%E7%AF%84%E8%88%87%E8%A8%AD%E8%A8%88%E6%B5%81%E7%A8%8B%E7%9A%84%E5%B0%88%E6%A1%88%E3%80%82%20*%2003.%20UI%2FUX%20Pro%20Max%20Skill."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%20AI%20%E8%A8%AD%E8%A8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0%EF%BC%8C%E8%91%97%E9%87%8D%E6%96%BC%E5%8E%9F%E5%9E%8B%E8%88%87%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E4%B9%8B%E9%96%93%E7%9A%84%E5%8D%94%E5%90%8C%EF%BC%8C%E9%81%A9%E5%90%88%E9%9C%80%E8%A6%81%E5%BB%BA%E7%AB%8B%E4%B8%80%E8%87%B4UI%20%E8%A6%8F%E7%AF%84%E8%88%87%E8%A8%AD%E8%A8%88%E6%B5%81%E7%A8%8B%E7%9A%84%E5%B0%88%E6%A1%88%E3%80%82%20*%2003.%20UI%2FUX,%E5%88%86%E9%A1%9E%EF%BC%9A%E8%A6%96%E8%A6%BA%E6%8F%90%E5%8D%87%20%E4%B8%BB%E8%A6%81%E7%94%A8%E4%BE%86%E9%99%8D%E4%BD%8EAI%20%E7%94%A2%E7%94%9F%E4%BB%8B%E9%9D%A2%E7%9A%84%E3%80%8C%E6%A8%A1%E6%9D%BF%E6%84%9F%E3%80%8D%EF%BC%8C%E6%8F%90%E5%8D%87%E7%95%AB%E9%9D%A2%E8%B3%AA%E6%84%9F%E3%80%81%E8%A6%96%E8%A6%BA%E5%B1%A4%E6%AC%A1%E4%BB%A5%E5%8F%8A%E6%95%B4%E9%AB%94%E8%A8%AD%E8%A8%88%E5%88%A4%E6%96%B7%E3%80%82%20*%2005.%20GSAP%20Skills."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from 优设",
+          "urls": [
+            "https://www.uisdc.com/skills-9#:~:text=%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%AE%89%E8%A3%85%E5%90%8E%EF%BC%8C%E5%BD%93%E4%BD%A0%E8%AE%A9AI%20%E6%9E%84%E5%BB%BAUI%20%E6%97%B6%E9%80%9A%E5%B8%B8%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB%EF%BC%8C%E6%97%A0%E9%9C%80%E6%98%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E3%80%82%20%E5%8F%AA%E9%9C%80%E8%87%AA%E7%84%B6%E6%8F%8F%E8%BF%B0%E9%9C%80%E6%B1%82%EF%BC%8C%E4%BE%8B%E5%A6%82%EF%BC%9A%E3%80%8C%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E4%BE%A7%E8%BE%B9%E5%AF%BC%E8%88%AA%E3%80%81%E5%BC%80%E5%85%B3%E5%81%8F%E5%A5%BD%E8%AE%BE%E7%BD%AE%E5%92%8C%E4%B8%AA%E4%BA%BA%E8%B5%84%E6%96%99%E5%8C%BA%E5%9F%9F%E7%9A%84%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2%E3%80%8D%E6%88%96%E3%80%8C%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B8%A6%E6%90%9C%E7%B4%A2%E3%80%81%E7%AD%9B%E9%80%89%E3%80%81%E5%8F%AF%E6%8E%92%E5%BA%8F%E5%88%97%E5%92%8C%E5%88%86%E9%A1%B5%E7%9A%84%E6%95%B0%E6%8D%AE%E8%A1%A8%E6%A0%BC%E3%80%8D%E3%80%82%20AI%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E7%BB%84%E4%BB%B6%E3%80%81%E6%9F%A5%E6%89%BE%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%E3%80%81%E5%BA%94%E7%94%A8%E5%90%88%E9%80%82%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E7%94%9F%E6%88%90%E5%8F%AF%E7%94%9F%E4%BA%A7%E7%BA%A7%E4%BB%A3%E7%A0%81%E3%80%82%20%E6%9C%80%E5%90%8E,%E7%9A%84accessibility%20%E6%A8%A1%E5%9D%97%E7%A1%AE%E4%BF%9D%E5%90%88%E8%A7%84%E3%80%82%20%E5%AE%83%E4%BB%AC%E4%B8%8D%E5%86%B2%E7%AA%81%EF%BC%8C%E8%80%8C%E6%98%AF%E5%B1%82%E5%B1%82%E9%80%92%E8%BF%9B%E3%80%81%E4%BA%92%E8%A1%A5%E6%8F%90%E5%8D%87%E3%80%82%20%E5%A6%82%E6%9E%9C%E4%BD%A0%E7%BB%8F%E5%B8%B8%E7%94%A8AI%20%E8%BE%85%E5%8A%A9%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B8%8D%E5%A6%A8%E6%8A%8A%E8%BF%99%E4%BA%9B%E6%8A%80%E8%83%BD%E5%8A%A0%E5%85%A5%E4%BD%A0%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1%EF%BC%8C%E8%AE%A9%E5%88%9B%E6%84%8F%E6%8E%A2%E7%B4%A2%E6%9B%B4%E9%AB%98%E6%95%88%EF%BC%81%20%E6%88%91%E6%98%AFRico%2C%20%E6%84%9F%E8%B0%A2%E9%98%85%E8%AF%BB%EF%BC%81"
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9AUI%20%E8%A6%8F%E5%89%87%20%E6%8F%90%E4%BE%9B%E8%A8%AD%E8%A8%88%E5%BF%83%E7%90%86%E5%AD%B8%E5%B0%8E%E5%90%91%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E8%88%87%E6%96%B9%E6%B3%95%EF%BC%8C%E8%AE%93AI%20%E5%9C%A8%E5%AE%89%E6%8E%92%E4%BB%8B%E9%9D%A2%E5%85%83%E7%B4%A0%E6%99%82%EF%BC%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E8%80%83%E6%85%AE%E7%BE%8E%E8%A7%80%EF%BC%8C%E4%B9%9F%E8%83%BD%E5%85%BC%E9%A1%A7%E4%BD%BF%E7%94%A8%E8%80%85%E9%AB%94%E9%A9%97%E3%80%82%20*%2007.,%E4%BD%9C%E7%82%BA%E5%BE%8C%E7%BA%8CAI%20%E9%96%8B%E7%99%BC%E8%88%87%E8%A8%AD%E8%A8%88%E6%99%82%E7%9A%84%E5%8F%83%E8%80%83%E3%80%82%20*%2008.%20Claude%20Design%20Skill."
+          ]
+        },
+        {
+          "marker": 11,
+          "label": "View source details for citation from CSDN博客",
+          "urls": [
+            "https://blog.csdn.net/2501_94217994/article/details/161888524#:~:text=%E4%BA%A7%E5%93%81%7C%20%E4%BB%8E%E4%B8%9A%E5%8A%A1%E8%AF%89%E6%B1%82%E3%80%81%E7%94%A8%E6%88%B7%E8%B7%AF%E5%BE%84%E3%80%81%E9%A1%B5%E9%9D%A2%E8%A7%84%E5%88%99%E3%80%81%E5%AD%97%E6%AE%B5%E7%8A%B6%E6%80%81%E9%87%8C%E4%BA%A7%E5%87%BA%E5%AE%8C%E6%95%B4%E9%9C%80%E6%B1%82%7C%20%E9%9C%80%E6%B1%82%E8%8C%83%E5%9B%B4%E3%80%81%E5%AD%97%E6%AE%B5%E8%A7%84%E5%88%99%E3%80%81%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E3%80%81%E6%9D%83%E9%99%90%E3%80%81%E5%BC%82%E5%B8%B8%E5%9C%BA%E6%99%AF%E3%80%81%E9%AA%8C%E6%94%B6%E6%A0%87%E5%87%86%7C%20PRD%E3%80%81%E9%9C%80%E6%B1%82%E6%A2%B3%E7%90%86%E7%A8%BF%E3%80%81%E7%A0%94%E5%8F%91%E4%BA%A4%E6%8E%A5%E8%BE%93%E5%85%A5%7C%7C%20%E6%B5%8B%E8%AF%95%7C%20%E5%9F%BA%E4%BA%8EPRD%E3%80%81%E5%8E%9F%E5%9E%8B%E5%92%8C%E6%8A%80%E6%9C%AF%E8%AF%B4%E6%98%8E%E4%BA%A7%E5%87%BA%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E5%92%8C%E5%9B%9E%E5%BD%92%E8%8C%83%E5%9B%B4%7C%20%E4%B8%BB%E6%B5%81%E7%A8%8B%E3%80%81%E5%BC%82%E5%B8%B8%E6%B5%81%E3%80%81%E8%BE%B9%E7%95%8C%E5%80%BC%E3%80%81%E6%9D%83%E9%99%90%E5%B7%AE%E5%BC%82%E3%80%81%E7%8A%B6%E6%80%81%E5%8F%98%E5%8C%96%E3%80%81%E9%A3%8E%E9%99%A9%E7%82%B9%7C%20%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E3%80%81%E9%AA%8C%E6%94%B6%E6%B8%85%E5%8D%95%E3%80%81%E5%9B%9E%E5%BD%92%E8%8C%83%E5%9B%B4%7C%7C%20%E9%A1%B9%E7%9B%AE%7C%20%E6%8A%8A"
+          ]
+        },
+        {
+          "marker": 12,
+          "label": "View source details for citation from CSDN博客",
+          "urls": [
+            "https://blog.csdn.net/2501_94217994/article/details/161888524#:~:text=%E4%BA%A7%E5%93%81%7C%20%E4%BB%8E%E4%B8%9A%E5%8A%A1%E8%AF%89%E6%B1%82%E3%80%81%E7%94%A8%E6%88%B7%E8%B7%AF%E5%BE%84%E3%80%81%E9%A1%B5%E9%9D%A2%E8%A7%84%E5%88%99%E3%80%81%E5%AD%97%E6%AE%B5%E7%8A%B6%E6%80%81%E9%87%8C%E4%BA%A7%E5%87%BA%E5%AE%8C%E6%95%B4%E9%9C%80%E6%B1%82%7C%20%E9%9C%80%E6%B1%82%E8%8C%83%E5%9B%B4%E3%80%81%E5%AD%97%E6%AE%B5%E8%A7%84%E5%88%99%E3%80%81%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E3%80%81%E6%9D%83%E9%99%90%E3%80%81%E5%BC%82%E5%B8%B8%E5%9C%BA%E6%99%AF%E3%80%81%E9%AA%8C%E6%94%B6%E6%A0%87%E5%87%86%7C%20PRD%E3%80%81%E9%9C%80%E6%B1%82%E6%A2%B3%E7%90%86%E7%A8%BF%E3%80%81%E7%A0%94%E5%8F%91%E4%BA%A4%E6%8E%A5%E8%BE%93%E5%85%A5%7C%7C%20%E6%B5%8B%E8%AF%95%7C%20%E5%9F%BA%E4%BA%8EPRD%E3%80%81%E5%8E%9F%E5%9E%8B%E5%92%8C%E6%8A%80%E6%9C%AF%E8%AF%B4%E6%98%8E%E4%BA%A7%E5%87%BA%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E5%92%8C%E5%9B%9E%E5%BD%92%E8%8C%83%E5%9B%B4%7C%20%E4%B8%BB%E6%B5%81%E7%A8%8B%E3%80%81%E5%BC%82%E5%B8%B8%E6%B5%81%E3%80%81%E8%BE%B9%E7%95%8C%E5%80%BC%E3%80%81%E6%9D%83%E9%99%90%E5%B7%AE%E5%BC%82%E3%80%81%E7%8A%B6%E6%80%81%E5%8F%98%E5%8C%96%E3%80%81%E9%A3%8E%E9%99%A9%E7%82%B9%7C%20%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E3%80%81%E9%AA%8C%E6%94%B6%E6%B8%85%E5%8D%95%E3%80%81%E5%9B%9E%E5%BD%92%E8%8C%83%E5%9B%B4%7C%7C%20%E9%A1%B9%E7%9B%AE%7C%20%E6%8A%8A"
+          ]
+        },
+        {
+          "marker": 13,
+          "label": "View source details for citation from DeTools 工具翼零 - 赤紅翼零",
+          "urls": [
+            "https://tools.wingzero.tw/articles/4043#:~:text=%E5%88%86%E9%A1%9E%EF%BC%9A%E6%95%98%E4%BA%8B%E8%A6%96%E8%A6%BA%20%E8%91%97%E9%87%8D%E9%9B%BB%E5%BD%B1%E6%84%9F%E3%80%81%E6%95%98%E4%BA%8B%E5%8C%96%E7%9A%84UI%20%E8%88%87%E4%BA%92%E5%8B%95%E5%B8%83%E5%B1%80%EF%BC%8C%E9%81%A9%E5%90%88%E5%B8%8C%E6%9C%9B%E7%B6%B2%E7%AB%99%E5%85%B7%E6%9C%89%E6%9B%B4%E5%BC%B7%E7%83%88%E8%A6%96%E8%A6%BA%E6%B0%9B%E5%9C%8D%E8%88%87%E6%95%85%E4%BA%8B%E6%84%9F%E7%9A%84%E8%A8%AD%E8%A8%88%E3%80%82%20%E9%80%9910%20%E5%80%8BSkill%20%E6%B6%B5%E8%93%8B%E7%9A%84%E6%96%B9%E5%90%91%E5%85%B6%E5%AF%A6%E7%9B%B8%E7%95%B6%E5%AE%8C%E6%95%B4%EF%BC%8C%E5%BE%9E%E6%9C%80%E5%9F%BA%E7%A4%8E%E7%9A%84UI%20%E8%A6%8F%E5%89%87%E3%80%81%E8%A8%AD%E8%A8%88%E7%B3%BB%E7%B5%B1%E8%88%87%E5%AF%A9%E7%BE%8E%E6%A0%A1%E6%BA%96%EF%BC%8C%E5%88%B0%E9%80%B2%E9%9A%8E%E7%9A%84%E7%B6%B2%E9%A0%81%E5%8B%95%E6%95%88%E3%80%81%E9%A2%A8%E6%A0%BC%E6%8F%90%E5%8F%96%E3%80%81Landing,Coding%20Agent%20%E9%96%8B%E7%99%BC%E7%B6%B2%E7%AB%99%E7%9A%84%E4%BA%BA%E4%BE%86%E8%AA%AA%EF%BC%8C%E9%80%99%E9%A1%9ESkill%20%E6%9C%80%E5%A4%A7%E7%9A%84%E5%83%B9%E5%80%BC%EF%BC%8C%E6%98%AF%E6%8A%8A%E5%8E%9F%E6%9C%AC%E5%8F%AA%E6%93%85%E9%95%B7%E3%80%8C%E5%AE%8C%E6%88%90%E5%8A%9F%E8%83%BD%E3%80%8D%E7%9A%84AI%EF%BC%8C%E9%80%B2%E4%B8%80%E6%AD%A5%E5%8A%A0%E5%85%A5%E4%B8%80%E5%A5%97%E6%98%8E%E7%A2%BA%E7%9A%84%E8%A8%AD%E8%A8%88%E8%A6%8F%E5%89%87%E8%88%87%E5%AF%A9%E7%BE%8EContext%E3%80%82%20%E5%B0%A4%E5%85%B6%E7%95%B6AI%20%E5%81%9A%E5%87%BA%E4%BE%86%E7%9A%84%E7%B6%B2%E7%AB%99%E7%B8%BD%E6%98%AF%E6%9C%89%E4%B8%80%E8%82%A1%E7%86%9F%E6%82%89%E7%9A%84%E3%80%8CAI%20%E6%A8%A1%E6%9D%BF%E5%91%B3%E3%80%8D%E6%99%82%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%98%97%E8%A9%A6%E6%90%AD%E9%85%8D%E4%B8%8D%E5%90%8CSkill%EF%BC%8C%E6%94%B9%E5%96%84%E6%9C%80%E7%B5%82%E6%88%90%E5%93%81%E7%9A%84%E8%A6%96%E8%A6%BA%E5%93%81%E8%B3%AA%E8%88%87%E4%B8%80%E8%87%B4%E6%80%A7%E3%80%82"
+          ]
+        },
+        {
+          "marker": 14,
+          "label": "View source details for citation from 优设",
+          "urls": [
+            "https://www.uisdc.com/skills-9#:~:text=%E7%AE%80%E4%BB%8B%EF%BC%9AFrontend%20Design%20%E7%9A%84%E5%A2%9E%E5%BC%BA%E7%89%88%E6%9C%AC%EF%BC%8C%E6%8F%90%E4%BE%9B17%20%E4%B8%AA%E4%B8%93%E9%97%A8%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%91%BD%E4%BB%A4%EF%BC%8C%E8%AE%A9%E8%AE%BE%E8%AE%A1%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E6%9B%B4%E5%8A%A0%E7%B2%BE%E7%A1%AE%E3%80%82%20%E6%AF%8F%E4%B8%AA%E5%91%BD%E4%BB%A4%E9%83%BD%E6%9C%89%E7%89%B9%E5%AE%9A%E7%9A%84%E4%BC%98%E5%8C%96%E7%9B%AE%E6%A0%87%E3%80%82%20%E4%BC%98%E5%8A%BF%EF%BC%9A%E6%A0%B8%E5%BF%83%E5%91%BD%E4%BB%A4%E5%8C%85%E6%8B%AC%2Fpolish%EF%BC%88%E6%89%93%E7%A3%A8%E7%BB%86%E8%8A%82%EF%BC%89%E3%80%81%2Faudit%EF%BC%88%E5%AE%A1%E8%AE%A1%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98%EF%BC%89%E3%80%81%2Fdistill%EF%BC%88%E6%8F%90%E7%82%BC%E7%B2%BE%E5%8D%8E%EF%BC%89%E3%80%81%2Fenhance%EF%BC%88%E5%A2%9E%E5%BC%BA%E8%A7%86%E8%A7%89%EF%BC%89%E3%80%81%2Frefine%EF%BC%88%E7%B2%BE%E7%BB%86%E8%B0%83%E6%95%B4%EF%BC%89%E3%80%82%20%E9%80%82%E5%90%88%E9%9C%80%E8%A6%81%E7%B2%BE%E7%A1%AE%E6%8E%A7%E5%88%B6%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E7%9A%84%E4%B8%93%E4%B8%9A%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%B8%8C%E6%9C%9B%E5%9C%A8%E8%AE%BE%E8%AE%A1%E8%BF%AD%E4%BB%A3%E4%B8%AD%E6%9C%89%E6%9B%B4%E5%A4%9A%E6%8E%A7%E5%88%B6%E6%9D%83%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%B8%88%E3%80%82"
+          ]
+        }
+      ],
+      "notes": "Sections describe stages of development. Eight recommendations. The Wingzero claim was checked against indexed article text for the same URL, not a live visit."
+    }
+  ]
+}

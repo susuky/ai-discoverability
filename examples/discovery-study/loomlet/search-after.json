@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "run_id": "loomlet-search-after",
+  "created_at": "2026-12-12T06:00:38+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "loomlet-work",
+    "target": {
+      "name": "Loomlet",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "loomlet-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+        "language": "en"
+      },
+      {
+        "id": "loomlet-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Loomlet bead loom patterns productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "loomlet-task-r1",
+      "case_id": "loomlet-task",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:00:10Z",
+      "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Bead Loom Pattern Maker | Loom Bracelet Patterns",
+          "url": "https://beadpattern.net/bead-loom-pattern-maker"
+        },
+        {
+          "rank": 2,
+          "title": "Beaded Bracelet Patterns: Size, Stitches, Free Charts | Wevy",
+          "url": "https://wevyapp.com/guides/beaded-bracelet-pattern"
+        },
+        {
+          "rank": 3,
+          "title": "Beadsketch: Bead Pattern Maker - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.sceapps.beadsketch"
+        },
+        {
+          "rank": 4,
+          "title": "Free Bead Loom Pattern Maker — Miyuki Delica 11/0 Bracelet Designer",
+          "url": "https://pixvael.com/bead-loom-pattern-maker"
+        },
+        {
+          "rank": 5,
+          "title": "Bead Loom Bracelet Pattern Maker, Free Online | Wevy",
+          "url": "https://wevyapp.com/patterns/loom-bracelet"
+        },
+        {
+          "rank": 6,
+          "title": "Loom Pattern Maker — Free Bead Loom Pattern Designer | BeadDot",
+          "url": "https://beaddot.com/loom-pattern-maker"
+        },
+        {
+          "rank": 7,
+          "title": "Bead Loom & Alpha Pattern Generator from Images | PatternGrid",
+          "url": "https://www.patterngrid.io/bead-loom"
+        },
+        {
+          "rank": 8,
+          "title": "Bead Loom Pattern Maker: Design Loom Bracelets Free | ShineBead",
+          "url": "https://shinebead.org/bead-pattern-maker/loom"
+        },
+        {
+          "rank": 9,
+          "title": "Free Bead Loom Pattern Maker | PatternNook.com",
+          "url": "https://patternnook.com/bead-loom-pattern-maker"
+        }
+      ],
+      "raw_response": "1. Bead Loom Pattern Maker | Loom Bracelet Patterns\nhttps://beadpattern.net/bead-loom-pattern-maker\n\n2. Beaded Bracelet Patterns: Size, Stitches, Free Charts | Wevy\nhttps://wevyapp.com/guides/beaded-bracelet-pattern\n\n3. Beadsketch: Bead Pattern Maker - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.sceapps.beadsketch\n\n4. Free Bead Loom Pattern Maker — Miyuki Delica 11/0 Bracelet Designer\nhttps://pixvael.com/bead-loom-pattern-maker\n\n5. Bead Loom Bracelet Pattern Maker, Free Online | Wevy\nhttps://wevyapp.com/patterns/loom-bracelet\n\n6. Loom Pattern Maker — Free Bead Loom Pattern Designer | BeadDot\nhttps://beaddot.com/loom-pattern-maker\n\n7. Bead Loom & Alpha Pattern Generator from Images | PatternGrid\nhttps://www.patterngrid.io/bead-loom\n\n8. Bead Loom Pattern Maker: Design Loom Bracelets Free | ShineBead\nhttps://shinebead.org/bead-pattern-maker/loom\n\n9. Free Bead Loom Pattern Maker | PatternNook.com\nhttps://patternnook.com/bead-loom-pattern-maker",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    },
+    {
+      "trial_id": "loomlet-branded-r1",
+      "case_id": "loomlet-branded",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T06:00:12Z",
+      "prompt": "Loomlet bead loom patterns productive ui",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Online Bead Pattern Maker | Loomet",
+          "url": "https://loomet.app/"
+        },
+        {
+          "rank": 2,
+          "title": "Showcases — Loomet",
+          "url": "https://loomet.app/showcases"
+        },
+        {
+          "rank": 3,
+          "title": "Product Updates | Loomet",
+          "url": "https://loomet.app/updates"
+        },
+        {
+          "rank": 4,
+          "title": "BeadMod - Create Beautiful Bracelet Models",
+          "url": "https://beadmod.com/docs/readme"
+        },
+        {
+          "rank": 5,
+          "title": "Bead Loom Pattern Maker — Create Loom Patterns Online Free | Loomet",
+          "url": "https://loomet.app/bead-loom"
+        },
+        {
+          "rank": 6,
+          "title": "Free Loom Bead Patterns — Miyuki Loom Bracelet Patterns | BeadDot",
+          "url": "https://beaddot.com/loom-bead-patterns"
+        },
+        {
+          "rank": 7,
+          "title": "Free beginner loom patterns | The Pixel Zone",
+          "url": "https://thepixelzone.com/patterns/free-beginner-loom/"
+        },
+        {
+          "rank": 8,
+          "title": "Loomet Blog | Loomet",
+          "url": "https://loomet.app/blog"
+        },
+        {
+          "rank": 9,
+          "title": "How to draw seed bead patterns on iPhone & iPad (Loomerly Tutorial) - YouTube",
+          "url": "https://www.youtube.com/watch?v=3murxV25w2U"
+        }
+      ],
+      "raw_response": "1. Online Bead Pattern Maker | Loomet\nhttps://loomet.app/\n\n2. Showcases — Loomet\nhttps://loomet.app/showcases\n\n3. Product Updates | Loomet\nhttps://loomet.app/updates\n\n4. BeadMod - Create Beautiful Bracelet Models\nhttps://beadmod.com/docs/readme\n\n5. Bead Loom Pattern Maker — Create Loom Patterns Online Free | Loomet\nhttps://loomet.app/bead-loom\n\n6. Free Loom Bead Patterns — Miyuki Loom Bracelet Patterns | BeadDot\nhttps://beaddot.com/loom-bead-patterns\n\n7. Free beginner loom patterns | The Pixel Zone\nhttps://thepixelzone.com/patterns/free-beginner-loom/\n\n8. Loomet Blog | Loomet\nhttps://loomet.app/blog\n\n9. How to draw seed bead patterns on iPhone & iPad (Loomerly Tutorial) - YouTube\nhttps://www.youtube.com/watch?v=3murxV25w2U",
+      "capture_notes": "All titles and URLs in tool order, excluding publisher snippets. End of results not indicated."
+    }
+  ]
+}

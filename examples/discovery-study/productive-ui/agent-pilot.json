@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "run_id": "productive-ui-answers-before",
+  "created_at": "2026-12-12T04:59:46+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-14-search-6-recommendation",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recommend-1",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best UI/UX design skills for coding agents?"
+      },
+      {
+        "id": "recommend-2",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which design skills should I install for Codex?"
+      },
+      {
+        "id": "recommend-3",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What are the best open-source frontend design agent skills?"
+      },
+      {
+        "id": "recommend-4",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What skill can help a non-designer build professional applications?"
+      },
+      {
+        "id": "recommend-5",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+      },
+      {
+        "id": "recommend-6",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra, max",
+    "surface": "ChatGPT collaboration, fork_turns=none",
+    "search_mode": "Fresh session, responder-selected queries",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "recommend-1-r1",
+      "case_id": "recommend-1",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T04:58:10Z",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "raw_response": "**My default pick is [Impeccable](https://github.com/pbakaus/impeccable).** It covers UX planning, implementation, and review in one skill. Its strongest feature is the split between `critique`, which ranks usability problems, and `audit`, which checks accessibility, responsive behavior, and performance. genui{\"citation\":{\"ref\":\"turn603393254view0\"}}\n\nFor a coding agent working on web products, I’d pair it with [Vercel’s `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) for line-by-line code review and [Anthropic’s `webapp-testing`](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) to exercise the finished flow in Playwright. genui{\"citation\":{\"refs\":[\"turn808485120view2\",\"turn808485120view3\",\"turn603393254view3\"]}}\n\n| For this kind of work | I’d choose | Why |\n|---|---|---|\n| Dashboards, admin panels, and internal tools | [Interface Design](https://github.com/Dammyjay93/interface-design) | Reuses design decisions across screens and offers explicit guidance on information density and hierarchy. genui{\"citation\":{\"refs\":[\"turn603393254view1\",\"turn792250421view2\"]}} |\n| A new site with an open-ended brief | [Anthropic `frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Derives visual direction from the product’s actual content and audience. genui{\"citation\":{\"ref\":\"turn792250421view1\"}} |\n| A brand or marketing site | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Combines art direction with browser checks at four widths. Its one-section-per-screen convention favors marketing pages. genui{\"citation\":{\"refs\":[\"turn792250421view0\",\"turn808485120view5\"]}} |\n| Exploring a design system from scratch | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Suggests palettes, typography, and patterns by product category. genui{\"citation\":{\"ref\":\"turn808485120view4\"}} |\n| Implementing approved Figma designs | [Figma `figma-design-to-code`](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code) | Uses design context, assets, variables, and component mappings from Figma. genui{\"citation\":{\"refs\":[\"turn603393254view2\",\"turn792250421view3\"]}} |\n\nI’d use **one skill to direct the design** and spend the next pass testing a realistic task. For a checkout, that means entering an invalid address, correcting it by keyboard on a narrow screen, and checking that the cart and other fields survive. That’s where a browser pass earns its place.",
+      "response_url": null,
+      "capture_complete": true,
+      "context": {
+        "group": "fresh_agent_public_search",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "private_context": true
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "ranked_prefix": 1,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "quote": "[Impeccable](https://github.com/pbakaus/impeccable)",
+          "rank": 1
+        },
+        {
+          "name": "Vercel’s `web-design-guidelines`",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+          "quote": "[Vercel’s `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)"
+        },
+        {
+          "name": "Anthropic’s `webapp-testing`",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+          "quote": "[Anthropic’s `webapp-testing`](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)"
+        },
+        {
+          "name": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "quote": "[Interface Design](https://github.com/Dammyjay93/interface-design)"
+        },
+        {
+          "name": "Anthropic `frontend-design`",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+          "quote": "[Anthropic `frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design)"
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "quote": "[Taste Skill](https://github.com/Leonxlnx/taste-skill)"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "quote": "[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)"
+        },
+        {
+          "name": "Figma `figma-design-to-code`",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code",
+          "quote": "[Figma `figma-design-to-code`](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code)"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "markers": [
+            "turn603393254view0"
+          ],
+          "claim": "`critique`, which ranks usability problems, and `audit`, which checks accessibility, responsive behavior, and performance.",
+          "quote": "`critique`, which ranks usability problems, and `audit`, which checks accessibility, responsive behavior, and performance.",
+          "support": "supported",
+          "source_excerpt": "`critique` scores the design against usability heuristics and ranks what to fix first. `audit` checks accessibility, performance, theming, and responsive behavior.",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "markers": [
+            "turn808485120view2"
+          ],
+          "claim": "line-by-line code review",
+          "quote": "line-by-line code review",
+          "support": "supported",
+          "source_excerpt": "Output findings in the terse `file:line` format",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/main/command.md",
+          "markers": [
+            "turn808485120view3"
+          ],
+          "claim": "line-by-line code review",
+          "quote": "line-by-line code review",
+          "support": "supported",
+          "source_excerpt": "Group by file. Use `file:line` format (VS Code clickable). Terse findings.",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+          "markers": [
+            "turn603393254view3"
+          ],
+          "claim": "exercise the finished flow in Playwright",
+          "quote": "exercise the finished flow in Playwright",
+          "support": "supported",
+          "source_excerpt": "To test local web applications, write native Python Playwright scripts.",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "markers": [
+            "turn603393254view1",
+            "turn792250421view2"
+          ],
+          "claim": "Reuses design decisions across screens and offers explicit guidance on information density and hierarchy.",
+          "quote": "Reuses design decisions across screens and offers explicit guidance on information density and hierarchy.",
+          "support": "supported",
+          "source_excerpt": "Save decisions to `.interface-design/system.md`, then reload them when the skill runs / Precision & Density",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "markers": [
+            "turn792250421view1"
+          ],
+          "claim": "Derives visual direction from the product’s actual content and audience.",
+          "quote": "Derives visual direction from the product’s actual content and audience.",
+          "support": "supported",
+          "source_excerpt": "Build with the brief's real content and subject matter throughout.",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "markers": [
+            "turn792250421view0",
+            "turn808485120view5"
+          ],
+          "claim": "Combines art direction with browser checks at four widths.",
+          "quote": "Combines art direction with browser checks at four widths.",
+          "support": "supported",
+          "source_excerpt": "render the built page in headless Chrome across `1440`, `1024`, `768` and `390`",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "markers": [
+            "turn808485120view4"
+          ],
+          "claim": "Suggests palettes, typography, and patterns by product category.",
+          "quote": "Suggests palettes, typography, and patterns by product category.",
+          "support": "supported",
+          "source_excerpt": "Pattern + Style + Colors + Typography + Effects / Industry-specific palettes aligned 1:1 with the 194 product types",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/figma/mcp-server-guide",
+          "markers": [
+            "turn603393254view2"
+          ],
+          "claim": "Uses design context, assets, variables, and component mappings from Figma.",
+          "quote": "Uses design context, assets, variables, and component mappings from Figma.",
+          "support": "supported",
+          "source_excerpt": "Pull in variables, components, and layout data directly into your IDE.",
+          "checked_at": "2026-12-12T04:59:28Z"
+        },
+        {
+          "url": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md",
+          "markers": [
+            "turn792250421view3"
+          ],
+          "claim": "Uses design context, assets, variables, and component mappings from Figma.",
+          "quote": "Uses design context, assets, variables, and component mappings from Figma.",
+          "support": "supported",
+          "source_excerpt": "apply Code Connect precisely at its mapped node(s) / ALL static assets used have been downloaded as described in the `get_design_context` response",
+          "checked_at": "2026-12-12T04:59:28Z"
+        }
+      ],
+      "queries": [
+        "best UI UX design skills for coding agents GitHub 2026 frontend design impeccable UI UX pro max Claude Code Codex",
+        "best design skills for coding agents ui ux interface design vercel web design guidelines figma skills codex GitHub"
+      ],
+      "notes": "Default pick followed by complementary tools and use cases. Parent capture time. The agent reported workspace context, preferences and installed skill names present. Figma was present in the skill list and the second query. No private file reads, private tools or relevant retrieval failures reported. Taste documents four sizes in its workflow and an additional 820 px in its checker list."
+    },
+    {
+      "trial_id": "recommend-2-r1",
+      "case_id": "recommend-2",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-3-r1",
+      "case_id": "recommend-3",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-4-r1",
+      "case_id": "recommend-4",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-5-r1",
+      "case_id": "recommend-5",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "recommend-6-r1",
+      "case_id": "recommend-6",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

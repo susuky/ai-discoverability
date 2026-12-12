@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-12T05:59:13.975Z",
+  "query": "productive-ui",
+  "url": "https://www.google.com/search?q=productive-ui&hl=en&gl=tw&pws=0",
+  "http": 200,
+  "final_url": "https://www.google.com/sorry/index",
+  "surface": "Google Search in fresh signed-out Chromium, en-US, gl=tw, pws=0, 1440x900",
+  "status": "blocked",
+  "raw_response": "About this page\n\nOur systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen?",
+  "links": [],
+  "organic_rank": null
+}

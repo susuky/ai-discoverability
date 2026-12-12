@@ -1,0 +1,12 @@
+OK manual only unresolved_url presence False top3 None top5 None
+OK response URL only unresolved_url presence False top3 None top5 None
+OK unreviewed judgment only unresolved_url presence False top3 None top5 None
+OK other app in sources unresolved_url presence False top3 None top5 None
+OK answer with bare URL confirmed presence True top3 True top5 True
+OK answer with markdown link confirmed presence True top3 True top5 True
+OK inline link confirmed presence True top3 True top5 True
+OK source group confirmed presence True top3 True top5 True
+OK answer with CJK full-width closing parenthesis confirmed presence True top3 True top5 True
+OK answer with backtick-wrapped URL confirmed presence True top3 True top5 True
+OK answer with bold URL confirmed presence True top3 True top5 True
+Strict metrics including every assessed trial {'target_recommended': {'hits': 7, 'denominator': 11, 'rate': 0.6363636363636364}, 'top3': {'hits': 7, 'denominator': 7, 'rate': 1.0}, 'top5': {'hits': 7, 'denominator': 7, 'rate': 1.0}}
