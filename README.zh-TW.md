@@ -82,12 +82,11 @@ python3 "$SKILL_DIR/scripts/evaluate.py" report \
 
 ```bash
 python3 "$SKILL_DIR/scripts/evaluate.py" sources \
-  examples/productive-ui/discovery/search-intents.json \
-  examples/productive-ui/discovery/recommendation-intents.json \
+  .work/evaluation/run.json \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。推薦的官方網址需能從原始回答、行內連結或來源面板核對才計入命中。僅同名或僅在判讀時補上的網址會標為身分未明，完整回答保留在分母。若答案只排出前兩名，第一名已能計入前 3 和前 5。第三方評測文章歸入引用來源。
+沿用上面建立的執行紀錄；在它後面加上另一份已儲存紀錄，就能一起比對搜尋結果及 AI 回答。[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。推薦的官方網址需能從原始回答、行內連結或來源面板核對才計入命中。僅同名或僅在判讀時補上的網址會標為身分未明，完整回答保留在分母。若答案只排出前兩名，第一名已能計入前 3 和前 5。第三方評測文章歸入引用來源。
 
 ## 檢查公開網站
 

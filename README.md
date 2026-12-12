@@ -82,12 +82,11 @@ The [additional prompts](skills/ai-discoverability/evals/productive-ui-intents.j
 
 ```bash
 python3 "$SKILL_DIR/scripts/evaluate.py" sources \
-  examples/productive-ui/discovery/search-intents.json \
-  examples/productive-ui/discovery/recommendation-intents.json \
+  .work/evaluation/run.json \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-[See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A confirmed recommendation needs an official URL in the original answer, inline links or source panels. Name-only and unobserved URLs stay unresolved in the assessed sample. A known first place in a partially ranked answer counts at both cutoffs. Keep review articles in the citations list.
+Use the run created above. Add another saved run after it to compare search results and AI answers together. [See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A confirmed recommendation needs an official URL in the original answer, inline links or source panels. Name-only and unobserved URLs stay unresolved in the assessed sample. A known first place in a partially ranked answer counts at both cutoffs. Keep review articles in the citations list.
 
 ## Audit the public site
 

@@ -534,6 +534,7 @@ def report(run):
         by_context.append({"context_group": context, "context_class": settings,
                            "language": language, "stratum": stratum, **summarize(selected, observed=True)})
     return {"run_id": run["run_id"], "suite_id": run["suite"]["suite_id"], "method": run["method"],
+            "target": run["suite"]["target"],
             "spontaneous_recommendation": summarize(spontaneous),
             "observed_recommendation_by_context": by_context, "groups": groups, "trials": rows}
 
@@ -704,7 +705,7 @@ def markdown(reports):
              "Citation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.", ""]
     for item in reports:
         method = item["method"]
-        lines += ["## " + item["run_id"], "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
+        lines += ["## " + item["run_id"] + " · " + escape(" ".join(item["target"]["name"].split()), quote=False), "", " · ".join(method[k] for k in ("provider", "model", "surface", "search_mode", "country", "device")), ""]
         if any("ranked_prefix" in row for row in item["trials"]):
             lines += ["An explicit rank establishes every cutoff it meets. A miss requires ranking through the cutoff or a fully ordered answer.", ""]
         unresolved = [row["trial_id"] for row in item["trials"] if row.get("unresolved_entries")]
