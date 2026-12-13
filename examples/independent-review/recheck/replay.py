@@ -1,4 +1,4 @@
-"""Offline reimport and independent totals. Run with python3 .work/independent-review/recheck/replay.py."""
+"""Offline reimport and independent totals. Run with python3 examples/independent-review/recheck/replay.py."""
 from pathlib import Path
 import subprocess, sys, tempfile, shutil, json, re
 from collections import Counter
@@ -17,11 +17,14 @@ with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as d:
         a = subprocess.run([sys.executable, skill/'scripts/evaluate.py',*args], cwd=tmp, capture_output=True, text=True)
         assert not a.returncode, (args,a.stderr)
     bank = skill/'evals/productive-ui-study.json'
-    plan = (root.parent/'productive-ui/WORKING_PLAN.md').read_text().split('## 5. AI Discoverability',1)[1].split('## 6.',1)[0]
-    exact = [s[2:] for s in plan.splitlines() if s.startswith('- ')]
+    fixed_search = read(inputs/'productive-ui/search-before.json')['suite']['cases']
+    fixed_answers = read(inputs/'productive-ui/answers-before.json')['suite']['cases']
     cases = read(bank)['cases']
-    assert len(exact)==20 and Counter(c['prompt'] for c in cases if c['kind']=='search')==Counter(exact[:14]) and [c['prompt'] for c in cases if c['kind']=='ai']==exact[14:]
-    print('Joint plan matched 14 search strings and 6 prompts exactly')
+    assert len(fixed_search)==14 and all(c['kind']=='search' for c in fixed_search)
+    assert len(fixed_answers)==6 and all(c['kind']=='ai' for c in fixed_answers)
+    assert Counter(c['prompt'] for c in cases if c['kind']=='search')==Counter(c['prompt'] for c in fixed_search)
+    assert [c['prompt'] for c in cases if c['kind']=='ai']==[c['prompt'] for c in fixed_answers]
+    print('Preserved baseline matched 14 search strings and 6 prompts exactly')
     paths, originals = [],[]
     for f in sorted(inputs.glob('*/*.json')):
         s=read(f)

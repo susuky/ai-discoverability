@@ -11,3 +11,4 @@ jobs:
           python-version: '3.12'
       - run: python3 -m unittest discover -s tests -v
       - run: python3 tests/run_fixture_benchmark.py
+      - run: python3 examples/independent-review/recheck/replay.py
