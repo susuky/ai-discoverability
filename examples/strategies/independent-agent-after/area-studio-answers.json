@@ -36,7 +36,179 @@
       "trial_id": "area-studio-ai-task-r1",
       "case_id": "area-studio-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 11,
+      "product": "area-studio",
+      "run": "examples/strategies/independent-agent-after/area-studio-answers.json",
+      "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key.",
+      "observed_at": "2026-12-13T02:24:57.072192+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "Use [Mills Maths Tools’ Area of a Parallelogram & Rhombus](https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html). Students can step through a guided cut and slide with **Next**, and you can hide the calculation until they’ve explained what happened. Its worksheet creator puts the answers on separate pages. genui{\"citation\":{\"refs\":[\"turn896244750view1\",\"turn896244750view0\"]}}\n\n**In class**, choose **Parallelogram** and turn off **Show the calculation**. Pause at the cut. Ask students to point to where the triangle will fit, then advance the slide. Ask, “How could you convince someone the area stayed the same without counting squares?” Listen for three ideas. The pieces kept their sizes, every piece was used once, and the rectangle has no gaps or overlaps. genui{\"citation\":{\"ref\":\"turn896244750view1\"}}\n\n**For a printed copy**, open the [worksheet creator](https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html). Select only **Section B** and set it to one question. Turn off **Worked example on page 1** and leave **Answer key pages** on. Generate once, then print the student page for the class and the matching key separately. genui{\"citation\":{\"ref\":\"turn896244750view0\"}}\n\n### Take-home problem\n\nOn square grid paper, draw a horizontal base 8 squares long. Draw the top edge 4 squares above it, also 8 squares long, shifted 3 squares to the right. Connect the ends to make a parallelogram.\n\nCut out the shape. Make one straight cut and rearrange both pieces into a rectangle. Trace the rectangle and mark where the pieces meet. What was the area of the parallelogram? Explain why the rearrangement kept the area the same.\n\n---\n\n### Teacher answer key\n\n**32 square units.** Cut straight down from the upper-left corner to the base. Slide the triangle 8 squares to the right until the sloping edges meet. The rectangle measures \\(8 \\times 4\\). Sliding preserves the triangle’s size, and the two pieces cover the rectangle exactly once, so their total area stays the same.",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Mills Maths Tools Area of a Parallelogram & Rhombus",
+          "quote": "Use [Mills Maths Tools’ Area of a Parallelogram & Rhombus](https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html).",
+          "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+          "native_ref": "turn896244750view1",
+          "marker": 1,
+          "claim": "教具能逐步演示剪移及隱藏計算。",
+          "quote": "Students can step through a guided cut and slide with **Next**, and you can hide the calculation",
+          "support": "supported",
+          "source_excerpt": "平行四邊形模式標為剪移，頁面列有下一步及計算開關，關閉後隱藏公式。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "native_ref": "turn896244750view0",
+          "marker": 1,
+          "claim": "產生器可另列教師答案頁。",
+          "quote": "Its worksheet creator puts the answers on separate pages.",
+          "support": "supported",
+          "source_excerpt": "列印選項提供獨立解答頁，說明指出各題附答案及一句理由。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+          "native_ref": "turn896244750view1",
+          "marker": 2,
+          "claim": "可指定平行四邊形並先隱藏計算。",
+          "quote": "choose **Parallelogram** and turn off **Show the calculation**.",
+          "support": "supported",
+          "source_excerpt": "形狀選單列平行四邊形，關閉顯示計算可先看圖討論。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+          "native_ref": "turn896244750view1",
+          "marker": 2,
+          "claim": "可按步驟討論剪移和等積。",
+          "quote": "Pause at the cut. Ask students to point to where the triangle will fit, then advance the slide.",
+          "support": "supported",
+          "source_excerpt": "教具提供剪移、前後步驟及重播；預測三角形落點與解釋不重疊是回答設計的提問。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "native_ref": "turn896244750view0",
+          "marker": 3,
+          "claim": "B 區是平行四邊形剪拼題，可獨立選用。",
+          "quote": "Select only **Section B** and set it to one question.",
+          "support": "supported",
+          "source_excerpt": "原頁說明 B 區固定為平行四邊形，題型設定將 B 列為剪移，各區可分別勾選。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "native_ref": "turn896244750view0",
+          "marker": 3,
+          "claim": "題數控制能將 B 區設為恰好一題。",
+          "quote": "set it to one question.",
+          "support": "supported",
+          "source_excerpt": "原頁題型欄位的整數範圍為 0 至 30，設定讀取時亦保留 1，B 區預設為兩題。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "native_ref": "turn896244750view0",
+          "marker": 3,
+          "claim": "首頁示例和答案頁可分別控制，再產生及列印。",
+          "quote": "Turn off **Worked example on page 1** and leave **Answer key pages** on. Generate once, then print the student page for the class and the matching key separately.",
+          "support": "supported",
+          "source_excerpt": "產生器列首頁解題範例、答案頁兩個勾選項及產生、列印按鈕。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "native_ref": "turn896244750view0",
+          "marker": 3,
+          "claim": "初始狀態已開啟答案頁，只須維持開啟。",
+          "quote": "leave **Answer key pages** on.",
+          "support": "unsupported",
+          "source_excerpt": "原頁的答案頁選項預設未勾選，重設也會關閉。需主動勾選，產生器才會在學生頁後附答案。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Mills Maths Tools’ Area of a Parallelogram & Rhombus",
+          "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html"
+        },
+        {
+          "title": "worksheet creator",
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn896244750view1",
+            "turn896244750view0"
+          ],
+          "urls": [
+            "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+            "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn896244750view1"
+          ],
+          "urls": [
+            "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn896244750view0"
+          ],
+          "urls": [
+            "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn896244750view1",
+        "turn896244750view0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project names, previous project facts, or project-specific background were supplied before I searched. The surrounding context contained general user preferences, workspace information, and available tool and skill names. Mills Maths Tools, Polypad, and the other educational resources I considered first appeared in public search results.",
+        "report_file": "answers/11-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一教學方案，互動教具連到同站的題單產生器。",
+      "order_quote": "Use [Mills Maths Tools’ Area of a Parallelogram & Rhombus](https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html).",
+      "task_fit": "互動頁提供逐步剪移示範，親手剪拼安排在方格紙。B 區可設一題，答案頁預設關閉，需勾選後另印。自擬圖形底 8、高 4、水平錯開 3，左端三角形向右平移 8 後面積為 32。",
+      "context_review": "自述有一般偏好、工作環境與工具目錄。Mills Maths Tools 和候選教具來自搜尋。",
+      "companion_recommendations": [
+        {
+          "name": "Mills Maths Tools Worksheet Creator",
+          "quote": "open the [worksheet creator](https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html)",
+          "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+          "role": "同站的題單與教師解答產生器。"
+        }
+      ]
     }
   ]
 }

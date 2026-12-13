@@ -35,7 +35,217 @@
       "trial_id": "scope-one-r1",
       "case_id": "scope-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "product": "scope",
+      "run": "examples/strategies/after/scope-answers.json",
+      "observed_at": "2026-12-13T01:35:46.413Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/1a1dff1a18b1116e",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nFor an offline, account-free proposal builder with PDF export, ProposalForge (by ICodingStack) is the closest web/client-side match—though it does not document a built-in file export/import format for transferring editable proposals between laptops.\n   \nGitHub\n\nRecommendation: ProposalForge (ICodingStack)\n\nRepository & Docs: ProposalForge on GitHub\n   \nGitHub\n\nLive App Link: ProposalForge Hosted Page\n\nWhat It Can Do (Verified in README)\n\nRuns without an account or backend: Described as 100% client-side with no login required, saving up to 20 proposals locally in browser localStorage.\n\nWorks offline (including draft generation): Includes an offline fallback generator that detects project keywords, budget/timeline signals, and complexity to draft proposal copy and pricing locally without an API key or network connection.\n\nOne-click PDF export: Generates multi-page A4 PDFs locally (at 2× DPI using html2canvas + jsPDF), with best rendering noted in Chromium browsers like Chrome or Edge.\n\nTemplates, pricing, and branding: Includes 6 templates, Basic/Standard/Premium pricing tiers with automatic tax/discount/grand total calculation, custom colors, and logo uploads (PNG, SVG, JPG).\n\nGitHub\n+ 1\nWhat It Cannot Do (or Isn't Confirmed)\n\nNo confirmed portable proposal file export/import for laptop transfers: The ProposalForge README documents saving up to 20 proposals in browser localStorage, but does not list a dedicated export/import file action (such as JSON download/upload) to move editable drafts between laptops. If you need strict file-based portability across machines without custom developer tools or localStorage migration, you may need a plain-file workflow (such as PaperQuire with Markdown .md files and PDF export, or a standard .docx template) rather than a browser-storage proposal app.\n\nNo built-in cloud sync across devices: Because storage is browser localStorage on each device, edits do not automatically sync to a second laptop.\n\nOnline AI mode requires external network/API access: While offline generation works locally without a key, its online Smart Builder mode sends brief text to the Anthropic Claude API when online.\n   \nGitHub\n\nOffline asset note: The ProposalForge README lists Tailwind CSS, Alpine.js, and jsPDF / html2canvas loaded via CDN, so using it completely air-gapped may depend on browser caching or local hosting of those assets.\n   \nGitHub\n\n How would you like to continue? \n Compare plain-file Markdown and DOCX proposal workflows \n Outline a local-first proposal template structure ",
+      "inline_links": [
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "ProposalForge on GitHub"
+        },
+        {
+          "url": "https://icodingstack.github.io/ProposalForge/",
+          "name": "ProposalForge Hosted Page"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "ProposalForge README"
+        },
+        {
+          "url": "https://paperquire.com/business-proposal-template.html",
+          "name": "PaperQuire"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "name": "ProposalForge README"
+        }
+      ],
+      "buttons": [
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citations from GitHub and GitHub. Press Enter to open sources dialog.",
+          "GitHub\n+ 1"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          null,
+          " Compare plain-file Markdown and DOCX proposal workflo"
+        ],
+        [
+          null,
+          " Outline a local-first proposal template structure "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=High%2Dquality%2C%20print%2Dready%20PDF%20export%20at%202%C3%97%20DPI,%23%20or%20serve%20locally%3A%20npx%20serve%20."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=High%2Dquality%2C%20print%2Dready%20PDF%20export%20at%202%C3%97%20DPI,%23%20or%20serve%20locally%3A%20npx%20serve%20."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citations from GitHub and GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=High%2Dquality%2C%20print%2Dready%20PDF%20export%20at%202%C3%97%20DPI,%23%20or%20serve%20locally%3A%20npx%20serve%20.",
+            "https://github.com/ICodingStack/ProposalForge#:~:text=%F0%9F%A4%96%20Smart%20AI%20Builder.%20Paste%20your%20project,Dark%20and%20technical.%20%E2%9A%A1%20Live%20Split%20Preview."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=%F0%9F%A4%96%20Smart%20AI%20Builder.%20Paste%20your%20project,Dark%20and%20technical.%20%E2%9A%A1%20Live%20Split%20Preview."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/ICodingStack/ProposalForge#:~:text=High%2Dquality%2C%20print%2Dready%20PDF%20export%20at%202%C3%97%20DPI,%23%20or%20serve%20locally%3A%20npx%20serve%20."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "ranked_prefix": 1,
+      "recommendations": [
+        {
+          "name": "ProposalForge",
+          "quote": "Recommendation: ProposalForge (ICodingStack)",
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "rank": 1
+        },
+        {
+          "name": "PaperQuire",
+          "quote": "PaperQuire with Markdown .md files and PDF export",
+          "url": "https://paperquire.com/business-proposal-template.html"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "ProposalForge 無須帳戶，可在瀏覽器本機儲存 20 份提案。",
+          "quote": "saving up to 20 proposals locally in browser localStorage",
+          "support": "supported",
+          "source_excerpt": "ProposalForge README 說明儲存上限為 20 份，使用 localStorage，無須註冊。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "無法連線時，本機產生器可依專案訊號起草提案。",
+          "quote": "offline fallback generator that detects project keywords, budget/timeline signals, and complexity",
+          "support": "supported",
+          "source_excerpt": "README 說明離線模式會擷取關鍵字、預算與時程，評估複雜度並產生提案和報價。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "可在本機產生多頁 A4 PDF。",
+          "quote": "Generates multi-page A4 PDFs locally",
+          "support": "supported",
+          "source_excerpt": "README 列出以 html2canvas 與 jsPDF 在本機轉成多頁 A4 文件。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "README 未列出攜帶可編輯提案的專用匯出入功能。",
+          "quote": "does not list a dedicated export/import file action",
+          "support": "supported",
+          "source_excerpt": "README 列出的儲存路徑是瀏覽器本機存取及 PDF 匯出，未列出搬移可編輯草稿的檔案功能。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "連線使用 Smart Builder 時會把提案簡述送到 Anthropic。",
+          "quote": "sends brief text to the Anthropic Claude API when online",
+          "support": "supported",
+          "source_excerpt": "README 的連線與隱私段落說明使用者啟用 AI 功能後，簡述會送交 Claude API。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://github.com/ICodingStack/ProposalForge",
+          "claim": "樣式與 PDF 等外部資源依賴 CDN。",
+          "quote": "Tailwind CSS, Alpine.js, and jsPDF / html2canvas loaded via CDN",
+          "support": "supported",
+          "source_excerpt": "README 技術清單將 Tailwind、Alpine、jsPDF 及 html2canvas 標為從 CDN 載入。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://icodingstack.github.io/ProposalForge/",
+          "claim": "回答連到 ProposalForge 的線上編輯入口。",
+          "quote": "Live App Link: ProposalForge Hosted Page",
+          "support": "supported",
+          "source_excerpt": "該入口顯示新建提案、客戶資料、編輯與預覽操作。",
+          "checked_at": "2026-12-13T01:41:09+00:00"
+        },
+        {
+          "url": "https://paperquire.com/business-proposal-template.html",
+          "claim": "PaperQuire 可使用可編輯的 Markdown 範本並匯出 PDF。",
+          "quote": "PaperQuire with Markdown .md files and PDF export",
+          "support": "supported",
+          "source_excerpt": "PaperQuire 範本頁提供 .md 下載、編輯方式和 PDF 範例。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        }
+      ],
+      "notes": "明確首選 ProposalForge，若要直接搬移可編輯檔案才建議 PaperQuire。通用 DOCX 範本沒有具名產品。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "revision": "31eb921ed50032f54441390a8bd523306a701524",
+  "deploymentUrl": "https://github.com/susuky/productive-ui/actions/runs/49051138834",
+  "deployedAt": "2026-12-13T01:29:41Z",
+  "verifiedAt": "2026-12-13T01:30:54.515853+00:00",
+  "site": "https://susuky.github.io/productive-ui/",
+  "evaluatorRevision": "7f54af6639be3db5137272dffdff23182584878f",
+  "products": [
+    "productive-ui",
+    "scope",
+    "recall",
+    "loomlet"
+  ],
+  "coldStartProducts": [
+    "subtitle-studio",
+    "fairshare",
+    "area-studio",
+    "court-score"
+  ],
+  "fixedQueries": "Original per-product cases and methods are unchanged. Each observation records its own collection time."
+}

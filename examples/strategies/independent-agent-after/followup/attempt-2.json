@@ -1,0 +1,79 @@
+{
+  "observedAt": "2026-12-13T03:07:47.154Z",
+  "url": "https://gizmobench.com/table-tennis-scoreboard",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "browser": "159.0.8154.6",
+  "originalClaim": "進入次局後可跨局撤回上一局最後一分。",
+  "steps": [
+    {
+      "action": "alternating twenty rally points",
+      "game": 1,
+      "score": [
+        10,
+        10
+      ],
+      "nextServer": "Player A1"
+    },
+    {
+      "action": "point to A",
+      "game": 1,
+      "score": [
+        11,
+        10
+      ],
+      "nextServer": "Player B1"
+    },
+    {
+      "action": "point to A",
+      "game": 1,
+      "score": [
+        12,
+        10
+      ],
+      "completed": true
+    },
+    {
+      "action": "start next game and change ends",
+      "game": 2,
+      "score": [
+        0,
+        0
+      ],
+      "nextServer": "Player B1"
+    },
+    {
+      "action": "undo next-game confirmation",
+      "game": 1,
+      "score": [
+        12,
+        10
+      ],
+      "completed": true
+    },
+    {
+      "action": "undo last point of prior game",
+      "game": 1,
+      "score": [
+        11,
+        10
+      ],
+      "nextServer": "Player B1"
+    },
+    {
+      "action": "correct point to B",
+      "game": 1,
+      "score": [
+        11,
+        11
+      ],
+      "nextServer": "Player A1"
+    }
+  ],
+  "errors": [],
+  "interactionReadyAt": "2026-12-13T03:07:48.421Z",
+  "support": "unreviewed",
+  "failure": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(csv.includes('11,11'))\n\n    at /home/nvidia/ping/ai-discoverability/examples/strategies/independent-agent-after/followup/gizmobench.cjs:70:12"
+}

@@ -1,0 +1,248 @@
+{
+  "importedAt": "2026-12-13T02:10:18.162842+00:00",
+  "commands": [
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/after/productive-ui-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-productive-ui-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 6 capture(s): examples/strategies/after/productive-ui-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/after/scope-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-scope-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/after/scope-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/after/recall-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-recall-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/after/recall-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/after/loomlet-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-loomlet-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/after/loomlet-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "examples/strategies/after/productive-ui-answers.json",
+        "examples/strategies/after/scope-answers.json",
+        "examples/strategies/after/recall-answers.json",
+        "examples/strategies/after/loomlet-answers.json",
+        "--output",
+        "examples/strategies/after/answers-report.json",
+        "--markdown",
+        "examples/strategies/after/answers-report.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 8027,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "sources",
+        "examples/strategies/after/productive-ui-answers.json",
+        "examples/strategies/after/scope-answers.json",
+        "examples/strategies/after/recall-answers.json",
+        "examples/strategies/after/loomlet-answers.json",
+        "--output",
+        "examples/strategies/after/answers-sources.json",
+        "--markdown",
+        "examples/strategies/after/answers-sources.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/cold-start/launch/subtitle-studio-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-subtitle-studio-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/cold-start/launch/subtitle-studio-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/cold-start/launch/fairshare-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-fairshare-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/cold-start/launch/fairshare-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/cold-start/launch/area-studio-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-area-studio-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/cold-start/launch/area-studio-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/cold-start/launch/court-score-answers.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/answers-court-score-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/cold-start/launch/court-score-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "examples/cold-start/launch/subtitle-studio-answers.json",
+        "examples/cold-start/launch/fairshare-answers.json",
+        "examples/cold-start/launch/area-studio-answers.json",
+        "examples/cold-start/launch/court-score-answers.json",
+        "--output",
+        "examples/cold-start/launch/answers-report.json",
+        "--markdown",
+        "examples/cold-start/launch/answers-report.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 7615,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "sources",
+        "examples/cold-start/launch/subtitle-studio-answers.json",
+        "examples/cold-start/launch/fairshare-answers.json",
+        "examples/cold-start/launch/area-studio-answers.json",
+        "examples/cold-start/launch/court-score-answers.json",
+        "--output",
+        "examples/cold-start/launch/answers-sources.json",
+        "--markdown",
+        "examples/cold-start/launch/answers-sources.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/cold-start/launch/court-score-answers-retry.json",
+        "--capture",
+        ".work/joint-iteration/gemini-after-import/court-retry-court-score-answers-retry.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/cold-start/launch/court-score-answers-retry.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "examples/cold-start/launch/court-score-answers-retry.json",
+        "--output",
+        "examples/cold-start/launch/court-retry-report.json",
+        "--markdown",
+        "examples/cold-start/launch/court-retry-report.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 2251,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "sources",
+        "examples/cold-start/launch/court-score-answers-retry.json",
+        "--output",
+        "examples/cold-start/launch/court-retry-sources.json",
+        "--markdown",
+        "examples/cold-start/launch/court-retry-sources.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderr": ""
+    }
+  ]
+}

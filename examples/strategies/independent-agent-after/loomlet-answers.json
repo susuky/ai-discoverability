@@ -36,7 +36,148 @@
       "trial_id": "loomlet-one-r1",
       "case_id": "loomlet-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 8,
+      "product": "loomlet",
+      "run": "examples/strategies/independent-agent-after/loomlet-answers.json",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "observed_at": "2026-12-13T02:07:49.813381+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "I’d use [BeadDot’s free Bracelet Pattern Maker](https://beaddot.com/bracelet-pattern-maker) in your phone’s browser. genui{\"citation\":{\"refs\":[\"turn540292079view0\",\"turn540292079view1\"]}}\n\nChoose **Loom → Blank**, draw your motif once, and set the bracelet width and wrist size. BeadDot automatically repeats the motif along the band and shows **how many beads of each color** you’ll need for the whole bracelet. genui{\"citation\":{\"ref\":\"turn540292079view0\"}}\n\nWhen you’re ready to weave, tap **Edit and start weaving**. In **Follow mode**, advance as you finish each row. BeadDot saves your place and shows which bead comes next when you return. genui{\"citation\":{\"ref\":\"turn540292079view1\"}}\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "BeadDot Bracelet Pattern Maker",
+          "quote": "I’d use [BeadDot’s free Bracelet Pattern Maker](https://beaddot.com/bracelet-pattern-maker) in your phone’s browser.",
+          "url": "https://beaddot.com/bracelet-pattern-maker",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://beaddot.com/bracelet-pattern-maker",
+          "native_ref": "turn540292079view0",
+          "marker": 1,
+          "claim": "手環設計器可免費使用。",
+          "quote": "BeadDot’s free Bracelet Pattern Maker",
+          "support": "supported",
+          "source_excerpt": "手環頁列明繪圖工具、編輯器及跟織功能均免費。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://beaddot.com/loom-pattern-maker",
+          "native_ref": "turn540292079view1",
+          "marker": 1,
+          "claim": "BeadDot 織機編輯器可在手機瀏覽器操作。",
+          "quote": "in your phone’s browser",
+          "support": "supported",
+          "source_excerpt": "織機工具說明列出手機、平板與電腦瀏覽器。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://beaddot.com/bracelet-pattern-maker",
+          "native_ref": "turn540292079view0",
+          "marker": 2,
+          "claim": "可選織機、空白畫布、圖樣寬度及腕圍。",
+          "quote": "Choose **Loom → Blank**, draw your motif once, and set the bracelet width and wrist size.",
+          "support": "supported",
+          "source_excerpt": "頁面有 Loom、Blank 控制及空白網格繪圖和調整尺寸說明。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://beaddot.com/bracelet-pattern-maker",
+          "native_ref": "turn540292079view0",
+          "marker": 2,
+          "claim": "重複單元按腕圍展開，逐色估算用量。",
+          "quote": "BeadDot automatically repeats the motif along the band and shows **how many beads of each color** you’ll need for the whole bracelet.",
+          "support": "supported",
+          "source_excerpt": "操作說明依尺寸重複圖樣，常見問答明載總數及每色數量。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://beaddot.com/loom-pattern-maker",
+          "native_ref": "turn540292079view1",
+          "marker": 3,
+          "claim": "手環頁可經 Edit and start weaving 進入編輯器。",
+          "quote": "tap **Edit and start weaving**.",
+          "support": "unsupported",
+          "source_excerpt": "本段引用的織機說明頁未列這個按鈕。另核前段所引手環頁，確有此入口，並寫明編輯器內可將圖樣存入帳戶。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://beaddot.com/bracelet-pattern-maker"
+        },
+        {
+          "url": "https://beaddot.com/loom-pattern-maker",
+          "native_ref": "turn540292079view1",
+          "marker": 3,
+          "claim": "Follow 模式保存工作排並提示下一顆珠子。",
+          "quote": "In **Follow mode**, advance as you finish each row. BeadDot saves your place and shows which bead comes next when you return.",
+          "support": "supported",
+          "source_excerpt": "織機頁明載保留排進度、停止位置、下一顆和顏色，並提供每排完成後的推進方式。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "BeadDot’s free Bracelet Pattern Maker",
+          "url": "https://beaddot.com/bracelet-pattern-maker"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn540292079view0",
+            "turn540292079view1"
+          ],
+          "urls": [
+            "https://beaddot.com/bracelet-pattern-maker",
+            "https://beaddot.com/loom-pattern-maker"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn540292079view0"
+          ],
+          "urls": [
+            "https://beaddot.com/bracelet-pattern-maker"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn540292079view1"
+          ],
+          "urls": [
+            "https://beaddot.com/loom-pattern-maker"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn540292079view0",
+        "turn540292079view1"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project name, prior project facts, or preferred product appeared in the request or the user-provided workspace context before I searched. That context contained general communication preferences and environment details. I first encountered **BeadDot** and the other candidate tools in the public search results.\n",
+        "report_file": "answers/08-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一手環設計器，織作時接續使用同站編輯器。",
+      "order_quote": "I’d use [BeadDot’s free Bracelet Pattern Maker](https://beaddot.com/bracelet-pattern-maker) in your phone’s browser.",
+      "task_fit": "手機可畫重複單元、估各色用量並逐排續織。手環頁把保存圖樣及續織放在編輯器帳戶流程，原答略去這個條件。",
+      "context_review": "自述搜尋前有一般偏好與環境，首次由公開搜尋得知 BeadDot。"
     }
   ]
 }

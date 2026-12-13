@@ -4,6 +4,8 @@
 
 2026-12-12 15:41 至 15:56 UTC，聯合改版前。[公開 HTTP](before/public.json) · [實際渲染](before/rendered.json) · [操作紀錄](before/journeys.json) · [原頁檢查](before/source-pages.json) · [評測修正](evaluator/) · [新工具首次發布題庫](../cold-start/)
 
+[公開改版後的完整研究](after/README.md)已保存同題後測、四個新工具、13 份獨立代理回答、實際產品交付與來源補查。原四產品後測仍為搜尋 0／20、Gemini 推薦 0／9；GitHub 品牌查詢找到儲存庫。下文保留改版前的觀察與原始策略。
+
 ## 四產品固定前測
 
 | 產品 | 搜尋官方命中與列數 | 未登入 Gemini 確認推薦 | Top 3／Top 5 | 實際推薦或方向 |

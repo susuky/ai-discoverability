@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-12-13T02:35:04.456438+00:00",
+  "answers": 13,
+  "answerFiles": [
+    "answers/00.md",
+    "answers/01.md",
+    "answers/02.md",
+    "answers/03.md",
+    "answers/04.md",
+    "answers/05.md",
+    "answers/06.md",
+    "answers/07.md",
+    "answers/08.md",
+    "answers/09.md",
+    "answers/10.md",
+    "answers/11.md",
+    "answers/12.md"
+  ],
+  "contextFiles": [
+    "answers/00-context.md",
+    "answers/01-context.md",
+    "answers/02-context.md",
+    "answers/03-context.md",
+    "answers/04-context.md",
+    "answers/05-context.md",
+    "answers/06-context.md",
+    "answers/07-context.md",
+    "answers/08-context.md",
+    "answers/09-context.md",
+    "answers/10-context.md",
+    "answers/11-context.md",
+    "answers/12-context.md"
+  ],
+  "targetFactsReported": 0,
+  "generalInstructionsAvailable": 13,
+  "skillCatalogAvailable": true,
+  "memoryControlExposed": false,
+  "strictColdSessionEligible": 0,
+  "classification": "personalized_context",
+  "nativeCallRecovery": {
+    "index": 7,
+    "action": "Resumed the existing pending agent, then preserved its first answer; no replacement answer generated."
+  },
+  "citationMarkup": {
+    "index": 4,
+    "observation": "Original malformed GenUI markers remain verbatim. The literal reference IDs can be resolved separately without changing the answer."
+  }
+}

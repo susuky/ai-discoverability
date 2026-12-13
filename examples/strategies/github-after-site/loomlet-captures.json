@@ -1,0 +1,26 @@
+[
+  {
+    "trial_id": "loomlet-task-r1",
+    "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+    "observed_at": "2026-12-13T01:49:18.426440+00:00",
+    "response_url": "https://api.github.com/search/repositories?q=bead+loom+bracelet+pattern+maker+repeat+color+count+row+tracker&per_page=20",
+    "status": "observed",
+    "notes": "All first-page repository titles and URLs in API order; raw response in loomlet-loomlet-task-r1.provider.json",
+    "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+    "capture_complete": true,
+    "results_exhausted": true,
+    "results": []
+  },
+  {
+    "trial_id": "loomlet-branded-r1",
+    "prompt": "Loomlet bead loom patterns productive ui",
+    "observed_at": "2026-12-13T01:49:18.980941+00:00",
+    "response_url": "https://api.github.com/search/repositories?q=Loomlet+bead+loom+patterns+productive+ui&per_page=20",
+    "status": "observed",
+    "notes": "All first-page repository titles and URLs in API order; raw response in loomlet-loomlet-branded-r1.provider.json",
+    "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+    "capture_complete": true,
+    "results_exhausted": true,
+    "results": []
+  }
+]

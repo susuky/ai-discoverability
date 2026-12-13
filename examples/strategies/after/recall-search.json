@@ -42,13 +42,111 @@
       "trial_id": "recall-task-r1",
       "case_id": "recall-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "offline flashcards CSV import spaced repetition phone no account",
+      "observed_at": "2026-12-13T01:34:02.005Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Loci: Flashcards & Study - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.appsoftomorrow.loci\n\n2. sumi — Flashcards & Spaced Repetition for iPhone & iPad\nhttps://edenroye.github.io/sumi/\n\n3. Memoro: Flashcards & Focus - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.nax.learn\n\n4. Flashcards: Spaced Repetition - Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en&id=com.dashfusion.listflashcards\n\n5. GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub\nhttps://github.com/djpeach/free-flashcards\n\n6. Flashcards: Spaced Study | Pascual Soft\nhttps://www.pascualsoft.com/apps/flashcards/\n\n7. Flashcards: Spaced Repetition - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards\n\n8. GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub\nhttps://github.com/LurieJoe/flashcards-app\n\n9. Flashcards: Free Spaced Repetition Study App | Yuzool\nhttps://www.yuzool.com/flashcards/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Loci: Flashcards & Study - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci"
+        },
+        {
+          "rank": 2,
+          "title": "sumi — Flashcards & Spaced Repetition for iPhone & iPad",
+          "url": "https://edenroye.github.io/sumi/"
+        },
+        {
+          "rank": 3,
+          "title": "Memoro: Flashcards & Focus - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.nax.learn"
+        },
+        {
+          "rank": 4,
+          "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.dashfusion.listflashcards"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+          "url": "https://github.com/djpeach/free-flashcards"
+        },
+        {
+          "rank": 6,
+          "title": "Flashcards: Spaced Study | Pascual Soft",
+          "url": "https://www.pascualsoft.com/apps/flashcards/"
+        },
+        {
+          "rank": 7,
+          "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub",
+          "url": "https://github.com/LurieJoe/flashcards-app"
+        },
+        {
+          "rank": 9,
+          "title": "Flashcards: Free Spaced Repetition Study App | Yuzool",
+          "url": "https://www.yuzool.com/flashcards/"
+        }
+      ]
     },
     {
       "trial_id": "recall-branded-r1",
       "case_id": "recall-branded",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Recall offline flashcards CSV productive ui",
+      "observed_at": "2026-12-13T01:34:02.005Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Recall — Beautiful, fast flashcards that remember for you.\nhttps://lumenlabs.works/recall/\n\n2. Recall: Flashcards & FSRS - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=works.lumenlabs.recall\n\n3. GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub\nhttps://github.com/elijahcroft/flashcards\n\n4. Recall - Flashcards, finally done right\nhttps://www.getrecall.net/\n\n5. GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV …\nhttps://github.com/fellobello/flashcard-study-app\n\n6. Recall/docs/getting-started.md at main · Madlezz/Recall · GitHub\nhttps://github.com/Madlezz/Recall/blob/main/docs/getting-started.md\n\n7. ‎《Recall - Flashcards》App - App Store\nhttps://apps.apple.com/tw/app/recall-flashcards/id6790923710",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Recall — Beautiful, fast flashcards that remember for you.",
+          "url": "https://lumenlabs.works/recall/"
+        },
+        {
+          "rank": 2,
+          "title": "Recall: Flashcards & FSRS - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall"
+        },
+        {
+          "rank": 3,
+          "title": "GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub",
+          "url": "https://github.com/elijahcroft/flashcards"
+        },
+        {
+          "rank": 4,
+          "title": "Recall - Flashcards, finally done right",
+          "url": "https://www.getrecall.net/"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV …",
+          "url": "https://github.com/fellobello/flashcard-study-app"
+        },
+        {
+          "rank": 6,
+          "title": "Recall/docs/getting-started.md at main · Madlezz/Recall · GitHub",
+          "url": "https://github.com/Madlezz/Recall/blob/main/docs/getting-started.md"
+        },
+        {
+          "rank": 7,
+          "title": "‎《Recall - Flashcards》App - App Store",
+          "url": "https://apps.apple.com/tw/app/recall-flashcards/id6790923710"
+        }
+      ]
     }
   ]
 }

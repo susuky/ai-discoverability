@@ -1,0 +1,14 @@
+[
+  {
+    "index": 12,
+    "original": "raw/gemini-12.json",
+    "status": "incomplete_capture",
+    "observedButtons": [
+      "Download code",
+      "Copy code"
+    ],
+    "completedResponseCopyPresent": false,
+    "repair": "Wait for exact accessible name Copy, not Copy code. Preserve original and place a fresh same-prompt answer in a separate run.",
+    "retryRun": "../../cold-start/launch/court-score-answers-retry.json"
+  }
+]

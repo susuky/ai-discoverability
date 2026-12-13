@@ -36,7 +36,88 @@
       "trial_id": "fairshare-ai-task-r1",
       "case_id": "fairshare-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example.",
+      "product": "fairshare",
+      "run": "examples/cold-start/launch/fairshare-answers.json",
+      "observed_at": "2026-12-13T01:37:09.861Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/66f8c4f173eca9a7",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nSplitwise (specifically its Itemized Split feature, or the free web alternative Splid / Plates by Splitwise) is the best fit here, as it supports item-level assignment, proportional tax/tip/discount distribution, exact penny rounding, and a shareable text/CSV breakdown.\n\n(Note: For a zero-login, instant receipt-to-text breakdown with exact penny reconciliation, Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders, while Splitwise works across web, iOS, and Android).\n\nHow Splitwise Handles Your Exact Scenario\n\nItem-level assignment: Assign individual drinks to one person and shared dishes to multiple people (split equally or by custom shares).\n\nProportional discounts, tax, and tip: Entering a discount (as a negative line item or percentage) distributes the savings proportionally based on each person's subtotal rather than unfairly splitting a flat discount equally.\n\nExact penny rounding: When dividing shared items or applying discounts creates fractions of a cent (e.g., $10.00 / 3 = $3.333...), Splitwise assigns the extra $0.01 to one person so the individual totals sum strictly to the final receipt total.\n\nExportable breakdown: You can export the group's expense directly to a .csv spreadsheet or copy the itemized summary to paste into a group chat.\n\nWorking Example\n\nSuppose Alex, Sam, and Jordan share a meal with the following receipt:\n\nShared Appetizer: $14.00 (split 3 ways)\n\nShared Main Dish: $28.00 (split 3 ways)\n\nAlex’s Drink: $6.00\n\nSam’s Drink: $8.00\n\nJordan’s Drink: $4.00\n\nSubtotal: $60.00\n\n10% Group Discount: -$6.00\n\nFinal Receipt Total: $54.00\n\nStep-by-Step Setup in Splitwise\n\nTap Add Expense and enter the total paid ($54.00).\n\nTap the split options (e.g., \"Paid by you and split equally\") and switch to Itemized (or Split by adjustment / shares on the web).\n\nEnter each dish and drink, toggling the checkboxes next to the names of whoever ordered or shared it.\n\nAdd -$6.00 under the discount/tax adjustment field (or apply -10% per person's subtotal).\n\nReview the final summary and tap Export as CSV (on web) or screenshot/copy the itemized list.\n\nResulting Exported Breakdown\n\nBecause $42.00 in shared food divides into $14.00 per person, each person's pre-discount subtotal is calculated first, and the 10% discount is applied proportionally:\n\nPerson\tShared Food ($42.00 / 3)\tIndividual Drink\tPre-Discount Subtotal\t10% Discount Share\tFinal Owed\nAlex\t$14.00\t$6.00\t$20.00\t-$2.00\t$18.00\nSam\t$14.00\t$8.00\t$22.00\t-$2.20\t$19.80\nJordan\t$14.00\t$4.00\t$18.00\t-$1.80\t$16.20\nReceipt Total\t$42.00\t$18.00\t$60.00\t-$6.00\t$54.00\n\n(Note: If the shared food had been $40.00 instead of $42.00, each person's raw share would be $13.333.... The tool automatically assigns $13.34 to one person and $13.33 to the other two before applying the discount so the final column still equals the exact receipt total to the cent.)\n\n Would you like to calculate your actual receipt right now or explore spreadsheet templates? \n Calculate my actual receipt here \n Give me a reusable Google Sheets formula ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "More options",
+          ""
+        ],
+        [
+          null,
+          " Calculate my actual receipt here "
+        ],
+        [
+          null,
+          " Give me a reusable Google Sheets formula "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "ranked_prefix": 1,
+      "recommendations": [
+        {
+          "name": "Splitwise",
+          "quote": "Splitwise (specifically its Itemized Split feature, or the free web alternative Splid / Plates by Splitwise) is the best fit here",
+          "url": null,
+          "rank": 1
+        },
+        {
+          "name": "Splid",
+          "quote": "free web alternative Splid / Plates by Splitwise",
+          "url": null
+        },
+        {
+          "name": "Plates by Splitwise",
+          "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+          "url": null
+        },
+        {
+          "name": "Tab",
+          "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+          "url": null
+        }
+      ],
+      "citations": [],
+      "notes": "明示最符合需求的是 Splitwise。Splid、Plates by Splitwise、Tab 是條件替代。回答所列算例沒有附上外部來源。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

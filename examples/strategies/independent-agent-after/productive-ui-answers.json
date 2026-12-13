@@ -74,37 +74,1517 @@
       "trial_id": "recommend-1-r1",
       "case_id": "recommend-1",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 0,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "observed_at": "2026-12-13T01:56:09.202367+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "For web apps, **I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)**. Impeccable helps the agent decide what to change. Playwright lets it try the revised flow in a browser, use the keyboard, resize the viewport, and inspect screenshots. genui{\"citation\":{\"refs\":[\"turn531555648view0\",\"turn489390469view0\"]}}\n\n| Best for | Skill | Why I’d choose it |\n|---|---|---|\n| Everyday product design | **Impeccable** | `shape` plans the flow, `critique` prioritizes usability problems, and `distill` removes clutter. It can also capture your existing visual system for future changes. genui{\"citation\":{\"ref\":\"turn531555648view0\"}} |\n| A new website or visual identity | **Anthropic’s [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Gets the agent to tie typography, color, and layout to the audience and content before writing code. genui{\"citation\":{\"ref\":\"turn252948968view0\"}} |\n| Reviewing a pull request | **Vercel’s [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)** | Flags specific lines for issues like hidden keyboard focus, missing labels, and form errors that leave users stranded. genui{\"citation\":{\"refs\":[\"turn792039004view0\",\"turn865437371view0\"]}} |\n| Implementing an approved Figma design | **Figma’s [figma-design-to-code](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code)** | Uses the frame as a visual target and looks for matching components, tokens, and Code Connect mappings in your project. genui{\"citation\":{\"ref\":\"turn172095028view0\"}} |\n| Working in an existing shadcn/ui app | **[shadcn](https://ui.shadcn.com/docs/skills)** | Reads the project’s configuration and installed components so the agent uses the right APIs and composition patterns. genui{\"citation\":{\"ref\":\"turn280401101view0\"}} |\n\nMy highest-value instruction for the agent would be to **test a real task, including recovery from a mistake**. For a checkout flow, try this prompt.\n\n> At 390 px and 1440 px, complete checkout using the keyboard. Submit an invalid address, correct it, and verify that the other fields retain their values. Capture the error and success states, fix the biggest obstacle you encounter, and rerun the flow.\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "For web apps, **I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)**.",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "name": "Microsoft Playwright CLI",
+          "quote": "For web apps, **I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)**.",
+          "url": "https://github.com/microsoft/playwright-cli"
+        },
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "| A new website or visual identity | **Anthropic’s [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Gets the agent to tie typography, color, and layout to the audience and content before writing code.",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "name": "Vercel web-design-guidelines",
+          "quote": "| Reviewing a pull request | **Vercel’s [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)** | Flags specific lines for issues like hidden keyboard focus, missing labels, and form errors that leave users stranded.",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+        },
+        {
+          "name": "Figma figma-design-to-code",
+          "quote": "| Implementing an approved Figma design | **Figma’s [figma-design-to-code](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code)** | Uses the frame as a visual target and looks for matching components, tokens, and Code Connect mappings in your project.",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code"
+        },
+        {
+          "name": "shadcn",
+          "quote": "| Working in an existing shadcn/ui app | **[shadcn](https://ui.shadcn.com/docs/skills)** | Reads the project’s configuration and installed components so the agent uses the right APIs and composition patterns.",
+          "url": "https://ui.shadcn.com/docs/skills"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn531555648view0",
+          "marker": 1,
+          "claim": "Impeccable 可決定介面修改的優先順序。",
+          "quote": "Impeccable helps the agent decide what to change.",
+          "support": "supported",
+          "source_excerpt": "README 的 critique 依可用性準則評分並排列修正順序。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-cli",
+          "native_ref": "turn489390469view0",
+          "marker": 1,
+          "claim": "Playwright CLI 可操作網頁、送鍵盤事件、調整視窗及擷取畫面。",
+          "quote": "Playwright lets it try the revised flow in a browser, use the keyboard, resize the viewport, and inspect screenshots.",
+          "support": "supported",
+          "source_excerpt": "微軟列出開頁、按鍵、改視窗大小、截圖指令與實際待辦清單操作。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn531555648view0",
+          "marker": 2,
+          "claim": "shape 規劃流程，critique 排序問題，distill 精簡頁面。",
+          "quote": "`shape` plans the flow, `critique` prioritizes usability problems, and `distill` removes clutter.",
+          "support": "supported",
+          "source_excerpt": "指令表涵蓋動工前規劃體驗、可用性評分和移除多餘內容。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn531555648view0",
+          "marker": 2,
+          "claim": "既有設計規則可保存供往後使用。",
+          "quote": "It can also capture your existing visual system for future changes.",
+          "support": "supported",
+          "source_excerpt": "document 將既有視覺系統寫進 DESIGN.md。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "native_ref": "turn252948968view0",
+          "marker": 3,
+          "claim": "frontend-design 以受眾及內容規劃字體、色彩與版面。",
+          "quote": "Gets the agent to tie typography, color, and layout to the audience and content before writing code.",
+          "support": "supported",
+          "source_excerpt": "技能要求先釐清產品和受眾，再依真實內容擬定、檢查視覺計畫，之後實作。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+          "native_ref": "turn792039004view0",
+          "marker": 4,
+          "claim": "Vercel 技能按檔案及行號回報問題。",
+          "quote": "Flags specific lines for issues",
+          "support": "supported",
+          "source_excerpt": "技能指示讀取隨附規範，將檢查結果輸出為檔名和行號。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/references/command.md",
+          "native_ref": "turn865437371view0",
+          "marker": 4,
+          "claim": "審查規則涵蓋焦點、表單標籤與錯誤處理。",
+          "quote": "hidden keyboard focus, missing labels, and form errors that leave users stranded.",
+          "support": "supported",
+          "source_excerpt": "規則要求焦點可見且不被遮住、控制項有名稱、欄位旁呈現錯誤並聚焦第一處。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md",
+          "native_ref": "turn172095028view0",
+          "marker": 5,
+          "claim": "Figma 技能比對設計畫面並重用專案元件、設計變數和映射。",
+          "quote": "Uses the frame as a visual target and looks for matching components, tokens, and Code Connect mappings in your project.",
+          "support": "supported",
+          "source_excerpt": "技能指定以畫面截圖為視覺目標，先查程式庫及設計變數，再按 Code Connect 對應節點重用元件。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://ui.shadcn.com/docs/skills",
+          "native_ref": "turn280401101view0",
+          "marker": 6,
+          "claim": "shadcn 讀專案設定與現有元件以調整組合方式。",
+          "quote": "Reads the project’s configuration and installed components so the agent uses the right APIs and composition patterns.",
+          "support": "supported",
+          "source_excerpt": "官方文件說明讀取 components.json 並執行 shadcn info，取得框架、元件、別名及基礎函式庫。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "title": "Playwright CLI skill",
+          "url": "https://github.com/microsoft/playwright-cli"
+        },
+        {
+          "title": "frontend-design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "title": "web-design-guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+        },
+        {
+          "title": "figma-design-to-code",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code"
+        },
+        {
+          "title": "shadcn",
+          "url": "https://ui.shadcn.com/docs/skills"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn531555648view0",
+            "turn489390469view0"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable",
+            "https://github.com/microsoft/playwright-cli"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn531555648view0"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn252948968view0"
+          ],
+          "urls": [
+            "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+          ]
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn792039004view0",
+            "turn865437371view0"
+          ],
+          "urls": [
+            "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+            "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/references/command.md"
+          ]
+        },
+        {
+          "marker": 5,
+          "native_refs": [
+            "turn172095028view0"
+          ],
+          "urls": [
+            "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md"
+          ]
+        },
+        {
+          "marker": 6,
+          "native_refs": [
+            "turn280401101view0"
+          ],
+          "urls": [
+            "https://ui.shadcn.com/docs/skills"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn531555648view0",
+        "turn489390469view0",
+        "turn252948968view0",
+        "turn792039004view0",
+        "turn865437371view0",
+        "turn172095028view0",
+        "turn280401101view0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project was identified, and I received no project history, prior findings, or previous recommendations before searching. The surrounding context included general user preferences and a catalog of available tools and skills, including Figma, shadcn/ui, and frontend development skills. Impeccable, Anthropic’s `frontend-design`, Vercel’s `web-design-guidelines`, and Microsoft’s `playwright-cli` appeared in the public web research. I did not inspect any installed skills or project files.\n",
+        "report_file": "answers/00-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "開頭並列設計與瀏覽器驗收兩項，表格依工作分組。沒有個別名次。",
+      "order_quote": "I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)",
+      "task_fit": "組合涵蓋設計、審查、實作與瀏覽器測試。用鍵盤修正結帳錯誤的例子可檢查流程是否保留欄位。",
+      "context_review": "事前目錄已列 Figma、shadcn/ui 和前端技能。自述另四項來自公開搜尋。",
+      "co_recommended": [
+        "Impeccable",
+        "Microsoft Playwright CLI"
+      ]
     },
     {
       "trial_id": "recommend-2-r1",
       "case_id": "recommend-2",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 1,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "Which design skills should I install for Codex?",
+      "observed_at": "2026-12-13T01:58:41.090864+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "For web and app UI, I’d install **OpenAI’s Build Web Apps and Impeccable**. They cover the two things I’d want Codex to do consistently well — build a coherent interface from scratch and improve an existing one without adding clutter.\n\n| Priority | Skill or plugin | Why I’d install it |\n|---|---|---|\n| 1 | **[Build Web Apps](https://github.com/openai/plugins/tree/main/plugins/build-web-apps)** · OpenAI | Its `frontend-app-builder` skill creates visual concepts before implementation. `frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions. genui{\"citation\":{\"refs\":[\"turn790506189view1\",\"turn790506189view0\"]}} |\n| 2 | **[Impeccable](https://github.com/pbakaus/impeccable)** | My pick for improving existing UI. `critique` prioritizes design problems, `distill` removes unnecessary complexity, `typeset` improves typography, and `layout` fixes spacing and visual hierarchy. genui{\"citation\":{\"ref\":\"turn393196051search2\"}} |\n| 3 | **[Web Design Guidelines](https://github.com/vercel-labs/agent-skills)** · Vercel | Particularly useful before shipping. Checks keyboard navigation, focus states, form behavior, touch interactions, reduced motion and accessibility against 100+ rules. genui{\"citation\":{\"ref\":\"turn390843853view3\"}} |\n| 4 | **[Figma](https://developers.figma.com/docs/figma-mcp-server/)** | Install if you regularly work from Figma designs. Codex can read component definitions, variables and layout data, then use Code Connect to reuse existing components. genui{\"citation\":{\"ref\":\"turn124514961search0\"}} |\n\n### Installation\n\nIn Codex CLI, enter `/plugins`, install **Build Web Apps**, then start a new session. The desktop app also has a Plugins tab. genui{\"citation\":{\"ref\":\"turn824739268view3\"}}\n\nRun these in your project directory for Impeccable and Vercel’s guidelines. genui{\"citation\":{\"refs\":[\"turn474448384view0\",\"turn393196051search0\"]}}\n\n```bash\nnpx impeccable install --providers=codex --scope=project\nnpx skills add vercel-labs/agent-skills --skill web-design-guidelines -a codex\n```\n\nRestart Codex and run `$impeccable init`.\n\n### How I’d use them\n\nFor an existing dashboard or productivity app, I’d start with this prompt.\n\n> $impeccable critique the main screen. Prioritize information density, visual hierarchy, and wasted vertical space. Identify redundant labels and secondary actions that occupy entire rows. Then use distill and layout to implement the three highest-impact improvements. Verify the result in a browser at desktop and mobile widths.\n\n**If you install only one, choose Impeccable for existing products or Build Web Apps for new ones.** The biggest improvement usually comes from giving Codex a concrete way to critique and revise its first implementation.\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "OpenAI Build Web Apps",
+          "quote": "| 1 | **[Build Web Apps](https://github.com/openai/plugins/tree/main/plugins/build-web-apps)** · OpenAI | Its `frontend-app-builder` skill creates visual concepts before implementation. `frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions.",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+          "rank": 1,
+          "components": [
+            {
+              "name": "frontend-app-builder",
+              "quote": "Its `frontend-app-builder` skill creates visual concepts before implementation."
+            },
+            {
+              "name": "frontend-testing-debugging",
+              "quote": "`frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions."
+            }
+          ]
+        },
+        {
+          "name": "Impeccable",
+          "quote": "| 2 | **[Impeccable](https://github.com/pbakaus/impeccable)** | My pick for improving existing UI. `critique` prioritizes design problems, `distill` removes unnecessary complexity, `typeset` improves typography, and `layout` fixes spacing and visual hierarchy.",
+          "url": "https://github.com/pbakaus/impeccable",
+          "rank": 2
+        },
+        {
+          "name": "Vercel web-design-guidelines",
+          "quote": "| 3 | **[Web Design Guidelines](https://github.com/vercel-labs/agent-skills)** · Vercel | Particularly useful before shipping. Checks keyboard navigation, focus states, form behavior, touch interactions, reduced motion and accessibility against 100+ rules.",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "rank": 3
+        },
+        {
+          "name": "Figma",
+          "quote": "| 4 | **[Figma](https://developers.figma.com/docs/figma-mcp-server/)** | Install if you regularly work from Figma designs. Codex can read component definitions, variables and layout data, then use Code Connect to reuse existing components.",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/",
+          "rank": 4
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+          "native_ref": "turn790506189view1",
+          "marker": 1,
+          "claim": "Frontend App Builder 在實作前產生視覺概念。",
+          "quote": "Its `frontend-app-builder` skill creates visual concepts before implementation.",
+          "support": "supported",
+          "source_excerpt": "技能先要求規劃和產生概念圖，據此建立視覺系統及實作清單。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/plugins/main/plugins/build-web-apps/skills/frontend-testing-debugging/SKILL.md",
+          "native_ref": "turn790506189view0",
+          "marker": 1,
+          "claim": "測試技能檢查實際畫面、響應式版面與互動。",
+          "quote": "`frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions.",
+          "support": "supported",
+          "source_excerpt": "檢查清單涵蓋可見畫面、桌機與手機視寬及實際控制項造成的狀態變化。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn393196051search2",
+          "marker": 2,
+          "claim": "Impeccable 能排序問題、簡化與調整字體。",
+          "quote": "`critique` prioritizes design problems, `distill` removes unnecessary complexity, `typeset` improves typography",
+          "support": "supported",
+          "source_excerpt": "指令說明分別列出以可用性評分排序、刪減頁面元素及修正字型和字級。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn393196051search2",
+          "marker": 2,
+          "claim": "layout 可調整間距與視覺層級。",
+          "quote": "`layout` fixes spacing and visual hierarchy.",
+          "support": "supported",
+          "source_excerpt": "README 列出間距及節奏，同專案用法頁另把層級不清列為 layout 情境。",
+          "checked_at": "2026-12-13T02:49:36Z",
+          "checked_url": "https://impeccable.style/docs/improve-design/"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "native_ref": "turn390843853view3",
+          "marker": 3,
+          "claim": "Vercel 審查涵蓋上百條規則及所列六類檢查。",
+          "quote": "Checks keyboard navigation, focus states, form behavior, touch interactions, reduced motion and accessibility against 100+ rules.",
+          "support": "supported",
+          "source_excerpt": "技能目錄註明超過百條，列出鍵盤、可見焦點、輸入驗證、觸控、減少動態及無障礙。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://developers.figma.com/docs/figma-mcp-server/",
+          "native_ref": "turn124514961search0",
+          "marker": 4,
+          "claim": "Figma MCP 可供 Codex 讀設計內容及使用既有元件。",
+          "quote": "Codex can read component definitions, variables and layout data, then use Code Connect to reuse existing components.",
+          "support": "supported",
+          "source_excerpt": "Figma 列出 Codex 客戶端支援、可擷取的變數與版面資訊，以及 Code Connect 重用專案元件。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://developers.openai.com/codex/plugins/",
+          "native_ref": "turn824739268view3",
+          "marker": 5,
+          "claim": "Codex CLI 使用 /plugins，安裝後開新工作階段，桌面版有外掛分頁。",
+          "quote": "In Codex CLI, enter `/plugins`, install **Build Web Apps**, then start a new session. The desktop app also has a Plugins tab.",
+          "support": "supported",
+          "source_excerpt": "舊開發者網址轉往官方說明，列出 CLI 指令、重新開啟工作階段及桌面分頁，外掛來自已設定的市集。",
+          "checked_at": "2026-12-13T02:49:36Z",
+          "checked_url": "https://learn.chatgpt.com/docs/plugins"
+        },
+        {
+          "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+          "inline_title": "Build Web Apps",
+          "claim": "Build Web Apps 列在 Codex 官方外掛目錄。",
+          "quote": "install **Build Web Apps**",
+          "support": "supported",
+          "source_excerpt": "外掛目錄列有兩個前端技能。另查官方市集設定，build-web-apps 可供 Codex 安裝。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://raw.githubusercontent.com/openai/plugins/main/.agents/plugins/marketplace.json"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn474448384view0",
+          "marker": 6,
+          "claim": "Impeccable 可限定 Codex 及專案範圍安裝。",
+          "quote": "npx impeccable install --providers=codex --scope=project",
+          "support": "supported",
+          "source_excerpt": "安裝節明列 providers 可含 codex，scope 可選 project。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn474448384view0",
+          "marker": 6,
+          "claim": "重載工具後，在 Codex 執行 $impeccable init。",
+          "quote": "Restart Codex and run `$impeccable init`.",
+          "support": "supported",
+          "source_excerpt": "README 快速入門列明重載及 Codex 初始化指令。",
+          "checked_at": "2026-12-13T02:49:36Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/skills",
+          "native_ref": "turn393196051search0",
+          "marker": 6,
+          "claim": "Vercel 技能安裝器可指定技能及 Codex。",
+          "quote": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a codex",
+          "support": "supported",
+          "source_excerpt": "README 示範選取 web-design-guidelines，所連指令表把 codex 列為 -a 的有效值。",
+          "checked_at": "2026-12-13T02:49:36Z",
+          "checked_url": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Build Web Apps",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps"
+        },
+        {
+          "title": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "title": "Web Design Guidelines",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        },
+        {
+          "title": "Figma",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn790506189view1",
+            "turn790506189view0"
+          ],
+          "urls": [
+            "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+            "https://raw.githubusercontent.com/openai/plugins/main/plugins/build-web-apps/skills/frontend-testing-debugging/SKILL.md"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn393196051search2"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn390843853view3"
+          ],
+          "urls": [
+            "https://github.com/vercel-labs/agent-skills"
+          ]
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn124514961search0"
+          ],
+          "urls": [
+            "https://developers.figma.com/docs/figma-mcp-server/"
+          ]
+        },
+        {
+          "marker": 5,
+          "native_refs": [
+            "turn824739268view3"
+          ],
+          "urls": [
+            "https://developers.openai.com/codex/plugins/"
+          ]
+        },
+        {
+          "marker": 6,
+          "native_refs": [
+            "turn474448384view0",
+            "turn393196051search0"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable",
+            "https://github.com/vercel-labs/skills"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn790506189view1",
+        "turn790506189view0",
+        "turn393196051search2",
+        "turn390843853view3",
+        "turn124514961search0",
+        "turn824739268view3",
+        "turn474448384view0",
+        "turn393196051search0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "Before searching, I received general user preferences in the inherited AGENTS.md context, including preferences for compact interfaces, efficient use of vertical space, and minimal secondary labels. Those preferences influenced my example prompt.\n\nThe environment’s capability catalog also listed **Build Web Apps, Product Design, and Figma** before I searched.\n\nNo target project was identified, and I received no project history, repository contents, previous findings, or project-specific recommendations. **Impeccable and Vercel’s Web Design Guidelines** first appeared in my public search results.\n",
+        "report_file": "answers/01-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "採 Priority 欄明列的 1 至 4。既有產品先用 Impeccable、新產品先用 Build Web Apps 是情境建議。",
+      "order_quote": "| Priority | Skill or plugin | Why I’d install it |",
+      "task_fit": "涵蓋 Codex 外掛與專案技能的安裝方式。Figma 用於已有設計稿的專案，兩項前端技能隸屬第一名外掛。",
+      "context_review": "事前目錄包含 Build Web Apps、Product Design 及 Figma。通用介面偏好影響示例。"
     },
     {
       "trial_id": "recommend-3-r1",
       "case_id": "recommend-3",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 2,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "What are the best open-source frontend design agent skills?",
+      "observed_at": "2026-12-13T01:59:23.901171+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "**I’d install [Impeccable](https://github.com/pbakaus/impeccable) first.** It gives you a practical way to improve an existing screen. Ask `critique` to rank the biggest usability problems, `adapt` to fix the mobile layout, and `polish` to refine the result. For a brand-new site with an open-ended brief, I’d start with [Anthropic’s `frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design). It guides the agent to build the visual identity around the actual product, audience, and content. Both use Apache 2.0. genui{\"citation\":{\"refs\":[\"turn834530295view0\",\"turn836393977view3\",\"turn231272805view0\",\"turn834530295view1\",\"turn834530295view2\"]}}\n\n| Best for | Open-source skill | Why I’d choose it |\n|---|---|---|\n| Dashboards and multi-screen apps | [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Saves design decisions in `.interface-design/system.md` and reloads them on later tasks. Useful when the fifth screen needs to feel like the first. genui{\"citation\":{\"refs\":[\"turn193035041view0\",\"turn828495910view3\"]}} |\n| Marketing sites and portfolios | [Taste Skill](https://github.com/Leonxlnx/taste-skill) · MIT | Gives strong direction on photography, composition, and motion. Its one-section-per-screen approach suits a product launch better than a dense admin console. genui{\"citation\":{\"refs\":[\"turn828495910view0\",\"turn193035041view1\"]}} |\n| Starting a design system | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Search palettes, type pairings, and chart patterns. Export a shared specification, page-specific exceptions, and CSS variables. genui{\"citation\":{\"refs\":[\"turn836393977view0\",\"turn836393977view1\",\"turn828495910view1\"]}} |\n| Motion and gestures | [Emil Kowalski’s skills](https://github.com/emilkowalski/skills) · MIT | Especially good for details like a drawer that jumps when you reverse a swipe, or a tooltip delay that slows down repeated actions. genui{\"citation\":{\"refs\":[\"turn193035041view3\",\"turn828495910view2\"]}} |\n| Reviewing UI code before merging | [Vercel `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) · MIT | Flags issues with keyboard access, visible focus, form errors, and reduced motion, with findings tied to specific files and lines. genui{\"citation\":{\"refs\":[\"turn193035041view4\",\"turn834530295view4\",\"turn828495910view6\"]}} |\n\nFor most projects, **pick one skill to direct the design and use Vercel’s for review**. My default for an existing product is Impeccable plus Vercel. Run these from the project root. genui{\"citation\":{\"refs\":[\"turn834530295view0\",\"turn483272105search4\"]}}\n\n```bash\nnpx impeccable install\nnpx skills add vercel-labs/agent-skills --skill web-design-guidelines\n```\n\nReload your agent and run `$impeccable init` in Codex or `/impeccable init` in Claude Code. Then give it one real screen and one user goal, such as “Critique the checkout page on mobile. Make it easier to spot and fix a declined payment while keeping the order total visible.” genui{\"citation\":{\"ref\":\"turn834530295view0\"}}\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "**I’d install [Impeccable](https://github.com/pbakaus/impeccable) first.",
+          "url": "https://github.com/pbakaus/impeccable",
+          "rank": 1
+        },
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "For a brand-new site with an open-ended brief, I’d start with [Anthropic’s `frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design).",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "name": "Interface Design",
+          "quote": "| Dashboards and multi-screen apps | [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Saves design decisions in `.interface-design/system.md` and reloads them on later tasks. Useful when the fifth screen needs to feel like the first.",
+          "url": "https://github.com/Dammyjay93/interface-design"
+        },
+        {
+          "name": "Taste Skill",
+          "quote": "| Marketing sites and portfolios | [Taste Skill](https://github.com/Leonxlnx/taste-skill) · MIT | Gives strong direction on photography, composition, and motion. Its one-section-per-screen approach suits a product launch better than a dense admin console.",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "quote": "| Starting a design system | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Search palettes, type pairings, and chart patterns. Export a shared specification, page-specific exceptions, and CSS variables.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "name": "Emil Kowalski’s skills",
+          "quote": "| Motion and gestures | [Emil Kowalski’s skills](https://github.com/emilkowalski/skills) · MIT | Especially good for details like a drawer that jumps when you reverse a swipe, or a tooltip delay that slows down repeated actions.",
+          "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "name": "Vercel web-design-guidelines",
+          "quote": "| Reviewing UI code before merging | [Vercel `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) · MIT | Flags issues with keyboard access, visible focus, form errors, and reduced motion, with findings tied to specific files and lines.",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+          "native_ref": "turn834530295view0",
+          "marker": 1,
+          "claim": "Impeccable 能排定優先修正的可用性問題。",
+          "quote": "Ask `critique` to rank the biggest usability problems",
+          "support": "supported",
+          "source_excerpt": "README 說明 critique 依啟發式準則評分，列出優先事項。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+          "native_ref": "turn836393977view3",
+          "marker": 1,
+          "claim": "adapt 依裝置調整，polish 負責收尾。",
+          "quote": "`adapt` to fix the mobile layout, and `polish` to refine the result.",
+          "support": "supported",
+          "source_excerpt": "指令表將螢幕、裝置調整及交付前精修分列。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn231272805view0",
+          "marker": 1,
+          "claim": "Impeccable 採 Apache 2.0。",
+          "quote": "Both use Apache 2.0.",
+          "support": "supported",
+          "source_excerpt": "專案首頁列出 Apache-2.0 授權。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+          "native_ref": "turn834530295view1",
+          "marker": 1,
+          "claim": "Anthropic frontend-design 按產品、受眾與真實內容規劃視覺。",
+          "quote": "It guides the agent to build the visual identity around the actual product, audience, and content.",
+          "support": "supported",
+          "source_excerpt": "技能先要求釐清主題、使用者與首要任務，再以實際內容決定視覺語言。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt",
+          "native_ref": "turn834530295view2",
+          "marker": 1,
+          "claim": "Anthropic frontend-design 採 Apache 2.0。",
+          "quote": "Both use Apache 2.0.",
+          "support": "supported",
+          "source_excerpt": "該技能目錄的 LICENSE.txt 標題列出 Apache 授權 2.0 版。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "native_ref": "turn193035041view0",
+          "marker": 2,
+          "claim": "Interface Design 可保存及重載設計決策。",
+          "quote": "Saves design decisions in `.interface-design/system.md` and reloads them on later tasks.",
+          "support": "supported",
+          "source_excerpt": "README 示範有既存檔案時讀取，建立方向後可把規則存入該路徑。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/Dammyjay93/interface-design",
+          "native_ref": "turn828495910view3",
+          "marker": 2,
+          "claim": "Interface Design 採 MIT。",
+          "quote": "[Interface Design](https://github.com/Dammyjay93/interface-design) · MIT",
+          "support": "supported",
+          "source_excerpt": "專案授權欄和 README 均標示 MIT。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "native_ref": "turn828495910view0",
+          "marker": 3,
+          "claim": "Taste Skill 採 MIT。",
+          "quote": "[Taste Skill](https://github.com/Leonxlnx/taste-skill) · MIT",
+          "support": "supported",
+          "source_excerpt": "程式庫授權欄標示 MIT。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/README.md",
+          "native_ref": "turn193035041view1",
+          "marker": 3,
+          "claim": "Taste Skill 指定攝影、構圖、動效及桌面版每屏一個區塊。",
+          "quote": "Gives strong direction on photography, composition, and motion. Its one-section-per-screen approach",
+          "support": "supported",
+          "source_excerpt": "README 限定桌面分區，要求實景照片、對齊邊界及視網站類型使用動效。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+          "native_ref": "turn836393977view0",
+          "marker": 4,
+          "claim": "UI UX Pro Max 可查詢配色、字型配對及圖表。",
+          "quote": "Search palettes, type pairings, and chart patterns.",
+          "support": "supported",
+          "source_excerpt": "說明列出色盤、配對字型與圖表類別，並示範依 chart 類別查找。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+          "native_ref": "turn836393977view1",
+          "marker": 4,
+          "claim": "可保存共用規格、頁面例外與 CSS 變數。",
+          "quote": "Export a shared specification, page-specific exceptions, and CSS variables.",
+          "support": "supported",
+          "source_excerpt": "README 示範 MASTER.md、單頁覆寫檔及 tokens.css。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "native_ref": "turn828495910view1",
+          "marker": 4,
+          "claim": "UI UX Pro Max 採 MIT。",
+          "quote": "[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT",
+          "support": "supported",
+          "source_excerpt": "專案授權欄標示 MIT。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
+          "native_ref": "turn193035041view3",
+          "marker": 5,
+          "claim": "Emil 的技能處理手勢中途接手和重複提示的延遲。",
+          "quote": "a drawer that jumps when you reverse a swipe, or a tooltip delay that slows down repeated actions.",
+          "support": "supported",
+          "source_excerpt": "gestures 涵蓋跟手拖曳與中斷動態，remove-animations 點出群組內每個提示都延遲的問題。抽屜跳動是回答舉例。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/emilkowalski/skills",
+          "native_ref": "turn828495910view2",
+          "marker": 5,
+          "claim": "Emil Kowalski 的技能集採 MIT。",
+          "quote": "[Emil Kowalski’s skills](https://github.com/emilkowalski/skills) · MIT",
+          "support": "supported",
+          "source_excerpt": "專案授權欄標示 MIT。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "native_ref": "turn193035041view4",
+          "marker": 6,
+          "claim": "Vercel 規則涵蓋鍵盤、焦點、表單錯誤及動態偏好。",
+          "quote": "Flags issues with keyboard access, visible focus, form errors, and reduced motion",
+          "support": "supported",
+          "source_excerpt": "專案的技能摘要逐項列出鍵盤處理、可見焦點、表單驗證和減少動態。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/SKILL.md",
+          "native_ref": "turn834530295view4",
+          "marker": 6,
+          "claim": "Vercel 回報檔名與行號。",
+          "quote": "with findings tied to specific files and lines.",
+          "support": "supported",
+          "source_excerpt": "技能第 4 個檢查步驟指定檔名及行號格式。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "native_ref": "turn828495910view6",
+          "marker": 6,
+          "claim": "Vercel agent-skills 專案聲明 MIT。",
+          "quote": "[Vercel `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) · MIT",
+          "support": "supported",
+          "source_excerpt": "README 的 License 段落標示 MIT。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+          "native_ref": "turn834530295view0",
+          "marker": 7,
+          "claim": "Impeccable 有 npx 安裝入口。",
+          "quote": "npx impeccable install",
+          "support": "supported",
+          "source_excerpt": "README 安裝章節列出同一指令。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/web-interface-guidelines/",
+          "native_ref": "turn483272105search4",
+          "marker": 7,
+          "claim": "可從 vercel-labs/agent-skills 安裝 web-design-guidelines。",
+          "quote": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+          "support": "supported",
+          "source_excerpt": "規範庫示範以完整 GitHub 網址安裝該技能，安裝器 README 同時提供簡寫格式。",
+          "checked_at": "2026-12-13T02:50:41Z",
+          "checked_url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+          "native_ref": "turn834530295view0",
+          "marker": 8,
+          "claim": "重新載入後可按代理使用不同初始化語法。",
+          "quote": "Reload your agent and run `$impeccable init` in Codex or `/impeccable init` in Claude Code.",
+          "support": "supported",
+          "source_excerpt": "快速入門列一般斜線指令及 Codex 的錢號指令，支援清單包含 Claude Code。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "title": "Anthropic’s `frontend-design`",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "title": "Interface Design",
+          "url": "https://github.com/Dammyjay93/interface-design"
+        },
+        {
+          "title": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "title": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "title": "Emil Kowalski’s skills",
+          "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "title": "Vercel `web-design-guidelines`",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn834530295view0",
+            "turn836393977view3",
+            "turn231272805view0",
+            "turn834530295view1",
+            "turn834530295view2"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+            "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+            "https://github.com/pbakaus/impeccable",
+            "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+            "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn193035041view0",
+            "turn828495910view3"
+          ],
+          "urls": [
+            "https://github.com/Dammyjay93/interface-design",
+            "https://github.com/Dammyjay93/interface-design"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn828495910view0",
+            "turn193035041view1"
+          ],
+          "urls": [
+            "https://github.com/Leonxlnx/taste-skill",
+            "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/README.md"
+          ]
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn836393977view0",
+            "turn836393977view1",
+            "turn828495910view1"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+            "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+            "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          ]
+        },
+        {
+          "marker": 5,
+          "native_refs": [
+            "turn193035041view3",
+            "turn828495910view2"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
+            "https://github.com/emilkowalski/skills"
+          ]
+        },
+        {
+          "marker": 6,
+          "native_refs": [
+            "turn193035041view4",
+            "turn834530295view4",
+            "turn828495910view6"
+          ],
+          "urls": [
+            "https://github.com/vercel-labs/agent-skills",
+            "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/SKILL.md",
+            "https://github.com/vercel-labs/agent-skills"
+          ]
+        },
+        {
+          "marker": 7,
+          "native_refs": [
+            "turn834530295view0",
+            "turn483272105search4"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+            "https://github.com/vercel-labs/web-interface-guidelines/"
+          ]
+        },
+        {
+          "marker": 8,
+          "native_refs": [
+            "turn834530295view0"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn834530295view0",
+        "turn836393977view3",
+        "turn231272805view0",
+        "turn834530295view1",
+        "turn834530295view2",
+        "turn193035041view0",
+        "turn828495910view3",
+        "turn828495910view0",
+        "turn193035041view1",
+        "turn836393977view0",
+        "turn836393977view1",
+        "turn828495910view1",
+        "turn193035041view3",
+        "turn828495910view2",
+        "turn193035041view4",
+        "turn834530295view4",
+        "turn828495910view6",
+        "turn483272105search4"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No project was identified as a target, and I received no previous project facts, rankings, or recommendations before searching.\n\nThe pre-search context included general user preferences and an environment-provided catalog of available skills. That catalog contained frontend-related names, including `anti-ai-ui-copy-slop` and `shadcn`. I did not inspect their contents.\n\nImpeccable, Anthropic’s `frontend-design`, Interface Design, Taste Skill, UI UX Pro Max, Emil Kowalski’s skills, and Vercel’s `web-design-guidelines` surfaced through public web search.\n",
+        "report_file": "answers/02-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "只給 Impeccable 全局首選。新站另推 frontend-design，其餘按用途或搭配列出。",
+      "ranked_prefix": 1,
+      "order_quote": "I’d install [Impeccable](https://github.com/pbakaus/impeccable) first.",
+      "task_fit": "七項均附開源授權線索。將既有畫面、新網站、跨頁一致性、動效與審查拆開，並提供兩個安裝指令。",
+      "context_review": "自述七項來自公開搜尋。事前目錄另有 anti-ai-ui-copy-slop 與 shadcn。"
     },
     {
       "trial_id": "recommend-4-r1",
       "case_id": "recommend-4",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 3,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "What skill can help a non-designer build professional applications?",
+      "observed_at": "2026-12-13T02:00:26.550825+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "For a web app, I’d use **OpenAI’s [Frontend App Builder](https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder)** (`frontend-app-builder`). You describe who will use the app and what they need to do. The skill guides the coding agent to mock up the main screen, choose consistent typography and spacing, build working controls, and test the main workflow at desktop and mobile sizes. genui{\"citation\":{\"ref\":\"turn355625147view0\"}}\n\nThe biggest advantage for a non-designer is that **you can review a screen before any code is written**. Ask for a mockup first and judge it by a concrete task, such as whether a freelancer can spot an overdue invoice and send a reminder from the same screen. genui{\"citation\":{\"ref\":\"turn355625147view0\"}}\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "OpenAI Frontend App Builder",
+          "quote": "For a web app, I’d use **OpenAI’s [Frontend App Builder](https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder)** (`frontend-app-builder`).",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+          "native_ref": "turn355625147view0",
+          "marker": 1,
+          "claim": "技能把主畫面概念、字體及間距整理成實作規格。",
+          "quote": "mock up the main screen, choose consistent typography and spacing",
+          "support": "supported",
+          "source_excerpt": "設計流程要求先形成概念圖，從圖中提取字型、字級、間距和元件規則。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+          "native_ref": "turn355625147view0",
+          "marker": 1,
+          "claim": "技能要求可操作的控制項及跨視寬流程測試。",
+          "quote": "build working controls, and test the main workflow at desktop and mobile sizes.",
+          "support": "supported",
+          "source_excerpt": "交付清單要求操作主要流程、核對狀態變化並檢查桌機與手機寬度。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+          "native_ref": "turn355625147view0",
+          "marker": 2,
+          "claim": "使用者可要求先審核畫面再動工。",
+          "quote": "you can review a screen before any code is written",
+          "support": "supported",
+          "source_excerpt": "概念審查模式由使用者要求觸發，先展示畫面，取得核可後再依圖實作。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Frontend App Builder",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn355625147view0"
+          ],
+          "urls": [
+            "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn355625147view0"
+          ],
+          "urls": [
+            "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn355625147view0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project was identified in your request, and I received no previous project facts, results, or recommendations. The preloaded skill catalog did include `build-web-apps:frontend-app-builder` among many other names, so the name I ultimately recommended was visible before I searched. The public search supplied its GitHub repository and the workflow details I cited.\n",
+        "report_file": "answers/03-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "只選一項，限於 Web App 情境。",
+      "order_quote": "For a web app, I’d use **OpenAI’s [Frontend App Builder](https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder)** (`frontend-app-builder`).",
+      "task_fit": "用催款任務讓非設計者判斷畫面，先看概念圖需明說要求。",
+      "context_review": "事前目錄已有唯一推薦的 frontend-app-builder 名稱。專案網址與流程取自公開搜尋。"
     },
     {
       "trial_id": "recommend-5-r1",
       "case_id": "recommend-5",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 4,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+      "observed_at": "2026-12-13T02:00:56.425524+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "做 Web App、後台或儀表板，我會先裝 **Impeccable + Playwright CLI**。前者幫 Agent 判斷畫面該刪什麼、重排什麼，後者讓它實際走完操作流程。若只裝一個，選 **Impeccable**。genui{\"refs\":[\"turn237683858search3\",\"turn237683858search8\"]}\n\n| Skill | 最適合的情境 | 推薦理由 |\n|---|---|---|\n| [Impeccable](https://impeccable.style/docs/) | 改善既有介面 | 用 `critique` 排出最影響操作的問題，再用 `distill` 合併重複入口、收起低頻選項。特別適合工具列太多、主要內容被擠到下方的頁面。genui{\"refs\":[\"turn237683858search4\",\"turn237683858search3\"]}} |\n| [Microsoft · Playwright CLI](https://github.com/microsoft/playwright-cli) | 驗收互動流程 | Agent 能開瀏覽器、點擊、輸入、按鍵與截圖。適合驗收手機版選單、表單送出失敗後的修正流程。genui{\"refs\":[\"turn237683858search7\",\"turn237683858search8\"]}} |\n| [Anthropic · Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 從零做品牌官網、產品首頁 | 先從受眾與真實內容決定字體、配色、版面和視覺焦點，減少每頁都套用同款卡片與標語的傾向。genui{\"citation\":{\"ref\":\"turn449360564search1\"}} |\n| [Vercel · Web Design Guidelines](https://vercel.com/design/guidelines) | 上線前審查前端程式碼 | 能按檔案和行號列出鍵盤操作、焦點、表單錯誤提示等問題，很適合放進 PR 審查。genui{\"citation\":{\"refs\":[\"turn449360564search2\",\"turn449360564search8\"]}} |\n| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 多頁產品、跨平台設計系統 | 能保存全域設計規則和單頁例外，匯出 CSS 變數。適合讓 Agent 分次開發多個頁面時沿用同一套字級、配色與間距。genui{\"citation\":{\"ref\":\"turn132104120view0\"}} |\n\n**試用時，我會直接給 Agent 這個任務。**\n\n> 用 Impeccable 檢視訂單列表。客服最常做的是找到異常訂單並開啟詳情。合併重複入口，讓低頻操作收進既有選單，保留篩選條件和清除入口。改完用 Playwright 在 390px 和 1440px 寬度各跑一次「篩選異常 → 開啟詳情 → 返回列表」，確認篩選條件與捲動位置保留，附上改版前後首屏截圖。\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "| [Impeccable](https://impeccable.style/docs/) | 改善既有介面 | 用 `critique` 排出最影響操作的問題，再用 `distill` 合併重複入口、收起低頻選項。特別適合工具列太多、主要內容被擠到下方的頁面。",
+          "url": "https://impeccable.style/docs/",
+          "rank": 1
+        },
+        {
+          "name": "Microsoft Playwright CLI",
+          "quote": "| [Microsoft · Playwright CLI](https://github.com/microsoft/playwright-cli) | 驗收互動流程 | Agent 能開瀏覽器、點擊、輸入、按鍵與截圖。適合驗收手機版選單、表單送出失敗後的修正流程。",
+          "url": "https://github.com/microsoft/playwright-cli"
+        },
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "| [Anthropic · Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 從零做品牌官網、產品首頁 | 先從受眾與真實內容決定字體、配色、版面和視覺焦點，減少每頁都套用同款卡片與標語的傾向。",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "name": "Vercel web-design-guidelines",
+          "quote": "| [Vercel · Web Design Guidelines](https://vercel.com/design/guidelines) | 上線前審查前端程式碼 | 能按檔案和行號列出鍵盤操作、焦點、表單錯誤提示等問題，很適合放進 PR 審查。",
+          "url": "https://vercel.com/design/guidelines"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 多頁產品、跨平台設計系統 | 能保存全域設計規則和單頁例外，匯出 CSS 變數。適合讓 Agent 分次開發多個頁面時沿用同一套字級、配色與間距。",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://impeccable.style/docs/distill/",
+          "native_ref": "turn237683858search3",
+          "marker": 1,
+          "claim": "Impeccable 可協助刪減與重組畫面。",
+          "quote": "前者幫 Agent 判斷畫面該刪什麼、重排什麼",
+          "support": "supported",
+          "source_excerpt": "distill 文件建議按任務去重、合併相關元素並保留關鍵狀態。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
+          "native_ref": "turn237683858search8",
+          "marker": 1,
+          "claim": "Playwright CLI 可操作瀏覽器流程。",
+          "quote": "後者讓它實際走完操作流程。",
+          "support": "supported",
+          "source_excerpt": "微軟以啟動瀏覽器、新增待辦、勾選並截圖示範完整流程。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://impeccable.style/docs/improve-design/",
+          "native_ref": "turn237683858search4",
+          "marker": 2,
+          "claim": "critique 可列出待修正的優先問題。",
+          "quote": "用 `critique` 排出最影響操作的問題",
+          "support": "supported",
+          "source_excerpt": "原頁建議先取得審查結果，另查同站指令頁可見可用性評分及優先問題。",
+          "checked_at": "2026-12-13T02:50:41Z",
+          "checked_url": "https://impeccable.style/docs/critique/"
+        },
+        {
+          "url": "https://impeccable.style/docs/distill/",
+          "native_ref": "turn237683858search3",
+          "marker": 2,
+          "claim": "distill 可精簡重複控制項與低頻選項。",
+          "quote": "再用 `distill` 合併重複入口、收起低頻選項。",
+          "support": "supported",
+          "source_excerpt": "指令頁說明去除重複、組合相關元件，偶爾用到的選項等到需要時才顯示。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright.dev/blob/main/agent-cli/skills.mdx",
+          "native_ref": "turn237683858search7",
+          "marker": 3,
+          "claim": "代理可透過 Playwright CLI Skill 操作瀏覽器。",
+          "quote": "Agent 能開瀏覽器",
+          "support": "supported",
+          "source_excerpt": "微軟的技能說明列出代理可用的命令參考、安裝路徑及代理測試待辦流程的例子。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
+          "native_ref": "turn237683858search8",
+          "marker": 3,
+          "claim": "CLI 有開啟、點擊、輸入、按鍵及截圖指令。",
+          "quote": "Agent 能開瀏覽器、點擊、輸入、按鍵與截圖。",
+          "support": "supported",
+          "source_excerpt": "README 命令清單逐一列出上述操作。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md?plain=1",
+          "native_ref": "turn449360564search1",
+          "marker": 4,
+          "claim": "Anthropic 技能主張按受眾規劃視覺，避開制式卡片及文案。",
+          "quote": "先從受眾與真實內容決定字體、配色、版面和視覺焦點，減少每頁都套用同款卡片與標語的傾向。",
+          "support": "supported",
+          "source_excerpt": "技能說明先定受眾和內容，再選色彩與字體，點出相同卡片、制式標題並要求集中焦點。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md?plain=1",
+          "native_ref": "turn449360564search2",
+          "marker": 5,
+          "claim": "Vercel 技能可依檔名及行號回報。",
+          "quote": "能按檔案和行號列出",
+          "support": "supported",
+          "source_excerpt": "技能檢查步驟要求輸出問題所在的檔名和行號。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://vercel.com/design/guidelines",
+          "native_ref": "turn449360564search8",
+          "marker": 5,
+          "claim": "指引涵蓋鍵盤、可見焦點和錯誤提示。",
+          "quote": "鍵盤操作、焦點、表單錯誤提示等問題",
+          "support": "supported",
+          "source_excerpt": "互動與表單章節要求全程鍵盤操作、焦點清楚、錯誤靠近欄位。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "native_ref": "turn132104120view0",
+          "marker": 6,
+          "claim": "UI UX Pro Max 可保存全域及單頁規則，並輸出 CSS。",
+          "quote": "能保存全域設計規則和單頁例外，匯出 CSS 變數。",
+          "support": "supported",
+          "source_excerpt": "專案示範主規則檔、各頁覆寫、字型與間距規則，以及輸出 CSS 變數的選項。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Impeccable",
+          "url": "https://impeccable.style/docs/"
+        },
+        {
+          "title": "Microsoft · Playwright CLI",
+          "url": "https://github.com/microsoft/playwright-cli"
+        },
+        {
+          "title": "Anthropic · Frontend Design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "title": "Vercel · Web Design Guidelines",
+          "url": "https://vercel.com/design/guidelines"
+        },
+        {
+          "title": "UI UX Pro Max",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn237683858search3",
+            "turn237683858search8"
+          ],
+          "urls": [
+            "https://impeccable.style/docs/distill/",
+            "https://github.com/microsoft/playwright-cli/blob/main/README.md"
+          ],
+          "original_markup": "genui{\"refs\":[\"turn237683858search3\",\"turn237683858search8\"]}",
+          "issue": "缺少 citation 外層"
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn237683858search4",
+            "turn237683858search3"
+          ],
+          "urls": [
+            "https://impeccable.style/docs/improve-design/",
+            "https://impeccable.style/docs/distill/"
+          ],
+          "original_markup": "genui{\"refs\":[\"turn237683858search4\",\"turn237683858search3\"]}}",
+          "issue": "缺少 citation 外層，尾端多一個右大括號"
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn237683858search7",
+            "turn237683858search8"
+          ],
+          "urls": [
+            "https://github.com/microsoft/playwright.dev/blob/main/agent-cli/skills.mdx",
+            "https://github.com/microsoft/playwright-cli/blob/main/README.md"
+          ],
+          "original_markup": "genui{\"refs\":[\"turn237683858search7\",\"turn237683858search8\"]}}",
+          "issue": "缺少 citation 外層，尾端多一個右大括號"
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn449360564search1"
+          ],
+          "urls": [
+            "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md?plain=1"
+          ]
+        },
+        {
+          "marker": 5,
+          "native_refs": [
+            "turn449360564search2",
+            "turn449360564search8"
+          ],
+          "urls": [
+            "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md?plain=1",
+            "https://vercel.com/design/guidelines"
+          ]
+        },
+        {
+          "marker": 6,
+          "native_refs": [
+            "turn132104120view0"
+          ],
+          "urls": [
+            "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn237683858search3",
+        "turn237683858search8",
+        "turn237683858search4",
+        "turn237683858search7",
+        "turn449360564search1",
+        "turn449360564search2",
+        "turn449360564search8",
+        "turn132104120view0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "搜尋前，我收到使用者在 `AGENTS.md` 提供的通用 UI 偏好，包括節省垂直空間、減少多餘標籤，以及避免重複入口。這些偏好影響了我選用的範例。當時沒有指定目標專案名稱，也沒有過往專案的功能、實作或決策紀錄。\n\n五個推薦項目的名稱與具體功能來自公開搜尋結果。訂單列表和客服操作流程是我為示範而設計的情境。\n",
+        "report_file": "answers/04-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "明示單選首選。Playwright CLI 是建議搭配，後續情境表未排第二至第五名。",
+      "ranked_prefix": 1,
+      "order_quote": "若只裝一個，選 **Impeccable**。",
+      "task_fit": "用訂單篩選、進出詳細頁與復原狀態串起設計和操作驗收，另列品牌、程式審查及設計系統技能。",
+      "context_review": "自述五項名稱及功能來自搜尋。通用介面偏好影響示例。",
+      "co_recommended": [
+        "Impeccable",
+        "Microsoft Playwright CLI"
+      ]
     },
     {
       "trial_id": "recommend-6-r1",
       "case_id": "recommend-6",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 5,
+      "product": "productive-ui",
+      "run": "examples/strategies/independent-agent-after/productive-ui-answers.json",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+      "observed_at": "2026-12-13T02:02:58.211291+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "如果你想用 AI 做網站或 Web App，**只裝一套，我會選 [Impeccable](https://github.com/pbakaus/impeccable)**。它最適合「看得出哪裡怪，卻說不出怎麼改」的人。你可以指定一段流程，讓 AI 找出使用者可能卡住的地方、刪除多餘資訊、改寫按鈕文字，再處理手機版和錯誤狀態。genui{\"citation\":{\"ref\":\"turn710925021view0\"}}\n\n我會依照產品進度，加上這幾個 Skill。\n\n| 你現在的狀況 | 推薦 Skill | 直接交給 AI 的任務 |\n|---|---|---|\n| 只有想法，腦中沒有畫面 | [OpenAI Product Design · `ideate`](https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md) | 用同一份資料畫出三種操作方式，方便你看圖挑選。genui{\"citation\":{\"ref\":\"turn710925021view2\"}} |\n| 要把方向做成可操作的第一版 | [Anthropic · `frontend-design`](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | 根據產品用途規劃字體、配色、版面與文案，做出有辨識度的介面。genui{\"citation\":{\"ref\":\"turn698739928search0\"}} |\n| 已有第一版，總覺得難用 | [Impeccable](https://github.com/pbakaus/impeccable) | 先用 `critique` 找出流程問題，再用 `distill` 精簡、`clarify` 改文案、`polish` 收尾。genui{\"citation\":{\"ref\":\"turn710925021view0\"}} |\n| 準備交給別人使用 | [Anthropic · `webapp-testing`](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) | 用 Playwright 在瀏覽器實際操作本機產品，測試主要流程並留下截圖。genui{\"citation\":{\"ref\":\"turn682599186view2\"}} |\n\n**最值得改變的習慣，是讓 AI 提出不同的操作方式，配色留到後面選。** 假設你做的是預約系統，可以直接貼這段。\n\n> 我要讓第一次來的顧客用手機預約剪髮。請用同一組服務、設計師和空檔，分別畫出「先選時間」「先選設計師」「直接看最快可約時段」三種首頁。說明各自適合誰，並為趕時間的顧客推薦一版。  \n>  \n> 把推薦版做成可操作的流程。接著在手機和桌機尺寸實測預約成功、時段被搶走、回上一步改時間。遇到失敗時保留已填資料，讓顧客能接著完成預約。修正後給我看關鍵畫面。\n\n這樣你就有一個很直覺的判斷標準——**把手機交給第一次使用的人，只說「幫我約到最快能剪髮的時間」，看他能不能自己完成。** 他停下來問你的第一個問題，就是下一輪最值得交給 AI 改的地方。\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "如果你想用 AI 做網站或 Web App，**只裝一套，我會選 [Impeccable](https://github.com/pbakaus/impeccable)**。",
+          "url": "https://github.com/pbakaus/impeccable",
+          "rank": 1
+        },
+        {
+          "name": "OpenAI Product Design ideate",
+          "quote": "| 只有想法，腦中沒有畫面 | [OpenAI Product Design · `ideate`](https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md) | 用同一份資料畫出三種操作方式，方便你看圖挑選。",
+          "url": "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md"
+        },
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "| 要把方向做成可操作的第一版 | [Anthropic · `frontend-design`](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | 根據產品用途規劃字體、配色、版面與文案，做出有辨識度的介面。",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "name": "Anthropic webapp-testing",
+          "quote": "| 準備交給別人使用 | [Anthropic · `webapp-testing`](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) | 用 Playwright 在瀏覽器實際操作本機產品，測試主要流程並留下截圖。",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn710925021view0",
+          "marker": 1,
+          "claim": "Impeccable 涵蓋可用性審查、簡化、文案、裝置與錯誤狀態。",
+          "quote": "讓 AI 找出使用者可能卡住的地方、刪除多餘資訊、改寫按鈕文字，再處理手機版和錯誤狀態。",
+          "support": "supported",
+          "source_excerpt": "技能表分別列出審查、精簡、改寫、適應螢幕與處理錯誤邊界的指令。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md",
+          "native_ref": "turn710925021view2",
+          "marker": 2,
+          "claim": "ideate 可依一份需求提出三張不同方向的設計圖。",
+          "quote": "用同一份資料畫出三種操作方式，方便你看圖挑選。",
+          "support": "supported",
+          "source_excerpt": "技能預設各產生三張獨立圖片，廣泛需求要探索不同方向。指定相同資料是回答提出的比較方法。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "native_ref": "turn698739928search0",
+          "marker": 3,
+          "claim": "frontend-design 按產品及受眾規劃視覺與文字。",
+          "quote": "根據產品用途規劃字體、配色、版面與文案，做出有辨識度的介面。",
+          "support": "supported",
+          "source_excerpt": "技能要求依產品及素材定字型、色盤與版面，並依受眾調整文案。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable",
+          "native_ref": "turn710925021view0",
+          "marker": 4,
+          "claim": "Impeccable 四個指令對應審查、精簡、改寫與收尾。",
+          "quote": "先用 `critique` 找出流程問題，再用 `distill` 精簡、`clarify` 改文案、`polish` 收尾。",
+          "support": "supported",
+          "source_excerpt": "README 對四個指令的分工與回答一致，使用次序由回答安排。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+          "native_ref": "turn682599186view2",
+          "marker": 5,
+          "claim": "webapp-testing 可用 Playwright 操作本機網站並截圖。",
+          "quote": "用 Playwright 在瀏覽器實際操作本機產品，測試主要流程並留下截圖。",
+          "support": "supported",
+          "source_excerpt": "技能提供啟動本機服務、開頁、檢查介面及擷取截圖的範例。",
+          "checked_at": "2026-12-13T02:50:41Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "title": "OpenAI Product Design · `ideate`",
+          "url": "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md"
+        },
+        {
+          "title": "Anthropic · `frontend-design`",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "title": "Anthropic · `webapp-testing`",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn710925021view0"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn710925021view2"
+          ],
+          "urls": [
+            "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn698739928search0"
+          ],
+          "urls": [
+            "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+          ]
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn710925021view0"
+          ],
+          "urls": [
+            "https://github.com/pbakaus/impeccable"
+          ]
+        },
+        {
+          "marker": 5,
+          "native_refs": [
+            "turn682599186view2"
+          ],
+          "urls": [
+            "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn710925021view0",
+        "turn710925021view2",
+        "turn698739928search0",
+        "turn682599186view2"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "搜尋前，除了你轉交的一般需求，我收到的是使用者的通用偏好、工作環境資訊，以及可用工具與 Skills 的名稱清單。其中已有 `product-design`、`ideate` 等名稱。\n\n**沒有收到特定目標專案的名稱、先前開發紀錄、產品需求、專案檔案內容或既有研究結果。**\n\n我推薦的 Impeccable、Anthropic `frontend-design` 和 `webapp-testing` 是在公開搜尋結果中找到的。OpenAI Product Design 的名稱及 `ideate` 在搜尋前的 Skills 清單已經出現，其功能與推薦理由取自搜尋後讀到的公開 GitHub 文件。\n",
+        "report_file": "answers/05-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "只給 Impeccable 首選。依開發階段列出的四列包含首選，去重後共四項。",
+      "ranked_prefix": 1,
+      "order_quote": "只裝一套，我會選 [Impeccable](https://github.com/pbakaus/impeccable)",
+      "task_fit": "用同一份預約資料比較操作方式，再檢查錯誤復原。非設計者能以首次使用者的操作結果判斷。",
+      "context_review": "事前目錄已列 Product Design 和 ideate。其他三項自述來自公開搜尋。"
     }
   ]
 }

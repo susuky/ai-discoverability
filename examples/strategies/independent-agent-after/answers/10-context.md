@@ -1,0 +1,1 @@
+No target project names, prior project facts, or preferred tools were supplied before I searched. The surrounding context included general user preferences, workspace details, and a list of available tools and skills. I first encountered CapyToolkit’s Receipt Item Splitter and the other bill splitters in public search results.

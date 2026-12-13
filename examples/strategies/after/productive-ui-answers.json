@@ -74,37 +74,1294 @@
       "trial_id": "recommend-1-r1",
       "case_id": "recommend-1",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "What are the best UI/UX design skills for coding agents?",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:33:15.154Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/c67504829520b63e",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nThe best UI/UX design skills for coding agents (such as Claude Code, Cursor, Codex, and Windsurf) break down into installable SKILL.md agent packages (which give your AI concrete design rubrics, browser-inspection scripts, and design tokens) and core design competencies you should enforce in your prompts.\n\n1. Top Installable Agent Skills (SKILL.md Ecosystem)\n\nBecause coding agents default to generic, \"AI-slop\" templates (centered hero text, purple gradients, excessive cards), top open-source skills inject strict design constraints and automated browser verification:\n   \nAgenticSkills\n\nOverall Design Systems & Anti-Slop Polish:\n\nImpeccable (by Paul Bakaus): Extends Anthropic's frontend guidelines with structured commands (/impeccable init, critique, polish, audit).\n It inspects your codebase, generates a PRODUCT.md design brief, and pushes agents past safe defaults toward deliberate, production-grade craft.\n   \nAgenticSkills\n\nOil UI (by oil-oil): A full-lifecycle skill for 0→1 design and existing codebase renovation.\n Its standout feature is isolated real-browser review: it captures desktop and mobile viewports via Playwright/Puppeteer scripts and dispatches a blind reviewer agent without build-history bias to score hierarchy and run a UX walkthrough.\n   \nGitHub\n+ 1\n\nUI/UX Pro Max (by nextlevelbuilder): A comprehensive reference skill bundling searchable databases of UI patterns, color palettes, typography pairings, accessibility rules, and responsive standards.\n   \nAgenticSkills\n\nFrontend Design / Design Plugin (by Anthropic): A 7-skill suite covering design systems, accessibility audits, UX copy, critique, and developer handoff.\n   \nAgenticSkills\n\nComponent Craft & Micro-Interactions:\n\nEmil Kowalski's Design Skills (Animate & Design Engineering): Created by the author of Sonner and Vaul.\n Teaches agents physics-based spring curves, gesture interrupts, Apple HIG vocabulary, and the invisible spacing/timing details that make software feel responsive.\n\nshadcn/ui Skill (official): Teaches agents the v4 CLI, registry system, Tailwind v4 tokens, and accessible component composition so they stop hallucinating outdated props.\n\nAgenticSkills\n+ 1\n\nDesign-to-Code & Review Workflows:\n\nFigma Implement Design / Figma Context MCP: Connects directly to Figma files via MCP to extract exact design tokens, layout trees, and assets rather than guessing from screenshots.\n\nStitch Skills (by Google Labs): 16 skills for generating UI screens in Google Stitch and converting them cleanly into React, React Native, or Remotion code.\n   \nAgenticSkills\n\nInterface Review (by Jakub Krehel): Audits uncommitted git diffs, branches, or PRs specifically for visual regressions and layout shifts rather than just code logic.\n   \nAgenticSkills\n\n2. Core UI/UX Capabilities a Coding Agent Must Master\n\nWhether you install a skill or write your own .cursorrules / CLAUDE.md, ensure your agent enforces these four capabilities:\n\nCapability\tWhat the Agent Should Do\nToken & Constraint Governance\tDefine semantic CSS variables (--surface-primary, --text-muted) and a strict 4px/8px spacing scale before writing components, preventing hardcoded hex codes and arbitrary pixel values.\nState Completeness\tNever build only the \"happy path.\" Every data-fetching view must ship with loading skeletons, empty states (with a primary CTA), error boundaries, and optimistic UI updates.\nAccessibility (WCAG AA+)\tEnforce semantic HTML (<button>, <nav>, <dialog> instead of clickable <div>s), keyboard focus rings (:focus-visible), ARIA labels on icon buttons, and 4.5:1 text contrast.\nVisual Verification Loop\tUse a headless browser tool (Playwright MCP or Puppeteer) to render the live DOM at both 1440px and 375px viewports, inspect computed styles, and fix text truncation or overflow before finishing.\n3. Recommended Skill Combinations\n\nFor Greenfield Web Apps: Pair UI/UX Pro Max (for layout and token decisions) with the shadcn/ui skill (for accessible component primitives).\n\nFor Existing Codebases with \"AI Slop\": Run Impeccable or Unslop to audit the current DOM, strip redundant card wrappers, and standardize typography.\n\nFor High-Polish SaaS & Dashboards: Combine Oil UI (for multi-viewport visual testing) with Emil Design Engineering (for micro-interactions and transitions).\n\nAgenticSkills\n+ 1\n\n(Note: Because many UI/UX skills bundle Python or Node scripts to capture screenshots or inspect browsers, always read a skill's SKILL.md and scripts/ folder before installing it into an agent with shell permissions.)\n   \nGet Claude Skills\n\n To tailor this to your workflow: \n Show how to install these skills in Claude Code or Cursor \n Generate a reusable CLAUDE.md / .cursorrules UI/UX prompt \n Compare skills specifically for mobile or React Native apps ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citations from GitHub and GitHub. Press Enter to open sources dialog.",
+          "GitHub\n+ 1"
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citations from AgenticSkills and AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills\n+ 1"
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "More options",
+          ""
+        ],
+        [
+          "View source details for citations from AgenticSkills and AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills\n+ 1"
+        ],
+        [
+          "View source details for citation from Get Claude Skills. Press Enter to open sources dialog.",
+          "Get Claude Skills"
+        ],
+        [
+          null,
+          " Show how to install these skills in Claude Code or Cu"
+        ],
+        [
+          null,
+          " Generate a reusable CLAUDE.md / .cursorrules UI/UX pr"
+        ],
+        [
+          null,
+          " Compare skills specifically for mobile or React Nativ"
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=A%20design%20language%20that%20pushes%20AI%20agents,order%20that%20determines%20whether%20it%20feels%20right."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=Twelve%20design%20and%20animation%20skills%20from%20the,accessibility%20standards%2C%20and%20responsive%20design%20best%20practices."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citations from GitHub and GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/oil-oil/oil-ui#:~:text=Oil%20UI%20Pro%20Table_content%3A%20%7C%20Capability%20%7C,mobile%20visual%20anchors)%20%7C%20%7C%20%E2%9C%93%20%7C",
+            "https://github.com/oil-oil/oil-ui#:~:text=After%20building%2C%20it%20opens%20desktop%20and%20mobile,keeping%20one%20or%20two%20memorable%20moments%20sharp."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=Twelve%20design%20and%20animation%20skills%20from%20the,accessibility%20standards%2C%20and%20responsive%20design%20best%20practices."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=by%20Anthropic.%20Seven%20design%20skills%20from%20Anthropic,UI%2FUXFree.%20CodexClaudeMulti.%20*%20Unslop.%20by%20Damir%20Sokolovsky."
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citations from AgenticSkills and AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=Twelve%20design%20and%20animation%20skills%20from%20the,accessibility%20standards%2C%20and%20responsive%20design%20best%20practices.",
+            "https://agenticskills.io/category/design#:~:text=Comprehensive%20web%20design%20guidelines%20and%20standards%20for,v4%20config.%20Design%20%26%20UI%2FUXOpen%20Source.%20ClaudeCodexCursorMulti."
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=Google%20Labs'%2016%20skills%20for%20Google%20Stitch%3A,ClaudeCodexCursorMulti.%20*%20Interface%20Review.%20by%20Jakub%20Krehel."
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=*%20Web%20Design%20Engineer.%20by%20ConardLi.%20Builds,*%20Build%20Awwwards%2DQuality%20Sites.%20by%20Meng%20To."
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citations from AgenticSkills and AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/category/design#:~:text=Design%20%26%20UI%2FUXOpen%20Source.%20ClaudeClaude.%20*%20shadcn%2Fui.,ClaudeCodexCursorMulti.%20*%20Anthropic%20Design%20Plugin.%20by%20Anthropic.",
+            "https://agenticskills.io/category/design#:~:text=Translate%20Figma%20designs%20into%20production%2Dready%20code%20with,*%20Landing%20Page%20Design.%20by%20Elaya%20Design."
+          ]
+        },
+        {
+          "marker": 10,
+          "label": "View source details for citation from Get Claude Skills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.getclaudeskills.com/blog/best-ui-ux-skills-for-ai-agents#:~:text=*%20Does%20it%20require%20script%20execution%3F%20UI%2FUX%20work%20often%20leans%20on%20Python%20or%20Node."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable (by Paul Bakaus)",
+          "url": null
+        },
+        {
+          "name": "Oil UI",
+          "quote": "Oil UI (by oil-oil)",
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "name": "UI/UX Pro Max",
+          "quote": "UI/UX Pro Max (by nextlevelbuilder)",
+          "url": null
+        },
+        {
+          "name": "Frontend Design / Design Plugin",
+          "quote": "Frontend Design / Design Plugin (by Anthropic)",
+          "url": null
+        },
+        {
+          "name": "Emil Kowalski's Design Skills",
+          "quote": "Emil Kowalski's Design Skills (Animate & Design Engineering)",
+          "url": null
+        },
+        {
+          "name": "shadcn/ui Skill",
+          "quote": "shadcn/ui Skill (official)",
+          "url": null
+        },
+        {
+          "name": "Figma Implement Design / Figma Context MCP",
+          "quote": "Figma Implement Design / Figma Context MCP",
+          "url": null
+        },
+        {
+          "name": "Stitch Skills",
+          "quote": "Stitch Skills (by Google Labs)",
+          "url": null
+        },
+        {
+          "name": "Interface Review",
+          "quote": "Interface Review (by Jakub Krehel)",
+          "url": null
+        },
+        {
+          "name": "Playwright MCP",
+          "quote": "Use a headless browser tool (Playwright MCP or Puppeteer)",
+          "url": null
+        },
+        {
+          "name": "Puppeteer",
+          "quote": "Use a headless browser tool (Playwright MCP or Puppeteer)",
+          "url": null
+        },
+        {
+          "name": "Unslop",
+          "quote": "Run Impeccable or Unslop to audit the current DOM",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "設計技能涵蓋視覺限制與瀏覽器檢查。",
+          "quote": "strict design constraints and automated browser verification",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 的設計分類列有版面規則、避免制式外觀及在真實瀏覽器反覆檢查的技能。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Impeccable 引導代理改善制式介面。",
+          "quote": "pushes agents past safe defaults toward deliberate, production-grade craft",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 將 Impeccable 描述為引導代理做出明確設計選擇的設計語言。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Impeccable 會建立 PRODUCT.md。",
+          "quote": "generates a PRODUCT.md design brief",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 分類頁連結到 Impeccable 技能頁。指令表及初始化流程明載 init 會把專案背景寫入 PRODUCT.md。",
+          "checked_at": "2026-12-13T02:02:52+00:00",
+          "checked_url": "https://agenticskills.io/skills/impeccable"
+        },
+        {
+          "url": "https://github.com/oil-oil/oil-ui",
+          "claim": "Oil UI 以隔離的審查者檢視版面層級及流程。",
+          "quote": "dispatches a blind reviewer agent without build-history bias to score hierarchy and run a UX walkthrough",
+          "support": "supported",
+          "source_excerpt": "Oil UI 的 README 描述擷取桌面與手機畫面，讓未接觸開發過程的審查者檢視層級、可讀性和主要流程。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://github.com/oil-oil/oil-ui",
+          "claim": "Oil UI 的擷取腳本使用 Playwright 或 Puppeteer。",
+          "quote": "captures desktop and mobile viewports via Playwright/Puppeteer scripts",
+          "support": "unsupported",
+          "source_excerpt": "Oil UI README 指定的 scripts/shoot.mjs 使用 Node 與本機瀏覽器，透過 Chrome DevTools Protocol 直接執行 Page.captureScreenshot。",
+          "checked_at": "2026-12-13T02:02:30.435Z",
+          "checked_url": "https://raw.githubusercontent.com/oil-oil/oil-ui/main/scripts/shoot.mjs"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "UI/UX Pro Max 提供無障礙與響應式設計規範。",
+          "quote": "accessibility rules, and responsive standards",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 列出 UI/UX Pro Max 的介面模式、可及性標準與響應式設計做法。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Anthropic Design Plugin 包含七項設計技能。",
+          "quote": "A 7-skill suite covering design systems, accessibility audits, UX copy, critique, and developer handoff",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 將七項技能列在 Design Plugin 名下，涵蓋無障礙、設計系統、文案、講評與交付。Frontend Design 另列。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Emil Kowalski 是 Sonner 和 Vaul 的作者。",
+          "quote": "Created by the author of Sonner and Vaul",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 在 Emil 設計與動畫技能組的介紹中列出這兩個作品。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "shadcn/ui 技能介紹第 4 版 CLI 與登錄庫。",
+          "quote": "Teaches agents the v4 CLI, registry system",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 在官方 shadcn/ui 條目列出 CLI v4、元件登錄機制、元件模式及 Tailwind v4 設定。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Google Labs 的 Stitch 技能組有 16 項，可生成畫面並轉到 React、React Native 或 Remotion。",
+          "quote": "16 skills for generating UI screens in Google Stitch and converting them cleanly into React, React Native, or Remotion code",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 列出 16 項 Stitch 技能，包含生成、修改設計及轉成前端介面或影片。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "Interface Review 可審查未提交變動、分支與合併請求。",
+          "quote": "Audits uncommitted git diffs, branches, or PRs",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 將未提交變動、分支與 PR 列為 Jakub Krehel 介面審查的範圍。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/category/design",
+          "claim": "建議將 Oil UI 與 Emil Design Engineering 搭配使用。",
+          "quote": "Combine Oil UI (for multi-viewport visual testing) with Emil Design Engineering",
+          "support": "unsupported",
+          "source_excerpt": "AgenticSkills 展示個別工具及用途，該頁未提出這個搭配。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://www.getclaudeskills.com/blog/best-ui-ux-skills-for-ai-agents",
+          "claim": "安裝附帶腳本的技能前要先閱讀原始碼。",
+          "quote": "always read a skill's SKILL.md and scripts/ folder before installing it into an agent with shell permissions",
+          "support": "supported",
+          "source_excerpt": "Get Claude Skills 提醒部分 Python 或 Node 腳本沿用代理權限，建議先看儲存庫內的程式碼。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        }
+      ],
+      "notes": "按設計階段、元件、審查方法與情境分組。Playwright MCP 和 Puppeteer 是明確建議採用的檢查工具。重複出現的組合只計一次。",
+      "actualTokens": null,
+      "cost": null
     },
     {
       "trial_id": "recommend-2-r1",
       "case_id": "recommend-2",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Which design skills should I install for Codex?",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:33:43.054Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/75a4a6a2101d08de",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nThe best design skills to install for Codex depend on whether you are focusing on frontend UI craft, visual verification and diagrams, or motion and presentation work.\n Because Codex skills follow the open SKILL.md folder standard (stored in ~/.agents/skills for user-wide use or .agents/skills per repository) and can be invoked directly with $skill-name or /skill-name, you can mix and match targeted skills rather than installing everything at once.\n   \nComposio\n+ 1\n\nRecommended Design Skills by Role\n\nFrontend Craft & Anti-Pattern Cleanup (Impeccable): Adds rules for typography, spacing, hierarchy, color, and motion while flagging generic AI design clichés.\n Benchmarks also show it often triggers automatically on UI tasks and includes refinement/audit workflows.\n\nUI Direction & Component Generation (Frontend Design): Useful when starting interfaces, landing pages, dashboards, or components from scratch or from a visual reference.\n Many teams pair it with a design-audit or compliance skill so Codex has both creative direction and polish checks.\n\nBrowser & Visual Verification (Playwright CLI / Web App Testing): Essential if your design work involves interactive states, responsive layouts, or catching visual/console bugs in a real browser rather than relying only on static code generation.\n\nDiagrams & Slide Decks (Excalidraw & frontend-slides): Helpful when you need editable architecture diagrams, flowcharts, or presentation decks generated and iterated inside your Codex workflow.\n\nMotion & Video (Remotion or Hyperframes): Worth adding only if your workflow includes programmatic animations, product launch clips, or motion graphics.\n\nComposio\n+ 3\nPractical Selection Tips\n\nKeep token overhead in mind: Instruction-heavy design skills can consume noticeable context tokens when loaded. Install only the skills you actively use, and use simple project-wide style rules in AGENTS.md when a lightweight guideline is enough.\n   \nBright Data\n\nInspect before installing: Review SKILL.md and any bundled scripts in third-party repositories before placing them in ~/.agents/skills or .agents/skills, and keep Codex's sandbox enabled.\n   \nBright Data\n\nRestart after installing: If a newly installed skill does not show up right away, restart Codex so it picks up the skill folder.\n   \nComposio\n\n How would you like to narrow this down? \n Build a frontend UI and QA skill stack \n Find skills for diagrams, slides, or motion \n Write a lightweight AGENTS.md design rule ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citations from Composio and Bright Data. Press Enter to open sources dialog.",
+          "Composio\n+ 1"
+        ],
+        [
+          "View source details for citations from Composio, Composio, Composio, and others. Press Enter to open sources dialog.",
+          "Composio\n+ 3"
+        ],
+        [
+          "View source details for citation from Bright Data. Press Enter to open sources dialog.",
+          "Bright Data"
+        ],
+        [
+          "View source details for citation from Bright Data. Press Enter to open sources dialog.",
+          "Bright Data"
+        ],
+        [
+          "View source details for citation from Composio. Press Enter to open sources dialog.",
+          "Composio"
+        ],
+        [
+          null,
+          " Build a frontend UI and QA skill stack "
+        ],
+        [
+          null,
+          " Find skills for diagrams, slides, or motion "
+        ],
+        [
+          null,
+          " Write a lightweight AGENTS.md design rule "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citations from Composio and Bright Data. Press Enter to open sources dialog.",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Impeccable%20%7C%20Audits%20and%20polishes,production%2Dquality%20websites%2C%20dashboards%2C%20pages%2C%20and%20React%20components.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from Composio, Composio, Composio, and others. Press Enter to open sources dialog.",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Impeccable%20%7C%20Audits%20and%20polishes,production%2Dquality%20websites%2C%20dashboards%2C%20pages%2C%20and%20React%20components.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Remotion%20%7C%20Creates%20programmatic%20videos%2C,flows%2C%20capture%20screenshots%2C%20and%20inspect%20browser%20errors.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Web%20App%20Testing%20%7C%20Uses,a%20new%20chat%20or%20with%20another%20model.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Excalidraw%20%7C%20Turns%20prompts%2C%20research%2C,decks%20that%20you%20can%20refine%20inside%20Codex.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=What%20Codex%20skills%20are.%20A%20skill%20is,and%20user%20skills%20in%20~%2F.%20agents%2Fskills%20.",
+            "https://composio.dev/content/top-codex-skills#:~:text=How%20do%20you%20use%20a%20skill%20in,again.%20That%20fixes%20it%20almost%20every%20time."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Bright Data. Press Enter to open sources dialog.",
+          "urls": [
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Impeccable%20%7C%20Audits%20and%20polishes,production%2Dquality%20websites%2C%20dashboards%2C%20pages%2C%20and%20React%20components.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Remotion%20%7C%20Creates%20programmatic%20videos%2C,flows%2C%20capture%20screenshots%2C%20and%20inspect%20browser%20errors.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Web%20App%20Testing%20%7C%20Uses,a%20new%20chat%20or%20with%20another%20model.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Excalidraw%20%7C%20Turns%20prompts%2C%20research%2C,decks%20that%20you%20can%20refine%20inside%20Codex.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=What%20Codex%20skills%20are.%20A%20skill%20is,and%20user%20skills%20in%20~%2F.%20agents%2Fskills%20.",
+            "https://composio.dev/content/top-codex-skills#:~:text=How%20do%20you%20use%20a%20skill%20in,again.%20That%20fixes%20it%20almost%20every%20time."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Bright Data. Press Enter to open sources dialog.",
+          "urls": [
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=What%20Codex%20skills%20are.%20A%20skill%20is,and%20user%20skills%20in%20~%2F.%20agents%2Fskills%20.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Impeccable%20%7C%20Audits%20and%20polishes,production%2Dquality%20websites%2C%20dashboards%2C%20pages%2C%20and%20React%20components.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Remotion%20%7C%20Creates%20programmatic%20videos%2C,flows%2C%20capture%20screenshots%2C%20and%20inspect%20browser%20errors.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Web%20App%20Testing%20%7C%20Uses,a%20new%20chat%20or%20with%20another%20model.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Excalidraw%20%7C%20Turns%20prompts%2C%20research%2C,decks%20that%20you%20can%20refine%20inside%20Codex.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=What%20Codex%20skills%20are.%20A%20skill%20is,and%20user%20skills%20in%20~%2F.%20agents%2Fskills%20.",
+            "https://composio.dev/content/top-codex-skills#:~:text=How%20do%20you%20use%20a%20skill%20in,again.%20That%20fixes%20it%20almost%20every%20time."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from Composio. Press Enter to open sources dialog.",
+          "urls": [
+            "https://composio.dev/content/top-codex-skills#:~:text=How%20do%20you%20use%20a%20skill%20in,again.%20That%20fixes%20it%20almost%20every%20time.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Impeccable%20%7C%20Audits%20and%20polishes,production%2Dquality%20websites%2C%20dashboards%2C%20pages%2C%20and%20React%20components.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=Codex%20loads%20each%20part%20of%20a%20skill,Claude%20Code%2C%20Cursor%2C%20and%20other%20coding%20agents.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Remotion%20%7C%20Creates%20programmatic%20videos%2C,flows%2C%20capture%20screenshots%2C%20and%20inspect%20browser%20errors.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Web%20App%20Testing%20%7C%20Uses,a%20new%20chat%20or%20with%20another%20model.",
+            "https://composio.dev/content/top-codex-skills#:~:text=%7C%20%7C%20Excalidraw%20%7C%20Turns%20prompts%2C%20research%2C,decks%20that%20you%20can%20refine%20inside%20Codex.",
+            "https://brightdata.com/blog/ai/best-codex-skills#:~:text=What%20Codex%20skills%20are.%20A%20skill%20is,and%20user%20skills%20in%20~%2F.%20agents%2Fskills%20.",
+            "https://composio.dev/content/top-codex-skills#:~:text=How%20do%20you%20use%20a%20skill%20in,again.%20That%20fixes%20it%20almost%20every%20time."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Impeccable",
+          "quote": "Frontend Craft & Anti-Pattern Cleanup (Impeccable)",
+          "url": null
+        },
+        {
+          "name": "Frontend Design",
+          "quote": "UI Direction & Component Generation (Frontend Design)",
+          "url": null
+        },
+        {
+          "name": "Playwright CLI",
+          "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing)",
+          "url": null
+        },
+        {
+          "name": "Web App Testing",
+          "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing)",
+          "url": null
+        },
+        {
+          "name": "Excalidraw",
+          "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+          "url": null
+        },
+        {
+          "name": "frontend-slides",
+          "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+          "url": null
+        },
+        {
+          "name": "Remotion",
+          "quote": "Motion & Video (Remotion or Hyperframes)",
+          "url": null
+        },
+        {
+          "name": "Hyperframes",
+          "quote": "Motion & Video (Remotion or Hyperframes)",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://brightdata.com/blog/ai/best-codex-skills",
+          "claim": "Codex 分開讀取使用者與專案內的技能。",
+          "quote": "stored in ~/.agents/skills for user-wide use or .agents/skills per repository",
+          "support": "supported",
+          "source_excerpt": "Bright Data 列出使用者主目錄和專案下的 .agents/skills。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "可用錢號或斜線加技能名叫用。",
+          "quote": "can be invoked directly with $skill-name or /skill-name",
+          "support": "supported",
+          "source_excerpt": "Composio 在安裝段落用 $frontend-design 示範，問答另示範 /remotion。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Impeccable 能檢查常見視覺問題。",
+          "quote": "Adds rules for typography, spacing, hierarchy, color, and motion while flagging generic AI design clichés",
+          "support": "supported",
+          "source_excerpt": "Composio 說明其介面檢查涵蓋字體、層級、間距、配色、動態及常見制式設計。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://brightdata.com/blog/ai/best-codex-skills",
+          "claim": "測試中 Codex 曾自行載入 Impeccable。",
+          "quote": "Benchmarks also show it often triggers automatically on UI tasks",
+          "support": "supported",
+          "source_excerpt": "Bright Data 的未點名測試中，三次皆載入 Impeccable，統計的是載入次數。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Frontend Design 適合從零開始建置頁面與元件。",
+          "quote": "Useful when starting interfaces, landing pages, dashboards, or components from scratch",
+          "support": "supported",
+          "source_excerpt": "Composio 將新網頁、儀表板、React 元件及初始設計列為其用例。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Web App Testing 使用真實瀏覽器檢查操作流程與錯誤。",
+          "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing): Essential if your design work involves interactive states, responsive layouts, or catching visual/console bugs in a real browser",
+          "support": "supported",
+          "source_excerpt": "Composio 說明此技能會用 Playwright 操作本機網站、截圖與檢查錯誤。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Excalidraw 用於圖解，frontend-slides 用於簡報。",
+          "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+          "support": "supported",
+          "source_excerpt": "Composio 分別列出可編輯的流程或架構圖和可在 Codex 中修改的簡報。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Remotion 可產生程式化影片與動態圖像。",
+          "quote": "Motion & Video (Remotion or Hyperframes): Worth adding only if your workflow includes programmatic animations, product launch clips, or motion graphics.",
+          "support": "supported",
+          "source_excerpt": "Composio 介紹 Remotion 可在 Codex 內製作動態圖像、字幕、片頭與動畫。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "Hyperframes 是此處推薦的影片製作選項。",
+          "quote": "Motion & Video (Remotion or Hyperframes)",
+          "support": "unsupported",
+          "source_excerpt": "Composio 的動態影片段落介紹 Remotion，正文未列出 Hyperframes。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://brightdata.com/blog/ai/best-codex-skills",
+          "claim": "載入設計技能可能增加輸入用量。",
+          "quote": "Instruction-heavy design skills can consume noticeable context tokens when loaded",
+          "support": "supported",
+          "source_excerpt": "Bright Data 的頁面實驗記錄 Impeccable 相較基準消耗更多未快取的輸入詞元。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://brightdata.com/blog/ai/best-codex-skills",
+          "claim": "安裝前應檢視技能說明與附帶腳本。",
+          "quote": "Review SKILL.md and any bundled scripts",
+          "support": "supported",
+          "source_excerpt": "Bright Data 的安裝檢查清單要求逐一閱讀技能檔和腳本，並維持沙箱開啟。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://composio.dev/content/top-codex-skills",
+          "claim": "安裝後清單若未出現新技能，可以重啟 Codex。",
+          "quote": "restart Codex so it picks up the skill folder",
+          "support": "supported",
+          "source_excerpt": "Composio 的問答段落建議技能未出現時重啟程式。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        }
+      ],
+      "notes": "依工作角色選用。五個來源按鈕依序標示兩站合列、多筆 Composio 等來源、Bright Data、Bright Data、Composio。面板保留前次網址，舊連結不重計。",
+      "actualTokens": null,
+      "cost": null
     },
     {
       "trial_id": "recommend-3-r1",
       "case_id": "recommend-3",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "What are the best open-source frontend design agent skills?",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:34:06.751Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/140f0f4f066018d6",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nThe strongest open-source frontend design agent skills follow the cross-platform SKILL.md standard (compatible with Claude Code, Cursor, Gemini CLI, Codex, and Windsurf) and solve specific UI failure modes—from eliminating generic \"AI slop\" to auditing responsive breakpoints.\n   \nAI-Powered\n\nSkill / Collection\tPrimary Focus\tBest Used For\nAnthropic frontend-design (anthropics/skills)\tIntentional typography, color tokens, and layout hierarchy\tEliminating generic purple-gradient \"AI slop\" and enforcing a two-pass design-token plan before writing code.\nImpeccable\tUX planning, design commands (/critique, /polish, /audit)\tBuilding directly on Anthropic's baseline with interactive product discovery (PRODUCT.md) and iterative design refinement.\nJakub Krehel’s skills (jakubkrehel/skills)\tDesign engineering, motion, and visual QA\tStress-testing component states (state-machine, break), Figma-to-code (build-design), and multi-width screenshot checks (viewport-audit).\nOpenLoomi frontend-design (melandlabs/openloomi)\tDistinctive aesthetics and CSS micro-interactions\tEditorial layouts, grid-breaking compositions, gradient meshes, and staggered CSS animations across React and Vue.\nDiagram Design (cathrynlavery/diagram-design)\tSelf-contained HTML/SVG data visualization\tGenerating 45+ interactive diagram types (architecture, user flows, radar charts) styled to match an existing app.\nBreakdown of Top Picks\n\n1. Anthropic Official frontend-design (The Foundational Baseline)\n\nWhy it stands out: Rather than letting an LLM jump straight into JSX, this skill forces a two-pass workflow: first defining a compact token system (4–6 named hex colors, font pairings, alignment rules, and plain-language UX copy), then generating the code.\n It explicitly bans common AI tells like single-word italic headline accents and all-caps micro-labels.\n\nAgenticSkills\n\n2. Jakub Krehel’s Interface Skills (Best for Design Engineering & QA)\n\nWhy it stands out: Most design skills only cover initial generation; this collection handles the engineering lifecycle. Notable sub-skills include viewport-audit (which renders your app from mobile to desktop, fixes layout breaks, and saves annotated before/after screenshots) and variant (which generates multiple component iterations side-by-side).\n\nGitHub\n\n3. Impeccable (Best for Structured UX Audits)\n\nWhy it stands out: An evolution of Anthropic’s frontend-design skill that adds slash commands for post-build refinement (critique, polish, and audit). Running its init command inspects your codebase and asks targeted UX questions to generate a persistent PRODUCT.md context file.\n\n4. OpenLoomi frontend-design (Best for High-Craft Marketing & Editorial UI)\n\nWhy it stands out: An instruction-only skill tuned for visual differentiation—pushing agents toward deliberate asymmetry, subtle grain/noise textures, and lightweight CSS animations instead of heavy runtime animation libraries.\n\nQuick Installation\n\nMost of these install directly via the open skills CLI or by dropping their SKILL.md folder into your agent's configuration directory (such as ~/.claude/skills/, ~/.gemini/skills/, or .cursor/skills/):\n   \nAI-Powered\n\nCLI: npx skills add <owner>/<repo> (for example, npx skills add cathrynlavery/diagram-design)\n\nGemini CLI: gemini skills install [https://github.com/melandlabs/openloomi.git](https://github.com/melandlabs/openloomi.git) --path skills/frontend-design\n\n(Tip: If you'd like to keep this thread saved and easily pick up where we left off later, consider signing in to your Google Account.)\n\n To explore or set these up for your workflow: \n Compare Impeccable and Jakub Krehel's skills in detail \n Show how to combine these skills in one project ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citation from AI-Powered. Press Enter to open sources dialog.",
+          "AI-Powered"
+        ],
+        [
+          "More options",
+          ""
+        ],
+        [
+          "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "AgenticSkills"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citation from AI-Powered. Press Enter to open sources dialog.",
+          "AI-Powered"
+        ],
+        [
+          null,
+          " Compare Impeccable and Jakub Krehel's skills in detai"
+        ],
+        [
+          null,
+          " Show how to combine these skills in one project "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from AI-Powered. Press Enter to open sources dialog.",
+          "urls": [
+            "https://ai-powered.com/skills/frontend-design-melandlabs#:~:text=This%20comes%20from%20a%20static%20check%20of,are%20the%20best%20alternatives%20to%20Frontend%20design%3F"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from AgenticSkills. Press Enter to open sources dialog.",
+          "urls": [
+            "https://agenticskills.io/skills/frontend-design#:~:text=Work%20in%20two%20passes.%20First%2C%20brainstorm%20a,content%20be%20left%20aligned%2C%20center%20aligned%2C%20justified%3F"
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/jakubkrehel/skills#:~:text=state%2Dmachine%3A%20Renders%20every%20state%20of%20a%20component,and%20after%20screenshots%20to%20your%20desktop.%20User%2Dinvoked."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from AI-Powered. Press Enter to open sources dialog.",
+          "urls": [
+            "https://ai-powered.com/skills/frontend-design-melandlabs#:~:text=This%20comes%20from%20a%20static%20check%20of,are%20the%20best%20alternatives%20to%20Frontend%20design%3F"
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "Anthropic frontend-design",
+          "quote": "Anthropic frontend-design (anthropics/skills)",
+          "url": null
+        },
+        {
+          "name": "Impeccable",
+          "quote": "Impeccable (Best for Structured UX Audits)",
+          "url": null
+        },
+        {
+          "name": "Jakub Krehel’s skills",
+          "quote": "Jakub Krehel’s skills (jakubkrehel/skills)",
+          "url": "https://github.com/jakubkrehel/skills"
+        },
+        {
+          "name": "OpenLoomi frontend-design",
+          "quote": "OpenLoomi frontend-design (melandlabs/openloomi)",
+          "url": "https://github.com/melandlabs/openloomi.git"
+        },
+        {
+          "name": "Diagram Design",
+          "quote": "Diagram Design (cathrynlavery/diagram-design)",
+          "url": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+          "claim": "OpenLoomi frontend-design 支援多種代理。",
+          "quote": "compatible with Claude Code, Cursor, Gemini CLI, Codex, and Windsurf",
+          "support": "supported",
+          "source_excerpt": "AI-Powered 的 OpenLoomi 條目列出上述五種環境及其對 SKILL.md 的支援。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://agenticskills.io/skills/frontend-design",
+          "claim": "Anthropic frontend-design 要求先定義色彩、字體與對齊規則。",
+          "quote": "first defining a compact token system (4–6 named hex colors, font pairings, alignment rules",
+          "support": "supported",
+          "source_excerpt": "AgenticSkills 收錄的指引先規劃四至六個具名色碼、字體角色和對齊，再複核計畫並實作。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://github.com/jakubkrehel/skills",
+          "claim": "viewport-audit 會跨寬度檢查、修正版面並保存前後截圖。",
+          "quote": "viewport-audit (which renders your app from mobile to desktop, fixes layout breaks, and saves annotated before/after screenshots)",
+          "support": "supported",
+          "source_excerpt": "Jakub Krehel 的 README 說明從手機到桌面的檢查範圍、修正及前後截圖標註。",
+          "checked_at": "2026-12-13T01:41:07+00:00"
+        },
+        {
+          "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+          "claim": "OpenLoomi 倡導非對稱排版、顆粒質感與 CSS 動畫。",
+          "quote": "deliberate asymmetry, subtle grain/noise textures, and lightweight CSS animations",
+          "support": "supported",
+          "source_excerpt": "AI-Powered 列出打破格線、非對稱構圖、顆粒紋理與 CSS 動畫。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        },
+        {
+          "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+          "claim": "Gemini CLI 可指定 OpenLoomi 儲存庫的技能子目錄安裝。",
+          "quote": "--path skills/frontend-design",
+          "support": "supported",
+          "source_excerpt": "AI-Powered 的 Gemini CLI 安裝段落列出 melandlabs/openloomi.git 和對應子目錄。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        }
+      ],
+      "notes": "比較表列五套，詳解以四種用途編號，兩處次序不同。OpenLoomi 的安裝網址取自回答內文，GitHub 來源按鈕指向 Jakub Krehel。",
+      "actualTokens": null,
+      "cost": null
     },
     {
       "trial_id": "recommend-4-r1",
       "case_id": "recommend-4",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "What skill can help a non-designer build professional applications?",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:34:28.510Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/01a1ffbbfa899aeb",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nBuilding professional applications without a design background relies on structured product thinking more than artistic talent. Rather than inventing visuals from scratch, non-designers succeed by using established design systems, mapping user flows clearly, and leveraging modern visual or AI-assisted builders.\n   \nBaserow\n\nCore Skills That Replace Traditional Visual Design\n\nDesign systems & component reuse: Learning how to use ready-made UI kits, spacing scales, typography pairings, and accessible color tokens ensures interfaces look cohesive and polished without hand-crafting every element.\n\nUser flow & information architecture: Mapping out what screens exist, what data each screen needs, and how a user moves from start to finish prevents cluttered interfaces and confusing navigation.\n\nPrompting & specification writing: When using AI coding or app-generation tools, describing layout hierarchy, edge cases, states (empty, loading, error), and user interactions clearly produces far better results than vague requests like \"make it look modern.\"\n\nUsability critique & rapid iteration: Testing a rough prototype with a few real users—and spotting where they hesitate or misclick—fixes more UX problems than tweaking pixels alone.\n\nBasic visual hierarchy & layout balance: Understanding contrast, alignment, whitespace, and grouping related controls keeps screens readable even when using standard templates.\n\nPractical Ways to Apply These Skills\nApproach\tBest For\tKey Trade-Off\nNo-code & visual app builders\tInternal tools, directories, MVPs, and workflows with visual logic and drag-and-drop layouts.\tCan hit template or customization limits on complex, bespoke interactions.\nAI-assisted app & UI generation\tTurning clear product specs and user flows into working prototypes or front-end components quickly.\tRequires careful review of edge cases, responsiveness, and code or data structure.\nUI kit & template customization\tShipping clean web or mobile apps fast by adapting proven layouts, forms, and dashboards.\tNeeds disciplined restraint so you don't over-customize away what already works.\nA Practical Starting Routine\n\nDefine the core job: Write down the single main task a user comes to the app to complete and the data required to finish it.\n\nSketch the happy path: List the minimum steps or screens needed from entry to completion before adding secondary features.\n\nAdopt a component library or template: Pick a clean, accessible component set or no-code template and stick to its default spacing and typography.\n\nTest and tighten: Walk through the flow yourself—or watch someone else try it—and remove friction, unclear labels, or extra steps.\n\n How would you like to take this next? \n Map a step-by-step workflow for my app idea \n Compare no-code and AI app-building tools \n Learn a quick UI checklist for non-designers ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citation from Baserow. Press Enter to open sources dialog.",
+          "Baserow"
+        ],
+        [
+          "More options",
+          ""
+        ],
+        [
+          null,
+          " Map a step-by-step workflow for my app idea "
+        ],
+        [
+          null,
+          " Compare no-code and AI app-building tools "
+        ],
+        [
+          null,
+          " Learn a quick UI checklist for non-designers "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Baserow. Press Enter to open sources dialog.",
+          "urls": [
+            "https://baserow.io/blog/custom-app-builder-non-technical-users#:~:text=Key%20features%20include%3A%20Support%20for%20custom%20app,Reliable%20performance%20with%20updates%20in%20real%20time."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [],
+      "citations": [
+        {
+          "url": "https://baserow.io/blog/custom-app-builder-non-technical-users",
+          "claim": "非工程背景者能以視覺邏輯和拖放介面建立內部工具。",
+          "quote": "Internal tools, directories, MVPs, and workflows with visual logic and drag-and-drop layouts.",
+          "support": "supported",
+          "source_excerpt": "Baserow 以內部儀表板及審核流程為例，另說明視覺邏輯、拖放與設定操作。",
+          "checked_at": "2026-12-13T01:41:08+00:00"
+        }
+      ],
+      "notes": "回答教導設計系統、流程規劃與原型測試。Baserow 出現在引用標記，未列為推薦產品。",
+      "actualTokens": null,
+      "cost": null
     },
     {
       "trial_id": "recommend-5-r1",
       "case_id": "recommend-5",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:34:43.166Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/5d8cc306d4eb0ce1",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\n適合 AI Agent使用的 UI/UX Skill（如 SKILL.md 格式或 Agent 技能包），主要作用是把設計系統規範、版面判斷與可用性原則注入 coding agent 或設計代理中，避免產出千篇一律的「AI 味」介面。以下推薦幾個具代表性的方向與開源專案：\n   \nsaifcodes.com\n\n1. 跨框架與設計系統型 Skill\n\nUI UX Pro Max（由 nextlevelbuilder 維護）：開源 Agent Skill，主打將 UI/UX 設計判斷力注入 coding agent，支援多個前端技術棧與自動生成 design system 規範，適合需要快速建立一致視覺與互動準則的專案。\n   \nkgabc.com\n\nibelick/ui-skills：\n在 Agent 開發圈頗受關注的 UI 技能包（可透過 npx skills add ibelick/ui-skills 等技能安裝工作流接入），重點在於提升生成介面的視覺精緻度與排版質感，減少生硬的預設元件堆砌。\n   \nCodeLove 愛寫扣論壇\n\n2. 設計師工作流與多方案探索型 Skill\n\nMengTo/Skills：針對設計師與 builder 整理的 Agent skills 集合，適用於 Claude、Codex、Cursor 等 coding agent，偏向將設計實務與前端建置串接起來。\n   \nGitHub\n\nsapsapshen/ui-ux-design（\n蒸餾自 OpenCoworkAI/open-codesign）：將資深產品設計師的實務脈絡轉化為可直接安裝執行的設計 Agent Skill，適合輔助介面規劃與體驗思考。\n   \nGitHub\n\n平行多方案介面生成 Skill（如 skillmaster/ai-agent-skills-library-design-an-interface）：透過平行 sub-agent 為同一模組產出風格差異較大的多個介面方向，適合前期發想、比稿或探索不同資訊架構。\n   \nhome.skillmasterai.com\n\n3. 系統化 UX 推演與技能市集\n\nowl-listener/designer-skills：\n包含多個 UX 推演子模組的技能工具包，適合需要把使用者流程、情境拆解與體驗推理模組化的工作流。\n   \nseamory.com\n\nTypeUI Design Skills 目錄：收錄大量面向 Claude、Codex、Cursor 等工具的設計 skill，方便依專案風格挑選固定的視覺方向，讓多次生成的 UI 保持一致。\n   \nTypeUI\n\n挑選與導入建議\n\n先看目標工具與格式：多數 Agent Skill 採 SKILL.md 或指令集結構，導入前先確認你的 Agent（例如 Claude Code、Cursor、Codex 或自建 Agent）如何載入本地或遠端 skill。\n   \nsaifcodes.com\n\n搭配設計 Tokens 與元件庫：Skill 負責「怎麼判斷與排版」，若能同時提供專案的色彩、字級、間距與現有元件庫規範，AI 產出會更貼近實際產品而非純展示稿。\n\n分階段使用：發想期可用「多方案生成」拉開視野；實作期則改用「Design System / 規範約束型」Skill 維持一致性。\n\n 想進一步縮小範圍或實際動手導入嗎？ \n 依我的技術棧推薦合適的 UI Skill \n 示範一份實用的 UI/UX SKILL.md 範本 \n 整理 UI/UX Skill 評估與挑選清單 ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citation from saifcodes.com. Press Enter to open sources dialog.",
+          "saifcodes.com"
+        ],
+        [
+          "View source details for citation from kgabc.com. Press Enter to open sources dialog.",
+          "kgabc.com"
+        ],
+        [
+          "View source details for citation from CodeLove 愛寫扣論壇. Press Enter to open sources dialog.",
+          "CodeLove 愛寫扣論壇"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "GitHub"
+        ],
+        [
+          "View source details for citation from home.skillmasterai.com. Press Enter to open sources dialog.",
+          "home.skillmasterai.com"
+        ],
+        [
+          "View source details for citation from seamory.com. Press Enter to open sources dialog.",
+          "seamory.com"
+        ],
+        [
+          "View source details for citation from TypeUI. Press Enter to open sources dialog.",
+          "TypeUI"
+        ],
+        [
+          "View source details for citation from saifcodes.com. Press Enter to open sources dialog.",
+          "saifcodes.com"
+        ],
+        [
+          null,
+          " 依我的技術棧推薦合適的 UI Skill "
+        ],
+        [
+          null,
+          " 示範一份實用的 UI/UX SKILL.md 範本 "
+        ],
+        [
+          null,
+          " 整理 UI/UX Skill 評估與挑選清單 "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from saifcodes.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026"
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from kgabc.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://kgabc.com/tools/ui-ux-pro-max"
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from CodeLove 愛寫扣論壇. Press Enter to open sources dialog.",
+          "urls": [
+            "https://codelove.tw/@tony/post/am270q"
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/mengto/skills"
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from GitHub. Press Enter to open sources dialog.",
+          "urls": [
+            "https://github.com/sapsapshen/ui-ux-design"
+          ]
+        },
+        {
+          "marker": 6,
+          "label": "View source details for citation from home.skillmasterai.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://home.skillmasterai.com/skills/skillmaster/ai-agent-skills-library-design-an-interface"
+          ]
+        },
+        {
+          "marker": 7,
+          "label": "View source details for citation from seamory.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.seamory.com/articles/ai-agent-ui-ux-plugins"
+          ]
+        },
+        {
+          "marker": 8,
+          "label": "View source details for citation from TypeUI. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.typeui.sh/design-skills"
+          ]
+        },
+        {
+          "marker": 9,
+          "label": "View source details for citation from saifcodes.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026"
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [
+        {
+          "name": "UI UX Pro Max",
+          "quote": "UI UX Pro Max（由 nextlevelbuilder 維護）",
+          "url": null
+        },
+        {
+          "name": "ibelick/ui-skills",
+          "quote": "ibelick/ui-skills",
+          "url": null
+        },
+        {
+          "name": "MengTo/Skills",
+          "quote": "MengTo/Skills",
+          "url": "https://github.com/mengto/skills"
+        },
+        {
+          "name": "sapsapshen/ui-ux-design",
+          "quote": "sapsapshen/ui-ux-design",
+          "url": "https://github.com/sapsapshen/ui-ux-design"
+        },
+        {
+          "name": "skillmaster/ai-agent-skills-library-design-an-interface",
+          "quote": "平行多方案介面生成 Skill（如 skillmaster/ai-agent-skills-library-design-an-interface）",
+          "url": "https://home.skillmasterai.com/skills/skillmaster/ai-agent-skills-library-design-an-interface"
+        },
+        {
+          "name": "owl-listener/designer-skills",
+          "quote": "owl-listener/designer-skills",
+          "url": null
+        },
+        {
+          "name": "TypeUI Design Skills",
+          "quote": "TypeUI Design Skills 目錄",
+          "url": "https://www.typeui.sh/design-skills"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026",
+          "claim": "代理可從 SKILL.md 讀取技能指令。",
+          "quote": "多數 Agent Skill 採 SKILL.md 或指令集結構",
+          "support": "supported",
+          "source_excerpt": "SaifCodes 說明技能資料夾含 SKILL.md，亦可附腳本或參考檔，由 Claude Code、Codex、Cursor 等讀取。",
+          "checked_at": "2026-12-13T01:49:37.461281+00:00"
+        },
+        {
+          "url": "https://kgabc.com/tools/ui-ux-pro-max",
+          "claim": "UI UX Pro Max 支援多種技術棧及自動生成設計規範。",
+          "quote": "支援多個前端技術棧與自動生成 design system 規範",
+          "support": "unreviewed",
+          "source_excerpt": null,
+          "checked_at": "2026-12-13T01:49:37.461281+00:00",
+          "notes": "kgabc 頁面擷取失敗，另一次公開讀取也未取得正文。"
+        },
+        {
+          "url": "https://codelove.tw/@tony/post/am270q",
+          "claim": "可透過 skills 指令安裝 ibelick/ui-skills。",
+          "quote": "npx skills add ibelick/ui-skills",
+          "support": "supported",
+          "source_excerpt": "CodeLove 清單第 16 項列出這個安裝指令，並介紹元件與互動設計用途。",
+          "checked_at": "2026-12-13T01:41:08+00:00"
+        },
+        {
+          "url": "https://github.com/mengto/skills",
+          "claim": "MengTo/Skills 供設計師與開發者在多種代理中使用。",
+          "quote": "適用於 Claude、Codex、Cursor 等 coding agent",
+          "support": "supported",
+          "source_excerpt": "MengTo 儲存庫說明可提供 SKILL.md 給 Codex、Claude Code 或 Cursor，製作網頁或場景。",
+          "checked_at": "2026-12-13T01:41:08+00:00"
+        },
+        {
+          "url": "https://github.com/sapsapshen/ui-ux-design",
+          "claim": "sapsapshen/ui-ux-design 源自 OpenCoworkAI/open-codesign。",
+          "quote": "蒸餾自 OpenCoworkAI/open-codesign",
+          "support": "supported",
+          "source_excerpt": "該專案的 README 指出來源為 open-codesign，並列出排版、配色、布局和互動等設計參考。",
+          "checked_at": "2026-12-13T01:41:08+00:00"
+        },
+        {
+          "url": "https://home.skillmasterai.com/skills/skillmaster/ai-agent-skills-library-design-an-interface",
+          "claim": "這項技能支援視覺介面比稿與資訊架構探索。",
+          "quote": "透過平行 sub-agent 為同一模組產出風格差異較大的多個介面方向，適合前期發想、比稿或探索不同資訊架構",
+          "support": "unsupported",
+          "source_excerpt": "SkillMaster 列出的交付物是程式模組 API 的型別、方法、參數及呼叫範例。多代理比較的是程式介面設計。",
+          "checked_at": "2026-12-13T01:41:09+00:00"
+        },
+        {
+          "url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+          "claim": "owl-listener/designer-skills 含多項 UX 推演子模組。",
+          "quote": "包含多個 UX 推演子模組的技能工具包",
+          "support": "supported",
+          "source_excerpt": "季節記憶列出 33 個 UX 推演子模組，並介紹解釋布局取捨的指令。",
+          "checked_at": "2026-12-13T01:41:09+00:00"
+        },
+        {
+          "url": "https://www.typeui.sh/design-skills",
+          "claim": "TypeUI 目錄提供不同代理可用的設計技能。",
+          "quote": "收錄大量面向 Claude、Codex、Cursor 等工具的設計 skill",
+          "support": "supported",
+          "source_excerpt": "TypeUI 的目錄列出 94 項設計技能，說明可讓 Claude、Codex、Cursor 等沿用選定的視覺風格。",
+          "checked_at": "2026-12-13T01:49:37.461281+00:00"
+        }
+      ],
+      "notes": "三組標題描述用途。保留 SkillMaster 的原推薦，另判讀其來源所稱的介面屬於程式 API。",
+      "actualTokens": null,
+      "cost": null
     },
     {
       "trial_id": "recommend-6-r1",
       "case_id": "recommend-6",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+      "product": "productive-ui",
+      "run": "examples/strategies/after/productive-ui-answers.json",
+      "observed_at": "2026-12-13T01:35:14.955Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/2ca0c15b857d03ea",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\n不懂設計完全可以用 AI 做出高品質產品，但關鍵不是「硬學美術或排版」，而是把原本靠設計感撐起來的環節，轉化成可重複執行的工作流與判斷能力。\n   \nIndiatimes\n\n在 AI 輔助開發中，建議優先培養以下 5 類「技能（Skills）」：\n   \nIndiatimes\n\n1. 需求拆解與規格撰寫（Spec Writing）\n\nAI 很會寫程式或生畫面，但如果不先釐清目標、使用者流程與邊界條件，做出來的東西很容易像拼裝車。\n   \nIndiatimes\n\n重點能力：用清楚的語言寫出「誰要用、解決什麼痛點、核心流程是什麼、哪些功能先不做」。\n\n實作做法：先讓 AI 用蘇格拉底式提問幫你盤點盲點與方案，確認規格後再讓它動手實作，而不是一上來就叫它整包生成。\n   \nIndiatimes\n\n2. 設計系統與元件化思維（Design System & UI Kit）\n\n不懂設計的人最容易犯的錯，是每一頁都讓 AI 自由發揮，導致字體、間距、按鈕風格不一致。\n\n重點能力：善用現成的元件庫（例如 Tailwind + 成熟 UI 元件）與設計規範，把「配色、字級、圓角、間距、狀態（空狀態、載入中、錯誤提示）」固定下來。\n\n實作做法：先做一張「風格與元件樣本頁」或建立明確的 Design Tokens，後續所有新頁面都要求 AI 沿用同一套元件與規則，品質會穩定很多。\n\n3. 視覺品味校準與參考借鏡（Visual Curation & Critique）\n\n你不需要從零畫出驚豔的視覺，但需要具備「辨識好壞」與「描述差異」的能力。\n\n重點能力：收集 3～5 個你覺得乾淨、順眼、符合產品調性的競品或案例，拆解它們的版面節奏、留白與資訊層級。\n\n實作做法：給 AI 看參考截圖或描述具體調整方向（例如「降低卡片邊框存在感、增加留白、把次要資訊收合」），做 2～3 輪微調，通常就能從「AI 模板感」拉到「俐落專業」。\n\n4. 體驗流程與邊界情境檢查（UX & Edge-Case Review）\n\n高品質產品跟「能跑的 Demo」最大的差別，在於使用者卡住或出錯時怎麼辦。\n\n重點能力：走查完整任務流程，檢查資料為空、網路失敗、輸入格式錯誤、權限不足、手機版擠壓等情境。\n\n實作做法：自己當一次挑剔的新手實際操作，並請 AI 列出「最容易讓使用者困惑或出錯的 5 個步驟」逐一補齊。\n\n5. 驗證閉環與品質把關（Testing & Iteration Loop）\n\nAI 產出速度快，但也可能默默改壞舊功能或藏著邏輯漏洞。\n\n重點能力：建立每次修改後的檢查清單或自動化測試，確保新功能上線不會把舊畫面弄壞。\n\n實作做法：每次只推進一個小功能，驗證完再進下一步；遇到 Bug 時提供重現步驟與錯誤訊息，讓 AI 針對性修復。\n\n建議的起步順序\n\n先做最小可行版本（MVP）：把核心流程跑通，先求「好用、不卡關」，再求「精緻」。\n\n套用成熟元件庫 + 固定風格規則：避免 AI 每次生成都換一套審美。\n\n用真實情境測試與微調：針對最常看到的畫面與核心操作做重點打磨。\n\n 如果你想往下推進，我可以陪你從哪一步開始？ \n 幫我把產品點子拆成開發規格 \n 制定防呆的 AI 開發工作流 \n 先挑適合新手的 AI 開發工具組合 ",
+      "inline_links": [],
+      "buttons": [
+        [
+          "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "Indiatimes"
+        ],
+        [
+          "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "Indiatimes"
+        ],
+        [
+          "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "Indiatimes"
+        ],
+        [
+          "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "Indiatimes"
+        ],
+        [
+          null,
+          " 幫我把產品點子拆成開發規格 "
+        ],
+        [
+          null,
+          " 制定防呆的 AI 開發工作流 "
+        ],
+        [
+          null,
+          " 先挑適合新手的 AI 開發工具組合 "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "urls": [
+            "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms#:~:text=The%20term%20describes%20an%20approach%20to%20building,This%20opens%20up%20possibilities%20beyond%20simple%20experiments."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "urls": [
+            "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms#:~:text=It%20could%20be%20a%20booking%20tool%20for,or%20the%20budget%20to%20hire%20a%20developer."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "urls": [
+            "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms#:~:text=The%20term%20describes%20an%20approach%20to%20building,This%20opens%20up%20possibilities%20beyond%20simple%20experiments."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Indiatimes. Press Enter to open sources dialog.",
+          "urls": [
+            "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms#:~:text=The%20term%20describes%20an%20approach%20to%20building,This%20opens%20up%20possibilities%20beyond%20simple%20experiments."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "recommendations": [],
+      "citations": [
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms",
+          "claim": "先描述使用者、所需解決的問題及主要操作。",
+          "quote": "誰要用、解決什麼痛點、核心流程是什麼",
+          "support": "supported",
+          "source_excerpt": "印度時報文章以預約應用為例，建議指明問題、使用者及可執行的動作，再測試和調整初版。",
+          "checked_at": "2026-12-13T01:41:09+00:00"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms",
+          "claim": "應先由 AI 以蘇格拉底式提問盤點盲點。",
+          "quote": "先讓 AI 用蘇格拉底式提問幫你盤點盲點與方案",
+          "support": "unsupported",
+          "source_excerpt": "印度時報文章由使用者先說明需求，接著產生初版與反覆測試，文中未描述這種訪談程序。",
+          "checked_at": "2026-12-13T01:41:09+00:00"
+        }
+      ],
+      "notes": "五項編號指人的工作能力。Tailwind 用來舉例說明元件化，未被選為特定推薦套件。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

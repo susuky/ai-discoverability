@@ -107,6 +107,8 @@ The [first strategy comparison](examples/strategy-benchmark/README.md) preserved
 
 The [four-product strategy study](examples/strategies/README.md) follows real search results and recommendation sources through to working examples. Its [evaluator cases](examples/strategies/evaluator/README.md) preserve the original inputs, previous output and corrected denominators. Each [new product launch](examples/cold-start/README.md) has a separate fixed question set and observable first result.
 
+The [post-publication observations](examples/strategies/after/README.md) preserve the fixed four-product search and Gemini results, separate launch baselines, GitHub repository ranks and 13 independent-agent answers. The original targets received 0/20 search hits and 0/9 Gemini recommendations. Public product journeys, source judgments and actual exported files remain available alongside those observations.
+
 Three fresh reviewers also supplied unseen English and Traditional Chinese citation cases. [Replay the original failures, repaired outputs and independent HTTP checks](examples/independent-review/urls-and-evidence/).
 
 ## Examples and development

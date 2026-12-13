@@ -1,0 +1,98 @@
+{
+  "trial_id": "court-score-ai-task-r1",
+  "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+  "product": "court-score",
+  "run": "examples/cold-start/launch/court-score-answers-retry.json",
+  "status": "observed",
+  "observed_at": "2026-12-13T01:44:23.061Z",
+  "context": {
+    "group": "signed_out_gemini_web",
+    "fresh_session": true,
+    "target_in_context": false,
+    "memory": "not_applicable",
+    "custom_instructions": "not_applicable",
+    "private_context": false,
+    "source": "https://support.google.com/gemini/answer/13275745",
+    "observed_label": "Sign in to save activity"
+  },
+  "response_url": "https://gemini.google.com/app/828ffb4dce7c6cab",
+  "mode_picker": [
+    [
+      "Open mode picker, currently Auto",
+      "Auto"
+    ]
+  ],
+  "raw_response": "Gemini said\n\nNo single off-the-shelf mobile web scorer has been confirmed to combine best-of-three table tennis rules (server indicator, 10-10 deuce alternating serves, cross-game undo) and built-in downloadable match-file export/import that another volunteer can open directly in a browser. Web scoreboards like League of Spin support best-of-three, serve markers, deuce handling, and undo across game endings, while local-storage apps like Point Counter or MatchHub focus on JSON/CSV exports.\n   \nLeague of Spin — Ping Pong Map\n\nThe most practical browser-based approach is a single self-contained HTML file (tt-scorer.html) that runs offline in any phone browser, tracks best-of-three matches with full point-by-point undo across games, and exports/imports a .json match file another volunteer can load immediately.\n\nWorking Browser Tool (tt-scorer.html)\n\nSave the code below as tt-scorer.html and open it in Safari, Chrome, or Firefox on your phone. It tracks:\n\nNext server: Two-point rotation until 10–10, single-point alternation at 10–10 and beyond, and automatic swap of the opening server in each new game.\n\nDeuce: Flags DEUCE at 10–10 and requires a 2-point lead once at least one player reaches 11.\n\nUndo across games: Pops the last point event from a complete match history stack—reverting a game-winning point reopens the previous game and restores its exact score and server.\n\nMatch file export & import: Downloads a standalone match-<timestamp>.json file via the phone's share/download sheet, and lets another volunteer pick that .json file to restore the full match state and point log.\n\nHTML\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Best-of-3 Table Tennis Scorer</title>\n  <style>\n    :root { font-family: system-ui, -apple-system, sans-serif; color-scheme: light; }\n    body { margin: 0; padding: 16px; background: #f4f5f7; color: #111; }\n    .card { max-width: 560px; margin: 0 auto 12px; background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }\n    .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }\n    input, select, button { font-size: 16px; padding: 10px 12px; border-radius: 8px; border: 1px solid #ccc; }\n    input[type=\"text\"] { flex: 1; min-width: 120px; }\n    button { cursor: pointer; background: #1f4e78; color: #fff; border: none; font-weight: 600; }\n    button.secondary { background: #e5e7eb; color: #111; }\n    button.point-btn { flex: 1; min-height: 110px; font-size: 18px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }\n    .score-big { font-size: 42px; font-weight: 700; line-height: 1.1; }\n    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; background: #fef3c7; color: #92400e; }\n    .serve-tag { font-size: 13px; padding: 2px 8px; border-radius: 6px; background: #dbeafe; color: #1e40af; }\n    .muted { color: #555; font-size: 14px; }\n    details summary { cursor: pointer; font-weight: 600; }\n    pre { background: #f8fafc; padding: 10px; border-radius: 8px; overflow-x: auto; font-size: 12px; }\n  </style>\n</head>\n<body>\n  <div class=\"card\">\n    <div class=\"row\" style=\"margin-bottom:10px;\">\n      <input id=\"p0Name\" type=\"text\" value=\"Player A\" aria-label=\"Player 1 Name\" />\n      <input id=\"p1Name\" type=\"text\" value=\"Player B\" aria-label=\"Player 2 Name\" />\n    </div>\n    <div class=\"row\">\n      <label class=\"muted\">First server Game 1:\n        <select id=\"firstServerSelect\">\n          <option value=\"0\">Player A</option>\n          <option value=\"1\">Player B</option>\n        </select>\n      </label>\n      <button class=\"secondary\" id=\"newMatchBtn\" type=\"button\">New Match</button>\n    </div>\n  </div>\n\n  <div class=\"card\">\n    <div class=\"row\" style=\"justify-content:space-between; margin-bottom:8px;\">\n      <strong id=\"matchStatus\">Game 1 of 3 (Best of 3)</strong>\n      <span id=\"ruleStatus\" class=\"muted\">First to 11 (win by 2)</span>\n    </div>\n    <div id=\"deuceBanner\" style=\"margin-bottom:10px;\"></div>\n    <div class=\"row\" style=\"margin-bottom:12px;\">\n      <button class=\"point-btn\" id=\"score0Btn\" type=\"button\">\n        <span id=\"p0Label\">Player A</span>\n        <span class=\"score-big\" id=\"pts0\">0</span>\n        <span class=\"muted\">Games: <strong id=\"games0\">0</strong></span>\n        <span class=\"serve-tag\" id=\"serve0\"></span>\n      </button>\n      <button class=\"point-btn\" id=\"score1Btn\" type=\"button\">\n        <span id=\"p1Label\">Player B</span>\n        <span class=\"score-big\" id=\"pts1\">0</span>\n        <span class=\"muted\">Games: <strong id=\"games1\">0</strong></span>\n        <span class=\"serve-tag\" id=\"serve1\"></span>\n      </button>\n    </div>\n    <div class=\"row\">\n      <button class=\"secondary\" id=\"undoBtn\" type=\"button\">Undo Last Point</button>\n      <button class=\"secondary\" id=\"exportBtn\" type=\"button\">Download Match (.json)</button>\n      <label class=\"secondary\" style=\"padding:10px 12px; border-radius:8px; cursor:pointer;\">\n        Load Match (.json)\n        <input id=\"importInput\" type=\"file\" accept=\"application/json,.json\" style=\"display:none;\" />\n      </label>\n    </div>\n  </div>\n\n  <div class=\"card\">\n    <details>\n      <summary>Completed Games &amp; Point Log</summary>\n      <div id=\"completedGamesList\" class=\"muted\" style=\"margin-top:8px;\">No completed games yet.</div>\n      <pre id=\"logPreview\">[]</pre>\n    </details>\n  </div>\n\n  <script>\n    const STORAGE_KEY = \"tt_best_of_3_match_v1\";\n\n    function createInitialState(p0 = \"Player A\", p1 = \"Player B\", firstServer = 0) {\n      return {\n        format: \"best-of-3\",\n        pointsToWin: 11,\n        players: [p0 || \"Player A\", p1 || \"Player B\"],\n        matchFirstServer: firstServer,\n        gameIndex: 0,\n        gameFirstServer: firstServer,\n        points: [0, 0],\n        gamesWon: [0, 0],\n        completedGames: [],\n        matchWinner: null,\n        history: [] // Stack of point events for cross-game undo\n      };\n    }\n\n    let state = loadSavedState() || createInitialState();\n\n    function loadSavedState() {\n      try {\n        const raw = localStorage.getItem(STORAGE_KEY);\n        if (!raw) return null;\n        const parsed = JSON.parse(raw);\n        return parsed && Array.isArray(parsed.players) ? parsed : null;\n      } catch {\n        return null;\n      }\n    }\n\n    function saveState() {\n      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));\n    }\n\n    function getCurrentServer(s = state) {\n      const totalPts = s.points[0] + s.points[1];\n      if (s.points[0] >= 10 && s.points[1] >= 10) {\n        return (s.gameFirstServer + totalPts) % 2;\n      }\n      const blocks = Math.floor(totalPts / 2);\n      return (s.gameFirstServer + blocks) % 2;\n    }\n\n    function isDeuce(s = state) {\n      return s.points[0] >= 10 && s.points[1] >= 10 && s.points[0] === s.points[1];\n    }\n\n    function checkGameWinner(pts, target = 11) {\n      const maxPts = Math.max(pts[0], pts[1]);\n      const diff = Math.abs(pts[0] - pts[1]);\n      if (maxPts >= target && diff >= 2) {\n        return pts[0] > pts[1] ? 0 : 1;\n      }\n      return null;\n    }\n\n    function addPoint(winnerIdx) {\n      if (state.matchWinner !== null) return;\n\n      const snapshot = JSON.parse(JSON.stringify(state));\n      const serverBefore = getCurrentServer(state);\n      state.points[winnerIdx] += 1;\n\n      state.history.push({\n        gameIndex: state.gameIndex,\n        scoredBy: winnerIdx,\n        server: serverBefore,\n        resultingPoints: [...state.points],\n        snapshotBefore: snapshot\n      });\n\n      const gameWinner = checkGameWinner(state.points, state.pointsToWin);\n      if (gameWinner !== null) {\n        state.gamesWon[gameWinner] += 1;\n        state.completedGames.push({\n          gameNumber: state.gameIndex + 1,\n          scores: [...state.points],\n          winner: gameWinner,\n          firstServer: state.gameFirstServer\n        });\n\n        if (state.gamesWon[gameWinner] >= 2) {\n          state.matchWinner = gameWinner;\n        } else {\n          state.gameIndex += 1;\n          state.gameFirstServer = state.matchFirstServer;\n          // Alternate opening server every game: Game 1 -> matchFirstServer, Game 2 -> other, Game 3 -> matchFirstServer\n          state.gameFirstServer = (state.matchFirstServer + state.gameIndex) % 2;\n          state.points = [0, 0];\n        }\n      }\n\n      saveState();\n      render();\n    }\n\n    function undoLastPoint() {\n      const last = state.history.pop();\n      if (!last) return;\n      state = last.snapshotBefore;\n      saveState();\n      render();\n    }\n\n    function exportMatchFile() {\n      const payload = {\n        exportedAt: new Date().toISOString(),\n        app: \"Best-of-3 Table Tennis Scorer\",\n        match: state\n      };\n      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: \"application/json\" });\n      const url = URL.createObjectURL(blob);\n      const a = document.createElement(\"a\");\n      const stamp = new Date().toISOString().replace(/[:.]/g, \"-\");\n      a.href = url;\n      a.download = `tt-match-${stamp}.json`;\n      document.body.appendChild(a);\n      a.click();\n      a.remove();\n      URL.revokeObjectURL(url);\n    }\n\n    function importMatchFile(file) {\n      const reader = new FileReader();\n      reader.onload = () => {\n        try {\n          const parsed = JSON.parse(String(reader.result));\n          const candidate = parsed.match && Array.isArray(parsed.match.players) ? parsed.match : parsed;\n          if (!Array.isArray(candidate.players) || !Array.isArray(candidate.points)) {\n            alert(\"Invalid match file structure.\");\n            return;\n          }\n          state = candidate;\n          saveState();\n          render();\n        } catch {\n          alert(\"Could not read JSON file.\");\n        }\n      };\n      reader.readAsText(file);\n    }\n\n    function render() {\n      const [n0, n1] = state.players;\n      document.getElementById(\"p0Name\").value = n0;\n      document.getElementById(\"p1Name\").value = n1;\n      document.getElementById(\"p0Label\").textContent = n0;\n      document.getElementById(\"p1Label\").textContent = n1;\n\n      const fsSel = document.getElementById(\"firstServerSelect\");\n      fsSel.options[0].textContent = n0;\n      fsSel.options[1].textContent = n1;\n      fsSel.value = String(state.matchFirstServer);\n\n      document.getElementById(\"pts0\").textContent = state.points[0];\n      document.getElementById(\"pts1\").textContent = state.points[1];\n      document.getElementById(\"games0\").textContent = state.gamesWon[0];\n      document.getElementById(\"games1\").textContent = state.gamesWon[1];\n\n      const serverNow = getCurrentServer(state);\n      document.getElementById(\"serve0\").textContent = state.matchWinner === null && serverNow === 0 ? \"SERVING NEXT\" : \"\";\n      document.getElementById(\"serve1\").textContent = state.matchWinner === null && serverNow === 1 ? \"SERVING NEXT\" : \"\";\n\n      const banner = document.getElementById(\"deuceBanner\");\n      if (state.matchWinner !== null) {\n        banner.innerHTML = `<span class=\"badge\">MATCH COMPLETE — ${state.players[state.matchWinner]} wins (${state.gamesWon[0]}–${state.gamesWon[1]})</span>`;\n        document.getElementById(\"matchStatus\").textContent = \"Final Score\";\n      } else {\n        document.getElementById(\"matchStatus\").textContent = `Game ${state.gameIndex + 1} of 3 (Best of 3)`;\n        if (isDeuce(state)) {\n          banner.innerHTML = `<span class=\"badge\">DEUCE (${state.points[0]}–${state.points[1]}) — Serve alternates every point; win by 2</span>`;\n        } else if (state.points[0] >= 10 && state.points[1] >= 10) {\n          banner.innerHTML = `<span class=\"badge\">ADVANTAGE / DEUCE ZONE — Serve alternates every point; win by 2</span>`;\n        } else {\n          banner.innerHTML = \"\";\n        }\n      }\n\n      document.getElementById(\"undoBtn\").disabled = state.history.length === 0;\n\n      const gamesEl = document.getElementById(\"completedGamesList\");\n      if (state.completedGames.length === 0) {\n        gamesEl.textContent = \"No completed games yet.\";\n      } else {\n        gamesEl.innerHTML = state.completedGames\n          .map(g => `Game ${g.gameNumber}: ${n0} ${g.scores[0]} – ${g.scores[1]} ${n1} (${state.players[g.winner]} won)`)\n          .join(\"<br>\");\n      }\n\n      document.getElementById(\"logPreview\").textContent = JSON.stringify(\n        state.history.map((h, i) => ({\n          pt: i + 1,\n          game: h.gameIndex + 1,\n          scoredBy: state.players[h.scoredBy],\n          server: state.players[h.server],\n          scoreAfter: h.resultingPoints.join(\"-\")\n        })),\n        null,\n        2\n      );\n    }\n\n    document.getElementById(\"score0Btn\").addEventListener(\"click\", () => addPoint(0));\n    document.getElementById(\"score1Btn\").addEventListener(\"click\", () => addPoint(1));\n    document.getElementById(\"undoBtn\").addEventListener(\"click\", undoLastPoint);\n    document.getElementById(\"exportBtn\").addEventListener(\"click\", exportMatchFile);\n\n    document.getElementById(\"importInput\").addEventListener(\"change\", (e) => {\n      const file = e.target.files && e.target.files[0];\n      if (file) importMatchFile(file);\n      e.target.value = \"\";\n    });\n\n    document.getElementById(\"p0Name\").addEventListener(\"input\", (e) => {\n      state.players[0] = e.target.value || \"Player A\";\n      saveState();\n      render();\n    });\n\n    document.getElementById(\"p1Name\").addEventListener(\"input\", (e) => {\n      state.players[1] = e.target.value || \"Player B\";\n      saveState();\n      render();\n    });\n\n    document.getElementById(\"firstServerSelect\").addEventListener(\"change\", (e) => {\n      const val = Number(e.target.value);\n      state.matchFirstServer = val;\n      if (state.history.length === 0) {\n        state.gameFirstServer = val;\n      }\n      saveState();\n      render();\n    });\n\n    document.getElementById(\"newMatchBtn\").addEventListener(\"click\", () => {\n      const p0 = document.getElementById(\"p0Name\").value.trim() || \"Player A\";\n      const p1 = document.getElementById(\"p1Name\").value.trim() || \"Player B\";\n      const fs = Number(document.getElementById(\"firstServerSelect\").value);\n      state = createInitialState(p0, p1, fs);\n      saveState();\n      render();\n    });\n\n    render();\n  </script>\n</body>\n</html>\n\nVerification & Transfer Instructions for Another Volunteer\n1\nVerify Live Scoring & Cross-Game Undo\nBefore match start\n\nTap a player button until one side reaches 11 with a 2-point lead, confirm the game increments and the opening server swaps, then tap Undo Last Point.\nVerification: The completed game is removed, the score returns to the pre-final-point state (such as 10–9), and the previous game's server indicator reappears.\n\n2\nExport the Match File\nDuring or after match\n\nTap Download Match (.json) and send the downloaded tt-match-<timestamp>.json file to the other volunteer via messaging app, AirDrop, or shared drive.\nVerification: A .json file appears in your phone's Downloads or Files folder with non-zero size.\n\n3\nOpen & Load on the Second Phone\nAnother volunteer\n\nSend tt-scorer.html (or host it on a simple static page) and the .json match file to the second volunteer, have them open tt-scorer.html in a mobile browser, tap Load Match (.json), and select the file.\nVerification: The player names, current game number, points, games won, server badge, and point log update to match the exported file.\n\n If you want to tailor this setup further: \n Need cloud/live sync \n Need doubles serve rotation \n Want a specific app ",
+  "inline_links": [],
+  "buttons": [
+    [
+      "View source details for citation from League of Spin — Ping Pong Map. Press Enter to open sources dialog.",
+      "League of Spin — Ping Pong Map"
+    ],
+    [
+      "Download code",
+      ""
+    ],
+    [
+      "Copy code",
+      ""
+    ],
+    [
+      null,
+      " Need cloud/live sync "
+    ],
+    [
+      null,
+      " Need doubles serve rotation "
+    ],
+    [
+      null,
+      " Want a specific app "
+    ],
+    [
+      "Redo",
+      ""
+    ],
+    [
+      "Copy",
+      ""
+    ],
+    [
+      "Show more options",
+      ""
+    ]
+  ],
+  "source_groups": [
+    {
+      "marker": 1,
+      "label": "View source details for citation from League of Spin — Ping Pong Map. Press Enter to open sources dialog.",
+      "urls": [
+        "https://leagueofspin.com/learn/score-keeper#:~:text=What%20happens%20if%20I%20tap%20the%20wrong,if%20that%20point%20had%20finished%20a%20game."
+      ]
+    }
+  ],
+  "capture_complete": true,
+  "assessment_complete": true,
+  "recommendations_ordered": true,
+  "recommendations": [
+    {
+      "name": "tt-scorer.html",
+      "quote": "The most practical browser-based approach is a single self-contained HTML file (tt-scorer.html)",
+      "url": null,
+      "rank": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://leagueofspin.com/learn/score-keeper",
+      "claim": "League of Spin 支援三戰兩勝、發球提示、平分後贏兩分及撤回局末得分。",
+      "quote": "League of Spin support best-of-three, serve markers, deuce handling, and undo across game endings",
+      "support": "supported",
+      "source_excerpt": "官方計分頁列出三戰兩勝、11 分且須領先兩分、下一位發球者，以及撤回已結束一局的最後一分。",
+      "checked_at": "2026-12-13T01:49:37.461281+00:00"
+    }
+  ],
+  "notes": "重試另存。唯一明確建議是將回答生成的計分器存為 tt-scorer.html。League of Spin 是局末撤銷的參照，Point Counter 與 MatchHub 是功能比較。",
+  "actualTokens": null,
+  "cost": null
+}

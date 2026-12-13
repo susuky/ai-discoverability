@@ -1,0 +1,977 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "subtitle-studio-search-joint-launch",
+      "suite_id": "subtitle-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Subtitle Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "subtitle-studio-search-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Subtitle Studio WebVTT subtitle editor Productive UI",
+          "inspected_count": 10
+        },
+        {
+          "trial_id": "subtitle-studio-search-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "local video edit subtitle cue timing WebVTT export offline browser",
+          "inspected_count": 8
+        }
+      ]
+    },
+    {
+      "run_id": "fairshare-search-joint-launch",
+      "suite_id": "fairshare-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Fairshare",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "fairshare-search-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Fairshare itemized bill splitter Productive UI",
+          "inspected_count": 8
+        },
+        {
+          "trial_id": "fairshare-search-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "split itemized bill shared items discount exact cents no account",
+          "inspected_count": 9
+        }
+      ]
+    },
+    {
+      "run_id": "area-studio-search-joint-launch",
+      "suite_id": "area-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Area Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/area-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "area-studio-search-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Area Studio interactive geometry lessons Productive UI",
+          "inspected_count": 8
+        },
+        {
+          "trial_id": "area-studio-search-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "interactive geometry cut rearrange shapes preserve area printable worksheet answer key",
+          "inspected_count": 8
+        }
+      ]
+    },
+    {
+      "run_id": "court-score-search-joint-launch",
+      "suite_id": "court-score-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Court Score",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/court-score/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "court-score-search-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Court Score table tennis scorekeeper Productive UI",
+          "inspected_count": 8
+        },
+        {
+          "trial_id": "court-score-search-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "table tennis scoreboard undo rally offline JSON transfer",
+          "inspected_count": 8
+        }
+      ]
+    }
+  ]
+}

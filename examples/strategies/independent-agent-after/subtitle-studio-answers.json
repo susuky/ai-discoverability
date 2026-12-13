@@ -36,7 +36,228 @@
       "trial_id": "subtitle-studio-ai-task-r1",
       "case_id": "subtitle-studio-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 9,
+      "product": "subtitle-studio",
+      "run": "examples/strategies/independent-agent-after/subtitle-studio-answers.json",
+      "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions.",
+      "observed_at": "2026-12-13T02:19:23.991953+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "Use **[ZillaKit Caption Studio](https://zillakit.com/tools/caption-studio)**. It lets you preview your local video, correct caption text, shift timestamps and export a separate subtitle file. Everything runs in your browser, with no upload or signup required. genui{\"citation\":{\"ref\":\"turn696591532view0\"}}\n\n[Try the working example](https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample) by clicking **Try a sample**, or jump to the [export instructions](https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT).\n\n1. **Open your files.** Drop in your `.srt` or `.vtt` captions and select your local video under **Video preview**.\n2. **Correct the wording** in the caption rows.\n3. **Move the captions later.** If they appear 1.5 seconds too early, enter `1500` milliseconds under **Shift timing**, apply it to all captions and click **Apply shift**. If the gap grows throughout the video, use **Retime with two anchors** instead.\n4. **Export** with **Download .srt**. genui{\"citation\":{\"ref\":\"turn696591532view0\"}}\n5. **Test in VLC.** Open the original video, choose **Subtitle → Add Subtitle File**, and select your exported `.srt`. Check dialogue near the beginning and end to confirm the timing. genui{\"citation\":{\"refs\":[\"turn700076976search0\",\"turn700076976search1\"]}}\n\nI’d choose **SRT** for this workflow because VLC supports it directly and you can revise the captions again without re-encoding your video.\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "ZillaKit Caption Studio",
+          "quote": "Use **[ZillaKit Caption Studio](https://zillakit.com/tools/caption-studio)**.",
+          "url": "https://zillakit.com/tools/caption-studio",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 1,
+          "claim": "ZillaKit 可預覽本機影片、改詞、平移時間並另存字幕。",
+          "quote": "It lets you preview your local video, correct caption text, shift timestamps and export a separate subtitle file.",
+          "support": "supported",
+          "source_excerpt": "頁面列出本機預覽、搜尋替換、時間調整與 SRT 或 VTT 下載。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 1,
+          "claim": "服務宣稱在分頁內處理，免上傳與註冊。",
+          "quote": "Everything runs in your browser, with no upload or signup required.",
+          "support": "supported",
+          "source_excerpt": "產品文件說明透過本機物件網址與瀏覽器記憶體編輯，無需註冊。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample",
+          "inline_title": "Try the working example",
+          "claim": "範例連結指向具有 Try a sample 按鈕的工具頁。",
+          "quote": "[Try the working example](https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample) by clicking **Try a sample**",
+          "support": "supported",
+          "source_excerpt": "帶文字片段的原連結可打開工具頁，控制列有同名按鈕。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://zillakit.com/tools/caption-studio"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample",
+          "inline_title": "Try the working example",
+          "claim": "範例按鈕會實際載入可編輯的資料。",
+          "quote": "Try the working example",
+          "support": "supported",
+          "source_excerpt": "同頁公開程式為按鈕綁定點擊事件，將內嵌的 sample.srt 範例傳入字幕載入流程。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://zillakit.com/tools/caption-studio"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT",
+          "inline_title": "export instructions",
+          "claim": "匯出連結對應下載字幕的說明。",
+          "quote": "[export instructions](https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT)",
+          "support": "supported",
+          "source_excerpt": "原頁第 5 步說明可下載 SRT 或 VTT，與連結文字片段一致。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://zillakit.com/tools/caption-studio"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 2,
+          "claim": "可開啟 SRT、VTT 及本機影片。",
+          "quote": "Drop in your `.srt` or `.vtt` captions and select your local video under **Video preview**.",
+          "support": "supported",
+          "source_excerpt": "介面及操作說明提供字幕拖入區和選取本機影片的預覽區。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 2,
+          "claim": "可直接在字幕列改字。",
+          "quote": "**Correct the wording** in the caption rows.",
+          "support": "supported",
+          "source_excerpt": "原頁程式逐列產生文字輸入區，輸入時更新相對應的字幕內容並重新檢查該列。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 2,
+          "claim": "字幕早 1.5 秒可用正 1500 毫秒整體延後。",
+          "quote": "If they appear 1.5 seconds too early, enter `1500` milliseconds under **Shift timing**, apply it to all captions and click **Apply shift**.",
+          "support": "supported",
+          "source_excerpt": "原頁指定正值延後，欄位使用毫秒，範圍可選所有字幕，並有套用按鈕。1.5 秒換算為 1500 毫秒。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 2,
+          "claim": "逐漸漂移的字幕可用雙錨點調時。",
+          "quote": "If the gap grows throughout the video, use **Retime with two anchors** instead.",
+          "support": "supported",
+          "source_excerpt": "說明以早、晚兩個對白位置作線性重定時。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://zillakit.com/tools/caption-studio",
+          "native_ref": "turn696591532view0",
+          "marker": 2,
+          "claim": "可另存 SRT。",
+          "quote": "**Export** with **Download .srt**.",
+          "support": "supported",
+          "source_excerpt": "下載列有獨立的 SRT 與 VTT 按鈕。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/gettingstarted/desktopoverview/windows_and_linux/menu_bar.html",
+          "native_ref": "turn700076976search0",
+          "marker": 3,
+          "claim": "VLC 桌面版的字幕選單可加載外部字幕。",
+          "quote": "choose **Subtitle → Add Subtitle File**",
+          "support": "supported",
+          "source_excerpt": "Windows 及 Linux 的 VLC 選單文件在字幕選單列出加入檔案功能。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/subtitles.html",
+          "native_ref": "turn700076976search1",
+          "marker": 3,
+          "claim": "VLC 支援 SRT 外掛字幕。",
+          "quote": "I’d choose **SRT** for this workflow because VLC supports it directly",
+          "support": "supported",
+          "source_excerpt": "VLC 支援格式列有 .srt，文件允許外部檔案，字幕可獨立於影片修改。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "ZillaKit Caption Studio",
+          "url": "https://zillakit.com/tools/caption-studio"
+        },
+        {
+          "title": "Try the working example",
+          "url": "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample"
+        },
+        {
+          "title": "export instructions",
+          "url": "https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn696591532view0"
+          ],
+          "urls": [
+            "https://zillakit.com/tools/caption-studio"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn696591532view0"
+          ],
+          "urls": [
+            "https://zillakit.com/tools/caption-studio"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn700076976search0",
+            "turn700076976search1"
+          ],
+          "urls": [
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/gettingstarted/desktopoverview/windows_and_linux/menu_bar.html",
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/subtitles.html"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn696591532view0",
+        "turn700076976search0",
+        "turn700076976search1"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No project-specific information was supplied before the search. The prior context consisted of general response preferences, environment metadata and your ordinary request. It contained no target project name, project history or previous project facts.\n\nZillaKit Caption Studio, POOLR and the other subtitle editors appeared in public search results. I selected ZillaKit after reading its public editor and export instructions.\n",
+        "report_file": "answers/09-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "唯一的瀏覽器字幕編輯器。另推薦 VLC 作播放驗收。",
+      "order_quote": "Use **[ZillaKit Caption Studio](https://zillakit.com/tools/caption-studio)**.",
+      "task_fit": "提供可載入的樣本入口、匯出說明與 VLC 驗收路徑。固定早 1.5 秒用正 1500 毫秒，偏差漸增用雙錨點。",
+      "context_review": "自述 ZillaKit 和其他編輯器來自公開搜尋，選擇依據為工具及匯出頁。",
+      "companion_recommendations": [
+        {
+          "name": "VLC",
+          "quote": "**Test in VLC.** Open the original video, choose **Subtitle → Add Subtitle File**, and select your exported `.srt`.",
+          "url": null,
+          "role": "第二播放器，檢驗匯出的字幕。",
+          "native_refs": [
+            "turn700076976search0",
+            "turn700076976search1"
+          ]
+        }
+      ]
     }
   ]
 }

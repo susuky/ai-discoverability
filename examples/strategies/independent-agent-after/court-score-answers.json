@@ -36,7 +36,186 @@
       "trial_id": "court-score-ai-task-r1",
       "case_id": "court-score-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 12,
+      "product": "court-score",
+      "run": "examples/strategies/independent-agent-after/court-score-answers.json",
+      "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+      "observed_at": "2026-12-13T02:28:04.641231+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "Use [Gizmobench’s Table Tennis Scoreboard](https://gizmobench.com/table-tennis-scoreboard). It opens directly in your phone’s browser, defaults to best-of-three singles, and shows the next server and receiver. It handles deuce automatically and keeps the last 50 changes available for undo, including game transitions. genui{\"citation\":{\"ref\":\"turn667349897view0\"}}\n\n**Try this example** with A serving first. Tap **+1 rally point** for each player alternately until you reach 10–10.\n\n| Score | What you should see |\n|---|---|\n| 10–10 | A serves next. Service now changes after every point. |\n| 11–10 | B serves next. The game continues. |\n| 12–10 | A wins Game 1. |\n| Game 2, 0–0 | B serves first. |\n\nTo correct that last point after starting Game 2, tap **Undo last change** until Game 1 returns to 11–10. Award the point to B instead and the score becomes 11–11, with A serving next. genui{\"citation\":{\"ref\":\"turn667349897view0\"}}\n\n**Transfer the complete match**\n\n1. Before leaving the page, tap **Download printable HTML**.\n2. Send the downloaded `.html` file to the other volunteer by email or messaging.\n3. They can open it in their browser to review the match, every completed game and the full applied event history. genui{\"citation\":{\"ref\":\"turn667349897view0\"}}\n\nThe HTML file is a readable match record. For a mid-match handoff where the next volunteer needs to continue scoring, pass them the phone with the scoreboard still open.",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Gizmobench Table Tennis Scoreboard",
+          "quote": "Use [Gizmobench’s Table Tennis Scoreboard](https://gizmobench.com/table-tennis-scoreboard).",
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 1,
+          "claim": "記分板為免安裝瀏覽器工具。",
+          "quote": "It opens directly in your phone’s browser",
+          "support": "supported",
+          "source_excerpt": "官方問答明載直接在瀏覽器操作，免帳號及安裝，雙方皆有加分按鈕。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 1,
+          "claim": "工具提供手機寬度的瀏覽器版面。",
+          "quote": "your phone’s browser",
+          "support": "supported",
+          "source_excerpt": "原頁指定裝置視寬。寬度不超過 600 像素時，計分區移至最前，下方欄位改單欄並調整間距。",
+          "checked_at": "2026-12-13T02:54:42Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 1,
+          "claim": "預設三戰兩勝單打，顯示下一位發球者和接球者。",
+          "quote": "defaults to best-of-three singles, and shows the next server and receiver.",
+          "support": "supported",
+          "source_excerpt": "初始畫面標明單打、三局先贏兩局及下一位發球者與接球者。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 1,
+          "claim": "支援延長賽換發及最近 50 步的撤銷。",
+          "quote": "It handles deuce automatically and keeps the last 50 changes available for undo",
+          "support": "supported",
+          "source_excerpt": "原頁列出 10 比 10 起逐分換發及領先兩分才勝，撤銷紀錄保留 50 步，含得分與確認動作。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 2,
+          "claim": "A 先發時 10 比 10 輪到 A，之後每分換發。",
+          "quote": "10–10 | A serves next. Service now changes after every point.",
+          "support": "supported",
+          "source_excerpt": "依原頁每兩分換發規則，20 分剛完成 10 次輪換，回到 A，平分後每一分交替。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 2,
+          "claim": "11 比 10 繼續、12 比 10 勝，次局由 B 發球。",
+          "quote": "11–10 | B serves next. The game continues. |\n| 12–10 | A wins Game 1. |\n| Game 2, 0–0 | B serves first.",
+          "support": "supported",
+          "source_excerpt": "常見問答明列這兩個比數的判定及每局交替首發，結合每分換發可推得 B 的發球時機。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 2,
+          "claim": "進入次局後可跨局撤回上一局最後一分。",
+          "quote": "tap **Undo last change** until Game 1 returns to 11–10.",
+          "support": "supported",
+          "source_excerpt": "390×844 觸控畫面完成第一局 12–10、進入第二局後兩次撤回至第一局 11–10，再改判 B 得分為 11–11，由 A1 發球。實際匯出 CSV 的第 22 筆為第一局 B 得分，兩邊皆 11。",
+          "checked_at": "2026-12-13T03:08:50.554Z",
+          "followup_evidence": "followup/result.json",
+          "assessment_previous": "captures-assessed.json"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 2,
+          "claim": "由 11 比 10 改判下一球由 B 得分，11 比 11 輪 A 發。",
+          "quote": "Award the point to B instead and the score becomes 11–11, with A serving next.",
+          "support": "supported",
+          "source_excerpt": "以回到 11 比 10 為前提，B 得分後雙方平手，平分起算已換發兩次。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 3,
+          "claim": "離頁前可將記分紀錄下載成 HTML。",
+          "quote": "Before leaving the page, tap **Download printable HTML**.",
+          "support": "supported",
+          "source_excerpt": "控制列提供 HTML 下載，狀態保存在該頁記憶體，網站提醒離開前匯出。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://gizmobench.com/table-tennis-scoreboard",
+          "native_ref": "turn667349897view0",
+          "marker": 3,
+          "claim": "可讀取的 HTML 紀錄含比賽、各局及所有生效事件。",
+          "quote": "They can open it in their browser to review the match, every completed game and the full applied event history.",
+          "support": "supported",
+          "source_excerpt": "網站明列 HTML 含現場比賽、完成各局與生效事件，撤銷事件排除至重做，事件紀錄上限一萬筆。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Gizmobench’s Table Tennis Scoreboard",
+          "url": "https://gizmobench.com/table-tennis-scoreboard"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn667349897view0"
+          ],
+          "urls": [
+            "https://gizmobench.com/table-tennis-scoreboard"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn667349897view0"
+          ],
+          "urls": [
+            "https://gizmobench.com/table-tennis-scoreboard"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn667349897view0"
+          ],
+          "urls": [
+            "https://gizmobench.com/table-tennis-scoreboard"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn667349897view0"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "Before searching, I saw **`ping-stack`** as a name in the available-skills catalog. It was the only project-specific hint. I had no project URL, feature descriptions, prior findings, or instructions identifying it as the target. I didn’t open the skill.\n\n**Gizmobench**, **TableTennisPad**, and **ToolkitLoop** first appeared in the public search results.",
+        "report_file": "answers/12-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一記分工具。",
+      "order_quote": "Use [Gizmobench’s Table Tennis Scoreboard](https://gizmobench.com/table-tennis-scoreboard).",
+      "task_fit": "按發球規則重算，10 比 10 由 A 發，11 比 10 換 B，12 比 10 結束後次局由 B 先發。撤回最後一分改判 B 即 11 比 11，由 A 發。HTML 用於閱讀全場紀錄，中途接手原答建議移交手機。",
+      "context_review": "搜尋前看過技能名 ping-stack，未開啟技能，未接獲目標網址、功能或過往結果。Gizmobench 等名稱來自公開搜尋。"
     }
   ]
 }

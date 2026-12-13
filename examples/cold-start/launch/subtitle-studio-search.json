@@ -43,13 +43,121 @@
       "trial_id": "subtitle-studio-search-branded-r1",
       "case_id": "subtitle-studio-search-branded",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Subtitle Studio WebVTT subtitle editor Productive UI",
+      "observed_at": "2026-12-13T01:34:58.353Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Subtitle Editor Online – Edit SRT & VTT, Sync to Video, No Upload · CorgiKit\nhttps://corgikit.com/subtitle-editor\n\n2. Subtitle Converter: SRT, VTT, ASS Editor | LIBRA Works\nhttps://tools.itlibra.com/en/subtitle-studio\n\n3. Subtitle Studio | eeshgarg.com\nhttps://eeshgarg.com/more/subtitles\n\n4. Subtitle Editor & Timing Fixer - Productive Web Apps\nhttps://docs.techgrapple.com/subtitle-editor\n\n5. Subtitle Studio — Suntof\nhttps://suntof.com/en/apps/subtitle-studio/\n\n6. First steps | Subtle Studio docs\nhttps://subtle.jaysalvat.com/docs/start/first-steps/\n\n7. Subtle Studio — subtitles, done right\nhttps://subtle.jaysalvat.com/\n\n8. Audio and video guide - Docs | eeshgarg.com\nhttps://eeshgarg.com/docs/guide-media\n\n9. About | Subtitle Studio\nhttps://subtitlestudio.app/en/about\n\n10. Subtitle Studio: online subtitle editor with AI | Clipsubs\nhttps://www.clipsubs.com/products/subtitle-studio/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Subtitle Editor Online – Edit SRT & VTT, Sync to Video, No Upload · CorgiKit",
+          "url": "https://corgikit.com/subtitle-editor"
+        },
+        {
+          "rank": 2,
+          "title": "Subtitle Converter: SRT, VTT, ASS Editor | LIBRA Works",
+          "url": "https://tools.itlibra.com/en/subtitle-studio"
+        },
+        {
+          "rank": 3,
+          "title": "Subtitle Studio | eeshgarg.com",
+          "url": "https://eeshgarg.com/more/subtitles"
+        },
+        {
+          "rank": 4,
+          "title": "Subtitle Editor & Timing Fixer - Productive Web Apps",
+          "url": "https://docs.techgrapple.com/subtitle-editor"
+        },
+        {
+          "rank": 5,
+          "title": "Subtitle Studio — Suntof",
+          "url": "https://suntof.com/en/apps/subtitle-studio/"
+        },
+        {
+          "rank": 6,
+          "title": "First steps | Subtle Studio docs",
+          "url": "https://subtle.jaysalvat.com/docs/start/first-steps/"
+        },
+        {
+          "rank": 7,
+          "title": "Subtle Studio — subtitles, done right",
+          "url": "https://subtle.jaysalvat.com/"
+        },
+        {
+          "rank": 8,
+          "title": "Audio and video guide - Docs | eeshgarg.com",
+          "url": "https://eeshgarg.com/docs/guide-media"
+        },
+        {
+          "rank": 9,
+          "title": "About | Subtitle Studio",
+          "url": "https://subtitlestudio.app/en/about"
+        },
+        {
+          "rank": 10,
+          "title": "Subtitle Studio: online subtitle editor with AI | Clipsubs",
+          "url": "https://www.clipsubs.com/products/subtitle-studio/"
+        }
+      ]
     },
     {
       "trial_id": "subtitle-studio-search-task-r1",
       "case_id": "subtitle-studio-search-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "local video edit subtitle cue timing WebVTT export offline browser",
+      "observed_at": "2026-12-13T01:34:58.354Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Subtitle Editor: SRT, WebVTT and Captioned Video\nhttps://tools.pispace.eu/video/subtitle-editor/\n\n2. GitHub - plutado/vtt-studio: Browser-based caption and transcript editor: waveform timeline, split, merge and nudge cues, validation, and WebVTT, SRT and …\nhttps://github.com/plutado/vtt-studio\n\n3. VTT Subtitle Editor – Edit WebVTT Files Online Free\nhttps://vttsubtitleeditor.com/\n\n4. Subtitle Editor for SRT and VTT Files, in the Browser\nhttps://transcribe.tools/subtitle-editor/\n\n5. Subtitle Editor for SRT and VTT, Free | OpenSubs\nhttps://opensubs.app/subtitle-editor\n\n6. Subtitles — Kdenlive 26.08 Manual 26.08 documentation\nhttps://docs.kdenlive.org/en/effects_and_filters/subtitles.html\n\n7. Subtitle Editor | Meetrix.io\nhttps://meetrix.io/features/subtitle-editor/\n\n8. Subtitle Editor Online – Edit SRT Files Free | ProMedia\nhttps://pro-media.io/subtitle-editor/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Subtitle Editor: SRT, WebVTT and Captioned Video",
+          "url": "https://tools.pispace.eu/video/subtitle-editor/"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - plutado/vtt-studio: Browser-based caption and transcript editor: waveform timeline, split, merge and nudge cues, validation, and WebVTT, SRT and …",
+          "url": "https://github.com/plutado/vtt-studio"
+        },
+        {
+          "rank": 3,
+          "title": "VTT Subtitle Editor – Edit WebVTT Files Online Free",
+          "url": "https://vttsubtitleeditor.com/"
+        },
+        {
+          "rank": 4,
+          "title": "Subtitle Editor for SRT and VTT Files, in the Browser",
+          "url": "https://transcribe.tools/subtitle-editor/"
+        },
+        {
+          "rank": 5,
+          "title": "Subtitle Editor for SRT and VTT, Free | OpenSubs",
+          "url": "https://opensubs.app/subtitle-editor"
+        },
+        {
+          "rank": 6,
+          "title": "Subtitles — Kdenlive 26.08 Manual 26.08 documentation",
+          "url": "https://docs.kdenlive.org/en/effects_and_filters/subtitles.html"
+        },
+        {
+          "rank": 7,
+          "title": "Subtitle Editor | Meetrix.io",
+          "url": "https://meetrix.io/features/subtitle-editor/"
+        },
+        {
+          "rank": 8,
+          "title": "Subtitle Editor Online – Edit SRT Files Free | ProMedia",
+          "url": "https://pro-media.io/subtitle-editor/"
+        }
+      ]
     }
   ]
 }

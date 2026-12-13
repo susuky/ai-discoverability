@@ -1,0 +1,1 @@
+No target project name, prior project facts, or preferred product appeared in the request or the user-provided workspace context before I searched. That context contained general communication preferences and environment details. I first encountered **BeadDot** and the other candidate tools in the public search results.

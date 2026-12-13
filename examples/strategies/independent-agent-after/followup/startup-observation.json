@@ -1,0 +1,12 @@
+{
+  "method": "Fresh mobile browser, 390x844, DOMContentLoaded, ten alternating tap actions for each side before explicit application readiness",
+  "observedScore": [
+    8,
+    8
+  ],
+  "expectedForTwentyAcceptedTaps": [
+    10,
+    10
+  ],
+  "classification": "Early interaction observation; follow-up waits for loaded scripts and each visible score update. No product code changed."
+}

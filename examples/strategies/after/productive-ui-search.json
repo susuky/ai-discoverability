@@ -130,85 +130,881 @@
       "trial_id": "query-1-r1",
       "case_id": "query-1",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "productive ui",
+      "observed_at": "2026-12-13T01:31:24.638Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n2. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://uilane.com/categories/productivity/\n\n3. Productive — Design reference | Swipefile\nhttps://swipefile.design/ref/mobile-productive/\n\n4. Productive App\nhttps://anahitaazari.com/work/productive-app\n\n5. User Interface Design (2026 Guide) | BrainStation®\nhttps://brainstation.io/career-guides/what-is-ui-design\n\n6. iOS Human Interface Guidelines (TP40006556 7.4.0)\nhttps://developer.bag-xml.com/assets/docs/MobileHIG.pdf#page=19\n\n7. How to design UX for desktop applications - Win32 apps | Microsoft Learn\nhttps://learn.microsoft.com/en-us/windows/win32/uxguide/how-to-design-desktop-ux\n\n8. Productive AI - Automated Reports, Projects & Workflows in Minutes\nhttps://productive.io/productive-ai/\n\n9. Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive\nhttps://productive.io/blog/productive-updates-august-2024/\n\n10. Design at Productive - Productive\nhttps://productive.io/career-stories/design-at-productive/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 2,
+          "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+          "url": "https://uilane.com/categories/productivity/"
+        },
+        {
+          "rank": 3,
+          "title": "Productive — Design reference | Swipefile",
+          "url": "https://swipefile.design/ref/mobile-productive/"
+        },
+        {
+          "rank": 4,
+          "title": "Productive App",
+          "url": "https://anahitaazari.com/work/productive-app"
+        },
+        {
+          "rank": 5,
+          "title": "User Interface Design (2026 Guide) | BrainStation®",
+          "url": "https://brainstation.io/career-guides/what-is-ui-design"
+        },
+        {
+          "rank": 6,
+          "title": "iOS Human Interface Guidelines (TP40006556 7.4.0)",
+          "url": "https://developer.bag-xml.com/assets/docs/MobileHIG.pdf#page=19"
+        },
+        {
+          "rank": 7,
+          "title": "How to design UX for desktop applications - Win32 apps | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/how-to-design-desktop-ux"
+        },
+        {
+          "rank": 8,
+          "title": "Productive AI - Automated Reports, Projects & Workflows in Minutes",
+          "url": "https://productive.io/productive-ai/"
+        },
+        {
+          "rank": 9,
+          "title": "Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive",
+          "url": "https://productive.io/blog/productive-updates-august-2024/"
+        },
+        {
+          "rank": 10,
+          "title": "Design at Productive - Productive",
+          "url": "https://productive.io/career-stories/design-at-productive/"
+        }
+      ]
     },
     {
       "trial_id": "query-2-r1",
       "case_id": "query-2",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "ui agent skill",
+      "observed_at": "2026-12-13T01:32:08.595Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Building an App with Skills\nhttps://help.agentui.ai/doc/utilize-skills-in-agent-ui\n\n2. Frontend UI Engineering Skill by addyosmani · appsgit\nhttps://appsgit.com/skills/addyosmani-frontend-ui-engineering\n\n3. Ui — AI Agent Skill | SkillHub\nhttps://skillhub-psi-beryl.vercel.app/skills/ui/\n\n4. UI Skills by ibelick — Agent Skill · SkillMD\nhttps://skillmd.com/skills/ibelick/ui-skills\n\n5. Ui agent skill - agentscli marketplace\nhttps://marketplace.agentscli.com/items/recusive-skills-ui\n\n6. Frontend UI Engineering: Agent Skill – Install Guide\nhttps://onei.ai/skills/frontend-ui-engineering\n\n7. The 7 Best Agent Skills for UI Design in 2026\nhttps://www.uiarchives.com/blog/best-agent-skills-for-ui-design\n\n8. Computer use | OpenAI API\nhttps://developers.openai.com/api/docs/guides/agents-api/tools/computer-use?site_locale=en\n\n9. Computer use | OpenAI API\nhttps://developers.openai.com/api/docs/guides/tools-computer-use\n\n10. Computer use | OpenAI API\nhttps://developers.openai.com/api/docs/guides/agents-api/tools/computer-use",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Building an App with Skills",
+          "url": "https://help.agentui.ai/doc/utilize-skills-in-agent-ui"
+        },
+        {
+          "rank": 2,
+          "title": "Frontend UI Engineering Skill by addyosmani · appsgit",
+          "url": "https://appsgit.com/skills/addyosmani-frontend-ui-engineering"
+        },
+        {
+          "rank": 3,
+          "title": "Ui — AI Agent Skill | SkillHub",
+          "url": "https://skillhub-psi-beryl.vercel.app/skills/ui/"
+        },
+        {
+          "rank": 4,
+          "title": "UI Skills by ibelick — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/ibelick/ui-skills"
+        },
+        {
+          "rank": 5,
+          "title": "Ui agent skill - agentscli marketplace",
+          "url": "https://marketplace.agentscli.com/items/recusive-skills-ui"
+        },
+        {
+          "rank": 6,
+          "title": "Frontend UI Engineering: Agent Skill – Install Guide",
+          "url": "https://onei.ai/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 7,
+          "title": "The 7 Best Agent Skills for UI Design in 2026",
+          "url": "https://www.uiarchives.com/blog/best-agent-skills-for-ui-design"
+        },
+        {
+          "rank": 8,
+          "title": "Computer use | OpenAI API",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use?site_locale=en"
+        },
+        {
+          "rank": 9,
+          "title": "Computer use | OpenAI API",
+          "url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+        },
+        {
+          "rank": 10,
+          "title": "Computer use | OpenAI API",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use"
+        }
+      ]
     },
     {
       "trial_id": "query-3-r1",
       "case_id": "query-3",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "uiux skill",
+      "observed_at": "2026-12-13T01:32:08.596Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n2. Skills in UX job ads: what employers ask for · UX Status\nhttps://uxstatus.io/skills\n\n3. UX designer resume skills: what 352 current job ads ask for | OpenJobs\nhttps://newopenjob.com/tools/resume-skills/ux-designer\n\n4. UI/UX Designer Skills 2026: What 88 JDs Ask For\nhttps://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/\n\n5. UI/UX Designer Skills, Tools and Career Path | Krizo\nhttps://krizo.ai/careers/roles/ui-ux-designer\n\n6. Core UX design skills to jumpstart your career | edX\nhttps://www.edx.org/resources/ux-design-skills-to-launch-your-career\n\n7. uiux: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/uiux-4dc279\n\n8. Ui Ux Designer Skill by Nick: How to Install | Open Skills\nhttps://openskills.app/skills/ui-ux-designer",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 2,
+          "title": "Skills in UX job ads: what employers ask for · UX Status",
+          "url": "https://uxstatus.io/skills"
+        },
+        {
+          "rank": 3,
+          "title": "UX designer resume skills: what 352 current job ads ask for | OpenJobs",
+          "url": "https://newopenjob.com/tools/resume-skills/ux-designer"
+        },
+        {
+          "rank": 4,
+          "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+          "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/"
+        },
+        {
+          "rank": 5,
+          "title": "UI/UX Designer Skills, Tools and Career Path | Krizo",
+          "url": "https://krizo.ai/careers/roles/ui-ux-designer"
+        },
+        {
+          "rank": 6,
+          "title": "Core UX design skills to jumpstart your career | edX",
+          "url": "https://www.edx.org/resources/ux-design-skills-to-launch-your-career"
+        },
+        {
+          "rank": 7,
+          "title": "uiux: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/uiux-4dc279"
+        },
+        {
+          "rank": 8,
+          "title": "Ui Ux Designer Skill by Nick: How to Install | Open Skills",
+          "url": "https://openskills.app/skills/ui-ux-designer"
+        }
+      ]
     },
     {
       "trial_id": "query-4-r1",
       "case_id": "query-4",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "llm ui",
+      "observed_at": "2026-12-13T01:32:08.596Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. llm-ui | React library for LLMs\nhttps://llm-ui.com/\n\n2. GitHub - richardgill/llm-ui: The React library for LLMs · GitHub\nhttps://github.com/richardgill/llm-ui\n\n3. GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted …\nhttps://github.com/Wojtekb30/JS-LLM-UI\n\n4. GitHub - axim2/llm-ui: Native UI for Large Language Models · GitHub\nhttps://github.com/axim2/llm-ui\n\n5. chat-ui/README.md at main · huggingface/chat-ui · GitHub\nhttps://github.com/huggingface/chat-ui/blob/main/README.md?plain=1\n\n6. chat-ui/docs/source/index.md at main · huggingface/chat-ui · GitHub\nhttps://github.com/huggingface/chat-ui/blob/main/docs/source/index.md\n\n7. GitHub - oobabooga/textgen: Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private. · GitHub\nhttps://github.com/oobabooga/textgen\n\n8. GitHub - LBEILC/lobe-chat: 🤖 Lobe Chat - an open-source, high-performance chatbot framework that supports speech synthesis, multimodal, and extensible Function …\nhttps://github.com/LBEILC/lobe-chat\n\n9. LanguageGUI — A UI Kit for LLMs\nhttps://languagegui.com/\n\n10. User Interfaces (UI) for LLMs: a practical Overview\nhttps://aitetic.com/user-interfaces-for-llms-practical-overview.html",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "llm-ui | React library for LLMs",
+          "url": "https://llm-ui.com/"
+        },
+        {
+          "rank": 2,
+          "title": "GitHub - richardgill/llm-ui: The React library for LLMs · GitHub",
+          "url": "https://github.com/richardgill/llm-ui"
+        },
+        {
+          "rank": 3,
+          "title": "GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted …",
+          "url": "https://github.com/Wojtekb30/JS-LLM-UI"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - axim2/llm-ui: Native UI for Large Language Models · GitHub",
+          "url": "https://github.com/axim2/llm-ui"
+        },
+        {
+          "rank": 5,
+          "title": "chat-ui/README.md at main · huggingface/chat-ui · GitHub",
+          "url": "https://github.com/huggingface/chat-ui/blob/main/README.md?plain=1"
+        },
+        {
+          "rank": 6,
+          "title": "chat-ui/docs/source/index.md at main · huggingface/chat-ui · GitHub",
+          "url": "https://github.com/huggingface/chat-ui/blob/main/docs/source/index.md"
+        },
+        {
+          "rank": 7,
+          "title": "GitHub - oobabooga/textgen: Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private. · GitHub",
+          "url": "https://github.com/oobabooga/textgen"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - LBEILC/lobe-chat: 🤖 Lobe Chat - an open-source, high-performance chatbot framework that supports speech synthesis, multimodal, and extensible Function …",
+          "url": "https://github.com/LBEILC/lobe-chat"
+        },
+        {
+          "rank": 9,
+          "title": "LanguageGUI — A UI Kit for LLMs",
+          "url": "https://languagegui.com/"
+        },
+        {
+          "rank": 10,
+          "title": "User Interfaces (UI) for LLMs: a practical Overview",
+          "url": "https://aitetic.com/user-interfaces-for-llms-practical-overview.html"
+        }
+      ]
     },
     {
       "trial_id": "query-5-r1",
       "case_id": "query-5",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "UI design skill",
+      "observed_at": "2026-12-13T01:32:21.156Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n2. UI DESIGNER\nhttps://www.imda.gov.sg/-/media/Imda/Images/Programmes/Skills-framework-for-ICT/Consolidated-Career-Maps.pdf#page=113\n\n3. UI Designer Skills: Definition and Examples | Indeed.com\nhttps://www.indeed.com/career-advice/career-development/ui-designer-skills\n\n4. UI Designer Skills: What to Learn and What to List · HireMonkey\nhttps://www.hiremonkey.io/skills/ui-designer\n\n5. Best Practices for UI Design + How to Use Them | Figma\nhttps://www.figma.com/resource-library/ui-design-principles/\n\n6. What Do UI Designers Do: Daily Work & Skills\nhttps://www.franklin.edu/career-guide/web-developers/what-do-ui-designers-do\n\n7. State of UX Hiring Report 2024_UX Design Institute\nhttps://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14\n\n8. UI/UX Designer Skills 2026: What 88 JDs Ask For\nhttps://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/\n\n9. User Interface / User Experience (UI / UX) Designer Learning Paths: Courses and Resources by Skill Level | Coursera\nhttps://eventing.coursera.org/career-academy/roles/user-interface-user-experience-ui-ux-designer\n\n10. ui-design: a Claude skill · Skills Library\nhttps://sokolinski.com/skille/en/s/ui-design-8aad48",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 2,
+          "title": "UI DESIGNER",
+          "url": "https://www.imda.gov.sg/-/media/Imda/Images/Programmes/Skills-framework-for-ICT/Consolidated-Career-Maps.pdf#page=113"
+        },
+        {
+          "rank": 3,
+          "title": "UI Designer Skills: Definition and Examples | Indeed.com",
+          "url": "https://www.indeed.com/career-advice/career-development/ui-designer-skills"
+        },
+        {
+          "rank": 4,
+          "title": "UI Designer Skills: What to Learn and What to List · HireMonkey",
+          "url": "https://www.hiremonkey.io/skills/ui-designer"
+        },
+        {
+          "rank": 5,
+          "title": "Best Practices for UI Design + How to Use Them | Figma",
+          "url": "https://www.figma.com/resource-library/ui-design-principles/"
+        },
+        {
+          "rank": 6,
+          "title": "What Do UI Designers Do: Daily Work & Skills",
+          "url": "https://www.franklin.edu/career-guide/web-developers/what-do-ui-designers-do"
+        },
+        {
+          "rank": 7,
+          "title": "State of UX Hiring Report 2024_UX Design Institute",
+          "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14"
+        },
+        {
+          "rank": 8,
+          "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+          "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/"
+        },
+        {
+          "rank": 9,
+          "title": "User Interface / User Experience (UI / UX) Designer Learning Paths: Courses and Resources by Skill Level | Coursera",
+          "url": "https://eventing.coursera.org/career-academy/roles/user-interface-user-experience-ui-ux-designer"
+        },
+        {
+          "rank": 10,
+          "title": "ui-design: a Claude skill · Skills Library",
+          "url": "https://sokolinski.com/skille/en/s/ui-design-8aad48"
+        }
+      ]
     },
     {
       "trial_id": "query-6-r1",
       "case_id": "query-6",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "design skill",
+      "observed_at": "2026-12-13T01:32:21.156Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. 13 | Design perspectives: design skills\nhttps://www.designcouncil.org.uk/fileadmin/uploads/dc/Documents/Design%2520Perspectives-%2520Design%2520Skills.pdf#page=13\n\n2. Skills Framework for Design Technical Guidebook\nhttps://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=31\n\n3. Enhancing design skills in art and design education\nhttps://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1521823/full\n\n4. What is Design Education? — updated 2026 | IxDF\nhttps://ixdf.org/literature/topics/design-education\n\n5. 5 Design Skills To Sharpen in the AI Era | Figma Blog\nhttps://www.figma.com/blog/skills-for-the-ai-era/\n\n6. 24. Design Thinking - HBR Guide to Generative AI for Teams [Book]\nhttps://www.oreilly.com/library/view/hbr-guide-to/9798892793711/xhtml/36_Chapter24.xhtml\n\n7. Design thinking, explained | MIT Sloan\nhttps://mitsloan.mit.edu/ideas-made-to-matter/design-thinking-explained\n\n8. Design Skills: Examples, Development & Careers · Resume.io\nhttps://resume.io/blog/design-skills",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "13 | Design perspectives: design skills",
+          "url": "https://www.designcouncil.org.uk/fileadmin/uploads/dc/Documents/Design%2520Perspectives-%2520Design%2520Skills.pdf#page=13"
+        },
+        {
+          "rank": 2,
+          "title": "Skills Framework for Design Technical Guidebook",
+          "url": "https://designsingapore.org/wp-content/uploads/2026/03/Skills-Framework-for-Design-Technical-Guidebook.pdf#page=31"
+        },
+        {
+          "rank": 3,
+          "title": "Enhancing design skills in art and design education",
+          "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1521823/full"
+        },
+        {
+          "rank": 4,
+          "title": "What is Design Education? — updated 2026 | IxDF",
+          "url": "https://ixdf.org/literature/topics/design-education"
+        },
+        {
+          "rank": 5,
+          "title": "5 Design Skills To Sharpen in the AI Era | Figma Blog",
+          "url": "https://www.figma.com/blog/skills-for-the-ai-era/"
+        },
+        {
+          "rank": 6,
+          "title": "24. Design Thinking - HBR Guide to Generative AI for Teams [Book]",
+          "url": "https://www.oreilly.com/library/view/hbr-guide-to/9798892793711/xhtml/36_Chapter24.xhtml"
+        },
+        {
+          "rank": 7,
+          "title": "Design thinking, explained | MIT Sloan",
+          "url": "https://mitsloan.mit.edu/ideas-made-to-matter/design-thinking-explained"
+        },
+        {
+          "rank": 8,
+          "title": "Design Skills: Examples, Development & Careers · Resume.io",
+          "url": "https://resume.io/blog/design-skills"
+        }
+      ]
     },
     {
       "trial_id": "query-7-r1",
       "case_id": "query-7",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "productive-ui",
+      "observed_at": "2026-12-13T01:32:21.156Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n2. productivity-app · GitHub Topics · GitHub\nhttps://github.com/topics/productivity-app?l=html\n\n3. GitHub - Orangejuiceonntop/Productive · GitHub\nhttps://archive.hackclub.com/archive/7TPIs/mhtml/html\n\n4. GitHub - yeabsiraabay/Productivity-app: This productivity-app is built by using HTML, CSS and JS codes only. It enables the user to …\nhttps://github.com/yeabsiraabay/Productivity-app\n\n5. GitHub - dhruv-kumar-jha/productivity-frontend: Productivity Application - Kanban Style Productivity Management Application with Customizable Boards, Lists and Cards to Make You More Productive. · GitHub\nhttps://github.com/dhruv-kumar-jha/productivity-frontend\n\n6. Desktop and Mobile Apps | Productive Help Center\nhttps://help.productive.io/en/articles/2179640-desktop-and-mobile-apps\n\n7. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n8. productivity-apps · GitHub Topics · GitHub\nhttps://github.com/topics/productivity-apps\n\n9. @monadsag/productive-mcp - npm\nhttps://www.npmjs.com/package/%40monadsag/productive-mcp",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 2,
+          "title": "productivity-app · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/productivity-app?l=html"
+        },
+        {
+          "rank": 3,
+          "title": "GitHub - Orangejuiceonntop/Productive · GitHub",
+          "url": "https://archive.hackclub.com/archive/7TPIs/mhtml/html"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - yeabsiraabay/Productivity-app: This productivity-app is built by using HTML, CSS and JS codes only. It enables the user to …",
+          "url": "https://github.com/yeabsiraabay/Productivity-app"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - dhruv-kumar-jha/productivity-frontend: Productivity Application - Kanban Style Productivity Management Application with Customizable Boards, Lists and Cards to Make You More Productive. · GitHub",
+          "url": "https://github.com/dhruv-kumar-jha/productivity-frontend"
+        },
+        {
+          "rank": 6,
+          "title": "Desktop and Mobile Apps | Productive Help Center",
+          "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps"
+        },
+        {
+          "rank": 7,
+          "title": "Productive Profile — BYO-UI",
+          "url": "https://byo-ui.com/platforms/productive/"
+        },
+        {
+          "rank": 8,
+          "title": "productivity-apps · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/productivity-apps"
+        },
+        {
+          "rank": 9,
+          "title": "@monadsag/productive-mcp - npm",
+          "url": "https://www.npmjs.com/package/%40monadsag/productive-mcp"
+        }
+      ]
     },
     {
       "trial_id": "intent-8-r1",
       "case_id": "intent-8",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "frontend design skill",
+      "observed_at": "2026-12-13T01:32:21.156Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. skills/skills/frontend-design/SKILL.md at main · anthropics/skills · GitHub\nhttps://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md?plain=1\n\n2. skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub\nhttps://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md\n\n3. frontend-design: a Claude skill · Skills Library\nhttps://space-ei.sokolinski.com/skille/en/s/frontend-design-a06856\n\n4. agent-skills/skills/frontend-design/SKILL.md at main · thekorn/agent-skills · GitHub\nhttps://github.com/thekorn/agent-skills/blob/main/skills/frontend-design/SKILL.md\n\n5. Job Canvas Design and User Experience Roles\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97\n\n6. Frontend Developer Skills for Your Resume: 409 Postings Analysed\nhttps://www.onetworesume.com/skills/frontend-developer\n\n7. Backend and Frontend Developers\nhttps://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=34\n\n8. Designing delightful frontends with GPT-5.4 | OpenAI Developers\nhttps://t.co/6Jgwcmqd9f",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "skills/skills/frontend-design/SKILL.md at main · anthropics/skills · GitHub",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md?plain=1"
+        },
+        {
+          "rank": 2,
+          "title": "skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub",
+          "url": "https://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 3,
+          "title": "frontend-design: a Claude skill · Skills Library",
+          "url": "https://space-ei.sokolinski.com/skille/en/s/frontend-design-a06856"
+        },
+        {
+          "rank": 4,
+          "title": "agent-skills/skills/frontend-design/SKILL.md at main · thekorn/agent-skills · GitHub",
+          "url": "https://github.com/thekorn/agent-skills/blob/main/skills/frontend-design/SKILL.md"
+        },
+        {
+          "rank": 5,
+          "title": "Job Canvas Design and User Experience Roles",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97"
+        },
+        {
+          "rank": 6,
+          "title": "Frontend Developer Skills for Your Resume: 409 Postings Analysed",
+          "url": "https://www.onetworesume.com/skills/frontend-developer"
+        },
+        {
+          "rank": 7,
+          "title": "Backend and Frontend Developers",
+          "url": "https://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=34"
+        },
+        {
+          "rank": 8,
+          "title": "Designing delightful frontends with GPT-5.4 | OpenAI Developers",
+          "url": "https://t.co/6Jgwcmqd9f"
+        }
+      ]
     },
     {
       "trial_id": "intent-9-r1",
       "case_id": "intent-9",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "AI design skill",
+      "observed_at": "2026-12-13T01:32:31.598Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. 5 Design Skills To Sharpen in the AI Era | Figma Blog\nhttps://www.figma.com/blog/skills-for-the-ai-era/\n\n2. Design and User Experience\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=32\n\n3. Redefining design competence: A framework for equipping product designers in the generative AI era\nhttps://www.tandfonline.com/doi/full/10.1080/14606925.2025.2462862\n\n4. Frontend Design Skill: Install and Use | UiChemy\nhttps://uichemy.com/design-skills/frontend-design/\n\n5. Best AI Design Skills for Claude Code in 2026: Honest Comparison | MeDo Blog\nhttps://medo.dev/blog/best-ai-design-skills/\n\n6. frontend-design: Skill · ahel\nhttps://ahel.ai/catalog/item/frontend-design-3\n\n7. GitHub - kiarashmoazzez/ai-design-skills: Free library of AI design skills (UI/UX/graphic/motion) that work with any AI model · GitHub\nhttps://github.com/kiarashmoazzez/ai-design-skills\n\n8. AI Design Skills Directory\nhttps://aidesignskills.com/skills\n\n9. Product Designer Skills in the AI Era: What Matters Now | Osama Ali\nhttps://os3li.com/blog/product-designer-skills-in-the-ai-era/\n\n10. AI 設計 10 大 Skill 推薦：從 UI 設計、審美到動效與落地頁 | 教學與資訊 | DeTools 工具翼零\nhttps://tools.wingzero.tw/articles/4043\n\n11. AI-Enabled ICT Workforce Consortium\nhttps://www.cisco.com/c/dam/m/ai-enabled-ict-workforce-consortium/report.pdf#page=100\n\n12. AI Skills for Designers: 43 Assessed [2026] | AISA\nhttps://aisa.to/blog/ai-skills-for-designers-data",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "5 Design Skills To Sharpen in the AI Era | Figma Blog",
+          "url": "https://www.figma.com/blog/skills-for-the-ai-era/"
+        },
+        {
+          "rank": 2,
+          "title": "Design and User Experience",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=32"
+        },
+        {
+          "rank": 3,
+          "title": "Redefining design competence: A framework for equipping product designers in the generative AI era",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14606925.2025.2462862"
+        },
+        {
+          "rank": 4,
+          "title": "Frontend Design Skill: Install and Use | UiChemy",
+          "url": "https://uichemy.com/design-skills/frontend-design/"
+        },
+        {
+          "rank": 5,
+          "title": "Best AI Design Skills for Claude Code in 2026: Honest Comparison | MeDo Blog",
+          "url": "https://medo.dev/blog/best-ai-design-skills/"
+        },
+        {
+          "rank": 6,
+          "title": "frontend-design: Skill · ahel",
+          "url": "https://ahel.ai/catalog/item/frontend-design-3"
+        },
+        {
+          "rank": 7,
+          "title": "GitHub - kiarashmoazzez/ai-design-skills: Free library of AI design skills (UI/UX/graphic/motion) that work with any AI model · GitHub",
+          "url": "https://github.com/kiarashmoazzez/ai-design-skills"
+        },
+        {
+          "rank": 8,
+          "title": "AI Design Skills Directory",
+          "url": "https://aidesignskills.com/skills"
+        },
+        {
+          "rank": 9,
+          "title": "Product Designer Skills in the AI Era: What Matters Now | Osama Ali",
+          "url": "https://os3li.com/blog/product-designer-skills-in-the-ai-era/"
+        },
+        {
+          "rank": 10,
+          "title": "AI 設計 10 大 Skill 推薦：從 UI 設計、審美到動效與落地頁 | 教學與資訊 | DeTools 工具翼零",
+          "url": "https://tools.wingzero.tw/articles/4043"
+        },
+        {
+          "rank": 11,
+          "title": "AI-Enabled ICT Workforce Consortium",
+          "url": "https://www.cisco.com/c/dam/m/ai-enabled-ict-workforce-consortium/report.pdf#page=100"
+        },
+        {
+          "rank": 12,
+          "title": "AI Skills for Designers: 43 Assessed [2026] | AISA",
+          "url": "https://aisa.to/blog/ai-skills-for-designers-data"
+        }
+      ]
     },
     {
       "trial_id": "intent-10-r1",
       "case_id": "intent-10",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "UI UX agent skill",
+      "observed_at": "2026-12-13T01:32:31.598Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. UI UX by chris2ao — Agent Skill · SkillMD\nhttps://skillmd.com/skills/chris2ao/ui-ux\n\n2. agent-skills/skills/design-ux/ui-ux/SKILL.md at main · Emmraan/agent-skills · GitHub\nhttps://github.com/Emmraan/agent-skills/blob/main/skills/design-ux/ui-ux/SKILL.md\n\n3. UI UX Design by majiayu000 — Agent Skill · SkillMD\nhttps://skillmd.com/skills/majiayu000/ui-ux-design-2\n\n4. AI for UX: Getting Started with 6 Core Proficiencies - NN/G\nhttps://www.nngroup.com/articles/ai-ux-getting-started/?trk=public_post_comment-text\n\n5. AI UI Refiner Built Into Figma Design | Figma\nhttps://www.figma.com/solutions/ai-ui-refiner/\n\n6. The 7 Best Agent Skills for UI Design in 2026\nhttps://www.uiarchives.com/blog/best-agent-skills-for-ui-design\n\n7. Agent Skills for Designers | AI UX Playground\nhttps://www.aiuxplayground.com/skills/for-designers\n\n8. UI UX Advisor by skillsdirectory — Agent Skill · SkillMD\nhttps://skillmd.com/skills/skillsdirectory/ui-ux-advisor\n\n9. UI/UX Design, Design Systems and Accessibility — AI Agent Skill | AI Indigo\nhttps://aiindigo.com/skills/ui-ux-designer",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "UI UX by chris2ao — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/chris2ao/ui-ux"
+        },
+        {
+          "rank": 2,
+          "title": "agent-skills/skills/design-ux/ui-ux/SKILL.md at main · Emmraan/agent-skills · GitHub",
+          "url": "https://github.com/Emmraan/agent-skills/blob/main/skills/design-ux/ui-ux/SKILL.md"
+        },
+        {
+          "rank": 3,
+          "title": "UI UX Design by majiayu000 — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/majiayu000/ui-ux-design-2"
+        },
+        {
+          "rank": 4,
+          "title": "AI for UX: Getting Started with 6 Core Proficiencies - NN/G",
+          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?trk=public_post_comment-text"
+        },
+        {
+          "rank": 5,
+          "title": "AI UI Refiner Built Into Figma Design | Figma",
+          "url": "https://www.figma.com/solutions/ai-ui-refiner/"
+        },
+        {
+          "rank": 6,
+          "title": "The 7 Best Agent Skills for UI Design in 2026",
+          "url": "https://www.uiarchives.com/blog/best-agent-skills-for-ui-design"
+        },
+        {
+          "rank": 7,
+          "title": "Agent Skills for Designers | AI UX Playground",
+          "url": "https://www.aiuxplayground.com/skills/for-designers"
+        },
+        {
+          "rank": 8,
+          "title": "UI UX Advisor by skillsdirectory — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/skillsdirectory/ui-ux-advisor"
+        },
+        {
+          "rank": 9,
+          "title": "UI/UX Design, Design Systems and Accessibility — AI Agent Skill | AI Indigo",
+          "url": "https://aiindigo.com/skills/ui-ux-designer"
+        }
+      ]
     },
     {
       "trial_id": "intent-11-r1",
       "case_id": "intent-11",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Codex UI skill",
+      "observed_at": "2026-12-13T01:32:31.598Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Introducing the Codex app | OpenAI\nhttps://openai.com/index/introducing-the-codex-app/?video=1161130375\n\n2. Testing Agent Skills Systematically with Evals | OpenAI Developers\nhttps://developers.openai.com/blog/eval-skills\n\n3. Skills in ChatGPT | OpenAI Help Center\nhttps://help-lb.openai.com/en/articles/20001066-skills-in-chatgpt\n\n4. Install and use Mac and Windows desktop control — codex-ui guide\nhttps://ensomniac.github.io/codex-ui/guide.html\n\n5. codex-ui — Mac and Windows desktop control for AI agents\nhttps://ensomniac.github.io/codex-ui/\n\n6. GitHub - ensomniac/codex-ui: Native macOS desktop control for AI agents. Screenshots, Accessibility actions, and your existing Chrome session. Local CLI, MIT licensed. · GitHub\nhttps://github.com/ensomniac/codex-ui\n\n7. ui-skills skill for Claude Code, Codex and Cursor - QAI\nhttps://qai.io/skills/nexu-io/open-design/ui-skills\n\n8. GitHub - atuizz/codex-ui-ux-skill: Unofficial Codex skill for frontend UI/UX quality gates and governance · GitHub\nhttps://github.com/atuizz/codex-ui-ux-skill\n\n9. Codex Skills Ranked by Installs · Skillselion\nhttps://skillselion.com/codex-skills\n\n10. Plugin architecture – Plugins | OpenAI Developers\nhttps://developers.openai.com/plugins/concepts/plugins",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Introducing the Codex app | OpenAI",
+          "url": "https://openai.com/index/introducing-the-codex-app/?video=1161130375"
+        },
+        {
+          "rank": 2,
+          "title": "Testing Agent Skills Systematically with Evals | OpenAI Developers",
+          "url": "https://developers.openai.com/blog/eval-skills"
+        },
+        {
+          "rank": 3,
+          "title": "Skills in ChatGPT | OpenAI Help Center",
+          "url": "https://help-lb.openai.com/en/articles/20001066-skills-in-chatgpt"
+        },
+        {
+          "rank": 4,
+          "title": "Install and use Mac and Windows desktop control — codex-ui guide",
+          "url": "https://ensomniac.github.io/codex-ui/guide.html"
+        },
+        {
+          "rank": 5,
+          "title": "codex-ui — Mac and Windows desktop control for AI agents",
+          "url": "https://ensomniac.github.io/codex-ui/"
+        },
+        {
+          "rank": 6,
+          "title": "GitHub - ensomniac/codex-ui: Native macOS desktop control for AI agents. Screenshots, Accessibility actions, and your existing Chrome session. Local CLI, MIT licensed. · GitHub",
+          "url": "https://github.com/ensomniac/codex-ui"
+        },
+        {
+          "rank": 7,
+          "title": "ui-skills skill for Claude Code, Codex and Cursor - QAI",
+          "url": "https://qai.io/skills/nexu-io/open-design/ui-skills"
+        },
+        {
+          "rank": 8,
+          "title": "GitHub - atuizz/codex-ui-ux-skill: Unofficial Codex skill for frontend UI/UX quality gates and governance · GitHub",
+          "url": "https://github.com/atuizz/codex-ui-ux-skill"
+        },
+        {
+          "rank": 9,
+          "title": "Codex Skills Ranked by Installs · Skillselion",
+          "url": "https://skillselion.com/codex-skills"
+        },
+        {
+          "rank": 10,
+          "title": "Plugin architecture – Plugins | OpenAI Developers",
+          "url": "https://developers.openai.com/plugins/concepts/plugins"
+        }
+      ]
     },
     {
       "trial_id": "intent-12-r1",
       "case_id": "intent-12",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Claude Code design skill",
+      "observed_at": "2026-12-13T01:32:31.598Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Best Claude Code Skills for UI Design (2026, Tested)\nhttps://www.subframe.com/tips/best-claude-code-skills-for-ui-design\n\n2. Best Design Skills for Claude Code (2026) | Drydock\nhttps://drydock.si/guides/best-design-skills-for-claude-code\n\n3. Frontend design skill for Claude Code | Whenever\nhttps://www.whenever.dev/skills/frontend-design\n\n4. Best Claude Code design skills: 9 compared · Illos.dev\nhttps://illos.dev/guides/best-claude-code-design-skills\n\n5. Best design skills for Claude Code and Codex (2026): 14 checked\nhttps://kite.new/alternatives/design-skills\n\n6. Introducing Claude Design by Anthropic Labs \\ Anthropic\nhttps://www.anthropic.com/news/claude-design-anthropic-labs?trk=public_post_comment-text\n\n7. Frontend Design · Skills Hub\nhttps://skill.tokentosea.com/en/skills/frontend-design/\n\n8. Introduction\nhttps://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=3\n\n9. A\nhttps://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=5\n\n10. Claude Code Best Practices \\ Anthropic\nhttps://www.anthropic.com/research/claude-code-best-practices\n\n11. Claude Code for product design\nhttps://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf#page=18",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Best Claude Code Skills for UI Design (2026, Tested)",
+          "url": "https://www.subframe.com/tips/best-claude-code-skills-for-ui-design"
+        },
+        {
+          "rank": 2,
+          "title": "Best Design Skills for Claude Code (2026) | Drydock",
+          "url": "https://drydock.si/guides/best-design-skills-for-claude-code"
+        },
+        {
+          "rank": 3,
+          "title": "Frontend design skill for Claude Code | Whenever",
+          "url": "https://www.whenever.dev/skills/frontend-design"
+        },
+        {
+          "rank": 4,
+          "title": "Best Claude Code design skills: 9 compared · Illos.dev",
+          "url": "https://illos.dev/guides/best-claude-code-design-skills"
+        },
+        {
+          "rank": 5,
+          "title": "Best design skills for Claude Code and Codex (2026): 14 checked",
+          "url": "https://kite.new/alternatives/design-skills"
+        },
+        {
+          "rank": 6,
+          "title": "Introducing Claude Design by Anthropic Labs \\ Anthropic",
+          "url": "https://www.anthropic.com/news/claude-design-anthropic-labs?trk=public_post_comment-text"
+        },
+        {
+          "rank": 7,
+          "title": "Frontend Design · Skills Hub",
+          "url": "https://skill.tokentosea.com/en/skills/frontend-design/"
+        },
+        {
+          "rank": 8,
+          "title": "Introduction",
+          "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=3"
+        },
+        {
+          "rank": 9,
+          "title": "A",
+          "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=5"
+        },
+        {
+          "rank": 10,
+          "title": "Claude Code Best Practices \\ Anthropic",
+          "url": "https://www.anthropic.com/research/claude-code-best-practices"
+        },
+        {
+          "rank": 11,
+          "title": "Claude Code for product design",
+          "url": "https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf#page=18"
+        }
+      ]
     },
     {
       "trial_id": "intent-13-r1",
       "case_id": "intent-13",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "best UI UX skills",
+      "observed_at": "2026-12-13T01:33:01.257Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. State of UX Hiring Report 2024_UX Design Institute\nhttps://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14\n\n2. Shifting our focus to figure 12, we can compare the skills in demand for a Graphic Designer and a UX/UI …\nhttps://www.wtwco.com/-/media/wtw/insights/2023/12/q3_2023_talent_intelligence_report_technology.pdf?modified=20231221095302#page=17\n\n3. UX designer resume skills: what 352 current job ads ask for | OpenJobs\nhttps://newopenjob.com/tools/resume-skills/ux-designer\n\n4. UI/UX Designer Skills 2026: What 88 JDs Ask For\nhttps://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/\n\n5. Job Canvas Design and User Experience Roles\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97\n\n6. Core UX design skills to jumpstart your career | edX\nhttps://www.edx.org/resources/ux-design-skills-to-launch-your-career\n\n7. User Experience Careers: What a Career in UX Looks Like Today\nhttps://media.nngroup.com/media/reports/free/UserExperienceCareers_2nd_Edition.pdf#page=46\n\n8. UX Certification Specialties | Nielsen Norman Group - NN/G\nhttps://www.nngroup.com/ux-certification/specialties/?trk=article-ssr-frontend-pulse_little-text-block\n\n9. Digital //Skills dictionary\nhttps://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160\n\n10. Skills required for UI/UX Designer and how to assess them\nhttps://www.adaface.com/blog/skills-required-for-ui-ux-designer/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "State of UX Hiring Report 2024_UX Design Institute",
+          "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14"
+        },
+        {
+          "rank": 2,
+          "title": "Shifting our focus to figure 12, we can compare the skills in demand for a Graphic Designer and a UX/UI …",
+          "url": "https://www.wtwco.com/-/media/wtw/insights/2023/12/q3_2023_talent_intelligence_report_technology.pdf?modified=20231221095302#page=17"
+        },
+        {
+          "rank": 3,
+          "title": "UX designer resume skills: what 352 current job ads ask for | OpenJobs",
+          "url": "https://newopenjob.com/tools/resume-skills/ux-designer"
+        },
+        {
+          "rank": 4,
+          "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+          "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/"
+        },
+        {
+          "rank": 5,
+          "title": "Job Canvas Design and User Experience Roles",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97"
+        },
+        {
+          "rank": 6,
+          "title": "Core UX design skills to jumpstart your career | edX",
+          "url": "https://www.edx.org/resources/ux-design-skills-to-launch-your-career"
+        },
+        {
+          "rank": 7,
+          "title": "User Experience Careers: What a Career in UX Looks Like Today",
+          "url": "https://media.nngroup.com/media/reports/free/UserExperienceCareers_2nd_Edition.pdf#page=46"
+        },
+        {
+          "rank": 8,
+          "title": "UX Certification Specialties | Nielsen Norman Group - NN/G",
+          "url": "https://www.nngroup.com/ux-certification/specialties/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "rank": 9,
+          "title": "Digital //Skills dictionary",
+          "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160"
+        },
+        {
+          "rank": 10,
+          "title": "Skills required for UI/UX Designer and how to assess them",
+          "url": "https://www.adaface.com/blog/skills-required-for-ui-ux-designer/"
+        }
+      ]
     },
     {
       "trial_id": "intent-14-r1",
       "case_id": "intent-14",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "AI frontend engineering skill",
+      "observed_at": "2026-12-13T01:33:01.257Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Frontend UI Engineering Skill by Addy Osmani | Open Skills\nhttps://openskills.app/skills/frontend-ui-engineering\n\n2. frontend-ui-engineering Skill for Claude Code & Codex | OpenDesign\nhttps://open-design.ai/skills/frontend-ui-engineering/\n\n3. Frontend Engineer: Next.js & AI-assisted Development | Horizon AI\nhttps://www.horizon-ai.ai/en/careers/frontend-engineer\n\n4. Frontend Engineer skill map (December 2026)\nhttps://mettlespark.com/roles/frontend-engineer/skill-map\n\n5. Frontend Developer to AI Engineer: How to Make the Move | Blog\nhttps://www.greatfrontend.com/blog/frontend-developer-to-ai-engineer\n\n6. Guide to Gemini Enterprise and A2UI integration | Google Cloud Blog\nhttps://cloud.google.com/blog/topics/developers-practitioners/guide-to-gemini-enterprise-and-a2ui-integration\n\n7. # Design and User Experience\nhttps://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=32\n\n8. Frontend Developer | WithMira\nhttps://withmira.dev/jobs/ai2cyber-frontend-developer\n\n9. Frontend developer skills for a resume: what 517 postings ask for · RemJobs\nhttps://www.remjobs.works/tools/resume-skills/frontend-developer",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Frontend UI Engineering Skill by Addy Osmani | Open Skills",
+          "url": "https://openskills.app/skills/frontend-ui-engineering"
+        },
+        {
+          "rank": 2,
+          "title": "frontend-ui-engineering Skill for Claude Code & Codex | OpenDesign",
+          "url": "https://open-design.ai/skills/frontend-ui-engineering/"
+        },
+        {
+          "rank": 3,
+          "title": "Frontend Engineer: Next.js & AI-assisted Development | Horizon AI",
+          "url": "https://www.horizon-ai.ai/en/careers/frontend-engineer"
+        },
+        {
+          "rank": 4,
+          "title": "Frontend Engineer skill map (December 2026)",
+          "url": "https://mettlespark.com/roles/frontend-engineer/skill-map"
+        },
+        {
+          "rank": 5,
+          "title": "Frontend Developer to AI Engineer: How to Make the Move | Blog",
+          "url": "https://www.greatfrontend.com/blog/frontend-developer-to-ai-engineer"
+        },
+        {
+          "rank": 6,
+          "title": "Guide to Gemini Enterprise and A2UI integration | Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/guide-to-gemini-enterprise-and-a2ui-integration"
+        },
+        {
+          "rank": 7,
+          "title": "# Design and User Experience",
+          "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=32"
+        },
+        {
+          "rank": 8,
+          "title": "Frontend Developer | WithMira",
+          "url": "https://withmira.dev/jobs/ai2cyber-frontend-developer"
+        },
+        {
+          "rank": 9,
+          "title": "Frontend developer skills for a resume: what 517 postings ask for · RemJobs",
+          "url": "https://www.remjobs.works/tools/resume-skills/frontend-developer"
+        }
+      ]
     }
   ]
 }

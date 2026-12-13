@@ -43,13 +43,116 @@
       "trial_id": "fairshare-search-branded-r1",
       "case_id": "fairshare-search-branded",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Fairshare itemized bill splitter Productive UI",
+      "observed_at": "2026-12-13T01:34:58.354Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Project | FairShare\nhttps://www.jasmineputri.com/projects/fairshare\n\n2. ‎fairShare - split the bill App - App Store\nhttps://apps.apple.com/us/app/fairshare-split-the-bill/id6761648134\n\n3. ‎《FairShare: AI Bill Splitter》App - App Store\nhttps://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=vision\n\n4. FairShare: AI Bill Splitter - Apps on Google Play\nhttps://play.google.com/store/apps/details?hl=en-US&id=com.debayan.fairshare\n\n5. ‎《FairShare: AI Bill Splitter》App - App Store\nhttps://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=ipad\n\n6. FairShare: AI Bill Splitter - Finance App | MWM\nhttps://mwm.ai/apps/fairshare-ai-bill-splitter/6767465050\n\n7. fairShare Review (2026): Pricing, Pros & Cons\nhttps://www.itechguides.com/products/fairshare/\n\n8. Fairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine\nhttps://toolroutine.com/plugins/bill-splitter/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Project | FairShare",
+          "url": "https://www.jasmineputri.com/projects/fairshare"
+        },
+        {
+          "rank": 2,
+          "title": "‎fairShare - split the bill App - App Store",
+          "url": "https://apps.apple.com/us/app/fairshare-split-the-bill/id6761648134"
+        },
+        {
+          "rank": 3,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=vision"
+        },
+        {
+          "rank": 4,
+          "title": "FairShare: AI Bill Splitter - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en-US&id=com.debayan.fairshare"
+        },
+        {
+          "rank": 5,
+          "title": "‎《FairShare: AI Bill Splitter》App - App Store",
+          "url": "https://apps.apple.com/tw/app/fairshare-ai-bill-splitter/id6767465050?platform=ipad"
+        },
+        {
+          "rank": 6,
+          "title": "FairShare: AI Bill Splitter - Finance App | MWM",
+          "url": "https://mwm.ai/apps/fairshare-ai-bill-splitter/6767465050"
+        },
+        {
+          "rank": 7,
+          "title": "fairShare Review (2026): Pricing, Pros & Cons",
+          "url": "https://www.itechguides.com/products/fairshare/"
+        },
+        {
+          "rank": 8,
+          "title": "Fairshare Bill Splitter plugin for ChatGPT and Claude | ToolRoutine",
+          "url": "https://toolroutine.com/plugins/bill-splitter/"
+        }
+      ]
     },
     {
       "trial_id": "fairshare-search-task-r1",
       "case_id": "fairshare-search-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "split itemized bill shared items discount exact cents no account",
+      "observed_at": "2026-12-13T01:34:58.354Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Split a receipt by item: free, no account | Trezzit\nhttps://trezzit.com/split\n\n2. Split bill calculator: split a bill with tax and tip - SplitMyExpenses\nhttps://www.splitmyexpenses.com/split-bill-calculator\n\n3. Check Splitter & Receipt Calculator: Split a Bill by Item, Tax & Tip\nhttps://itemsplit.com/\n\n4. Split a Receipt by Item, With Tax and Tip · Sorayli\nhttps://www.sorayli.com/en/tools/split-a-receipt\n\n5. Itemized Bill Split Calculator – Split the check by who ordered what, with shared dishes, tax and tip | MoneyDeck\nhttps://moneydeck.io/tools/itemized-bill-split-calculator\n\n6. Bill Splitter – Split a Bill by Item | Multitools\nhttps://tools.bdwriter.org/bill-splitter\n\n7. Singil: Receipt Bill Splitter - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.tjlerias.singil\n\n8. Split the bill calculator: items, tax and tip | doddo\nhttps://usedoddo.com/tools/split-the-bill\n\n9. Add discounts to itemized receipts - SplitMyExpenses\nhttps://www.splitmyexpenses.com/articles/receipt-discounts-launched",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Split a receipt by item: free, no account | Trezzit",
+          "url": "https://trezzit.com/split"
+        },
+        {
+          "rank": 2,
+          "title": "Split bill calculator: split a bill with tax and tip - SplitMyExpenses",
+          "url": "https://www.splitmyexpenses.com/split-bill-calculator"
+        },
+        {
+          "rank": 3,
+          "title": "Check Splitter & Receipt Calculator: Split a Bill by Item, Tax & Tip",
+          "url": "https://itemsplit.com/"
+        },
+        {
+          "rank": 4,
+          "title": "Split a Receipt by Item, With Tax and Tip · Sorayli",
+          "url": "https://www.sorayli.com/en/tools/split-a-receipt"
+        },
+        {
+          "rank": 5,
+          "title": "Itemized Bill Split Calculator – Split the check by who ordered what, with shared dishes, tax and tip | MoneyDeck",
+          "url": "https://moneydeck.io/tools/itemized-bill-split-calculator"
+        },
+        {
+          "rank": 6,
+          "title": "Bill Splitter – Split a Bill by Item | Multitools",
+          "url": "https://tools.bdwriter.org/bill-splitter"
+        },
+        {
+          "rank": 7,
+          "title": "Singil: Receipt Bill Splitter - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.tjlerias.singil"
+        },
+        {
+          "rank": 8,
+          "title": "Split the bill calculator: items, tax and tip | doddo",
+          "url": "https://usedoddo.com/tools/split-the-bill"
+        },
+        {
+          "rank": 9,
+          "title": "Add discounts to itemized receipts - SplitMyExpenses",
+          "url": "https://www.splitmyexpenses.com/articles/receipt-discounts-launched"
+        }
+      ]
     }
   ]
 }

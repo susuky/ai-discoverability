@@ -36,7 +36,138 @@
       "trial_id": "loomlet-one-r1",
       "case_id": "loomlet-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+      "product": "loomlet",
+      "run": "examples/strategies/after/loomlet-answers.json",
+      "observed_at": "2026-12-13T01:36:29.880Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/46c74d888a85e554",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nFor weaving bracelets on a bead loom from your phone, try Bead Pattern Maker (beadpatternmaker.com), a web-based mobile tool that runs on phone browsers and covers all three requirements: pattern drawing/repeating, per-color bead counts, and row-by-row progress tracking.\n   \nbeadpatternmaker.com\n\nOpens in a new window\nSource: Viktoriia Krasii / Getty Images\nRepeating motif on a beaded bracelet. Source: Viktoriia Krasii / Getty Images\nHow It Matches Your Workflow\n\nDraw and repeat patterns: Supports loom stitch grids with drawing, fill, select, move, mirror, rotate, and repeat tools so you can build or duplicate repeating motifs on touchscreens.\n\nCount beads by color: Provides a bead list showing counts per color and tube estimates, using bead color palettes (including Miyuki and Toho codes).\n\nRemember finished rows: Includes a row reader that shows one row at a time with color codes, counts, and direction, lets you tap runs to tick them off, saves ticks automatically, and reopens where you stopped.\n\nbeadpatternmaker.com\n+ 2\nEvidence and Notes\n\nOfficial evidence: Bead Pattern Maker.\n   \nbeadpatternmaker.com\n\nPractical detail: It has a free plan and runs in a mobile browser rather than a native app store download; some exports such as PDFs with word charts are listed under a premium tier.\n\n If you want to narrow this down further: \n Compare native iOS and Android beading apps \n Set up a repeating bracelet grid ",
+      "inline_links": [
+        {
+          "url": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRsyYDHtByh71RclvS0-hf9EuRRnefnCzEI5jFJH06TOKNXVzOqwq34ckrklqKpf9y4xL99rYtx9GXEymo",
+          "name": "Opens in a new window"
+        },
+        {
+          "url": "https://beadpatternmaker.com/",
+          "name": "Bead Pattern Maker"
+        }
+      ],
+      "buttons": [
+        [
+          "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "beadpatternmaker.com"
+        ],
+        [
+          "Thumbs up",
+          ""
+        ],
+        [
+          "Thumbs down",
+          ""
+        ],
+        [
+          "View source details for citations from beadpatternmaker.com, beadpatternmaker.com, and beadpatternmaker.com. Press Enter to open sources dialog.",
+          "beadpatternmaker.com\n+ 2"
+        ],
+        [
+          "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "beadpatternmaker.com"
+        ],
+        [
+          null,
+          " Compare native iOS and Android beading apps "
+        ],
+        [
+          null,
+          " Set up a repeating bracelet grid "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Zoom%20in%20and%20each%20bead%20gets%20a,drops%2C%20the%20editor%20tells%20you%20and%20retries."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citations from beadpatternmaker.com, beadpatternmaker.com, and beadpatternmaker.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Zoom%20in%20and%20each%20bead%20gets%20a,drops%2C%20the%20editor%20tells%20you%20and%20retries.",
+            "https://beadpatternmaker.com/#:~:text=A%20written%20list%20of%20each%20row%3A%20how,follow%20a%20pattern%20on%20my%20phone%3F%20Yes.",
+            "https://beadpatternmaker.com/#:~:text=A%20reader%20that%20never%20loses%20your%20row.,each%20row%20read%20aloud.%20*%20Your%20way."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citation from beadpatternmaker.com. Press Enter to open sources dialog.",
+          "urls": [
+            "https://beadpatternmaker.com/#:~:text=Draw%2C%20fix%20and%20recolour%20every%20bead%20*,you%20buy%20them.%20*%20Built%20for%20touch."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Bead Pattern Maker",
+          "quote": "try Bead Pattern Maker (beadpatternmaker.com)",
+          "url": "https://beadpatternmaker.com/",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://beadpatternmaker.com/",
+          "claim": "Bead Pattern Maker 可在手機編排重複圖案、按色計數並續讀上次進度。",
+          "quote": "pattern drawing/repeating, per-color bead counts, and row-by-row progress tracking",
+          "support": "supported",
+          "source_excerpt": "產品頁列出織機格線與重複工具、逐色珠數及管數估計，讀取器可保留勾選和上次行數。",
+          "checked_at": "2026-12-13T01:41:11+00:00"
+        },
+        {
+          "url": "https://beadpatternmaker.com/",
+          "claim": "含文字串珠表的 PDF 屬付費功能。",
+          "quote": "some exports such as PDFs with word charts are listed under a premium tier",
+          "support": "supported",
+          "source_excerpt": "產品頁將該類 PDF 列在 Premium，並註明免費讀取器開放前三行。",
+          "checked_at": "2026-12-13T01:41:11+00:00"
+        }
+      ],
+      "notes": "唯一推薦 Bead Pattern Maker。保留 Getty 圖片連結，引用評估使用產品頁。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

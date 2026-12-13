@@ -107,6 +107,8 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 
 [四產品策略研究](examples/strategies/README.md)從真實搜尋與推薦來源追到可操作範例。[評測器案例](examples/strategies/evaluator/README.md)保留原始輸入、修正前輸出與分母差異。[新產品冷啟動](examples/cold-start/README.md)為每款工具保留獨立固定問題與第一個可觀察結果。
 
+[公開改版後觀察](examples/strategies/after/README.md)保存原四產品固定後測、新工具獨立上市基準、GitHub 儲存庫名次及 13 份獨立代理回答。原四產品搜尋命中 0／20、Gemini 推薦 0／9；實際公開操作、逐項來源判讀與匯出檔案一併保留。
+
 三位新審查代理另外提供了作者未見過的英文、繁中引用與 HTTP 案例。[重播原始失敗、修正結果及獨立證據檢查](examples/independent-review/urls-and-evidence/)。
 
 ## 案例與開發

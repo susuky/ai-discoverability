@@ -1,0 +1,2316 @@
+{
+  "robots": {
+    "status": 404,
+    "url": "https://susuky.github.io/robots.txt",
+    "final_url": "https://susuky.github.io/robots.txt",
+    "observed_at": "2026-12-13T01:30:55+00:00",
+    "error": null,
+    "truncated": false
+  },
+  "sitemap": {
+    "status": 200,
+    "url": "https://susuky.github.io/productive-ui/sitemap.xml",
+    "final_url": "https://susuky.github.io/productive-ui/sitemap.xml",
+    "observed_at": "2026-12-13T01:30:55+00:00",
+    "error": null,
+    "truncated": false
+  },
+  "catalog": {
+    "status": 200,
+    "url": "https://susuky.github.io/productive-ui/work/catalog.json",
+    "final_url": "https://susuky.github.io/productive-ui/work/catalog.json",
+    "observed_at": "2026-12-13T01:30:55+00:00",
+    "error": null,
+    "truncated": false
+  },
+  "work_entries": [
+    {
+      "name": "Subtitle Studio",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+    },
+    {
+      "name": "Fairshare",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/fairshare/"
+    },
+    {
+      "name": "Area Studio",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/area-studio/"
+    },
+    {
+      "name": "Court Score",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/court-score/"
+    },
+    {
+      "name": "Loomlet",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/fieldwork/"
+    },
+    {
+      "name": "Scope",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/scope/"
+    },
+    {
+      "name": "Recall",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/recall/"
+    },
+    {
+      "name": "回甘 · Coffee Notes",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/coffee-notes/"
+    },
+    {
+      "name": "Margin",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/margin/"
+    },
+    {
+      "name": "Morrow Press",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/morrow-press/"
+    },
+    {
+      "name": "留白 Frame Studio",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/frame-studio/"
+    },
+    {
+      "name": "Afterimage",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/festival/"
+    },
+    {
+      "name": "慢日 MANRI",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/"
+    },
+    {
+      "name": "Stillwork",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after"
+    },
+    {
+      "name": "Training Atlas",
+      "access": "case",
+      "url": "https://susuky.github.io/productive-ui/cases/training-atlas/"
+    },
+    {
+      "name": "Kanso",
+      "access": "case",
+      "url": "https://susuky.github.io/productive-ui/cases/kanso/"
+    },
+    {
+      "name": "頁邊",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/"
+    },
+    {
+      "name": "借物所",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/"
+    },
+    {
+      "name": "MEND",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/mend/"
+    },
+    {
+      "name": "Release queue",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/release-queue/"
+    },
+    {
+      "name": "Squoosh",
+      "access": "case",
+      "url": "https://susuky.github.io/productive-ui/studies/squoosh/"
+    },
+    {
+      "name": "Cue Desk",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/cue-desk/"
+    },
+    {
+      "name": "履修所 Shoe Bench",
+      "access": "browser",
+      "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+    },
+    {
+      "name": "銀鹽 Silver Room",
+      "access": "case",
+      "url": "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after"
+    }
+  ],
+  "loc_count": 45,
+  "pages": [
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/",
+      "final_url": "https://susuky.github.io/productive-ui/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Productive UI — UI Design Skill for Coding Agents",
+      "description": [
+        "An open-source UI/UX design engineering skill for Codex, Claude Code and Cursor. Build distinctive interfaces, improve real workflows, and inspect browser-tested results."
+      ],
+      "h1": "Make it feel right.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareSourceCode",
+          "@id": "https://susuky.github.io/productive-ui/#software",
+          "name": "Productive UI",
+          "alternateName": "productive-ui",
+          "description": "An open-source UI/UX design engineering skill for Codex, Claude Code and Cursor. Build distinctive interfaces, improve real workflows, and inspect browser-tested results.",
+          "url": "https://susuky.github.io/productive-ui/",
+          "codeRepository": "https://github.com/susuky/productive-ui",
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          },
+          "programmingLanguage": [
+            "Markdown",
+            "JavaScript",
+            "Python"
+          ],
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://susuky.github.io/productive-ui/cases/products/training-atlas/v08/iteration-522/after-today-1440.png",
+            "width": 1440,
+            "height": 900,
+            "caption": "Training Atlas — The complete original Today entry from the final source."
+          }
+        }
+      ],
+      "body": "Skip to content Productive UI Workspace The work Arena Install GitHub UI design skill for Codex, Claude Code and Cursor. Make it feel right. 3 → 7 complete conversations visible Recorded inbox · See the change ↘ Recall Atlas Kanso Notes Recall Study offline with Recall npx skills add \"susuky/productive-ui#skill\" --skill productive-ui Copy NEW FROM ONE BRIEF Afterimage Make a day of design on film. EVERY INTERACTION, FINISHED Release queue From blocked to ready. BEFORE & AFTER Training Atlas The full picture, at a glance. BUILT TO BE USED Beautiful is just the beginning. Open the workspace 3 → 7 complete conversations visible 1440 × 900 sample inbox · measured results Inbox Editor Analytics Before After Try: add a conversation, save a reply, then archive and undo. Reproduce the test KEEP GOING Keep the image. Stay in control. Adjust compression while the photograph stays in view. Built on GoogleChromeLabs’ Squoosh. See the Squoosh study Squoosh + one good idea. START WITH WHAT YOU HAVE Keep the character. Raise the standard. Kanso Stay with the writing. Training Atlas Know where you are. Take the next set. MEND Keep the repair café moving. Also inside: Markword , Course Hub , System Design , and DSA . All seven studies Productive UI Made by susuky · MIT How it works Install Compare skills About Evidence Influences 繁體中文 Source",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/#compare-title",
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://susuky.github.io/productive-ui/studies/festival/",
+        "https://susuky.github.io/productive-ui/apps/release-queue/",
+        "https://susuky.github.io/productive-ui/cases/?case=atlas&mode=after",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/",
+        "https://susuky.github.io/productive-ui/reviews/v08/release-checks/home-23/measurement/",
+        "https://susuky.github.io/productive-ui/studies/squoosh/",
+        "https://susuky.github.io/productive-ui/studies/squoosh/",
+        "https://susuky.github.io/productive-ui/cases/kanso/",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/",
+        "https://susuky.github.io/productive-ui/apps/mend/",
+        "https://susuky.github.io/productive-ui/cases/?case=markword",
+        "https://susuky.github.io/productive-ui/cases/?case=coursehub",
+        "https://susuky.github.io/productive-ui/cases/?case=system-design&view=desktop",
+        "https://susuky.github.io/productive-ui/cases/?case=dsa&view=desktop",
+        "https://susuky.github.io/productive-ui/cases/",
+        "https://susuky.github.io/productive-ui/",
+        "https://github.com/susuky",
+        "https://susuky.github.io/productive-ui/ui-design-skill/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://susuky.github.io/productive-ui/compare/",
+        "https://susuky.github.io/productive-ui/about/",
+        "https://susuky.github.io/productive-ui/evidence/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/sources.md",
+        "https://github.com/susuky/productive-ui/blob/main/README.zh-TW.md",
+        "https://github.com/susuky/productive-ui"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/work/",
+      "final_url": "https://susuky.github.io/productive-ui/work/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Working UI Examples — Productive UI",
+      "description": [
+        "Browser tools for subtitles, split bills, geometry, quotes and flashcards. Browse by task and interface, try a sample and inspect its source and checks."
+      ],
+      "h1": "The work.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/work/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://susuky.github.io/productive-ui/work/#collection",
+          "name": "Working UI Examples",
+          "url": "https://susuky.github.io/productive-ui/work/",
+          "description": "Browser tools for subtitles, split bills, geometry, quotes and flashcards. Browse by task and interface, try a sample and inspect its source and checks.",
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Subtitle Studio",
+                "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+                "description": "Time SRT or WebVTT captions against a local video and export corrected subtitles."
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Fairshare",
+                "url": "https://susuky.github.io/productive-ui/apps/fairshare/",
+                "description": "Assign dishes and shared costs, split discounts and settle the last cent."
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Area Studio",
+                "url": "https://susuky.github.io/productive-ui/apps/area-studio/",
+                "description": "Cut and rearrange shapes, explain their area and print a question or solution."
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Court Score",
+                "url": "https://susuky.github.io/productive-ui/apps/court-score/",
+                "description": "Score rallies, undo mistakes and hand a complete table tennis match to another phone."
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Loomlet",
+                "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+                "description": "Draw a bead loom bracelet, count colors and follow the rows offline."
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Scope",
+                "url": "https://susuky.github.io/productive-ui/apps/scope/",
+                "description": "Price optional work, print a client PDF and keep the proposal editable."
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Recall",
+                "url": "https://susuky.github.io/productive-ui/apps/recall/",
+                "description": "Import CSV flashcards and review offline with spaced repetition."
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "回甘 · Coffee Notes",
+                "url": "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+                "description": "Keep tasting notes, recipes and your next good cup."
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Margin",
+                "url": "https://susuky.github.io/productive-ui/studies/margin/",
+                "description": "Discover books and keep a reading shortlist."
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Morrow Press",
+                "url": "https://susuky.github.io/productive-ui/studies/morrow-press/",
+                "description": "Plan a risograph print and its production quote."
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "name": "留白 Frame Studio",
+                "url": "https://susuky.github.io/productive-ui/studies/frame-studio/",
+                "description": "Prepare framing quotes with original artwork and hand off editable cases."
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "name": "Afterimage",
+                "url": "https://susuky.github.io/productive-ui/studies/festival/",
+                "description": "Choose films and plan a festival day."
+              },
+              {
+                "@type": "ListItem",
+                "position": 13,
+                "name": "慢日 MANRI",
+                "url": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+                "description": "Explore a photography studio and booking flow."
+              },
+              {
+                "@type": "ListItem",
+                "position": 14,
+                "name": "Stillwork",
+                "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+                "description": "Handle conversations, writing and analytics."
+              },
+              {
+                "@type": "ListItem",
+                "position": 15,
+                "name": "Training Atlas",
+                "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+                "description": "Inspect workout entry and data-preserving refinements."
+              },
+              {
+                "@type": "ListItem",
+                "position": 16,
+                "name": "Kanso",
+                "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+                "description": "Inspect a complete writing and knowledge workspace."
+              },
+              {
+                "@type": "ListItem",
+                "position": 17,
+                "name": "頁邊",
+                "url": "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/",
+                "description": "Reserve books for pickup at a local bookshop."
+              },
+              {
+                "@type": "ListItem",
+                "position": 18,
+                "name": "借物所",
+                "url": "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+                "description": "Manage community tools, loans and reservations."
+              },
+              {
+                "@type": "ListItem",
+                "position": 19,
+                "name": "MEND",
+                "url": "https://susuky.github.io/productive-ui/apps/mend/",
+                "description": "Plan repair sessions and hand over notes, drafts and undo history."
+              },
+              {
+                "@type": "ListItem",
+                "position": 20,
+                "name": "Release queue",
+                "url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+                "description": "Assign owners, resolve blockers and archive releases."
+              },
+              {
+                "@type": "ListItem",
+                "position": 21,
+                "name": "Squoosh",
+                "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+                "description": "Inspect a mature image-compression workflow."
+              },
+              {
+                "@type": "ListItem",
+                "position": 22,
+                "name": "Cue Desk",
+                "url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+                "description": "Plan and operate a complete show running order."
+              },
+              {
+                "@type": "ListItem",
+                "position": 23,
+                "name": "履修所 Shoe Bench",
+                "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+                "description": "Manage repairs, photographs, payments and pickup."
+              },
+              {
+                "@type": "ListItem",
+                "position": 24,
+                "name": "銀鹽 Silver Room",
+                "url": "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after",
+                "description": "Inspect the film-lab workflow and local runnable source."
+              }
+            ]
+          }
+        }
+      ],
+      "body": "Skip to content productive ui The work Get the skill GitHub The work. All work Use now Case studies Workspaces Shops Creative Tools Any task Create & edit Learn & practice Price & split Manage work Plan a day Write & read Keep a record Browse & choose Any format Canvas Timeline Workspace Ledger Document Cards Notebook Catalog Configurator Schedule Form Queue Editor Worksheet 24 projects Subtitle Studio Open app Time SRT or WebVTT captions against a local video and export corrected subtitles. Files Brief Sample Source Checks License Fairshare Open app Assign dishes and shared costs, split discounts and settle the last cent. Files Brief Sample Source Checks License Area Studio Open app Cut and rearrange shapes, explain their area and print a question or solution. Files Brief Sample Source Checks License Court Score Open app Score rallies, undo mistakes and hand a complete table tennis match to another phone. Files Brief Sample Source Checks License Loomlet Open app Draw a bead loom bracelet, count colors and follow the rows offline. Files Brief Sample Source Checks License Scope Open app Price optional work, print a client PDF and keep the proposal editable. Files Brief Source Checks License Recall Open app Import CSV flashcards and review offline with spaced repetition. Files Brief Sample Source Checks License 回甘 · Coffee Notes Open app Keep tasting notes, recipes and your next good cup. Files Brief Sample Source Checks License Margin Open app Discover books and keep a reading shortlist. Files Brief Source Checks License Morrow Press Open app Plan a risograph print and its production quote. Files Brief Sample Source Checks License 留白 Frame Studio Open app Prepare framing quotes with original artwork and hand off editable cases. Files Brief Sample Source Checks License Afterimage Open app Choose films and plan a festival day. Files Brief Source Checks License 慢日 MANRI Open app Explore a photography studio and booking flow. Files Brief Source Checks License Stillwork Open app Handle conversations, writing and analytics. Files Brief Sample Source Checks License Training Atlas View case Inspect workout entry and data-preserving refinements. Files Brief Source License Kanso View case Inspect a complete writing and knowledge workspace. Files Brief Source License 頁邊 Open app Reserve books for pickup at a local bookshop. Files Brief Source Checks License 借物所 Open app Manage community tools, loans and reservations. Files Brief Sample Source Checks License MEND Open app Plan repair sessions and hand over notes, drafts and undo history. Files Brief Sample Source Checks License Release queue Open app Assign owners, resolve blockers and archive releases. Files Brief Source Checks License Squoosh View case Inspect a mature image-compression workflow. Files Brief Source License Cue Desk Open app Plan and operate a complete show running order. Files Brief Sample Source Checks License 履修所 Shoe Bench Open app Manage repairs, photographs, payments and pickup. Files Brief Source Checks License 銀鹽 Silver Room View case Inspect the film-lab workflow and local runnable source. Files Brief Source License productive ui Made by susuky · MIT Get the skill Arena Local apps Evidence",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/work/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/subtitle-studio/README.md",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/sundown.vtt",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/subtitle-studio/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/fairshare/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/fairshare/README.md",
+        "https://susuky.github.io/productive-ui/apps/fairshare/sample.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/fairshare/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/area-studio/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/area-studio/README.md",
+        "https://susuky.github.io/productive-ui/apps/area-studio/sample.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/area-studio/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/court-score/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/court-score/TASK.md",
+        "https://susuky.github.io/productive-ui/apps/court-score/match.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/court-score/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/court-score/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/fieldwork/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/fieldwork/README.md",
+        "https://susuky.github.io/productive-ui/apps/fieldwork/starter.loomlet.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/fieldwork/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/scope/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/scope/README.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope",
+        "https://github.com/susuky/productive-ui/blob/main/scripts/verify-work-continuity.mjs",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/recall/README.md",
+        "https://susuky.github.io/productive-ui/apps/recall/french.csv",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/recall/evidence.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/current-input/new-product/TASK.md",
+        "https://susuky.github.io/productive-ui/studies/current-input/new-product/evidence/export-fixture.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/coffee-notes",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/margin/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/margin/brief.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/margin/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/margin/evidence/after-verification.json",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/morrow-press/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/morrow-press/refinement-5/README.md",
+        "https://susuky.github.io/productive-ui/studies/morrow-press/seed.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/morrow-press/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/frame-studio/README.md",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/quote/pine-ridge.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/frame-studio/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/festival/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/festival/experiment.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/festival/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/festival/experiment.json",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/plain-brief-photography/README.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-photography/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+        "https://github.com/susuky/productive-ui/blob/main/WORKING_PLAN.md",
+        "https://susuky.github.io/productive-ui/demo/sample-workspace.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/demo/",
+        "https://github.com/susuky/productive-ui/blob/main/scripts/verify-work-continuity.mjs",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/cases/training-atlas/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/training-atlas.md",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/training-atlas",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/cases/kanso/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/kanso.md",
+        "https://github.com/susuky/productive-ui/tree/main/evidence/kanso",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/plain-brief-bookshop/refinement-18/README.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/plain-brief-bookshop/refinement-18/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/borrowed-workshop/INPUTS.json",
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/fixture.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/borrowed-workshop/candidate-v2/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/mend/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/mend/README.md",
+        "https://susuky.github.io/productive-ui/apps/mend/sample.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/mend/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/release-queue/",
+        "https://github.com/susuky/productive-ui/blob/main/arena/tasks/handoff/TASK.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/release-queue/",
+        "https://github.com/susuky/productive-ui/blob/main/scripts/verify-work-continuity.mjs",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/squoosh/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/README.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/",
+        "https://susuky.github.io/productive-ui/studies/squoosh/UPSTREAM-LICENSE.txt",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/cue-desk/handoff.md",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/handoff.md",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/cue-desk/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/apps/shoe-bench/index.html",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/shoe-bench/",
+        "https://github.com/susuky/productive-ui/blob/main/research/work-continuity/remaining/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after",
+        "https://github.com/susuky/productive-ui/tree/main/examples/silver-room",
+        "https://github.com/susuky/productive-ui/tree/main/examples/silver-room",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/",
+        "https://github.com/susuky",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://github.com/susuky/productive-ui/blob/main/examples/README.md",
+        "https://susuky.github.io/productive-ui/evidence/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/install/",
+      "final_url": "https://susuky.github.io/productive-ui/install/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Install Productive UI — Codex, Claude Code and Cursor",
+      "description": [
+        "Install the Productive UI skill with one command. Use ordinary-language prompts to build a new product, improve an existing app, or refine a design you like."
+      ],
+      "h1": "Install Productive UI",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/install/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/install/#page",
+          "name": "Install Productive UI — Codex, Claude Code and Cursor",
+          "description": "Install the Productive UI skill with one command. Use ordinary-language prompts to build a new product, improve an existing app, or refine a design you like.",
+          "url": "https://susuky.github.io/productive-ui/install/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Skip to content productive ui Install Source Install Productive UI Open a terminal in your project folder, paste this command and choose your coding agent. The Skills CLI downloads the UI/UX design skill from susuky/productive-ui on GitHub. npx skills add \"susuky/productive-ui#skill\" --skill productive-ui Copy Node.js 22.20 or later · Codex · Claude Code · Cursor Start with one sentence. Open the project in your coding agent and send one of these requests in its chat. Build something new Use $productive-ui to build a site for my independent bookshop. People should discover a book they like and keep a reading list. Choose the design and make it work well on my phone. Improve an existing app Use $productive-ui to improve this app. I keep losing my place when I find a document, edit it, and return to the list. Make the whole experience feel finished. Refine a product you already like Use $productive-ui on this product. I like its design. Find a worthwhile improvement in how I compare records, make repeated edits, and return to my work. Implement it. Give the agent your running app’s URL or its normal start command. Include your content, logo, photos and existing brand requirements when you have them. It chooses the design, implements the journey and inspects the result. Choose an agent directly. Add -a codex to the install command for Codex, or -a claude-code for Claude Code. The Skills CLI maintains the current installer and supported agent list. For manual installation, copy the complete skills/productive-ui directory into your project’s .agents/skills/productive-ui/ for Codex or .claude/skills/productive-ui/ for Claude Code. Keep the core file, references, scripts and agents directory together. The complete guide includes macOS, Linux and Windows commands, browser setup and measurement examples. Try a finished task. Open the Release queue . Find REL-107 — Billing worker retry , change its owner to Mina , then reload. The saved owner should remain. Archive the release and use Undo to restore it. Follow the original brief into the same-task comparison for the generated sources, first attempts and measured outcomes. When you use the skill on your own product, finish the task, correct a mistake and reopen the saved result on desktop and phone. Explore the working products Read the evidence Productive UI · susuky · MIT About Install Evidence Sitemap",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/install/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://github.com/susuky/productive-ui",
+        "https://github.com/susuky/productive-ui/tree/skill",
+        "https://github.com/vercel-labs/skills",
+        "https://github.com/susuky/productive-ui/tree/main/skills/productive-ui",
+        "https://github.com/susuky/productive-ui/blob/main/docs/guide.md",
+        "https://susuky.github.io/productive-ui/apps/release-queue/",
+        "https://github.com/susuky/productive-ui/blob/main/arena/tasks/queue/TASK.md",
+        "https://susuky.github.io/productive-ui/arena/?view=results&run=queue-v08-productive-ui-1",
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/evidence/",
+        "https://github.com/susuky",
+        "https://susuky.github.io/productive-ui/about/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://susuky.github.io/productive-ui/evidence/",
+        "https://susuky.github.io/productive-ui/sitemap.xml"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/scope/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/scope/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Scope — Offline proposal builder for freelancers",
+      "description": [
+        "Price client work without an account. Compare optional costs, print a PDF and move editable quotes between devices with JSON. Works offline in English and Traditional Chinese."
+      ],
+      "h1": "Price a client proposal",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/scope/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [],
+      "body": "Skip to proposal Scope Language English 繁體中文 Price a client proposal Group your deliverables, price optional work and print a PDF. Your proposals stay in this browser. Create a proposal Import JSON Enable JavaScript to edit and save. Import a Scope JSON backup to add new proposals and update matching ones. Other proposals stay in place. Guide & source · MIT license Project proposal Try an example Morrow Coffee Direction & design 2,100.00 Website development 2,400.00 Seasonal landing page Optional 450.00 Proposal total USD 4,500.00 USD 4,950.00",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/scope/#app",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/recall/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/recall/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Recall by Productive UI — Offline flashcards with spaced repetition",
+      "description": [
+        "Import CSV flashcards in English or Traditional Chinese. Repeat missed cards this round, schedule the rest and take your progress to another device with JSON."
+      ],
+      "h1": "Recall",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/recall/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [],
+      "body": "Skip to cards Recall Study offline with spaced repetition in English or Traditional Chinese. Reveal a card to try it. French outdoors le sentier the trail 小徑 le ruisseau the stream 小溪 la clairière a clearing in the woods 林間空地 Download two French flashcards with Traditional Chinese answers (CSV) Enable JavaScript to import the CSV. Choose Again to repeat a card this round or Got it to review it tomorrow. Export JSON to transfer decks and review progress. Guide & source · MIT license",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/recall/#study",
+        "https://susuky.github.io/productive-ui/apps/recall/french.csv",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/fieldwork/",
+      "observed_at": "2026-12-13T01:30:56+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Loomlet — Bead loom pattern maker and row counter",
+      "description": [
+        "Draw bracelet patterns, count beads by color and follow each row offline. Print a chart or move your pattern and progress with a JSON file."
+      ],
+      "h1": "Patterns New pattern Edit color Export pattern",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [],
+      "body": "Loomlet Patterns New Export Weave Bead colors One repeat Symbols Full bracelet Patterns Import Weave a two-color check Three beads per row · Two rows × two repeats A B A B A B A · Porcelain B · Juniper Start with 6 A and 6 B. After row 1, you’ll need 4 A and 5 B for the last three rows. Open pattern Download JSON Enable JavaScript to design your own repeat, print a chart and keep your place offline. Use Patterns → Import to reopen a saved pattern and continue weaving. Guide & source MIT license Close New pattern Pattern name Beads across (1–15) Rows per repeat (1–32) Repeats (1–40) Cancel Create Edit color Color name or bead code Swatch Cancel Save color Export pattern Download pattern (.json) Includes your colors and weaving progress. Print chart Close Cancel",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/fieldwork/starter.loomlet.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Release Queue — Productive UI",
+      "description": [
+        "An interactive release queue: find blocked work, assign owners, archive and undo, keep drafts, and export the current results or the original all-record CSV."
+      ],
+      "h1": "Release queue",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/release-queue/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/apps/release-queue/#page",
+          "name": "Release Queue — Productive UI",
+          "description": "An interactive release queue: find blocked work, assign owners, archive and undo, keep drafts, and export the current results or the original all-record CSV.",
+          "url": "https://susuky.github.io/productive-ui/apps/release-queue/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Release queue Export CSV All releases · original 5-column CSV Search releases, services, owners ID Release / service Release notes Status Owner Assign releases Assign to Cancel Assign Save assignments before exporting? Keep editing Save & export Release Queue organizes releases by status and owner. Enable JavaScript to filter, assign, archive, undo and export the queue. Read the original request and worked example.",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/current-input/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Subtitle Studio by susuky — Open-source SRT & WebVTT editor",
+      "description": [
+        "Fix subtitle timing and text in your browser without uploading video. Try a 12-second clip, shift one cue or the whole track, then download SRT or WebVTT."
+      ],
+      "h1": "Subtitle Studio",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "Subtitle Studio",
+          "description": "Fix subtitle timing and text in your browser without uploading video. Try a 12-second clip, shift one cue or the whole track, then download SRT or WebVTT.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Modern browser",
+          "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          },
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+          "isAccessibleForFree": true,
+          "featureList": [
+            "Import UTF-8 SRT or WebVTT",
+            "Preview subtitles on local video",
+            "Move one cue or the entire track by 100 ms",
+            "Download SRT or WebVTT"
+          ],
+          "screenshot": "https://susuky.github.io/productive-ui/apps/subtitle-studio/preview.jpg",
+          "isPartOf": {
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "codeRepository": "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+          }
+        }
+      ],
+      "body": "Subtitle Studio Files susuky / Source · MIT Undo Download VTT ↓ SRT ↓ Fix subtitle timing . Edit SRT and WebVTT captions against your video in this free, open-source browser editor. Your files stay on this device. Open video Import VTT / SRT Restore a project ▶ Try Sundown 12 s · 4 cues Enable JavaScript to edit. Download the practice files below to try them in another player. Fix a caption that appears 100 ms early In the practice SRT , cue 02 starts at 3.000 s, just before the second bell in Sundown . Open the cue, tap +100 ms once, then play it back. Download SRT or WebVTT. Open early cue 3.100–5.600 s · Fixed SRT · Original VTT Check your download in the native video player or read the playback results or try a bilingual edit . For a delay across the entire video, choose All cues and shift the track together. Subtitle parser · Editor code Files × Open or replace video Import WebVTT or SRT Download project JSON Restore project JSON Project files contain the subtitles and undo history. Reopen your original video on the other device. Try Sundown New project Sample video · Sample VTT · Open early cue Check your export · Guide & source · MIT",
+      "anchors": [
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/early.srt",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/sundown.webm",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/synced.srt",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/sundown.vtt",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/playback.html",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/evidence.md",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/timed.vtt",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/model.js",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/app.js",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/sundown.webm",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/sundown.vtt",
+        "https://susuky.github.io/productive-ui/apps/subtitle-studio/playback.html",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/fairshare/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/fairshare/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Fairshare by susuky — Itemized restaurant bill splitter",
+      "description": [
+        "Split a restaurant bill by item in your browser. Set uneven shares for dishes and service charges, apply a proportional discount and check each diner’s total in CSV."
+      ],
+      "h1": "Fairshare by susuky",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/fairshare/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "Fairshare",
+          "description": "Split a restaurant bill by item in your browser. Set uneven shares for dishes and service charges, apply a proportional discount and check each diner’s total in CSV.",
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "Productive UI",
+            "url": "https://github.com/susuky/productive-ui"
+          },
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Modern browser",
+          "url": "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          },
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+          "isAccessibleForFree": true
+        }
+      ],
+      "body": "Fairshare by susuky Undo Files Split the bill by item Set portions per dish. Add a service charge as an item. Split discounts in proportion to each diner’s subtotal. Start a receipt Open JSON Enable JavaScript to edit a receipt. You can check the example and download both splits here. Try Sunday noodles $43.50 − $3.00 = $40.50 Sunday noodles · $43.50 − $3.00 = $40.50 Jo $13.87 Ash $12.88 Kai $13.75 Check the math Who shared what? The $18.95 duck has 2 shares for Jo, 1 for Ash and 0 for Kai. Everyone shares the cake. Open a diner under Who owes what to see their lines. Sunday noodles · USD Item Jo Ash Kai Duck 12.63 6.32 0.00 Eggs 0.00 5.25 0.00 Noodles 0.00 0.00 12.50 Cake 2.27 2.26 2.27 Subtotal 14.90 13.83 14.77 Discount −1.03 −0.95 −1.02 Total 13.87 12.88 13.75 Jo gets $3 × 14.90 ÷ 43.50 ≈ $1.03 off. Leftover discount cents go to the largest fractional remainders. Add the three totals to check the printed $40.50. For a percentage, round the discount once on the full bill, half a cent up. At 12.50% off, $43.50 becomes $38.06. What if there’s a service charge? Use Add item for the full $6 charge and choose All for $2 each. The subtotal becomes $49.50. Jo’s discount drops to $1.02 and Ash’s rises to $0.96. Enter 46.50 as the printed total to enable CSV. Jo pays $15.88, Ash $14.87 and Kai $15.75. With service · Receipt JSON · Split CSV Checked 12 Dec 2026 in Chromium. Reproduce the split · Calculation code Fairshare by susuky · Productive UI source JSON · CSV × Delete item Save",
+      "anchors": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/apps/fairshare/service.json",
+        "https://susuky.github.io/productive-ui/apps/fairshare/service.csv",
+        "https://susuky.github.io/productive-ui/apps/fairshare/evidence.md",
+        "https://susuky.github.io/productive-ui/apps/fairshare/model.js",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare",
+        "https://susuky.github.io/productive-ui/apps/fairshare/sample.json",
+        "https://susuky.github.io/productive-ui/apps/fairshare/split.csv",
+        "https://susuky.github.io/productive-ui/apps/fairshare/#totals",
+        "https://susuky.github.io/productive-ui/apps/fairshare/evidence.md",
+        "https://susuky.github.io/productive-ui/apps/fairshare/service.json",
+        "https://susuky.github.io/productive-ui/apps/fairshare/service.csv"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/area-studio/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/area-studio/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Cut and rearrange shapes to find area | Area Studio",
+      "description": [
+        "Teach area in grades 5–6. Cut a parallelogram, triangle or trapezoid and rearrange the pieces into a rectangle. Get free worksheets and separate worked solutions."
+      ],
+      "h1": "Area Studio",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/area-studio/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "name": "Area Studio",
+          "url": "https://susuky.github.io/productive-ui/apps/area-studio/",
+          "description": "Teach area in grades 5–6. Cut a parallelogram, triangle or trapezoid and rearrange the pieces into a rectangle. Get free worksheets and separate worked solutions.",
+          "creator": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          },
+          "inLanguage": "en",
+          "educationalLevel": [
+            "Grade 5",
+            "Grade 6"
+          ],
+          "teaches": "Find the area of a polygon by decomposing it and rearranging the pieces into a rectangle.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Any",
+          "isAccessibleForFree": true,
+          "image": "https://susuky.github.io/productive-ui/apps/area-studio/preview.jpg",
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+        }
+      ],
+      "body": "Area Studio Lessons Files Undo Print ↓ Make a rectangle Parallelogram Triangle Trapezoid Cut Move Turn 180° Hint My pieces Reset What is the original area? square units Check How do you know? My steps Cut and rearrange shapes to find area Grades 5–6 · Allow 15 minutes per shape. Once students know rectangle area, ask them to cut and rearrange a polygon. Why does the area stay the same? Enable JavaScript for the interactive grid, or use the printable worksheets below. Parallelogram Introduce perpendicular height. Which edge of the new rectangle shows the distance between the two bases? Try it Question PDF Solution PDF One cut and a slide Cut from (4, 2) to (4, 7). Slide B seven squares right. The sloping edges meet inside the rectangle. Its height is 5, so the area is 7 × 5 = 35 square units . Triangle Derive the factor ½ in the area formula. How can students keep the whole base and halve the height? Try it Question PDF Solution PDF One cut and a half turn Cut from (2, 5) to (6, 5). Turn B 180°, then move it four squares right and three down. The height drops from 6 to 3, giving 8 × 3 = 24 square units . Trapezoid Connect area to the average of two bases. Which width between 4 and 8 lets both corners fit? Try it Question PDF Solution PDF Two cuts and two half turns Cut from (3, 4) to (3, 6). Choose Cut again, then cut from (9, 4) to (9, 6). Turn each corner 180° and slide it two squares up and one inward. The new width is (4 + 8) ÷ 2 = 6, giving 6 × 4 = 24 square units . Run the lesson Predict (2 min). Give out the question sheet. Ask partners to mark a possible cut and predict which lengths will stay the same. Build (8 min). Open the matching grid. Tap two points edge to edge, then drag the pieces into the dashed rectangle. Each square is one square unit. Enter the area and choose Check. Explain (5 min). Ask where each piece went. The area stays the same because every piece covers part of the rectangle exactly once, with no gaps or overlaps. Collect the construction and explanation with Print → Print my work . Area Studio by susuky · Productive UI · MIT · Sample notebook · Construction checks · Curriculum connections Taiwan S-5-2 and CCSS 6.G.A.1 Worksheet × Download project JSON Open project JSON Try a cut example Keyboard controls Focus the grid. In Cut, use the arrow keys and Enter for each endpoint. Escape cancels a cut. In Move, choose a piece, then press an arrow. Ctrl or Command + Z undoes a step. Sample JSON · Guide & source · MIT Print question Print worked solution Print my work",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/area-studio/#lessons",
+        "https://susuky.github.io/productive-ui/apps/area-studio/?shape=parallelogram",
+        "https://susuky.github.io/productive-ui/apps/area-studio/question.pdf",
+        "https://susuky.github.io/productive-ui/apps/area-studio/solution.pdf",
+        "https://susuky.github.io/productive-ui/apps/area-studio/?shape=triangle",
+        "https://susuky.github.io/productive-ui/apps/area-studio/triangle-question.pdf",
+        "https://susuky.github.io/productive-ui/apps/area-studio/triangle-solution.pdf",
+        "https://susuky.github.io/productive-ui/apps/area-studio/?shape=trapezoid",
+        "https://susuky.github.io/productive-ui/apps/area-studio/trapezoid-question.pdf",
+        "https://susuky.github.io/productive-ui/apps/area-studio/trapezoid-solution.pdf",
+        "https://github.com/susuky/productive-ui",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/area-studio/sample.json",
+        "https://susuky.github.io/productive-ui/apps/area-studio/evidence.md",
+        "https://market.cloud.edu.tw/resources/web/1809032",
+        "https://www.thecorestandards.org/Math/Content/6/G/",
+        "https://susuky.github.io/productive-ui/apps/area-studio/sample.json",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio",
+        "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/court-score/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/court-score/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Court Score — Free table tennis scoreboard for singles | Productive UI",
+      "description": [
+        "Score best-of-three table tennis on your phone. Track serves at deuce, undo rallies and pass a match to another scorer with a JSON file. No sign-up."
+      ],
+      "h1": "Court Score Table tennis",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/court-score/"
+      ],
+      "robots": {},
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "Court Score",
+          "applicationCategory": "SportsApplication",
+          "operatingSystem": "Web",
+          "url": "https://susuky.github.io/productive-ui/apps/court-score/",
+          "description": "Free table tennis scoreboard for best-of-three singles. Track service, undo rallies and transfer a match between phones with a JSON file.",
+          "isAccessibleForFree": true,
+          "author": {
+            "@type": "Person",
+            "name": "Hao-Ping Lin",
+            "url": "https://github.com/susuky",
+            "alternateName": "susuky"
+          },
+          "license": "https://susuky.github.io/productive-ui/apps/court-score/LICENSE",
+          "screenshot": "https://susuky.github.io/productive-ui/apps/court-score/phone.jpg",
+          "browserRequirements": "JavaScript enabled"
+        }
+      ],
+      "body": "Court Score Table tennis New Open Save Enable JavaScript to score rallies. You can still read the rules and download the example below. Best-of-three singles Choose New to set the players, table and first server. Tap the winner’s score after each rally. Who serves next? Follow the Serving marker. Service changes every two points, then every point from 10–10 (deuce). The opening server alternates each game. Who wins? Reach 11 or more with a two-point lead. Win two games to take the match. Undo reverses even the winning point. Tap a name to correct it. Changing phones? Tap Save , send the JSON file to the next volunteer and choose Open on their phone. Check the rally count and last scorer before continuing there. Playing offline? Open Court Score online on both phones, then reload in airplane mode before the first rally. How to try a handoff at 10–10 Tap Try 10–10 to practice without changing your match. In game three, Léo serves. Give Maya one point to see 11–10, match point, with Maya serving. Save the file and open it on another phone. Tap Undo there to return to 10–10. Give Maya two points to win 12–10. On the first phone, Back to match ends practice. A regular match resumes in the same browser. Download the 10–10 example or the 11–10 handoff . See the 54-rally transfer test . By Hao-Ping Lin (susuky) for Productive UI · Guide · Source code · MIT license Edit player name Player name Cancel Save name New match Player 1 Player 2 Event Table First serve Player 1 Player 2 Cancel Start match",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/work/",
+        "https://susuky.github.io/productive-ui/apps/court-score/deuce.json",
+        "https://susuky.github.io/productive-ui/apps/court-score/handoff.json",
+        "https://susuky.github.io/productive-ui/apps/court-score/evidence.md",
+        "https://github.com/susuky",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/apps/court-score/README.md",
+        "https://susuky.github.io/productive-ui/apps/court-score/score.js",
+        "https://susuky.github.io/productive-ui/apps/court-score/LICENSE"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+      "observed_at": "2026-12-13T01:30:57+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "回甘 Coffee Notes — Productive UI",
+      "description": [
+        "記下咖啡豆、風味、評分與沖煮配方，找回值得再喝的一杯。可搜尋、續寫草稿、照配方重沖，並實際匯入或匯出自己的筆記。"
+      ],
+      "h1": "品飲手記",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/coffee-notes/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/apps/coffee-notes/#page",
+          "name": "回甘 Coffee Notes — Productive UI",
+          "description": "記下咖啡豆、風味、評分與沖煮配方，找回值得再喝的一杯。可搜尋、續寫草稿、照配方重沖，並實際匯入或匯出自己的筆記。",
+          "url": "https://susuky.github.io/productive-ui/apps/coffee-notes/",
+          "inLanguage": "zh-Hant",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "回甘 . 記一杯 資料 筆記儲存在此裝置 封存筆記 0 匯出筆記 匯入筆記 移除示範筆記 品飲手記 排列順序 最近喝過 喜好最高 最早喝過 搜尋豆子、風味或烘豆店 全部 0 值得 再喝 0 沖煮方式篩選 沖法 V60 義式 愛樂壓 法壓 冷萃 其他 新的品飲記憶 記一杯 先放著 這次的豆子 品飲日期 豆子名稱 必填 產地與烘豆店 選填 產地 烘豆店 烘焙程度 未填 淺焙 中淺焙 中焙 中深焙 深焙 處理法 未填 水洗 日曬 蜜處理 厭氧 其他 沖煮方式 V60 手沖 義式濃縮 愛樂壓 法式濾壓 冷萃 其他 咖啡豆 g 注水量 g 水溫 °C 時間 研磨設定 沖煮步驟 喜歡這一杯嗎？ 值得再喝 喜好評分 還沒評分 喝到的風味 加入其他風味 加入 品飲感想 捨棄 儲存 移除示範筆記？ 移除 6 杯示範內容，從自己的咖啡開始。 保留 移除示範",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/coffee-notes/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/margin/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Margin Bookshop — A Productive UI Design Study",
+      "description": [
+        "Explore Margin, a working independent bookshop created with Productive UI. Discover a book, build a reading list and return to saved choices."
+      ],
+      "h1": "A little room for a good book.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/margin/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/studies/margin/#page",
+          "name": "Margin Bookshop — A Productive UI Design Study",
+          "description": "Explore Margin, a working independent bookshop created with Productive UI. Discover a book, build a reading list and return to saved choices.",
+          "url": "https://susuky.github.io/productive-ui/studies/margin/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Skip to the books Margin The shelves Reading list 0 THE INDEPENDENT BOOKSHOP A little room for a good book. Curious minds. Open books. A few favourites, chosen with care. Find your next read THE QUIET HOUR / NO. 01 Small stories. A wider world. IN THE MARGIN “For the morning you choose the slow route.” Meet our bookseller’s pick On our shelves 06 books Search title or author Margin Productive UI gallery The shelves IN THE MARGIN Your reading list, here when you return.",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/margin/#catalogue",
+        "https://susuky.github.io/productive-ui/studies/margin/index.html?view=shelves",
+        "https://susuky.github.io/productive-ui/studies/margin/#catalogue",
+        "https://susuky.github.io/productive-ui/studies/margin/index.html?view=shelves",
+        "https://susuky.github.io/productive-ui/#work"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/morrow-press/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/morrow-press/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Morrow Press — Production",
+      "description": [
+        "Manage print jobs, original artwork, quantities, materials and quotes in a local workspace with import, export and offline continuation."
+      ],
+      "h1": "",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/morrow-press/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/studies/morrow-press/#app",
+          "name": "Morrow Press — Print Studio Workspace",
+          "url": "https://susuky.github.io/productive-ui/studies/morrow-press/",
+          "description": "Manage print jobs, original artwork, quantities, materials and quotes in a local workspace with import, export and offline continuation.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "inLanguage": "en",
+          "screenshot": "https://susuky.github.io/productive-ui/work/assets/morrow4.jpg",
+          "isBasedOn": {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "name": "Productive UI",
+            "codeRepository": "https://github.com/susuky/productive-ui"
+          },
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE"
+        }
+      ],
+      "body": "Skip to job morrow press PRODUCTION Local workspace Workspace Export workspace Import workspace… Includes saved jobs, pending edits and original artwork. Loading print jobs… Job details ✕ Job title Client Contact Email Artwork Add SVG Save job Artwork Original SVG ↓ ✕ Import workspace ✕ This replaces the workspace on this device. Cancel Import jobs Compare quantities ✕ Pending edits ✕",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/morrow-press/#job-form"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/frame-studio/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/frame-studio/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "留白 Frame Studio — Picture framing calculator & client quotes",
+      "description": [
+        "Compare wood and aluminum frames with standard or low-reflection glass in NT$. Download a client quote with artwork or transfer one editable job to another framer."
+      ],
+      "h1": "Picture framing calculator",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/frame-studio/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/studies/frame-studio/#app",
+          "name": "留白 Frame Studio",
+          "url": "https://susuky.github.io/productive-ui/studies/frame-studio/",
+          "description": "Compare wood and aluminum frames with standard or low-reflection glass in NT$. Download a client quote with artwork or transfer one editable job to another framer.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "inLanguage": [
+            "en",
+            "zh-Hant"
+          ],
+          "screenshot": "https://susuky.github.io/productive-ui/work/assets/frame207.png",
+          "isBasedOn": {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "name": "Productive UI",
+            "codeRepository": "https://github.com/susuky/productive-ui"
+          },
+          "license": "https://github.com/susuky/productive-ui/blob/main/LICENSE",
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          },
+          "featureList": [
+            "NT$ framing calculator",
+            "Printable HTML quote",
+            "Editable single-job JSON",
+            "Offline workspace"
+          ]
+        }
+      ],
+      "body": "留白 Frame Studio Local workspace 繁中 New job Picture framing calculator Frame Studio compares four frame and glass prices in NT$. Send a quote or hand off one editable job. Try 30 × 40 cm · NT$1,134 Import a job · Guide · Source · MIT Open jobs Original artwork Fit 100% Download original ✕ Data and settings ✕ Studio name on quotes Save name Back up all jobs and drafts JSON Import job file JSON Remove untouched samples Jobs stay in this browser. Use Job JSON on an artwork to transfer just that job. Cancel Confirm Pine Ridge · HTML · Job JSON · Enable JavaScript to edit jobs.",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/frame-studio/#list",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/zh.html",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/quote/",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/quote/#handoff",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/README.md",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/app.js",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/LICENSE",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/quote/pine-ridge.html",
+        "https://susuky.github.io/productive-ui/studies/frame-studio/quote/pine-ridge.json"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/festival/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Afterimage Film Festival — A Productive UI Design Study",
+      "description": [
+        "Explore Afterimage, a working design-on-film festival created with Productive UI. Choose screenings, resolve overlaps and save your programme."
+      ],
+      "h1": "",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/festival/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/studies/festival/#page",
+          "name": "Afterimage Film Festival — A Productive UI Design Study",
+          "description": "Explore Afterimage, a working design-on-film festival created with Productive UI. Choose screenings, resolve overlaps and save your programme.",
+          "url": "https://susuky.github.io/productive-ui/studies/festival/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Skip to programme Design on film Programme My day 0 DESIGN ON FILM BRISTOL, UK · 19.06.27 A different way to see. Saturday 19 June 2027 The Assembly · 11:00–19:20 Six ways of seeing 06 All rooms Hall 1 Studio AFTERIMAGE Design, seen differently. ← Productive UI gallery Enable JavaScript to explore the films and save your day.",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/festival/#main",
+        "https://susuky.github.io/productive-ui/studies/festival/",
+        "https://susuky.github.io/productive-ui/#work"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "慢日攝影網站範例 — Productive UI",
+      "description": [
+        "由 Productive UI 製作的可操作攝影網站範例：瀏覽拍攝方向、比較完整方案、選擇參考照片，編輯、保存並交付拍攝詢問。"
+      ],
+      "h1": "把日子， 留在 台南。",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#example",
+          "name": "慢日攝影網站範例 — Productive UI",
+          "description": "由 Productive UI 製作的可操作攝影網站範例：瀏覽拍攝方向、比較完整方案、選擇參考照片，編輯、保存並交付拍攝詢問。",
+          "url": "https://susuky.github.io/productive-ui/studies/plain-brief-photography/",
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "跳至內容 慢日 MANRI · TAINAN 作品選輯 拍攝服務 關於慢日 工作室 詢問拍攝 詢問拍攝 工作室 作品選輯 拍攝服務 關於慢日 台南｜街巷・家・工作桌 把日子， 留在 台南。 人像、家庭、個人品牌。 從騎樓的光，走到熟悉的工作桌。 看作品選輯 從熟悉的巷口， 走回自己的日常。 Just as you are. 小小的世界 · 家庭 你喜歡的樣子。 全部 人像 家庭 個人品牌 已收藏 0 拍攝方案 新臺幣 01 個人人像 Portrait NT$ 4,800 拍攝時間 60 分鐘 人數 1 人 精修照片 12 張 服裝 1 套 適合用途 生活紀念、個人頭像 使用範圍 個人使用 選人像 02 家庭日常 Family NT$ 6,800 拍攝時間 90 分鐘 人數 2–5 人 精修照片 20 張 服裝 1–2 套 適合用途 家人相聚、親子紀錄 使用範圍 個人使用 選家庭 03 個人品牌 Personal brand NT$ 9,800 拍攝時間 120 分鐘 人數 1 人 精修照片 25 張 服裝 2–3 套 適合用途 官網、社群、專業形象 使用範圍 自有品牌網站與社群 選品牌 皆含拍攝前討論、台南市區一處場景與照片色調調整；選片後 14 個工作天交付。妝髮、付費場地、加購照片及廣告投放用途，另列需求討論。 03 / OUR WAY OF SEEING 不用先學會上鏡， 先好好做自己。 慢日想留住的，是你說話的神情、家人之間的小默契，還有做喜歡的事時，那個專注的自己。 在台南，從騎樓下的光走進巷口，再回到熟悉的家或工作桌。拍攝提案跟著你的生活安排：開店前整理陶器、家人一起吃點心，或在午後散步時留下肖像。 01 先聊你想留下的 一起整理用途、喜歡的光線與拍攝節奏。 02 把時間留鬆一點 從簡單的動作開始，給人與光一點熟悉的時間。 03 選出想一直留著的 依方案挑選精修照片，保留自然的膚色與紋理。 開始整理拍攝需求 BEFORE WE MEET 你可能想問。 沒拍過，也不太會擺姿勢？ 從走路、坐下、聊天等熟悉的動作開始，再給你明確、簡單的引導。詢問時可以寫下擔心的事情，我們把拍攝節奏一起放慢。 地點與服裝怎麼準備？ 先選家中、戶外或工作場域。服裝以穿得自在、符合拍攝用途為主；可以在草稿裡寫下已有的搭配與需要的協助。付費攝影棚及妝髮費用另列。 小孩需要配合看鏡頭嗎？ 家庭日常保留 90 分鐘，包含互動與休息。可以帶孩子熟悉的玩具，也可以安排一起吃點心、看書或散步的場景。 日期還沒決定，可以先整理嗎？ 可以只填希望的月份或選「時間彈性」。草稿會保存在目前的瀏覽器；下載草稿後，可在另一個裝置匯入接續。 品牌照片包含哪些使用方式？ 個人品牌方案包含你的品牌官網與自有社群使用。若要用於付費廣告、包裝或第三方平台，請寫入拍攝用途，另外整理授權範圍。 LET'S MAKE SOMETHING PERSONAL. 你帶著日常， 我們留住光。 整理我的拍攝需求 慢日 MANRI · TAINAN 台南 ・ 人像 ／ 家庭 ／ 個人品牌 Independent photography concept · 2026 素材來源 ↗ 工作室 詢問拍攝 ↗ 關閉 用這個方向詢問 上一張 下一張 寄送詢問 下載郵件 .eml ↓ 開啟郵件程式 在郵件程式確認詢問內容後送出。 工作室設定 × 工作室名稱 詢問收件信箱 示範工作室設定 儲存設定 開啟 JavaScript 後，就能收藏作品與保存詢問草稿。服務內容與素材來源可直接閱讀。 匯入詢問追蹤 × 確認匯入 × 原始尺寸 下載原圖 ↓",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#main",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#home",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#work",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#services",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#about",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#studio",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#inquiry",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#studio",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#work",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#services",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#about",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#work",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#inquiry",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#inquiry",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#work",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#home",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#home",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/credits.html",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#studio",
+        "https://susuky.github.io/productive-ui/studies/plain-brief-photography/#inquiry"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Stillwork — Local Conversations and Documents",
+      "description": [
+        "Keep conversations, reply drafts and documents on your device. Save and download replies, review your activity, and export or restore your workspace."
+      ],
+      "h1": "",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/demo/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": false,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/demo/#page",
+          "name": "Stillwork — Local Conversations and Documents",
+          "description": "Keep conversations, reply drafts and documents on your device. Save and download replies, review your activity, and export or restore your workspace.",
+          "url": "https://susuky.github.io/productive-ui/demo/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/demo/#app",
+            "@type": "WebApplication",
+            "name": "Stillwork",
+            "url": "https://susuky.github.io/productive-ui/demo/"
+          }
+        }
+      ],
+      "body": "Skip to workspace Stillwork Conversations Documents Analytics Conversations Conversations Documents Analytics Transfer Export workspace Import workspace Example workspace Export documents Import documents Remove untouched examples Saved in this browser Opening workspace… Saved in this browser Import notes? This will replace the notes saved in this browser. Cancel Import notes New conversation Subject Message Name Email Cancel Save Link document Document Cancel Link document × Actual size Download original Remove attachment",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/demo/?scene=inbox&mode=after#workspace",
+        "https://susuky.github.io/productive-ui/demo/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/demo/sample-workspace.json"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "final_url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Training Atlas UI/UX redesign — Productive UI",
+      "description": [
+        "Journal carries the same per-hand meaning as the saved workout. Compact weight × reps notation retains every value and RPE in the existing layout."
+      ],
+      "h1": "Keep the meaning with the weight.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/training-atlas/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/cases/training-atlas/#page",
+          "name": "Training Atlas UI/UX redesign — Productive UI",
+          "description": "Journal carries the same per-hand meaning as the saved workout. Compact weight × reps notation retains every value and RPE in the existing layout.",
+          "url": "https://susuky.github.io/productive-ui/cases/training-atlas/",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#website",
+            "@type": "WebSite",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          },
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://susuky.github.io/productive-ui/cases/products/training-atlas/v08/iteration-522/after-journal-1440.png",
+            "width": 1440,
+            "height": 900
+          },
+          "citation": [
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/MATCHED-SUMMARY.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/05-AFTER-NATIVE.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/08-NATIVE-EXPORT-COMPARISON.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/03-BUILD.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/SOURCE-REPLAY.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/SOURCE-MAP.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/FIRST-FAILURES.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/BROWSER-RECOVERY.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/REPRODUCE.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/CONTROLLER-CLOSE.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/final-acceptance-cold-521/REPORT.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-final-cold-523/REPORT.md"
+          ]
+        }
+      ],
+      "body": "Skip to content productive ui Cases Install GitHub ↗ Training Atlas / Productive UI Keep the meaning with the weight. Journal carries the same per-hand meaning as the saved workout. Compact weight × reps notation retains every value and RPE in the existing layout. Compare before and after Compare before and after Actual completed native workspace: five complete sets and unchanged 1,260 kg·reps. The difference in use. Restore the same completed archive into empty 520/522 recipients; read Journal at four widths, open and return, reload and export through OS Save. Capture original Today separately from the original active archive. Matched before and after measurements Measure Before After Dumbbell load unit kg kg/hand Complete sets and RPEs at 320 px 5 5 Journal card height, 320 px 422.14 px 422.14 px Journal card width, 320 px 288 px 288 px Aggregate 1,260 kg·reps 1,260 kg·reps Whole records / controls 409 / 33 409 / 33 — equal Whole media / drafts 7 / 11 7 / 11 — equal What changed. Journal derives effective weight mode from existing exercise, block snapshot and set context, then shows the per-hand unit beside the weight. Paired weight/repetitions use compact weight × reps notation; repetition-only text remains. Adjacent groups respect the displayed per-hand meaning. Keep the complete work. All recorded values, unit conversions, aggregate volume, native controls, dates, seven media items and 11 drafts; all CSS and the remaining 1,475 files. Native restore → Review → Journal → Day/date → keyboard open → Back to journal → normal reload → Today → native OS Save. Complete values compare equal under explicit owner mapping. Independent judgment. Independent native review 523 operated frozen Atlas 522 before reading the Skill or alternative instructions. Desktop first impression / willingness to try are 8.8 / 9.0; phone 8.6 / 9.0. Daily usability is 9.2 / Yes and world-class finished quality for the tested workout/history/backup experience is 9.0 / Yes, with zero material product defects observed. Two actual sets, Finish, normal reload, the original five saved sets and one native export succeed; per-hand units remain explicit. All original identities, unaffected full records, media and ordered drafts are preserved under the observed recipient mapping. Inspect the source. Matched geometry Final native reading Complete native comparison Normal build Full source replay Source owner First attempts Same-context continuation Reproduction Runtime closure Historical review 521 on Atlas 520 Independent actual-use review 523 of atlas-journal-522 Application source: atlas-journal-522. All comparisons Evidence Use Productive UI",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/cases/training-atlas/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/cases/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/cases/?case=atlas&view=atlas522-journal-1440&mode=compare",
+        "https://susuky.github.io/productive-ui/cases/?case=atlas&view=atlas522-journal-390&mode=compare",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/MATCHED-SUMMARY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/05-AFTER-NATIVE.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/08-NATIVE-EXPORT-COMPARISON.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/03-BUILD.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/SOURCE-REPLAY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/SOURCE-MAP.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/FIRST-FAILURES.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/BROWSER-RECOVERY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/REPRODUCE.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/CONTROLLER-CLOSE.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/final-acceptance-cold-521/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-final-cold-523/REPORT.md",
+        "https://susuky.github.io/productive-ui/cases/",
+        "https://susuky.github.io/productive-ui/evidence/",
+        "https://susuky.github.io/productive-ui/install/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+      "final_url": "https://susuky.github.io/productive-ui/cases/kanso/",
+      "observed_at": "2026-12-13T01:30:58+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:36 GMT"
+      ],
+      "lang": "en",
+      "title": "Kanso UI/UX redesign — Productive UI",
+      "description": [
+        "The original collection keeps its type hierarchy while a bounded prefix column and the existing language formatter finish two text details."
+      ],
+      "h1": "Complete titles, dates in your language.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/kanso/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/cases/kanso/#page",
+          "name": "Kanso UI/UX redesign — Productive UI",
+          "description": "The original collection keeps its type hierarchy while a bounded prefix column and the existing language formatter finish two text details.",
+          "url": "https://susuky.github.io/productive-ui/cases/kanso/",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#website",
+            "@type": "WebSite",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          },
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://susuky.github.io/productive-ui/cases/products/kanso/v08/iteration-512/after-overview-1024.png",
+            "width": 1024,
+            "height": 768
+          },
+          "citation": [
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/REPORT.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/MATCHED-PAIRS.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/07-final-wrap-and-text200.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/05-native-search-locale.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/12-final-search-frames.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/11-complete-native-preservation.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/FIRST-FAILURES.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/SOURCE-MAP.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/SOURCE-REPLAY.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/PRIMARY-FRAMES.json",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/REPRODUCE.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-final-cold-509/REPORT.md",
+            "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/final-acceptance-cold-521/REPORT.md"
+          ]
+        }
+      ],
+      "body": "Skip to content productive ui Cases Install GitHub ↗ Kanso / Productive UI Complete titles, dates in your language. The original collection keeps its type hierarchy while a bounded prefix column and the existing language formatter finish two text details. Compare before and after Compare before and after Frozen 508 and 512 use the same original 38-note workspace. The title characters, five search results and timestamps remain equal. The difference in use. 1024×768 collection; 320×568 native search with 雨天; retained normal views at 1440×900 and 390×844. Current writing frames contain the original unchanged 1,594-character note. Matched before and after measurements Measure Before After Isolated delimiter lines · 1024 px 1 0 First row height · 1024 px 109.625 px 88.640625 px Prefix / subject typography 14 / 20 px 14 / 20 px Search dates matching selected zh-TW locale 0 / 5 5 / 5 Original search result order 5 / 5 5 / 5 Complete original note 1,594 characters 1,594 characters What changed. At the existing 761–1100 px breakpoint, the title-prefix column is 144 px and the excerpt remains aligned with the subject. The original delimiter shares a line with text. Native search dates reuse the current app-language formatter; the existing Traditional Chinese and English paths preserve the same timestamps and result order. The 144 px prefix column stays bounded during 200% text enlargement while preserving enlarged 28/40 px typography. Keep the complete work. All 38 original note records, titles, identities and order, 148 versions and payloads, 26 media payloads and the one capture draft remain exact. The existing collection composition, green/ivory writing surface and 16/14 px phone search preview remain in place. Pointer and keyboard selection open the intended original note and return with focus restored. Both versions share the recorded 52→0 partial-scroll return. Same-context native import, reload and export preserve all 38 notes, 148 versions and payloads, 26 media payloads and the original capture draft. Independent judgment. Independent native review 521 operated frozen Kanso 512. Before the main journey, desktop first impression / willingness to try were 9.0 / 9.2 and phone 9.1 / 9.3. Daily use is 9.3 / Yes; world-class finished-product quality is 9.1 / Yes, with zero material product findings. Native search, one real edit, autosave, reload, tab reopening, keyboard focus/scroll return and complete native export succeeded. All original notes, versions, attachments and the capture draft remain preserved. Inspect the source. Frozen 512 author report Exact matched images and source association Final normal and 200% title observations Native search locale and opening behavior Final source search frames Complete native preservation Retained first failures and shared return observation Exact two-owner source map Executed 573-file public reconstruction Fresh final-source writing and collection frames Reconstruct and run the frozen source Independent 509 actual review of frozen 508 Independent actual-use review 521 of kanso-wrap-512 Application source: kanso-wrap-512. All comparisons Evidence Use Productive UI",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/cases/kanso/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/cases/",
+        "https://susuky.github.io/productive-ui/install/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/cases/?case=kanso&view=kanso512-overview-1024&mode=compare",
+        "https://susuky.github.io/productive-ui/cases/?case=kanso&view=kanso512-search-320&mode=compare",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/MATCHED-PAIRS.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/07-final-wrap-and-text200.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/05-native-search-locale.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/12-final-search-frames.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/11-complete-native-preservation.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/FIRST-FAILURES.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/SOURCE-MAP.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/SOURCE-REPLAY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/kanso-wrap-512/PRIMARY-FRAMES.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-wrap-512/REPRODUCE.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/kanso-final-cold-509/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/final-acceptance-cold-521/REPORT.md",
+        "https://susuky.github.io/productive-ui/cases/",
+        "https://susuky.github.io/productive-ui/evidence/",
+        "https://susuky.github.io/productive-ui/install/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "頁邊｜街區裡的獨立書店",
+      "description": [
+        "頁邊街區獨立書店。逛逛選書，預留喜歡的書，選個日子來店裡帶走。"
+      ],
+      "h1": "",
+      "canonical": [],
+      "robots": {
+        "robots": [
+          "noindex,follow"
+        ]
+      },
+      "googlebot_noindex": true,
+      "bingbot_noindex": true,
+      "sitemap_member": false,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [],
+      "body": "跳到主要內容 頁邊 A NEIGHBOURHOOD BOOKSHOP 逛書 取書台 書目管理 待預留 0 頁邊 · 一家街區裡的獨立書店 留一頁，給自己。 請在瀏覽器啟用 JavaScript，開始逛書與預留。",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/plain-brief-bookshop/refinement-18/#main"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "借物所 — Community Tool Lending | Productive UI",
+      "description": [
+        "A working community tool ledger built with Productive UI: lend, return, correct loans, manage reservations and restore complete records and drafts."
+      ],
+      "h1": "借物所",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [],
+      "body": "跳到工具台帳 借物所 榕樹社區 ＋ 工具 儲存於此裝置 資料 匯出此裝置資料與草稿 還原資料 清空資料 全部 8 借用中 4 可借 2 待領取 1 保養 1 搜尋工具、借用人或位置 工具 目前在 歸還 / 下一位 T01 / 電動工具 充電電鑽 · 18V 陳美玲 A棟 3樓 12/8 歸還 下一位 楊子晴 歸還 T02 / 登高工具 伸縮鋁梯 · 3.8公尺 林家豪 B棟 5樓 12/7 歸還 · 逾期 下一位 戴雨彤 歸還 T03 / 清潔工具 高壓清洗機 K3 （含延長水管與旋轉刷頭） 工具間 A-03 可借用 無預約 借出 T04 / 搬運工具 摺疊推車 · 150公斤 工具間 B-04 已保留 下一位 王思瑜 借出 T05 / 電動工具 電動砂磨機 管理室維修架 保養中 無預約 T06 / 園藝工具 園藝修枝剪 陳柏宇・社區園藝志工隊（B棟十二樓） 中庭園藝工作區 12/10 歸還 無預約 歸還 T07 / 測量工具 雷射水平儀 工具間 A-07 可借用 無預約 借出 T08 / 手工具 手工具箱 · 39件 許庭安 D棟 9樓 12/9 歸還 無預約 歸還 ← 台帳 T02 / 登高工具 已逾期 伸縮鋁梯 · 3.8公尺 目前借用人 更正借用 林家豪 工具所在地 B棟 5樓 聯絡方式 B棟 5樓 12/4 借出 → 12/7 歸還 · 逾期1天 這次借用 整理頂樓儲物架 登記歸還 新增預約 預約順位 · 2 01 戴雨彤 A棟 8樓 更換燈泡 × 02 周家瑄 D棟 6樓 掛窗簾 × 展開前確認安全鎖。歸還時收合並扣上綁帶。 收納位置 工具間 B-02 編輯工具 借還紀錄 · 1 借出 · 林家豪 12/4 整理頂樓儲物架 × × 原始尺寸 下載原圖",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/borrowed-workshop/candidate-v2/#tools"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/mend/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/mend/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "MEND Repair Café Volunteer Scheduler — Productive UI",
+      "description": [
+        "Fix double-booked repair café volunteers, arrange cover and hand six sessions to the next organiser. Open the JSON workspace on another phone to resume drafts and undo edits."
+      ],
+      "h1": "MEND Repair café volunteer scheduler",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/mend/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/apps/mend/#page",
+          "name": "MEND Repair Café Volunteer Scheduler — Productive UI",
+          "description": "Fix double-booked repair café volunteers, arrange cover and hand six sessions to the next organiser. Open the JSON workspace on another phone to resume drafts and undo edits.",
+          "url": "https://susuky.github.io/productive-ui/apps/mend/",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          },
+          "mainEntity": {
+            "@type": "WebApplication",
+            "@id": "https://susuky.github.io/productive-ui/apps/mend/#app",
+            "name": "MEND",
+            "url": "https://susuky.github.io/productive-ui/apps/mend/",
+            "description": "Fix double-booked repair café volunteers, arrange cover and hand six sessions to the next organiser. Open the JSON workspace on another phone to resume drafts and undo edits.",
+            "author": {
+              "@type": "Person",
+              "name": "susuky",
+              "url": "https://github.com/susuky"
+            },
+            "sameAs": "https://github.com/susuky/productive-ui/tree/main/docs/apps/mend",
+            "featureList": [
+              "Resolve overlapping volunteer shifts",
+              "Arrange cover",
+              "Transfer handover notes, drafts and undo history as JSON"
+            ]
+          }
+        }
+      ],
+      "body": "MEND Repair café volunteer scheduler SATURDAY SAT · 2026 5 December 5 Dec Saved on this device Undo Files Save workspace (.json) Open workspace… Moving to another phone? Shareable schedule (.html) Spreadsheet (.csv) Print schedule Oakfield Community Hall · 09:30–16:00 6 sessions 4 volunteers Guide Volunteer schedule Filter by volunteer Everyone Overlaps 0 Examples In this six-session repair café, Priya is double-booked for 45 minutes and Elliot for 15. Select the overlap beside each name. Keep Priya on Toasters & kettles and Elliot on Chairs, stools & small fixes . Save each assignment. Marta covers clothes and Priya covers lamps. Check for 0 overlaps and 6/6 covered. Use Files → Save workspace (.json) to pass the editable schedule, drafts and undo history to the next organiser. Send the file privately. On their phone, choose Files → Open workspace… and tap the draft count to resume. Starting rota · Resolved rota with a draft · View the CSV · Follow the worked example README · Source · MIT REPAIR SESSION Edit session × Starts Ends Volunteers Session details & notes Session name Workbench Session notes Discard Save × Handover notes Discard Save note × Cancel Save assignment Open workspace Cancel Open workspace Enable JavaScript to edit the rota. Read the worked example or download the starting workspace .",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/mend/",
+        "https://susuky.github.io/productive-ui/apps/mend/handover.html#phone",
+        "https://susuky.github.io/productive-ui/apps/mend/handover.html",
+        "https://susuky.github.io/productive-ui/apps/mend/sample.json",
+        "https://susuky.github.io/productive-ui/apps/mend/handover.json",
+        "https://susuky.github.io/productive-ui/apps/mend/rota.csv",
+        "https://susuky.github.io/productive-ui/apps/mend/handover.html",
+        "https://susuky.github.io/productive-ui/apps/mend/README.md",
+        "https://susuky.github.io/productive-ui/apps/mend/assets/app.js",
+        "https://susuky.github.io/productive-ui/apps/mend/LICENSE",
+        "https://susuky.github.io/productive-ui/apps/mend/handover.html",
+        "https://susuky.github.io/productive-ui/apps/mend/sample.json"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "final_url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Squoosh Refinement — A Productive UI Design Study",
+      "description": [
+        "Squoosh iteration 12 preserves transparent images with a lossless WebP default. Real downloads retain alpha, explicit preferences and complete controls at true 2× text."
+      ],
+      "h1": "Keep every detail.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/studies/squoosh/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://susuky.github.io/productive-ui/studies/squoosh/#page",
+          "name": "Squoosh Refinement — A Productive UI Design Study",
+          "description": "Squoosh iteration 12 preserves transparent images with a lossless WebP default. Real downloads retain alpha, explicit preferences and complete controls at true 2× text.",
+          "url": "https://susuky.github.io/productive-ui/studies/squoosh/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Skip to content productive ui The work Source ↗ ← Back to the work SQUOOSH / ITERATION 13 Keep every detail. The transparent image stays transparent. The first download is ready to use. 7.5 kB Actual lossless WebP from a 19,763-byte PNG. 960 × 640 · complete alpha preserved. Read the current study ↗ Iteration 13 · Come back to the same edit. Source and actual replay ↗ Before · 74 px image stage. After · 112 px image stage. The actual editor session keeps the file, resize and codec settings through reload and offline return. A 300 × 200 transparent output preserves its alpha. The independent review subsequently used a real photograph, produced and decoded the actual files, and rated the operated product 100/100. Matched measurements · Rebuild from pinned upstream · Independent verdict Iteration 12 · The image keeps its transparency. Current source and replay ↗ Iteration 11 · the initial JPEG fills transparent regions. Iteration 12 · the initial lossless WebP preserves the image. Same 960 × 640 transparent PNG · fresh default settings Observed result Iteration 11 Iteration 12 Initial output MozJPEG · displayed 59.8 kB Lossless WebP · downloaded 7,544 bytes Transparency Transparent regions become black Decoded RGBA; complete alpha plane equals the source 390 × 640 · true 2× text Original control refinement retained Same 7,544-byte WebP; active format field fully visible Download the 19,763-byte source PNG · Download the actual WebP · Inspect the active phone controls The default reads decoded alpha values. Opaque images retain MozJPEG; a chosen codec, copied settings or saved preference takes precedence. The ordinary opaque-image replay downloaded a real 82,790-byte, 960 × 640 JPEG. Inspect the operated results or rebuild the cumulative patch from pinned upstream . Iteration 11 · Complete controls at twice the text. Iteration 11 source and replay ↗ Iteration 10 · Download and View extend past the viewport. Iteration 11 · Both complete 44 px targets stay in reach. 390 × 844 · same graphic, settings and independent 2× text Control width Iteration 10 full / visible Iteration 11 full / visible Download 44 / 23 px 44 / 44 px View options 44 / 10 px 44 / 44 px Every current computed font size was snapshotted before being doubled in absolute pixels; page zoom stayed unchanged. At 390 × 844, 320 × 568 and 390 × 480 , all required candidate controls and open-menu actions reached 25/25 pointer samples at their operated positions. The format select was focused and changed, actual files downloaded, and Close returned to upload. Full and visible bounds are recorded separately from reachability. Iteration 11 · actual compression results Input and output Actual download Decoded result Personal skyline → WebP quality 65 · effort 4 48,004 bytes 900 × 600 Transparent graphic → WebP quality 65 3,862 bytes 360 × 270 RGBA corner alpha 0 Same graphic → Browser PNG 17,648 bytes 360 × 270 RGBA corner alpha 0 Manual 100% zoom, pan, the 35% divider, Pixelated and Light stayed unchanged after collapsing and reopening Edit; both camera records were exactly equal. The Light background now keeps Close visible. Inspect the iteration 11 verification index or rebuild it from the pinned upstream with one cumulative patch . Iteration 10 · The file follows your settings. Iteration 10 source and replay ↗ While encoding · the previous file is unavailable. Ready · the actual 66,646-byte WebP. Changing WebP quality from 65 to 35 previously left the old 102,186-byte file available. The iteration 10 replay clicked after 24.8 ms: no old download occurred. The completed 1280 × 857 result was 66,646 bytes. Five rapid size and quality edits also produced zero pending downloads. A failed image offers Choose image in place. A failed replacement keeps the existing photograph and its chosen zoom; a valid selection clears the error. Inspect the actual recovery and downloaded file. Iterations 8 → 9 · The earlier control layout. 1440×900 ·100% 1440×900 ·200% 390×640 ·100% 390×640 ·200% 320×568 ·100% 320×568 ·200% 390×400 ·100% 390×400 ·200% 320×360 ·100% 320×360 ·200% Before After 320 × 360 · 100% text · Iteration 9 · Same Large photo, AVIF quality 50, Resize 800 × 536 and automatic Fit. Iteration 9 · Both downloads in reach. Earlier control refinement ↗ Iteration 8 · downloads extend below the window Iteration 9 · both complete targets remain visible The same 320 × 360 viewport and actual 200% text. AVIF Quality leads the form; the codec label fits its native control. The real output remains 800 × 536 at 35,484 bytes. Iteration 8 · Feedback clears the controls. Earlier feedback refinement ↗ Iteration 8 baseline · feedback covers a download Iteration 8 result · Fit, Undo and both downloads remain usable The same copy action and image at 390 × 400. Phone quality targets grow to 44 px within their existing row. Edit, Resize, unlocked dimensions and the chosen zoom survive desktop and phone transitions. Iteration 7 · More image in a short window. Earlier workspace refinement ↗ A shorter window. Room to finish the edit. Iteration 6 · 83.7 × 56 px photograph Iteration 7 · 262.9 × 176 px photograph Both Width and Height are 44 px inputs. WebP Quality stays editable; both output sizes and downloads share the existing footer. The actual 1280 × 857 WebP downloads and decodes correctly. Keep the picture in the decision. Start with the whole photograph. A new image fits the available canvas immediately. The same desktop and phone captures previously started at 100% and needed a Fit action. Keep comparison in the edit. In a short window, Width and Height share a row, Quality leads its parameters, and both output bars share the footer. Secondary settings remain in the same scroll region. Keep the view you chose. Deliberate 100% zoom and pan survive phone, short-phone and desktop transitions. Explicit Fit restores automatic framing. Unlocked aspect ratio and entered dimensions remain through those transitions. Download the actual result. The existing result row becomes unavailable as soon as the image or compression settings change. A completed file is offered only for the current image and settings. The photograph and deliberate camera remain available while encoding. AN EXCELLENT TOOL, REFINED AGAIN Its familiar canvas. More room to inspect. The same photograph, viewport, format and quality show the gain. Original builds, earlier failed attempts, source changes and real downloaded files remain available. Open upstream Squoosh ↗ Rebuild iteration 12 from upstream ↗ Download the cumulative iteration 12 patch ↓ Read the current source and replay ↗ Inspect iteration 13 verification ↗ Revisit iteration 10's rapid-download replay ↗ Read the independent reviews ↗ Source, comparison conditions and licence Iteration 12 adds input-aware codec defaults in one TypeScript file and retains the six iteration 11 CSS refinements. The cumulative patch contains 26 changed files; explicit settings, readiness behavior and the chosen camera retain their operated continuity. The cumulative patch accepted a clean upstream worktree and built successfully ; its build entry is reproduce-12 . Actual builds of GoogleChromeLabs/Squoosh at upstream revision e8d35e0fb66eb16eff6fe8fc773eabcbb7128de3 , with the preceding refinements applied. The retained control-layout comparison is iteration 8 → 9: the same Large photo, AVIF quality 50, Resize 800 × 536 and automatic Fit. Ten matched pairs cover five viewports at normal and actual 200% text. In those ten recorded layout states, both 44 px downloads are fully visible and their centers are clickable. The real JPEG, WebP and AVIF outputs match the preceding build at 800 × 536. Deliberate pan/zoom survives five viewport changes; keyboard Fit restores automatic framing. The preceding iteration 8 retains its own 59 checks, six downloads and portrait/offline evidence in its linked report. The earlier workspace comparison remains iteration 6 → 7. At 320 × 360 its fitted photo grows from 47.8 × 32.0 to 203.2 × 136.0 px; its original twelve pairs and thirteen behavior checks remain available in the iteration 7 record . Earlier automatic-fit study: 1 → 0 Fit actions after loading . Previous studies: Fit, comparison and keyboard settings · Fit through viewport changes . Upstream source · Apache-2.0 licence · Photo and codec attribution · Technical fixture Fit once. Keep it in view. The preceding refinement ↗ Resize the window. Rotate the photograph. Your chosen view stays useful. Before · Fit needed again After · the whole picture stays in view 1 → 0 corrective actions after resize. Manual zoom stays at your chosen scale. productive ui Design that carries through. Source ↗",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/studies/squoosh/#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/#work",
+        "https://github.com/susuky/productive-ui/tree/main/docs/studies/squoosh/v08/iteration-13",
+        "https://susuky.github.io/productive-ui/#work",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-13/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-13/README.md",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-13/phone-before.png",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-13/phone-after.png",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-13/verification.json",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/reproduce-13/README.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/mature-photo-cold-20/first-verdict.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-12/README.md",
+        "https://susuky.github.io/productive-ui/assets/squoosh-12/before-squoosh-own-image.png",
+        "https://susuky.github.io/productive-ui/assets/squoosh-12/after-transparent-default-desktop.png",
+        "https://susuky.github.io/productive-ui/assets/squoosh-12/harbor-calibration-rgba.png",
+        "https://susuky.github.io/productive-ui/assets/squoosh-12/after-transparent-default.webp",
+        "https://susuky.github.io/productive-ui/assets/squoosh-12/after-transparent-active-390-2x.png",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-12/verification.json",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/reproduce-12/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-11/README.md",
+        "https://susuky.github.io/productive-ui/assets/squoosh-11-before-2x.png",
+        "https://susuky.github.io/productive-ui/assets/squoosh-11-after-2x.png",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-11/verification.json",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/reproduce-11/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-10/README.md",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-10/19-final-immediate-q35-updating.jpg",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-10/20-final-q35-ready.jpg",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-10/final-recovery-proof.json",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-9/screens/matched-after-320x360-text100.png",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-9/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-8/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-7/README.md",
+        "https://squoosh.app/",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/reproduce-12/README.md",
+        "https://susuky.github.io/productive-ui/studies/squoosh/reproduce-12/from-upstream.patch",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-13/README.md",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-13/verification.json",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v08/iteration-10/final-download-proof.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/README.md",
+        "https://susuky.github.io/productive-ui/studies/squoosh/reproduce-12/verification.json",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/reproduce-12/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-7/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/iteration-4/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v07/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/README.md",
+        "https://github.com/GoogleChromeLabs/squoosh",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v07/UPSTREAM-LICENSE.txt",
+        "https://susuky.github.io/productive-ui/studies/squoosh/v07/ATTRIBUTION.txt",
+        "https://susuky.github.io/productive-ui/studies/squoosh/specimen.png",
+        "https://github.com/susuky/productive-ui/blob/main/docs/studies/squoosh/v08/README.md",
+        "https://susuky.github.io/productive-ui/",
+        "https://github.com/susuky/productive-ui"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "Cue Desk · 場務工作台",
+      "description": [
+        "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents."
+      ],
+      "h1": "CUE 場務",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/cue-desk/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/cue-desk/#app",
+          "name": "Cue Desk",
+          "alternateName": "場務工作台",
+          "url": "https://susuky.github.io/productive-ui/apps/cue-desk/",
+          "description": "Local stage-management workspace for complete shows, running orders, task notes, drafts, history and portable handoff documents.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ],
+      "body": "跳到演出工作 CUE 場務 此裝置保存 資料 ＋ 場次 演出 搜尋場次 場務交班單 交班前，填好開門和演出時間。每項未完成的工作都要寫下負責人、完成期限和下一步，讓接班人能依序確認。 下載空白交班單（Markdown） 啟用 JavaScript 後，可在 Cue Desk 編排演出流程、接續草稿，再從「資料」下載所有場次的交班單。 編輯 放棄 儲存 場務資料 × 下載交班單 下載全部資料 匯入場務資料",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/cue-desk/#work",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/",
+        "https://susuky.github.io/productive-ui/apps/cue-desk/handoff.md"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+      "final_url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+      "observed_at": "2026-12-13T01:30:59+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "zh-Hant",
+      "title": "履修所 · 修鞋店務",
+      "description": [
+        "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup."
+      ],
+      "h1": "工作清單",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": true,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": "https://susuky.github.io/productive-ui/apps/shoe-bench/#app",
+          "name": "Shoe Bench",
+          "alternateName": "履修所",
+          "url": "https://susuky.github.io/productive-ui/apps/shoe-bench/",
+          "description": "Repair-shop workspace for complete tickets, original photographs, customer notes, quotes, incremental payments, repair history and pickup.",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "isPartOf": {
+            "@id": "https://susuky.github.io/productive-ui/#software"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "susuky",
+            "url": "https://github.com/susuky"
+          }
+        }
+      ],
+      "body": "跳到維修工作 履修所 店務 資料 ＋ 接件 工作清單 搜尋維修單 開啟維修單… 接件 ⋯ 放棄修改 儲存維修單 店務資料 關閉 下載全部維修單、原始照片與尚未完成的草稿，帶到另一台裝置接著工作。 下載全部資料 匯入店務資料 取消維修 返回 取消原因 確認取消維修 原始照片 關閉 下載原檔",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/#main",
+        "https://susuky.github.io/productive-ui/apps/shoe-bench/"
+      ]
+    },
+    {
+      "status": 200,
+      "url": "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after",
+      "final_url": "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after",
+      "observed_at": "2026-12-13T01:31:00+00:00",
+      "error": null,
+      "truncated": false,
+      "last_modified": [
+        "Sun, 13 Dec 2026 01:29:37 GMT"
+      ],
+      "lang": "en",
+      "title": "Productive UI Case Studies — Training Atlas, Kanso and More",
+      "description": [
+        "Matching before-and-after product studies for Training Atlas, Kanso, Markword, Course Hub, System Design and DSA, with design decisions and replay records."
+      ],
+      "h1": "Keep the character. Raise the standard.",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/cases/"
+      ],
+      "robots": {
+        "robots": [
+          "index,follow,max-image-preview:large"
+        ]
+      },
+      "googlebot_noindex": false,
+      "bingbot_noindex": false,
+      "sitemap_member": false,
+      "crawlers": {
+        "Googlebot": true,
+        "bingbot": true,
+        "OAI-SearchBot": true,
+        "Claude-SearchBot": true,
+        "GPTBot": true,
+        "ClaudeBot": true
+      },
+      "structured_data": [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": "https://susuky.github.io/productive-ui/cases/#page",
+          "name": "Productive UI Case Studies — Training Atlas, Kanso and More",
+          "description": "Matching before-and-after product studies for Training Atlas, Kanso, Markword, Course Hub, System Design and DSA, with design decisions and replay records.",
+          "url": "https://susuky.github.io/productive-ui/cases/",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://susuky.github.io/productive-ui/#software",
+            "@type": "SoftwareSourceCode",
+            "name": "Productive UI",
+            "url": "https://susuky.github.io/productive-ui/"
+          }
+        }
+      ],
+      "body": "Skip to content productive ui Install Arena GitHub ↗ Keep the character. Raise the standard. Product Training Atlas Kanso Markword Course Hub System Design DSA 銀鹽 Silver Room Viewport and task Journal · 1440 px · 522 Journal · 1024 px · 522 Journal · 390 px · 522 Journal · 320 px · 522 Today entry · 1440 px · 522 Today entry · 390 px · 522 Completed workout · 1440 px · 520 Bench reference · 1024 px · 520 Per-hand reference · 1024 px · 520 Bench reference · 390 px · 520 Per-hand reference · 390 px · 520 Bench reference · 320 px · 520 Per-hand reference · 320 px · 520 History tabs · 320 px · 520 Original active workout · 1440 px · 518 Original active workout · 390 px · 518 Compact workout context · 390 px · 518 Compact workout context · 320 px · 518 Records first · 1024 px · 518 Records first · 320 px · 518 Session best rep estimate · 390 px · 518 Daily RPE median · 390 px · 518 Original active workout · 1440 px · 516 Original active workout · 390 px · 516 Next active workout date · 390 px · 516 Date context in the narrow hero · 320 px · 516 Back follows the Today origin · 320 px · 516 Recorded per-hand weight · 1440 px · 516 Recorded per-hand weight · 390 px · 516 Recorded per-hand weight · 320 px · 516 Original active workout · 1440 px · 514 Original active workout · 390 px · 514 Completed record under Today tabs · 1440 px · 514 Shared set columns and previous history · 320 px · 514 Continue with session and Finish visible · 390 px · 514 Narrow Continue preserves context · 320 px · 514 Original active workout · 1440 px · 510 Original active workout · 390 px · 510 Completed workout ready in Today · 390 px · 510 Original active workout · 1440 px · 506 Original active workout · 390 px · 506 Continue workout with the title in view · 390 px · 506 Original active workout · 1440 px · 503 Original active workout · 390 px · 503 Readable recorded summary · 390 px · 503 Readable recorded summary · 320 px · 503 Complete recorded controls · 390 px · 503 Complete recorded controls · 320 px · 503 Next Log after the last Bench set · 390 px · 503 Finish the remaining active workout · 390 px · 503 Original active workout · 1440 px · 500 Original active workout · 390 px · 500 Reach the draft menu · 390 px · 500 Reach the draft menu · 320 px · 500 Original active workout · 1440 px · 499 Original active workout · 390 px · 499 Rest and equipment · 390 px · 499 Rest and equipment · 320 px · 499 Current exercise while scrolling · 320 px · 499 Program actions · 1440 px · 495 Program actions · 320 px · 495 Calendar actions · 390 px · 495 Calendar actions · 320 px · 495 Current plan while reading · 390 px · 495 Current plan while reading · 320 px · 495 Active Today · 390 px · 492 Active Today · 1440 px · 492 Active Today · 1440 px · 492 Active Today · 390 px · 492 Complete plan · 1440 px · 492 Complete plan · 390 px · 492 Complete plan · 320 px · 492 Completed restore · 1440 px · 492 Completed restore · 390 px · 492 Completed restore · 320 px · 492 Active Today · 390 px · 488 Active Today · 1440 px · 488 Rescheduled plan · Week 1 · 1440 px · 488 Rescheduled plan · Week 3 · 1440 px · 488 Rescheduled plan · Week 1 · 390 px · 488 Rescheduled plan · Week 3 · 390 px · 488 Rescheduled plan · Week 1 · 320 px · 488 Rescheduled plan · Week 3 · 320 px · 488 Active Today · 390 px · 484 Active Today · 1440 px · 484 Plan entry · 1440 px · 484 Restore complete · 1440 px · 484 Plan entry · 390 px · 484 Restore complete · 390 px · 484 Plan entry · 320 px · 484 Restore complete · 320 px · 484 Today: original unfinished workout · desktop · 480 Today: original unfinished workout · phone · 480 Original plan draft · desktop · 480 Native exercise options · desktop · 480 Original plan draft · phone · 480 Native exercise options · phone · 480 Original plan draft · narrow phone · 480 Native exercise options · narrow phone · 480 Native complete restore outcome · desktop · 480 Native complete restore outcome · phone · 480 Native complete restore outcome · narrow phone · 480 Backup and restore · desktop · 473 Plan options · desktop · 473 Backup and restore · phone · 473 Plan options · phone · 473 Backup and restore · narrow phone · 473 Plan options · narrow phone · 473 Today · desktop · 467 Today · phone · 467 Today · narrow phone · 467 Plans · desktop · 467 Plans · phone · 467 Plans · narrow phone · 467 Active workout · desktop · 467 Active workout · phone · 467 Active workout · narrow phone · 467 Today · desktop · 463 A Today · phone · 463 A Today · narrow phone · 463 A Plans · desktop · 463 A Plans · phone · 463 A Plans · narrow phone · 463 A Active · desktop · 463 A Active · phone · 463 A Active · narrow phone · 463 A Today · desktop · 463 B Today · phone · 463 B Today · narrow phone · 463 B Plans · desktop · 463 B Plans · phone · 463 B Plans · narrow phone · 463 B Active · desktop · 463 B Active · phone · 463 B Active · narrow phone · 463 B Today · desktop · 457 A Today · phone · 457 A Today · narrow phone · 457 A Plans · desktop · 457 A Plans · phone · 457 A Plans · narrow phone · 457 A Active · desktop · 457 A Active · phone · 457 A Active · narrow phone · 457 A Today · desktop · 457 B Today · phone · 457 B Today · narrow phone · 457 B Plans · desktop · 457 B Plans · phone · 457 B Plans · narrow phone · 457 B Active · desktop · 457 B Active · phone · 457 B Active · narrow phone · 457 B Record a workout · desktop Find a session · desktop Find a session · phone Find a session · narrow phone Record a workout · phone Today · desktop · 414 Today · phone · 414 Plan · phone · 414 Plan · 320px · 200% text · 414 Today · desktop Today · phone Today · narrow phone Workout note · narrow phone Today · desktop Today · desktop · fixed-root-text200 Today · desktop · root-text200 Today · phone Today · phone · fixed-root-text200 Today · phone · root-text200 Today · narrow Today · narrow · fixed-root-text200 Today · narrow · root-text200 Today · desktop ·257 Today · phone ·257 Today · narrow ·257 Workout · desktop · 248 Workout · phone · 248 Workout · compact phone · 248 Workout · narrow phone · 248 Analysis · desktop · 248 Analysis · phone · 248 Workout · desktop · 241 Workout · phone · 241 Workout · narrow phone · 241 Today · desktop · 241 Today · phone · 241 Recorded sets · desktop · 239 Recorded sets · phone · 239 Today · desktop · 239 Today · phone · 239 Desktop · daily overview · 213 Phone · daily overview · 213 Desktop · native workout Phone · native workout Narrow phone · active set · 2× text Desktop · complete session Desktop · 2× text Short phone · complete session Short phone · 2× text Narrow phone · 2× text Desktop · complete session Desktop · 200% text Short phone · complete session Short phone · 200% text Complete workout · desktop Completed sets · phone Completed sets · narrow phone, 2× text Completed sets · short phone, 2× text Training controls · 1440 × 960 Mobile training controls · 390 × 844 Aligned training values · 320 × 568 · 2× text Short-phone training values · 390 × 480 · 2× text Complete expanded title · 320 × 568 · 2× text Actual recorded strength · 1440 × 960 Readable set headings · 1440 × 960 Completed workout · 1440 × 960 Completed workout · 390 × 844 Next workout · 390 × 480 · 2× text Weight and repetitions · 320 × 568 · 2× text Today overview · 1440 × 960 Complete strength and context · 320 × 568 · 2× text Empty journal · 390 × 844 Empty journal · 390 × 844 · 2× text Native RPE · 1440 × 960 · 2× text Daily records · 1440 × 960 Daily records · 390 × 844 Daily navigation · 1440 × 960 Session note · 1440 × 960 Session note · 390 × 480 Session note · 390 × 480 · root unchanged, text 2× Session note · 320 × 780 · root unchanged, text 2× Meal note · 1440 × 960 Meal note · 390 × 480 · root unchanged, text 2× Meal note · 320 × 780 · root unchanged, text 2× Native meal date · 390 × 480 · root unchanged, text 2× Training · 1440 × 1000 Meal diary · 390 × 480 Training · 320 × 780 · root unchanged, text 2× Meal diary · 390 px · root unchanged, text 2× Meal diary · 320 px · root unchanged, text 2× Meal diary · 390 × 844 Meal diary · 320 × 780 Training · 390 × 480 Meal details · desktop Custom food · desktop Original meal · 390 × 480 Original quantity · 320 × 640 · genuine 2× text Original quantity · 390 × 480 · genuine 2× text Active workout · 320 × 640 · genuine 2× text Active workout · 390 × 480 · genuine 2× text Active workout · 390 × 420 · genuine 2× text Original 0.75 serving · short phone · genuine 2× text Return to the original changed meal draft Original full workout · desktop Original full workout · phone Active workout · short phone Original meal · desktop Original meal · phone Today completed original five-set session Today completed desktop Exact Back Squat search existing workout Last set recorded then exact Save progress Complete saved meal editor desktop Complete saved meal editor phone Complete notes at 390x420 true2x Nutrition summary · phone · refinement34 Nutrition summary · desktop · refinement34 First training · desktop · refinement 33 First training · phone · refinement 33 Recorded workout · desktop · refinement 33 Recorded workout · phone · refinement 33 Saved meal · desktop · refinement 33 Saved meal · phone · refinement 33 Sparse workout · desktop · refinement 33 Daily overview · 1440 × 900 · visual 26 Daily overview · 1440 × 900 · 2× text · visual 26 Daily overview · 1024 × 768 · visual 26 Daily overview · 1024 × 768 · 2× text · visual 26 Daily overview · 390 × 844 · visual 26 Daily overview · 390 × 844 · 2× text · visual 26 Daily overview · 320 × 568 · visual 26 Daily overview · 320 × 568 · 2× text · visual 26 Daily overview · 390 × 420 · visual 26 Daily overview · 390 × 420 · 2× text · visual 26 Active workout · 1440 × 900 · visual 26 Active workout · 1440 × 900 · 2× text · visual 26 Active workout · 1024 × 768 · visual 26 Active workout · 1024 × 768 · 2× text · visual 26 Active workout · 390 × 844 · visual 26 Active workout · 390 × 844 · 2× text · visual 26 Active workout · 320 × 568 · visual 26 Active workout · 320 × 568 · 2× text · visual 26 Active workout · 390 × 420 · visual 26 Active workout · 390 × 420 · 2× text · visual 26 Completed workout · 1440 × 900 · 30 Open workout notes · 1440 × 900 · 30 Expired session · 1440 × 900 · 30 Completed workout · 1440 × 900 · 2× text · 30 Open workout notes · 1440 × 900 · 2× text · 30 Expired session · 1440 × 900 · 2× text · 30 Completed workout · 1024 × 768 · 30 Open workout notes · 1024 × 768 · 30 Expired session · 1024 × 768 · 30 Completed workout · 1024 × 768 · 2× text · 30 Open workout notes · 1024 × 768 · 2× text · 30 Expired session · 1024 × 768 · 2× text · 30 Completed workout · 390 × 844 · 30 Open workout notes · 390 × 844 · 30 Expired session · 390 × 844 · 30 Completed workout · 390 × 844 · 2× text · 30 Open workout notes · 390 × 844 · 2× text · 30 Expired session · 390 × 844 · 2× text · 30 Completed workout · 320 × 568 · 30 Open workout notes · 320 × 568 · 30 Expired session · 320 × 568 · 30 Completed workout · 320 × 568 · 2× text · 30 Open workout notes · 320 × 568 · 2× text · 30 Expired session · 320 × 568 · 2× text · 30 Completed workout · 390 × 420 · 30 Open workout notes · 390 × 420 · 30 Expired session · 390 × 420 · 30 Completed workout · 390 × 420 · 2× text · 30 Open workout notes · 390 × 420 · 2× text · 30 Expired session · 390 × 420 · 2× text · 30 Workout title and set entry · 1440 × 900 · 25 Daily overview quick actions · 1440 × 900 · 25 Workout title and set entry · 1440 × 900 · 2× text · 25 Daily overview quick actions · 1440 × 900 · 2× text · 25 Workout title and set entry · 1024 × 768 · 25 Daily overview quick actions · 1024 × 768 · 25 Workout title and set entry · 1024 × 768 · 2× text · 25 Daily overview quick actions · 1024 × 768 · 2× text · 25 Workout title and set entry · 390 × 844 · 25 Daily overview quick actions · 390 × 844 · 25 Workout title and set entry · 390 × 844 · 2× text · 25 Daily overview quick actions · 390 × 844 · 2× text · 25 Workout title and set entry · 320 × 568 · 25 Daily overview quick actions · 320 × 568 · 25 Workout title and set entry · 320 × 568 · 2× text · 25 Daily overview quick actions · 320 × 568 · 2× text · 25 Workout title and set entry · 390 × 420 · 25 Daily overview quick actions · 390 × 420 · 25 Workout title and set entry · 390 × 420 · 2× text · 25 Daily overview quick actions · 390 × 420 · 2× text · 25 Long workout title · 1440 × 900 · 24 Long workout title · 390 × 844 · 24 Daily overview · 1440 × 900 · 24 Daily overview · 390 × 844 · 24 Overview · 1440 × 900 · 23 Overview · 1024 × 768 · 23 Overview · 390 × 640 · 23 Overview · 320 × 568 · 23 Overview · 390 × 420 · 23 Next set · 1440 × 900 · 22 Next set · 320 × 568 · 22 Journal · 1440 × 900 · 18 Completed record after reload · 18 Next editor · short phone · 18 Recovery · 1440 × 900 · 18 Today · 1440 × 900 · 17 Today · 390 × 640 · 17 Daily actions · 320 × 568 · 17 Record a set · 390 × 640 · 17 Record a set · 390 × 640 · 200% text · 17 Record a set · 320 × 568 · 17 Today · 1440 × 900 · 16 Daily journal · 390 × 640 · 16 Recovery dates · 390 × 640 · 16 Reopen saved workout · 390 × 420 · 15 Save and find the record · 390 × 420 · 15 Applied custom range · 320 × 568 · 15 Recovery · 28 · day comparison · 1440 Recovery · 28 · day comparison · 320 Recovery · 28 · day comparison · 390 Recovery · 7 · day comparison · 1440 Recovery · 7 · day comparison · 320 Recovery · 7 · day comparison · 390 Four recorded sets · 390 Saved history · 390 Reopened workout · 1440 Reopened workout · 320 Reopened workout · 390 Same · day totals · 1440 Quiet Today header · 320 px Recognizable controls, same preview Searchable metric catalog Metric choices · 320 px Read the applied range after return Complete HRV comparison · 390 px Intact HRV heading · 320 px Explicit period comparison Recovery readings together Edit the actual overview Edit the saved composition Active and next set Recovery readings · 320 px Next pending exercise Compact overview editing Short-height set entry Saved sleep-first composition Today overview · 390 px Today overview · 1440 px Today overview · 320 px Sleep header · 320 px phone · 390 × 640 · earlier iteration desktop · 1440 × 960 · earlier iteration small phone · 320 × 568 · earlier iteration Phone · 390 × 844 Desktop · 1440 × 960 Small phone · 360 × 640 Sleep / Phone · 390 × 844 Sleep / Desktop · 1440 × 960 Sleep / Small phone · 360 × 640 Health / Phone · 390 × 844 Health / Desktop · 1440 × 960 Health / Small phone · 360 × 640 Workout / Phone · 390 × 844 Workout / Small phone · 360 × 640 Custom layout · 1440 × 960 Focused set · 390 × 360 Record and reload · phone Save layout and reload · phone Before Compare After Training Atlas Read the saved workout in Journal, reopen it, return, reload and preserve every recorded value. Before 1440 × 900 After 1440 × 900 The same five complete sets and RPEs remain visible; aggregate stays 1,260 kg·reps. What changed Journal derives effective weight mode from existing exercise, block snapshot and set context, then shows the per-hand unit beside the weight. Paired weight/repetitions use compact weight × reps notation; repetition-only text remains. Adjacent groups respect the displayed per-hand meaning. Replayed in the browser Normal TypeScript and production build exit 0. Complete source replay: 1,476 files, one existing owner changed, 1,475 unchanged and original media link retained. All five weights/repetitions/RPEs and the original 1,260 kg·reps remain at four widths. Total loads retain kg; per-hand loads use kg/hand. At 320 px the final card stays 422.140625 × 288 px. Last set ends at 708.140625 px, above navigation at 783 px; zero horizontal overflow. Both native OS Saves complete once at 710,921 bytes. All 409 full records, 24 session dates, seven full media metadata/raw bytes, 11 full drafts/keys/order and 33 full controls compare equal using explicit owner mapping. Today pairs have equal measured geometry and action state. The 390 px action has white text, blue background, opacity 1, disabled=false and zero running animations. Kept All recorded values, unit conversions, aggregate volume, native controls, dates, seven media items and 11 drafts; all CSS and the remaining 1,475 files. Caught during review The initial unit-only draft grew to 505.390625 px at 320 px. Compact paired notation restores the original 422.140625 px while keeping the full per-hand unit. Initial source, dist, captures and failures are retained. Conditions, revisions, and evidence Open image ↗ Read the case ↗ Shipping Skill 496: fix observed cross-screen meaning, render actual data, preserve complete native values and refine the observed narrow-width failure. Frozen at 2026-12-11T01:16:33.738Z. Before revision Frozen Atlas 520 After revision Frozen Atlas 522 Independent native review 523 operated frozen Atlas 522 before reading the Skill or alternative instructions. Desktop first impression / willingness to try are 8.8 / 9.0; phone 8.6 / 9.0. Daily usability is 9.2 / Yes and world-class finished quality for the tested workout/history/backup experience is 9.0 / Yes, with zero material product defects observed. Two actual sets, Finish, normal reload, the original five saved sets and one native export succeed; per-hand units remain explicit. All original identities, unaffected full records, media and ordered drafts are preserved under the observed recipient mapping. Matched geometry Final native reading Complete native comparison Normal build Full source replay Source owner First attempts Same-context continuation Reproduction Runtime closure Historical review 521 on Atlas 520 Independent actual-use review 523 of atlas-journal-522 What the cases teach A finished design needs readable type, clear editing affordances, correct detail links, and a reliable return. These observations now appear in the skill’s layout, interaction, chart, and review guidance. Each study is an iteration on an existing product. The Arena publishes separate runs with a shared task and budget for comparing skills. The earlier Codex Fleet study retains its measurements and the owner’s request for further visual revision. All case studies Training Atlas — Read the saved workout in Journal, reopen it, return, reload and preserve every recorded value. Kanso — Read complete long titles, find an original note in native search, and return to the collection. Markword — Open the document. Stay with the thought. Course Hub — Pick up the exact page you were reading. System Design — See the system. Step through its behavior. DSA — Reason through it. Put the idea into practice. 銀鹽 Silver Room — Keep each roll, original scan, promise and payment together. Enable JavaScript for the before-and-after controls. Every case report links its matching screenshots and actual replay. productive ui Made by susuky · MIT Evidence & source ↗",
+      "anchors": [
+        "https://susuky.github.io/productive-ui/cases/?case=silver-room&mode=after#main",
+        "https://susuky.github.io/productive-ui/",
+        "https://susuky.github.io/productive-ui/#install-command",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/cases/products/training-atlas/v08/iteration-522/before-journal-1440.png",
+        "https://susuky.github.io/productive-ui/cases/products/training-atlas/v08/iteration-522/after-journal-1440.png",
+        "https://susuky.github.io/productive-ui/cases/products/training-atlas/v08/iteration-522/after-journal-1440.png",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/../reviews/v08/atlas-journal-522/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/MATCHED-SUMMARY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/05-AFTER-NATIVE.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/08-NATIVE-EXPORT-COMPARISON.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/03-BUILD.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/SOURCE-REPLAY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/SOURCE-MAP.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/FIRST-FAILURES.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/BROWSER-RECOVERY.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-journal-522/REPRODUCE.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/evidence/v08/atlas-journal-522/CONTROLLER-CLOSE.json",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/final-acceptance-cold-521/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/672d1ea8006f5ff73d1db4d0fa0b2549cd43bc73/docs/reviews/v08/atlas-final-cold-523/REPORT.md",
+        "https://susuky.github.io/productive-ui/arena/",
+        "https://susuky.github.io/productive-ui/cases/codex-fleet.html",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/../reviews/v08/atlas-journal-522/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/../reviews/v08/kanso-wrap-512/REPORT.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/products/markword/v07/README.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/products/coursehub/v07/notes.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/products/system-design/v07/notes.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/products/dsa/v07/notes.md",
+        "https://github.com/susuky/productive-ui/blob/main/docs/cases/products/silver-room/v08/iteration-329/README.md",
+        "https://susuky.github.io/productive-ui/",
+        "https://github.com/susuky",
+        "https://github.com/susuky/productive-ui/tree/main/docs/cases"
+      ]
+    }
+  ]
+}

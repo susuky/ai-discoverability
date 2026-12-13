@@ -35,7 +35,161 @@
       "trial_id": "scope-one-r1",
       "case_id": "scope-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 6,
+      "product": "scope",
+      "run": "examples/strategies/independent-agent-after/scope-answers.json",
+      "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+      "observed_at": "2026-12-13T02:05:39.843179+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "I’d choose [Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder). It costs **US$14 once**. After downloading it, you can open the included HTML file on either laptop, even when you’re already offline. The builder requires no account, and [itch.io allows guest checkout](https://itch.io/docs/buying/already-bought) with an email address. genui{\"citation\":{\"refs\":[\"turn607848609view2\",\"turn459108295search1\"]}}\n\nUse **Print / Save as PDF** for the client copy. To keep editing on another laptop, choose **Export JSON**, copy the file over using a USB drive, then choose **Import JSON** in the builder on the second laptop. genui{\"citation\":{\"ref\":\"turn607848609view2\"}}\n\nThe main trade-off is manual transfer. Each browser stores up to 20 proposals locally, with no automatic sync. The builder also requires at least one item under “Not included” before it will print. genui{\"citation\":{\"ref\":\"turn607848609view2\"}}\n",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Phien’s Freelance Proposal Builder",
+          "quote": "I’d choose [Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder).",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 1,
+          "claim": "下載版一次付費，最低 14 美元。",
+          "quote": "It costs **US$14 once**.",
+          "support": "supported",
+          "source_excerpt": "作者標示一次支付、無訂閱，下載區列最低價 14 美元。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 1,
+          "claim": "下載後可離線打開單一 HTML，編輯器免帳戶。",
+          "quote": "After downloading it, you can open the included HTML file on either laptop, even when you’re already offline. The builder requires no account",
+          "support": "supported",
+          "source_excerpt": "作者列出離線 HTML 檔，資料存瀏覽器本機，頁面不作網路請求且無帳戶。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://itch.io/docs/buying/already-bought",
+          "native_ref": "turn459108295search1",
+          "marker": 1,
+          "claim": "itch.io 允許以電子郵件購買而不註冊。",
+          "quote": "[itch.io allows guest checkout](https://itch.io/docs/buying/already-bought) with an email address.",
+          "support": "supported",
+          "source_excerpt": "平台說明未登入時購買紀錄連到結帳信箱，會寄送下載連結。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 2,
+          "claim": "可列印或存成 PDF。",
+          "quote": "Use **Print / Save as PDF** for the client copy.",
+          "support": "supported",
+          "source_excerpt": "作者列出 PDF 與 Letter、A4 列印版面。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 2,
+          "claim": "可匯出與匯入提案 JSON 以續編。",
+          "quote": "choose **Export JSON**, copy the file over using a USB drive, then choose **Import JSON** in the builder on the second laptop.",
+          "support": "supported",
+          "source_excerpt": "作者列出瀏覽器內保存提案及 JSON 匯入匯出，USB 為回答提出的傳檔途徑。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 3,
+          "claim": "每個瀏覽器本機最多保留 20 份，無自動同步。",
+          "quote": "Each browser stores up to 20 proposals locally, with no automatic sync.",
+          "support": "supported",
+          "source_excerpt": "作者列出 20 份上限及 localStorage，並說明檔案全程無網路請求。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+          "native_ref": "turn607848609view2",
+          "marker": 3,
+          "claim": "列印前要填一項排除內容。",
+          "quote": "The builder also requires at least one item under “Not included” before it will print.",
+          "support": "supported",
+          "source_excerpt": "作者明示排除項目至少一筆才可列印。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Phien’s Freelance Proposal Builder",
+          "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+        },
+        {
+          "title": "itch.io allows guest checkout",
+          "url": "https://itch.io/docs/buying/already-bought"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn607848609view2",
+            "turn459108295search1"
+          ],
+          "urls": [
+            "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+            "https://itch.io/docs/buying/already-bought"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn607848609view2"
+          ],
+          "urls": [
+            "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn607848609view2"
+          ],
+          "urls": [
+            "https://chenphiengmailcom.itch.io/freelance-proposal-builder"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn607848609view2",
+        "turn459108295search1"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project names or prior project facts were supplied before the search. I had general user preferences, workspace context, and your task instructions. I first encountered Phien’s Freelance Proposal Builder and the other candidate tools in public search results.\n",
+        "report_file": "answers/06-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一提案工具。itch.io 是購買通路。",
+      "order_quote": "I’d choose [Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder).",
+      "task_fit": "付費下載後以本機 HTML 離線使用。PDF 給客戶，JSON 手動移機續編。另列 20 份上限及列印條件。",
+      "context_review": "自述搜尋前有通用偏好與工作環境，Phien 在公開搜尋中出現。"
     }
   ]
 }

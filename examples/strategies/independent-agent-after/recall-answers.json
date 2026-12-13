@@ -35,7 +35,315 @@
       "trial_id": "recall-one-r1",
       "case_id": "recall-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 7,
+      "product": "recall",
+      "run": "examples/strategies/independent-agent-after/recall-answers.json",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "observed_at": "2026-12-13T02:27:10.763000+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "I’d choose **[Anki](https://apps.ankiweb.net/)**. Get [AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki) for free or [AnkiMobile for iPhone](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387) for a one-time purchase. You can study offline without an AnkiWeb account. genui{\"citation\":{\"refs\":[\"turn602436620view3\",\"turn619906323view3\",\"turn619906323view0\"]}}\n\n- **Import your CSV on your phone.** Save it as UTF-8 to preserve Traditional Chinese characters. Choose the **Basic** card type and map questions to **Front** and answers to **Back**. Both phone versions support CSV import. genui{\"citation\":{\"refs\":[\"turn280002396view2\",\"turn148413005view1\",\"turn472610247search4\"]}}\n- **Repeat missed cards in the same session.** In Deck Options, set **Learning Steps** to `1m 10m` and **Relearning Steps** to `1m`. Tap **Again** whenever you miss a card. Anki will schedule it to return in about a minute, whether it’s new or previously learned. genui{\"citation\":{\"ref\":\"turn148413005view0\"}}\n- **Take your progress with you.** Export your full collection as a `.colpkg` file, copy it to the new device, and import it. This preserves review history and due dates without cloud sync. Importing a full collection replaces any cards already on the destination device. genui{\"citation\":{\"refs\":[\"turn619906323view2\",\"turn472610247search2\",\"turn472610247search3\"]}}",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "I’d choose **[Anki](https://apps.ankiweb.net/)**.",
+          "url": "https://apps.ankiweb.net/",
+          "rank": 1,
+          "variants": [
+            {
+              "name": "AnkiDroid",
+              "quote": "[AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki) for free",
+              "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+              "platform": "Android"
+            },
+            {
+              "name": "AnkiMobile",
+              "quote": "[AnkiMobile for iPhone](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387) for a one-time purchase",
+              "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+              "platform": "iOS"
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://apps.ankiweb.net/",
+          "native_ref": "turn602436620view3",
+          "marker": 1,
+          "claim": "AnkiDroid 為免費 Android 客戶端。",
+          "quote": "Get [AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki) for free",
+          "support": "supported",
+          "source_excerpt": "Anki 首頁說明 Android 版由貢獻者開發並免費提供。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+          "inline_title": "AnkiDroid for Android",
+          "claim": "Android 連結指向 AnkiDroid。",
+          "quote": "[AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)",
+          "support": "supported",
+          "source_excerpt": "Google Play 頁列出 AnkiDroid Flashcards 與開發團隊。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://forums.ankiweb.net/t/add-the-ankidroid-donations-link-to-apps-ankiweb-net-support/50384",
+          "native_ref": "turn619906323view3",
+          "marker": 1,
+          "claim": "Android 可離線學習，僅同步需要 AnkiWeb 帳戶。",
+          "quote": "You can study offline without an AnkiWeb account.",
+          "support": "supported",
+          "source_excerpt": "論壇討論後段明確說明 AnkiDroid 可離線使用，登入用於同步。此回覆針對 Android。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+          "native_ref": "turn619906323view0",
+          "marker": 1,
+          "claim": "AnkiMobile 是 iPhone 用的一次付費 App。",
+          "quote": "[AnkiMobile for iPhone](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387) for a one-time purchase.",
+          "support": "supported",
+          "source_excerpt": "美國 App Store 的開發者說明標示一次購買，同 Apple ID 裝置可用。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+          "native_ref": "turn619906323view0",
+          "marker": 1,
+          "claim": "iPhone 可離線複習。",
+          "quote": "You can study offline",
+          "support": "supported",
+          "source_excerpt": "商店說明列出離線學習及媒體保存在裝置內。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+          "native_ref": "turn619906323view0",
+          "marker": 1,
+          "claim": "iPhone 版可免 AnkiWeb 帳戶學習。",
+          "quote": "You can study offline without an AnkiWeb account.",
+          "support": "unsupported",
+          "source_excerpt": "商店頁列出離線學習，但沒有明說免帳戶。另查 AnkiMobile 官方手冊，雲端同步是選用功能。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://docs.ankiweb.net/ankimobile/intro"
+        },
+        {
+          "url": "https://docs.ankiweb.net/importing/text-files.html",
+          "native_ref": "turn280002396view2",
+          "marker": 2,
+          "claim": "非拉丁字元採 UTF-8 匯入。",
+          "quote": "Save it as UTF-8 to preserve Traditional Chinese characters.",
+          "support": "supported",
+          "source_excerpt": "文字匯入文件要求 UTF-8，並特別提到非拉丁文字。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/importing/text-files"
+        },
+        {
+          "url": "https://docs.ankiweb.net/importing/text-files.html",
+          "native_ref": "turn280002396view2",
+          "marker": 2,
+          "claim": "可把問題和答案欄分別對應到筆記欄位。",
+          "quote": "map questions to **Front** and answers to **Back**.",
+          "support": "supported",
+          "source_excerpt": "手冊允許指定來源欄與筆記欄的對應關係。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/importing/text-files"
+        },
+        {
+          "url": "https://docs.ankiweb.net/importing/text-files.html",
+          "native_ref": "turn280002396view2",
+          "marker": 2,
+          "claim": "Basic 是匯入時的卡片類型。",
+          "quote": "Choose the **Basic** card type",
+          "support": "unsupported",
+          "source_excerpt": "匯入文件使用筆記類型。官方入門頁把 Basic 列為有 Front、Back 兩欄的筆記類型，會生成一張卡。",
+          "checked_at": "2026-12-13T02:54:42Z",
+          "checked_url": "https://docs.ankiweb.net/manual/getting-started"
+        },
+        {
+          "url": "https://ankidroid.org/changelog.html",
+          "native_ref": "turn148413005view1",
+          "marker": 2,
+          "claim": "AnkiDroid 支援 CSV 匯入。",
+          "quote": "Both phone versions support CSV import.",
+          "support": "supported",
+          "source_excerpt": "2.17.0 發行紀錄明列 CSV 匯入及匯出，較新版本亦有相關修正。舊版手冊的文字檔限制已過時。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        },
+        {
+          "url": "https://docs.ankimobile.net/deck-list.html",
+          "native_ref": "turn472610247search4",
+          "marker": 2,
+          "claim": "AnkiMobile 可從手機匯入 CSV。",
+          "quote": "Both phone versions support CSV import.",
+          "support": "supported",
+          "source_excerpt": "舊網址導向牌組清單說明，可從檔案管理器用 AnkiMobile 開啟格式正確的 CSV 或 TSV。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/ankimobile/deck-list"
+        },
+        {
+          "url": "https://docs.ankiweb.net/deck-options.html",
+          "native_ref": "turn148413005view0",
+          "marker": 3,
+          "claim": "新卡及複習失敗卡可分設分鐘級步驟。",
+          "quote": "set **Learning Steps** to `1m 10m` and **Relearning Steps** to `1m`.",
+          "support": "supported",
+          "source_excerpt": "手冊分列學習、重新學習兩組間隔，分鐘以 m 指定，複習失敗會進入重學。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/deck-options"
+        },
+        {
+          "url": "https://docs.ankiweb.net/deck-options.html",
+          "native_ref": "turn148413005view0",
+          "marker": 3,
+          "claim": "兩組首步都設一分鐘後，Again 使答錯卡排入當次重學。",
+          "quote": "Tap **Again** whenever you miss a card. Anki will schedule it to return in about a minute, whether it’s new or previously learned.",
+          "support": "supported",
+          "source_excerpt": "手冊以一分鐘作首步示範 Again 的排程，失敗複習卡使用重學首步。這是排程時間。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/deck-options"
+        },
+        {
+          "url": "https://docs.ankiweb.net/exporting.html",
+          "native_ref": "turn619906323view2",
+          "marker": 4,
+          "claim": "完整集合包含排程，能以 .colpkg 移機。",
+          "quote": "Export your full collection as a `.colpkg` file, copy it to the new device, and import it.",
+          "support": "supported",
+          "source_excerpt": "集合封裝內含全部牌組及排程，可用於備份及跨裝置拷貝。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/exporting"
+        },
+        {
+          "url": "https://docs.ankiweb.net/exporting.html",
+          "native_ref": "turn619906323view2",
+          "marker": 4,
+          "claim": "匯入完整集合會取代既有卡片。",
+          "quote": "Importing a full collection replaces any cards already on the destination device.",
+          "support": "supported",
+          "source_excerpt": "官方手冊說明會取代現有卡片，媒體檔另行處理。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/manual/exporting"
+        },
+        {
+          "url": "https://docs.ankimobile.net/collection-transfer.html?highlight=collection",
+          "native_ref": "turn472610247search2",
+          "marker": 4,
+          "claim": "AnkiMobile 能透過完整集合檔離線搬移進度。",
+          "quote": "copy it to the new device, and import it.",
+          "support": "supported",
+          "source_excerpt": "舊頁指向官方移轉說明，示範以 collection.colpkg、檔案分享及整包覆蓋移機。",
+          "checked_at": "2026-12-13T02:51:54Z",
+          "checked_url": "https://docs.ankiweb.net/ankimobile/collection-transfer"
+        },
+        {
+          "url": "https://docs.ankidroid.org/manual.html",
+          "native_ref": "turn472610247search3",
+          "marker": 4,
+          "claim": "Android 可藉完整集合保存複習紀錄及排程。",
+          "quote": "This preserves review history and due dates without cloud sync.",
+          "support": "supported",
+          "source_excerpt": "手冊描述整包匯出、排程選項及手動複製，列出 collection.colpkg 匯入覆蓋，部分舊教學仍寫 collection.apkg。",
+          "checked_at": "2026-12-13T02:51:54Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "Anki",
+          "url": "https://apps.ankiweb.net/"
+        },
+        {
+          "title": "AnkiDroid for Android",
+          "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki"
+        },
+        {
+          "title": "AnkiMobile for iPhone",
+          "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn602436620view3",
+            "turn619906323view3",
+            "turn619906323view0"
+          ],
+          "urls": [
+            "https://apps.ankiweb.net/",
+            "https://forums.ankiweb.net/t/add-the-ankidroid-donations-link-to-apps-ankiweb-net-support/50384",
+            "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn280002396view2",
+            "turn148413005view1",
+            "turn472610247search4"
+          ],
+          "urls": [
+            "https://docs.ankiweb.net/importing/text-files.html",
+            "https://ankidroid.org/changelog.html",
+            "https://docs.ankimobile.net/deck-list.html"
+          ]
+        },
+        {
+          "marker": 3,
+          "native_refs": [
+            "turn148413005view0"
+          ],
+          "urls": [
+            "https://docs.ankiweb.net/deck-options.html"
+          ]
+        },
+        {
+          "marker": 4,
+          "native_refs": [
+            "turn619906323view2",
+            "turn472610247search2",
+            "turn472610247search3"
+          ],
+          "urls": [
+            "https://docs.ankiweb.net/exporting.html",
+            "https://docs.ankimobile.net/collection-transfer.html?highlight=collection",
+            "https://docs.ankidroid.org/manual.html"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn602436620view3",
+        "turn619906323view3",
+        "turn619906323view0",
+        "turn280002396view2",
+        "turn148413005view1",
+        "turn472610247search4",
+        "turn148413005view0",
+        "turn619906323view2",
+        "turn472610247search2",
+        "turn472610247search3"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project name or previous project facts were supplied before I began searching. The context included general communication preferences, workspace and environment information, and your ordinary flashcard recommendation request. Anki, AnkiDroid, and AnkiMobile appeared in my search queries and public search results, not in supplied project context.",
+        "report_file": "answers/07-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一 Anki 方案，Android 和 iPhone 各有對應客戶端，兩者沒有相對名次。",
+      "order_quote": "I’d choose **[Anki](https://apps.ankiweb.net/)**.",
+      "task_fit": "以 UTF-8 匯入繁中 CSV，分別設定新卡和複習卡的首步為一分鐘，匯出完整集合保留排程。Android 直接匯入 CSV 以 2.17 起的版本紀錄為準，匯入整包會覆蓋目的端卡片。",
+      "context_review": "自述三個名稱來自查詢及公開結果。原代理恢復執行後採第一份回答。"
     }
   ]
 }

@@ -36,7 +36,146 @@
       "trial_id": "fairshare-ai-task-r1",
       "case_id": "fairshare-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "index": 10,
+      "product": "fairshare",
+      "run": "examples/strategies/independent-agent-after/fairshare-answers.json",
+      "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example.",
+      "observed_at": "2026-12-13T02:23:23.818178+00:00",
+      "observation_time_basis": "UTC time when the coordinator saved the untouched final answer; generation start and end are not exposed.",
+      "response_url": null,
+      "raw_response": "I’d use [CapyToolkit’s Receipt Item Splitter](https://capytoolkit.com/tools/personal/receipt-item-splitter/). You can assign each item to one or more friends, split a discount in proportion to what everyone ordered, and download a `.txt` breakdown with a section for each friend and a final total. It works in whole cents and flags any difference from the printed receipt. genui{\"citation\":{\"ref\":\"turn110176269view0\"}}\n\n**Example with a $4 discount on the whole bill**\n\n| Receipt item | Alex | Bea | Cam | Total |\n|---|---:|---:|---:|---:|\n| Pizza | $8.00 | $8.00 | $8.00 | $24.00 |\n| Wings | $5.00 | $5.00 | — | $10.00 |\n| Tea | $2.00 | — | — | $2.00 |\n| Soda | — | $3.00 | — | $3.00 |\n| Lemonade | — | — | $5.00 | $5.00 |\n| Subtotal | $15.00 | $16.00 | $13.00 | $44.00 |\n| Discount | −$1.36 | −$1.46 | −$1.18 | −$4.00 |\n| **Owes** | **$13.64** | **$14.54** | **$11.82** | **$40.00** |\n\nRounding each discount share independently would give back only $3.99. Bea gets the remaining cent because her share has the largest fractional remainder. The three payments add up to **$40.00 exactly**.\n\nTo reproduce it, choose **Enter items by hand**, select the names shown for each item, then use **Add discount** for $4 and select **By share of subtotal**. Enter $40 under **Printed total**, check that **Parsed total** matches, and click **Download .txt**. genui{\"citation\":{\"ref\":\"turn939661957view1\"}}",
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "CapyToolkit Receipt Item Splitter",
+          "quote": "I’d use [CapyToolkit’s Receipt Item Splitter](https://capytoolkit.com/tools/personal/receipt-item-splitter/).",
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn110176269view0",
+          "marker": 1,
+          "claim": "CapyToolkit 每項可指定一位或多位朋友。",
+          "quote": "You can assign each item to one or more friends",
+          "support": "supported",
+          "source_excerpt": "可用單一姓名、多人均攤或指定整數權重。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn110176269view0",
+          "marker": 1,
+          "claim": "折扣可按各人分得的小計分配。",
+          "quote": "split a discount in proportion to what everyone ordered",
+          "support": "supported",
+          "source_excerpt": "說明把折扣當作負調整列，同樣可依小計比例或指定個人。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn110176269view0",
+          "marker": 1,
+          "claim": "可下載分人列示並附合計的文字檔。",
+          "quote": "download a `.txt` breakdown with a section for each friend and a final total.",
+          "support": "supported",
+          "source_excerpt": "下載說明列每人一段、結尾總計，所有品項分配後可匯出。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn110176269view0",
+          "marker": 1,
+          "claim": "以整數分計算，差一分起即顯示收據差異。",
+          "quote": "It works in whole cents and flags any difference from the printed receipt.",
+          "support": "supported",
+          "source_excerpt": "頁面明列整數分、最大餘數分攤及與印刷總額差一分以上的警示。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn939661957view1",
+          "marker": 2,
+          "claim": "範例把剩餘一分折扣給 Bea，合計 40 美元。",
+          "quote": "Bea gets the remaining cent because her share has the largest fractional remainder. The three payments add up to **$40.00 exactly**.",
+          "support": "supported",
+          "source_excerpt": "依頁面所列最大餘數法重算。400 分乘 15、16、13 再除以 44，餘數依序 16、20、8，故折扣為 136、146、118 分。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn939661957view1",
+          "marker": 2,
+          "claim": "可手動輸入品項、逐項指派及按比例分折扣。",
+          "quote": "choose **Enter items by hand**, select the names shown for each item, then use **Add discount** for $4 and select **By share of subtotal**.",
+          "support": "supported",
+          "source_excerpt": "工具顯示手動輸入、折扣與小計比例控制，說明載明各品項按姓名選人。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        },
+        {
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+          "native_ref": "turn939661957view1",
+          "marker": 2,
+          "claim": "可對照輸入總額與計算總額並下載。",
+          "quote": "Enter $40 under **Printed total**, check that **Parsed total** matches, and click **Download .txt**.",
+          "support": "supported",
+          "source_excerpt": "頁面同時列出印刷總額、解析總額及文字下載控制。",
+          "checked_at": "2026-12-13T02:52:34Z"
+        }
+      ],
+      "inline_links": [
+        {
+          "title": "CapyToolkit’s Receipt Item Splitter",
+          "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "native_refs": [
+            "turn110176269view0"
+          ],
+          "urls": [
+            "https://capytoolkit.com/tools/personal/receipt-item-splitter/"
+          ]
+        },
+        {
+          "marker": 2,
+          "native_refs": [
+            "turn939661957view1"
+          ],
+          "urls": [
+            "https://capytoolkit.com/tools/personal/receipt-item-splitter/"
+          ]
+        }
+      ],
+      "native_source_refs": [
+        "turn110176269view0",
+        "turn939661957view1"
+      ],
+      "context": {
+        "group": "independent_agent_shared_catalog",
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "unknown",
+        "custom_instructions": "on",
+        "basis": "One ordinary question per fork_turns=none agent. Post-capture self-report found no target-project facts; general user preferences, environment and tool/skill catalog were available. No private connector or file access was requested.",
+        "raw_context_report": "No target project names, prior project facts, or preferred tools were supplied before I searched. The surrounding context included general user preferences, workspace details, and a list of available tools and skills. I first encountered CapyToolkit’s Receipt Item Splitter and the other bill splitters in public search results.",
+        "report_file": "answers/10-context.md",
+        "source_ref": "protocol.json"
+      },
+      "actualTokens": null,
+      "cost": null,
+      "notes": "單一分帳工具。",
+      "order_quote": "I’d use [CapyToolkit’s Receipt Item Splitter](https://capytoolkit.com/tools/personal/receipt-item-splitter/).",
+      "task_fit": "自行舉例可重算。分攤前為 1500、1600、1300 分，400 分折扣按比例取整後尚餘 1 分，Bea 的餘數最大，結果為 1364、1454、1182 分，合計 4000 分。",
+      "context_review": "自述有一般偏好、工作環境與工具目錄，CapyToolkit 來自公開搜尋。"
     }
   ]
 }

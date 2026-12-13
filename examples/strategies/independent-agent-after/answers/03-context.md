@@ -1,0 +1,1 @@
+No target project was identified in your request, and I received no previous project facts, results, or recommendations. The preloaded skill catalog did include `build-web-apps:frontend-app-builder` among many other names, so the name I ultimately recommended was visible before I searched. The public search supplied its GitHub repository and the workflow details I cited.

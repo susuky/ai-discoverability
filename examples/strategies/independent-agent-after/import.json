@@ -1,0 +1,184 @@
+{
+  "startedAt": "2026-12-13T03:10:01.640495+00:00",
+  "followupChanges": [
+    {
+      "index": 12,
+      "citationIndex": 6,
+      "from": "unreviewed",
+      "to": "supported"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/productive-ui-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/productive-ui-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 6 capture(s): examples/strategies/independent-agent-after/productive-ui-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/scope-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/scope-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/scope-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/recall-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/recall-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/recall-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/loomlet-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/loomlet-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/loomlet-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/subtitle-studio-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/subtitle-studio-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/subtitle-studio-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/fairshare-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/fairshare-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/fairshare-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/area-studio-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/area-studio-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/area-studio-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "examples/strategies/independent-agent-after/court-score-answers.json",
+        "--capture",
+        ".work/joint-iteration/native-after-import/court-score-answers.json"
+      ],
+      "exitCode": 0,
+      "stdout": "Imported 1 capture(s): examples/strategies/independent-agent-after/court-score-answers.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "examples/strategies/independent-agent-after/productive-ui-answers.json",
+        "examples/strategies/independent-agent-after/scope-answers.json",
+        "examples/strategies/independent-agent-after/recall-answers.json",
+        "examples/strategies/independent-agent-after/loomlet-answers.json",
+        "examples/strategies/independent-agent-after/subtitle-studio-answers.json",
+        "examples/strategies/independent-agent-after/fairshare-answers.json",
+        "examples/strategies/independent-agent-after/area-studio-answers.json",
+        "examples/strategies/independent-agent-after/court-score-answers.json",
+        "--output",
+        "examples/strategies/independent-agent-after/report.json",
+        "--markdown",
+        "examples/strategies/independent-agent-after/report.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 15736,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "skills/ai-discoverability/scripts/evaluate.py",
+        "sources",
+        "examples/strategies/independent-agent-after/productive-ui-answers.json",
+        "examples/strategies/independent-agent-after/scope-answers.json",
+        "examples/strategies/independent-agent-after/recall-answers.json",
+        "examples/strategies/independent-agent-after/loomlet-answers.json",
+        "examples/strategies/independent-agent-after/subtitle-studio-answers.json",
+        "examples/strategies/independent-agent-after/fairshare-answers.json",
+        "examples/strategies/independent-agent-after/area-studio-answers.json",
+        "examples/strategies/independent-agent-after/court-score-answers.json",
+        "--output",
+        "examples/strategies/independent-agent-after/sources.json",
+        "--markdown",
+        "examples/strategies/independent-agent-after/sources.md"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderr": ""
+    }
+  ],
+  "completedAt": "2026-12-13T03:10:02.437691+00:00",
+  "citationClaims": {
+    "supported": 121,
+    "unsupported": 4
+  }
+}

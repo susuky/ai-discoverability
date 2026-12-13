@@ -1,0 +1,14 @@
+{
+  "surface": "Consumer ChatGPT web",
+  "entry": "https://chatgpt.com/",
+  "observed_at": "2026-12-13T01:50:15.699Z",
+  "fresh_session": true,
+  "queries_submitted": 0,
+  "http_status": 403,
+  "url": "https://chatgpt.com/",
+  "title": "Just a moment...",
+  "visible_text": "",
+  "textboxes": 0,
+  "status": "blocked",
+  "finished_at": "2026-12-13T01:50:19.874Z"
+}

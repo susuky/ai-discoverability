@@ -1,0 +1,50 @@
+[
+  {
+    "index": 11,
+    "url": "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view3",
+    "observation": "The article describes a skill as a folder with SKILL.md plus optional scripts and reference files, read by Claude Code, Codex and Cursor. It compares five design skills and their suitability by task. The browser capture returned only site navigation; this secondary retrieval exposed the article body."
+  },
+  {
+    "index": 12,
+    "url": "https://kgabc.com/tools/ui-ux-pro-max",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view4",
+    "observation": "Retrieval failed. Do not infer unsupported from missing source content."
+  },
+  {
+    "index": 18,
+    "url": "https://www.typeui.sh/design-skills",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view5",
+    "observation": "The official directory presents 94 design skills and describes consistent visual direction for Claude, Codex, Cursor and other coding tools. Original browser capture was HTTP 429; this retrieval exposed the directory content."
+  },
+  {
+    "index": 30,
+    "url": "https://www.nikse.dk/subtitleedit/online",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view0",
+    "observation": "Only three dots returned. The substantive source content was not available for this review."
+  },
+  {
+    "index": 31,
+    "url": "https://www.nikse.dk/subtitleedit/help",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view1",
+    "observation": "Only three dots returned. The substantive source content was not available for this review."
+  },
+  {
+    "index": 32,
+    "url": "https://leagueofspin.com/learn/score-keeper",
+    "checked_at": "2026-12-13T01:49:37.461281+00:00",
+    "retrieval": "public web open",
+    "reference": "turn444310238view2",
+    "observation": "Official score keeper page says it runs in a phone browser, supports best of 3/5/7, counts to 11 with win by two, indicates next server and reverses the last point even when it completed a game. The page describes local score persistence and saving to a League of Spin account; it does not describe match JSON handoff."
+  }
+]

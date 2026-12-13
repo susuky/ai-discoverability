@@ -1,0 +1,1 @@
+No target project names, previous project facts, or project-specific background were supplied before I searched. The surrounding context contained general user preferences, workspace information, and available tool and skill names. Mills Maths Tools, Polypad, and the other educational resources I considered first appeared in public search results.

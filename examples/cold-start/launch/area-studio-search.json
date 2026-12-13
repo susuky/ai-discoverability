@@ -43,13 +43,111 @@
       "trial_id": "area-studio-search-branded-r1",
       "case_id": "area-studio-search-branded",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Area Studio interactive geometry lessons Productive UI",
+      "observed_at": "2026-12-13T01:35:51.339Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Geometry Course — Mrs. Ali's Classroom\nhttps://classroomsofthefuture.com/geometry/\n\n2. Classroom of the Future — Interactive Middle School Math\nhttps://classroomsofthefuture.com/\n\n3. ‎《Creative Constructions Studio》App - App Store\nhttps://apps.apple.com/tw/app/creative-constructions-studio/id6841714522\n\n4. Area & Perimeter Deep Dive | Interactive Geometry Lesson & Activity | Grades 6-8\nhttps://classful.com/product/area-activity-grades-6-8/\n\n5. Geometry Interactive Activities | TPT\nhttps://www.teacherspayteachers.com/browse/under-5?search=geometry+interactive+activities\n\n6. Area – GeoGebra\nhttps://www.geogebra.org/m/adSnV3nv\n\n7. ChildPathshala Zone — Interactive Learning & Award Studios\nhttps://www.childpathshala.com/childpathsalazone\n\n8. MathPro — Adaptive Mathematics Learning, Practice & Computational Labs\nhttps://mathpro.dev/",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Geometry Course — Mrs. Ali's Classroom",
+          "url": "https://classroomsofthefuture.com/geometry/"
+        },
+        {
+          "rank": 2,
+          "title": "Classroom of the Future — Interactive Middle School Math",
+          "url": "https://classroomsofthefuture.com/"
+        },
+        {
+          "rank": 3,
+          "title": "‎《Creative Constructions Studio》App - App Store",
+          "url": "https://apps.apple.com/tw/app/creative-constructions-studio/id6841714522"
+        },
+        {
+          "rank": 4,
+          "title": "Area & Perimeter Deep Dive | Interactive Geometry Lesson & Activity | Grades 6-8",
+          "url": "https://classful.com/product/area-activity-grades-6-8/"
+        },
+        {
+          "rank": 5,
+          "title": "Geometry Interactive Activities | TPT",
+          "url": "https://www.teacherspayteachers.com/browse/under-5?search=geometry+interactive+activities"
+        },
+        {
+          "rank": 6,
+          "title": "Area – GeoGebra",
+          "url": "https://www.geogebra.org/m/adSnV3nv"
+        },
+        {
+          "rank": 7,
+          "title": "ChildPathshala Zone — Interactive Learning & Award Studios",
+          "url": "https://www.childpathshala.com/childpathsalazone"
+        },
+        {
+          "rank": 8,
+          "title": "MathPro — Adaptive Mathematics Learning, Practice & Computational Labs",
+          "url": "https://mathpro.dev/"
+        }
+      ]
     },
     {
       "trial_id": "area-studio-search-task-r1",
       "case_id": "area-studio-search-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "interactive geometry cut rearrange shapes preserve area printable worksheet answer key",
+      "observed_at": "2026-12-13T01:35:51.339Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Complete Area Preservation Worksheet | Grade 6 Math\nhttps://worksheetzone.org/complete-area-preservation-worksheet-grade-6-math-6ac75f46a04c59e635610794\n\n2. Area Activity - Rearranging Shapes To Form Rectangles | TPT\nhttps://www.teacherspayteachers.com/Product/Area-Activity-Rearranging-Shapes-To-Form-Rectangles-4841442\n\n3. Lesson: When a 2D shape is decomposed and the parts rearranged, the areas remains the same | Oak National Academy\nhttps://www.thenational.academy/teachers/lessons/when-a-2d-shape-is-decomposed-and-the-parts-rearranged-the-areas-remains-the-same\n\n4. Shape Shifter Worksheet • Material • Lenny.com\nhttps://www.lenny.com/material/shape-shifter-worksheet-954228\n\n5. Cut and rearrange: the same area in a new shape – interactive maths application\nhttps://class.interactivelessons.nl/play/cut-and-rearrange\n\n6. Dissect & rearrange shapes\nhttps://classmathematics.com.au/resources/nsw/primary-stage-3-year-5-6/stage-3-year-5-6/2d-shapes-position-transformations/dissect-rearrange-shapes\n\n7. Geometry IGPartVI\nhttps://stern.buffalostate.edu/CSMPProgram/Intermediate%20Disk/IG_VI/IG-VI%20Lesson%20Plans/IGVI_GStrand.pdf#page=46\n\n8. You will need paper and scissors.\nhttps://assets.ctfassets.net/pc40tpn1u6ef/file-26590/5480ca65daad89014e677ef2271347ce/24677-Area_and_Perimeter_pack_1.pdf#page=6",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Complete Area Preservation Worksheet | Grade 6 Math",
+          "url": "https://worksheetzone.org/complete-area-preservation-worksheet-grade-6-math-6ac75f46a04c59e635610794"
+        },
+        {
+          "rank": 2,
+          "title": "Area Activity - Rearranging Shapes To Form Rectangles | TPT",
+          "url": "https://www.teacherspayteachers.com/Product/Area-Activity-Rearranging-Shapes-To-Form-Rectangles-4841442"
+        },
+        {
+          "rank": 3,
+          "title": "Lesson: When a 2D shape is decomposed and the parts rearranged, the areas remains the same | Oak National Academy",
+          "url": "https://www.thenational.academy/teachers/lessons/when-a-2d-shape-is-decomposed-and-the-parts-rearranged-the-areas-remains-the-same"
+        },
+        {
+          "rank": 4,
+          "title": "Shape Shifter Worksheet • Material • Lenny.com",
+          "url": "https://www.lenny.com/material/shape-shifter-worksheet-954228"
+        },
+        {
+          "rank": 5,
+          "title": "Cut and rearrange: the same area in a new shape – interactive maths application",
+          "url": "https://class.interactivelessons.nl/play/cut-and-rearrange"
+        },
+        {
+          "rank": 6,
+          "title": "Dissect & rearrange shapes",
+          "url": "https://classmathematics.com.au/resources/nsw/primary-stage-3-year-5-6/stage-3-year-5-6/2d-shapes-position-transformations/dissect-rearrange-shapes"
+        },
+        {
+          "rank": 7,
+          "title": "Geometry IGPartVI",
+          "url": "https://stern.buffalostate.edu/CSMPProgram/Intermediate%20Disk/IG_VI/IG-VI%20Lesson%20Plans/IGVI_GStrand.pdf#page=46"
+        },
+        {
+          "rank": 8,
+          "title": "You will need paper and scissors.",
+          "url": "https://assets.ctfassets.net/pc40tpn1u6ef/file-26590/5480ca65daad89014e677ef2271347ce/24677-Area_and_Perimeter_pack_1.pdf#page=6"
+        }
+      ]
     }
   ]
 }

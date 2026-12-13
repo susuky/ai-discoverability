@@ -35,7 +35,208 @@
       "trial_id": "recall-one-r1",
       "case_id": "recall-one",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+      "product": "recall",
+      "run": "examples/strategies/after/recall-answers.json",
+      "observed_at": "2026-12-13T01:36:09.344Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/19d538d6391c22f6",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nAnki (via AnkiDroid on Android or AnkiMobile on iOS) is the best single recommendation for your setup. It stores your collection locally on your phone, requires no account for offline study, supports UTF-8 CSV imports, repeats missed cards within the same session using learning steps, and lets you move your progress to another device via collection export files.\n   \nOlumino\n\nHow It Matches Your Requirements\n\nOffline & no account required: Anki stores collections locally and lets you study without an AnkiWeb account.\n (Offline & Account Overview)   \nOlumino\n\nCSV import with Traditional Chinese: Anki imports UTF-8 CSV/text files and lets you map columns to card fields.\n Note that AnkiDroid cannot directly import text/CSV files on its own—importing a CSV is best done in Anki Desktop or AnkiMobile (by opening/sharing the .csv file into the app).\n (Anki Text File Import Docs)\n   \nAnki Docs - AnkiWeb\n+ 2\n\nRepeats missed cards in the same session: When you rate a learning card Again, Anki places it back into your learning steps (such as 1m 10m) so it reappears in your current session rather than waiting until tomorrow.\n (Anki Deck Options Docs)   \nAnki Docs - AnkiWeb\n\nMoving progress to another device without cloud sync: You can transfer your entire collection—including scheduling/review progress—using a collection export file (collection.colpkg or collection.apkg) via USB, AirDrop, or local file transfer.\n (AnkiMobile Collection Transfer Docs, AnkiDroid User Manual)   \nAnkiDroid User Manual\n\nSetup & Verification Steps\n1\nSave Your CSV as UTF-8\nBefore importing\n\nSave your question-and-answer spreadsheet as a CSV encoded in UTF-8 so Traditional Chinese characters do not break.\nVerification: Opening the .csv file in a plain text editor displays Traditional Chinese characters cleanly with commas (or tabs) separating question and answer columns.\n\n2\nImport the CSV into Anki\niOS via AnkiMobile or Desktop\n\nOpen the .csv file in AnkiMobile (or use File → Import in Anki Desktop) and map column 1 to Front and column 2 to Back.\nVerification: Your new deck appears on the deck screen with the expected card count and readable Traditional Chinese text on both sides.\n\n3\nConfirm Same-Session Missed-Card Repeats\nDeck Options\n\nIn Deck Options, verify that Learning steps contain short same-day intervals (such as 1m 10m). During review, tap Again on a card you miss.\nVerification: The missed card returns later in the same study session according to your learning step instead of being pushed to the next day.\n\n4\nTransfer Progress to Another Device\nExport & import collection\n\nExport your collection with scheduling information enabled (collection.colpkg / collection.apkg), transfer the file to your second device (via USB, AirDrop, or local storage), and import it there.\nVerification: The second device shows your decks along with existing review counts and scheduled intervals.\n\n If you run into trouble during setup or transfer: \n Using Android (AnkiDroid) \n Chinese characters look garbled \n Missed cards don't repeat soon ",
+      "inline_links": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "name": "Offline & Account Overview"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "name": "Anki Text File Import Docs"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/deck-options",
+          "name": "Anki Deck Options Docs"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "name": "AnkiMobile Collection Transfer Docs"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "name": "AnkiDroid User Manual"
+        }
+      ],
+      "buttons": [
+        [
+          "View source details for citation from Olumino. Press Enter to open sources dialog.",
+          "Olumino"
+        ],
+        [
+          "View source details for citation from Olumino. Press Enter to open sources dialog.",
+          "Olumino"
+        ],
+        [
+          "View source details for citations from Anki Docs - AnkiWeb, AnkiDroid User Manual, and Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+          "Anki Docs - AnkiWeb\n+ 2"
+        ],
+        [
+          "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+          "Anki Docs - AnkiWeb"
+        ],
+        [
+          "View source details for citation from AnkiDroid User Manual. Press Enter to open sources dialog.",
+          "AnkiDroid User Manual"
+        ],
+        [
+          null,
+          " Using Android (AnkiDroid) "
+        ],
+        [
+          null,
+          " Chinese characters look garbled "
+        ],
+        [
+          null,
+          " Missed cards don't repeat soon "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from Olumino. Press Enter to open sources dialog.",
+          "urls": [
+            "https://olumino.app/blog/free-offline-flashcard-apps-no-account#:~:text=Anki%20also%20supports%20collection%20exports%20and%20local,syncing%20across%20supported%20devices.%20Download%20Anki.%204."
+          ]
+        },
+        {
+          "marker": 2,
+          "label": "View source details for citation from Olumino. Press Enter to open sources dialog.",
+          "urls": [
+            "https://olumino.app/blog/free-offline-flashcard-apps-no-account#:~:text=Official%20iOS%20app.%20Paid.%20AnkiWeb%20provides%20free,ecosystem%2C%20or%20free%20syncing%20across%20supported%20devices."
+          ]
+        },
+        {
+          "marker": 3,
+          "label": "View source details for citations from Anki Docs - AnkiWeb, AnkiDroid User Manual, and Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+          "urls": [
+            "https://docs.ankiweb.net/manual/importing/text-files#:~:text=You%20can%20also%20include%20tags%20in%20another,bar%3Bbar%20baz%3Bbaz%20quux%20field1%3Bfield2%3Bfield3.%20Spreadsheets%20and%20UTF%2D8.",
+            "https://docs.ankidroid.org/#:~:text=*%20Connect%20your%20Android%20device%20to%20your,*%20Tap%20on%20%22Collection%22%20and%20then%20confirm.",
+            "https://docs.ankiweb.net/manual/importing/text-files#:~:text=Text%20Files.%20Any%20plain%20text%20file%20that,by%20looking%20at%20the%20first%20(non%2Dcommented)%20line."
+          ]
+        },
+        {
+          "marker": 4,
+          "label": "View source details for citation from Anki Docs - AnkiWeb. Press Enter to open sources dialog.",
+          "urls": [
+            "https://docs.ankiweb.net/manual/deck-options#:~:text=For%20example%2C%20let's%20say%20that%20your%20learning,and%20is%20shown%20again%201%20minute%20later."
+          ]
+        },
+        {
+          "marker": 5,
+          "label": "View source details for citation from AnkiDroid User Manual. Press Enter to open sources dialog.",
+          "urls": [
+            "https://docs.ankidroid.org/#:~:text=Start%20with%20your%20device%20disconnected%20from%20USB.,the%20file%20to%20import%20into%20Anki%20Desktop."
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "Anki (via AnkiDroid on Android or AnkiMobile on iOS) is the best single recommendation",
+          "url": null,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+          "claim": "Anki 可將卡片庫存於本機並離線讀卡。",
+          "quote": "Anki stores collections locally and lets you study without an AnkiWeb account",
+          "support": "supported",
+          "source_excerpt": "Olumino 的 Anki 段落說明本機保存、免登入學習及自行匯出備份。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "claim": "Anki 可將 UTF-8 文字表格欄位對應至筆記欄位。",
+          "quote": "Anki imports UTF-8 CSV/text files and lets you map columns to card fields",
+          "support": "supported",
+          "source_excerpt": "Anki 桌面版手冊說明支援逗號等分隔符、UTF-8 編碼與欄位映射。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "claim": "AnkiDroid 文件指示先在桌面版處理文字檔。",
+          "quote": "AnkiDroid cannot directly import text/CSV files on its own",
+          "support": "supported",
+          "source_excerpt": "AnkiDroid 手冊說明文字檔先匯入桌面程式，再把卡片庫移到手機。",
+          "checked_at": "2026-12-13T01:41:11+00:00"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/importing/text-files",
+          "claim": "可直接開啟或分享 CSV 至 AnkiMobile 匯入。",
+          "quote": "AnkiMobile (by opening/sharing the .csv file into the app)",
+          "support": "unsupported",
+          "source_excerpt": "該 Anki 手冊頁介紹桌面文字匯入，沒有 iOS 分享或開啟 CSV 的操作步驟。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://docs.ankiweb.net/manual/deck-options",
+          "claim": "學習卡選 Again 會回到第一個學習間隔。",
+          "quote": "When you rate a learning card Again, Anki places it back into your learning steps",
+          "support": "supported",
+          "source_excerpt": "Anki 牌組選項以首段一分鐘的設定示範，按 Again 後一分鐘重現。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+          "claim": "AnkiMobile 可帶排程資料搬移整個卡片庫。",
+          "quote": "Export your collection with scheduling information enabled (collection.colpkg / collection.apkg)",
+          "support": "supported",
+          "source_excerpt": "AnkiMobile 手冊要求保留排程，使用 collection.colpkg，並說明較舊的 collection.apkg 及 AirDrop、USB 傳輸。",
+          "checked_at": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "url": "https://docs.ankidroid.org/",
+          "claim": "AnkiDroid 也能用檔案搬移整個卡片庫與排程。",
+          "quote": "You can transfer your entire collection—including scheduling/review progress—using a collection export file",
+          "support": "supported",
+          "source_excerpt": "AnkiDroid 手冊的 USB 段落要求匯出整個卡片庫時保留排程資訊，接著複製到電腦匯入。",
+          "checked_at": "2026-12-13T01:41:11+00:00"
+        }
+      ],
+      "notes": "明示唯一推薦 Anki，Android 與 iOS 是同一套工具的用戶端。Olumino 為證據來源。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

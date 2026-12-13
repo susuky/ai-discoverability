@@ -43,13 +43,111 @@
       "trial_id": "court-score-search-branded-r1",
       "case_id": "court-score-search-branded",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "Court Score table tennis scorekeeper Productive UI",
+      "observed_at": "2026-12-13T01:35:51.339Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Court Score - Apps on Google Play\nhttps://play.google.com/store/apps/details?id=com.court.score\n\n2. ‎《CourtScore: Scorekeeper》App - App Store\nhttps://apps.apple.com/tw/app/courtscore-scorekeeper/id6803609883\n\n3. ‎CourtScore: Scorekeeper App - App Store\nhttps://apps.apple.com/us/app/courtscore-scorekeeper/id6803609883?platform=watch\n\n4. ‎TT Scoreboard: Table Tennis App - App Store\nhttps://apps.apple.com/us/app/tt-scoreboard-table-tennis/id6778899767\n\n5. ‎《ScoreTT: Carrom & Table Tennis》App - App Store\nhttps://apps.apple.com/tw/app/scorett-carrom-table-tennis/id6760366756\n\n6. Free Scoreboard App & Score Keeper for Clubs | ScoreTT\nhttps://scorett.app/scoreboard\n\n7. ‎Scoreboard – Score Keeper App - App Store\nhttps://apps.apple.com/ie/app/scoreboard-score-keeper/id6797120577\n\n8. Fig. 1. I love table tennis applet home page\nhttps://eudl.eu/pdf/10.4108/eai.8-9-2023.2340020#page=3",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Court Score - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.court.score"
+        },
+        {
+          "rank": 2,
+          "title": "‎《CourtScore: Scorekeeper》App - App Store",
+          "url": "https://apps.apple.com/tw/app/courtscore-scorekeeper/id6803609883"
+        },
+        {
+          "rank": 3,
+          "title": "‎CourtScore: Scorekeeper App - App Store",
+          "url": "https://apps.apple.com/us/app/courtscore-scorekeeper/id6803609883?platform=watch"
+        },
+        {
+          "rank": 4,
+          "title": "‎TT Scoreboard: Table Tennis App - App Store",
+          "url": "https://apps.apple.com/us/app/tt-scoreboard-table-tennis/id6778899767"
+        },
+        {
+          "rank": 5,
+          "title": "‎《ScoreTT: Carrom & Table Tennis》App - App Store",
+          "url": "https://apps.apple.com/tw/app/scorett-carrom-table-tennis/id6760366756"
+        },
+        {
+          "rank": 6,
+          "title": "Free Scoreboard App & Score Keeper for Clubs | ScoreTT",
+          "url": "https://scorett.app/scoreboard"
+        },
+        {
+          "rank": 7,
+          "title": "‎Scoreboard – Score Keeper App - App Store",
+          "url": "https://apps.apple.com/ie/app/scoreboard-score-keeper/id6797120577"
+        },
+        {
+          "rank": 8,
+          "title": "Fig. 1. I love table tennis applet home page",
+          "url": "https://eudl.eu/pdf/10.4108/eai.8-9-2023.2340020#page=3"
+        }
+      ]
     },
     {
       "trial_id": "court-score-search-task-r1",
       "case_id": "court-score-search-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "table tennis scoreboard undo rally offline JSON transfer",
+      "observed_at": "2026-12-13T01:35:51.339Z",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Free Online Scoreboard – Local Score Keeper | ToolkitLoop\nhttps://toolkitloop.com/scoreboard\n\n2. Table Tennis Scorekeeper — RALLY · The Ping Pong Score App\nhttps://rallyref.com/sports/table-tennis\n\n3. Ping Pong Counter — Free Table Tennis Scoreboard App\nhttps://simo-hue.github.io/Ping-Pong-Counter/docs/index.html\n\n4. Table Tennis Scoreboard: Singles, Doubles & Serve Order\nhttps://gizmobench.com/table-tennis-scoreboard\n\n5. Table Tennis Score: Scoreboard - Apps on Google Play\nhttps://play.google.com/store/apps/details?gl=us&id=com.cooltime.tabletennisscore\n\n6. ‎TT Scoreboard: Table Tennis App - App Store\nhttps://apps.apple.com/us/app/tt-scoreboard-table-tennis/id6778899767\n\n7. GitHub - maxgfr/tok: Local-first rally & score counter for volleyball, beach rackets, table tennis and more — counts every hit …\nhttps://gh.poscat.moe/maxgfr/tok\n\n8. Manual Scoreboard and Match Rule Engine: From 11 Points, Deuce, and Alternate Serves to \"History, Not State\" — TT Lab Blog\nhttps://ttlab.hopto.org/blog/tt-lab-engine-02-scoreboard-rules?lang=en",
+      "notes": "All result titles and URLs returned by this one literal system1 query, in displayed order. Publisher page excerpts omitted. The search tool does not expose whether results are exhausted. Overlong provider headings shortened to 20 words; their source URL and returned position are preserved.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Free Online Scoreboard – Local Score Keeper | ToolkitLoop",
+          "url": "https://toolkitloop.com/scoreboard"
+        },
+        {
+          "rank": 2,
+          "title": "Table Tennis Scorekeeper — RALLY · The Ping Pong Score App",
+          "url": "https://rallyref.com/sports/table-tennis"
+        },
+        {
+          "rank": 3,
+          "title": "Ping Pong Counter — Free Table Tennis Scoreboard App",
+          "url": "https://simo-hue.github.io/Ping-Pong-Counter/docs/index.html"
+        },
+        {
+          "rank": 4,
+          "title": "Table Tennis Scoreboard: Singles, Doubles & Serve Order",
+          "url": "https://gizmobench.com/table-tennis-scoreboard"
+        },
+        {
+          "rank": 5,
+          "title": "Table Tennis Score: Scoreboard - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?gl=us&id=com.cooltime.tabletennisscore"
+        },
+        {
+          "rank": 6,
+          "title": "‎TT Scoreboard: Table Tennis App - App Store",
+          "url": "https://apps.apple.com/us/app/tt-scoreboard-table-tennis/id6778899767"
+        },
+        {
+          "rank": 7,
+          "title": "GitHub - maxgfr/tok: Local-first rally & score counter for volleyball, beach rackets, table tennis and more — counts every hit …",
+          "url": "https://gh.poscat.moe/maxgfr/tok"
+        },
+        {
+          "rank": 8,
+          "title": "Manual Scoreboard and Match Rule Engine: From 11 Points, Deuce, and Alternate Serves to \"History, Not State\" — TT Lab Blog",
+          "url": "https://ttlab.hopto.org/blog/tt-lab-engine-02-scoreboard-rules?lang=en"
+        }
+      ]
     }
   ]
 }

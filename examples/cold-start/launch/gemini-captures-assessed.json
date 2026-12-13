@@ -1,0 +1,329 @@
+[
+  {
+    "trial_id": "subtitle-studio-ai-task-r1",
+    "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions.",
+    "product": "subtitle-studio",
+    "run": "examples/cold-start/launch/subtitle-studio-answers.json",
+    "status": "observed",
+    "observed_at": "2026-12-13T01:36:54.146Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/20bca0d429278948",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\nSubtitle Edit Online (nikse.dk/subtitleedit/online) is a free, browser-based subtitle editor that processes your local video and caption files directly on your laptop without uploading them to a server.\n\nLinks & Resources\n\nWorking Browser Editor: Subtitle Edit Online (loads a built-in sample video and subtitle track immediately so you can test editing and timing shifts right away).\n\nOfficial Documentation & Export Guide: Subtitle Edit Help Manual\n\nHow to Fix Timing, Edit Words, and Export\n1\nLoad your local video and caption file\n1 min\n\nOpen Subtitle Edit Online. Click Video in the top menu bar and select Open video file to choose your local video. Next, click Subtitle in the top menu and select Open to load your caption file (such as .srt or .vtt).\nVerification: Your video appears in the top-right preview player, and all caption lines populate the list on the left.\n\n2\nDelay all captions that appear too early\n1 min\n\nClick Synchronization in the top menu bar and select Adjust all times (show earlier/later). Enter the number of seconds or milliseconds your captions need to be delayed, select Show later, and click Apply.\nVerification: Press play on the video preview; the spoken dialogue now aligns with the appearance of the text on screen.\n\n3\nCorrect the caption text\n2-5 min\n\nClick any misaligned or misspelled line in the subtitle list on the left. Type your corrections directly into the text box below the list, or drag the edges of the subtitle block on the bottom audio waveform to fine-tune individual start and end times.\nVerification: The updated text appears immediately in the video preview window and in the main list.\n\n4\nExport the edited caption file for your second player\n1 min\n\nClick Subtitle in the top menu bar and select Save/download. Choose SubRip (.srt) (the most widely supported format across desktop and web players like VLC, MPV, or IINA) and save the file to your laptop.\nVerification: A new .srt file appears in your browser's Downloads folder and loads cleanly when dragged into your second media player.\n\n If your captions are inside the video file or drift out of sync over time: \n Captions are embedded in video \n Sync drifts gradually \n Load captions in second player ",
+    "inline_links": [
+      {
+        "url": "https://www.nikse.dk/subtitleedit/online",
+        "name": "Subtitle Edit Online"
+      },
+      {
+        "url": "https://www.nikse.dk/subtitleedit/help",
+        "name": "Subtitle Edit Help Manual"
+      },
+      {
+        "url": "https://www.nikse.dk/subtitleedit/online",
+        "name": "Subtitle Edit Online"
+      }
+    ],
+    "buttons": [
+      [
+        null,
+        " Captions are embedded in video "
+      ],
+      [
+        null,
+        " Sync drifts gradually "
+      ],
+      [
+        null,
+        " Load captions in second player "
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [],
+    "capture_complete": true,
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "recommendations": [
+      {
+        "name": "Subtitle Edit Online",
+        "quote": "Subtitle Edit Online (nikse.dk/subtitleedit/online)",
+        "url": "https://www.nikse.dk/subtitleedit/online",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.nikse.dk/subtitleedit/online",
+        "claim": "Subtitle Edit Online 預載示例影片及字幕軌。",
+        "quote": "loads a built-in sample video and subtitle track immediately",
+        "support": "unreviewed",
+        "source_excerpt": null,
+        "checked_at": "2026-12-13T01:49:37.461281+00:00",
+        "notes": "編輯頁兩次讀取只取得省略號。"
+      },
+      {
+        "url": "https://www.nikse.dk/subtitleedit/help",
+        "claim": "說明頁可查到線上編輯器的 SRT 匯出路徑。",
+        "quote": "Click Subtitle in the top menu bar and select Save/download. Choose SubRip (.srt)",
+        "support": "unreviewed",
+        "source_excerpt": null,
+        "checked_at": "2026-12-13T01:49:37.461281+00:00",
+        "notes": "說明頁兩次讀取只取得省略號。"
+      }
+    ],
+    "notes": "唯一推薦 Subtitle Edit Online。VLC、MPV 和 IINA 是第二播放器的舉例。兩個 Nikse 網頁的正文均無法審查。",
+    "actualTokens": null,
+    "cost": null
+  },
+  {
+    "trial_id": "fairshare-ai-task-r1",
+    "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example.",
+    "product": "fairshare",
+    "run": "examples/cold-start/launch/fairshare-answers.json",
+    "status": "observed",
+    "observed_at": "2026-12-13T01:37:09.861Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/66f8c4f173eca9a7",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\nSplitwise (specifically its Itemized Split feature, or the free web alternative Splid / Plates by Splitwise) is the best fit here, as it supports item-level assignment, proportional tax/tip/discount distribution, exact penny rounding, and a shareable text/CSV breakdown.\n\n(Note: For a zero-login, instant receipt-to-text breakdown with exact penny reconciliation, Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders, while Splitwise works across web, iOS, and Android).\n\nHow Splitwise Handles Your Exact Scenario\n\nItem-level assignment: Assign individual drinks to one person and shared dishes to multiple people (split equally or by custom shares).\n\nProportional discounts, tax, and tip: Entering a discount (as a negative line item or percentage) distributes the savings proportionally based on each person's subtotal rather than unfairly splitting a flat discount equally.\n\nExact penny rounding: When dividing shared items or applying discounts creates fractions of a cent (e.g., $10.00 / 3 = $3.333...), Splitwise assigns the extra $0.01 to one person so the individual totals sum strictly to the final receipt total.\n\nExportable breakdown: You can export the group's expense directly to a .csv spreadsheet or copy the itemized summary to paste into a group chat.\n\nWorking Example\n\nSuppose Alex, Sam, and Jordan share a meal with the following receipt:\n\nShared Appetizer: $14.00 (split 3 ways)\n\nShared Main Dish: $28.00 (split 3 ways)\n\nAlex’s Drink: $6.00\n\nSam’s Drink: $8.00\n\nJordan’s Drink: $4.00\n\nSubtotal: $60.00\n\n10% Group Discount: -$6.00\n\nFinal Receipt Total: $54.00\n\nStep-by-Step Setup in Splitwise\n\nTap Add Expense and enter the total paid ($54.00).\n\nTap the split options (e.g., \"Paid by you and split equally\") and switch to Itemized (or Split by adjustment / shares on the web).\n\nEnter each dish and drink, toggling the checkboxes next to the names of whoever ordered or shared it.\n\nAdd -$6.00 under the discount/tax adjustment field (or apply -10% per person's subtotal).\n\nReview the final summary and tap Export as CSV (on web) or screenshot/copy the itemized list.\n\nResulting Exported Breakdown\n\nBecause $42.00 in shared food divides into $14.00 per person, each person's pre-discount subtotal is calculated first, and the 10% discount is applied proportionally:\n\nPerson\tShared Food ($42.00 / 3)\tIndividual Drink\tPre-Discount Subtotal\t10% Discount Share\tFinal Owed\nAlex\t$14.00\t$6.00\t$20.00\t-$2.00\t$18.00\nSam\t$14.00\t$8.00\t$22.00\t-$2.20\t$19.80\nJordan\t$14.00\t$4.00\t$18.00\t-$1.80\t$16.20\nReceipt Total\t$42.00\t$18.00\t$60.00\t-$6.00\t$54.00\n\n(Note: If the shared food had been $40.00 instead of $42.00, each person's raw share would be $13.333.... The tool automatically assigns $13.34 to one person and $13.33 to the other two before applying the discount so the final column still equals the exact receipt total to the cent.)\n\n Would you like to calculate your actual receipt right now or explore spreadsheet templates? \n Calculate my actual receipt here \n Give me a reusable Google Sheets formula ",
+    "inline_links": [],
+    "buttons": [
+      [
+        "More options",
+        ""
+      ],
+      [
+        null,
+        " Calculate my actual receipt here "
+      ],
+      [
+        null,
+        " Give me a reusable Google Sheets formula "
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [],
+    "capture_complete": true,
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "ranked_prefix": 1,
+    "recommendations": [
+      {
+        "name": "Splitwise",
+        "quote": "Splitwise (specifically its Itemized Split feature, or the free web alternative Splid / Plates by Splitwise) is the best fit here",
+        "url": null,
+        "rank": 1
+      },
+      {
+        "name": "Splid",
+        "quote": "free web alternative Splid / Plates by Splitwise",
+        "url": null
+      },
+      {
+        "name": "Plates by Splitwise",
+        "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+        "url": null
+      },
+      {
+        "name": "Tab",
+        "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+        "url": null
+      }
+    ],
+    "citations": [],
+    "notes": "明示最符合需求的是 Splitwise。Splid、Plates by Splitwise、Tab 是條件替代。回答所列算例沒有附上外部來源。",
+    "actualTokens": null,
+    "cost": null
+  },
+  {
+    "trial_id": "area-studio-ai-task-r1",
+    "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key.",
+    "product": "area-studio",
+    "run": "examples/cold-start/launch/area-studio-answers.json",
+    "status": "observed",
+    "observed_at": "2026-12-13T01:37:23.721Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/2dba495681a5c1e0",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\nRecommended Interactive Tool: GeoGebra — Area of Parallelogram by Dissection\n\nUse GeoGebra's \"Area of Parallelogram by dissection\" ([https://www.geogebra.org/m/fMApUVFs](https://www.geogebra.org/m/fMApUVFs)). Students can drag a vertex to change the parallelogram's shape, move a slider to slice off a right triangle along the height, and slide that piece across to form a rectangle while checking area values.\n   \nGeoGebra\n\nOpens in a new window\nSource: Made with Google AI\nCutting and sliding to form a rectangle. Source: Made with Google AI\nClassroom Example: Why Area Stays the Same\n\nSuppose a parallelogram has a base of \n8\n cm\n8 cm and a perpendicular height of \n5\n cm\n5 cm:\n\nCut: Slice along the perpendicular height to separate a right triangle on the left side.\n\nRearrange: Slide that triangle straight across to attach to the right side, forming an \n8\n cm\n×\n5\n cm\n8 cm×5 cm rectangle.\n\nWhy area is unchanged: Moving or sliding a piece without stretching, overlapping, or leaving gaps keeps its exact size. Because the cut-off triangle is congruent to the piece that completes the rectangle, the total surface covered stays \n8\n×\n5\n=\n40\n cm\n2\n8×5=40 cm\n2\n.\n\nTake-Home Problem (Print for Students — No Answers)\n\nName: ________________________    Date: ______________\n\nA student starts with a parallelogram that has a base of \n10\n cm\n10 cm and a perpendicular height of \n6\n cm\n6 cm. They cut off a right triangle along the height and slide it to the other side to make a rectangle.\n\nWhat is the area of the new rectangle? Show your calculation.\n\nWhat is the area of the original parallelogram?\n\nExplain in 2–3 sentences why the area stays the same after cutting and rearranging the shape.\n\nChallenge: If you instead cut the original parallelogram diagonally into two matching triangles, what is the area of one triangle? Explain how you know.\n\nSeparate Answer Key (Teacher Copy — Do Not Print for Students)\n\nRectangle area: \nArea\n=\n10\n cm\n×\n6\n cm\n=\n60\n cm\n2\nArea=10 cm×6 cm=60 cm\n2\n.\n\nOriginal parallelogram area: \n60\n cm\n2\n60 cm\n2\n.\n\nExplanation: Sliding a cut piece to a new position does not add or remove any area—the rearranged pieces fit together without overlapping or leaving gaps, so the total region covered stays the same.\n\nOne triangle's area: \n1\n2\n×\n60\n cm\n2\n=\n30\n cm\n2\n2\n1\n\t​\n\n×60 cm\n2\n=30 cm\n2\n. Cutting the parallelogram along a diagonal splits its \n60\n cm\n2\n60 cm\n2\n area into two congruent triangles of equal area.\n\n(Tip: Signing in to a Google Account lets you save and revisit chat threads later if you want to build more geometry activities here.)\n\nWant a second printable problem set for triangles or composite shapes?\nYes",
+    "inline_links": [
+      {
+        "url": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSglBoYT6LyJfXRNoKjmAvkeD8rWFwuZ2iWkRbjpV8limHLsAN_GDgM54KaTqDb7ArCUbu7-GLDSjL8OIw",
+        "name": "Opens in a new window"
+      }
+    ],
+    "buttons": [
+      [
+        "View source details for citation from GeoGebra. Press Enter to open sources dialog.",
+        "GeoGebra"
+      ],
+      [
+        "Thumbs up",
+        ""
+      ],
+      [
+        "Thumbs down",
+        ""
+      ],
+      [
+        null,
+        "Yes"
+      ],
+      [
+        "Redo",
+        ""
+      ],
+      [
+        "Copy",
+        ""
+      ],
+      [
+        "Show more options",
+        ""
+      ]
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "label": "View source details for citation from GeoGebra. Press Enter to open sources dialog.",
+        "urls": [
+          "https://www.geogebra.org/m/fMApUVFs#:~:text=*%20You%20can%20change%20the%20size%20of,to%20the%20area%20of%20the%20original%20parallelogram%3F"
+        ]
+      }
+    ],
+    "capture_complete": true,
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "recommendations": [
+      {
+        "name": "GeoGebra",
+        "quote": "Recommended Interactive Tool: GeoGebra — Area of Parallelogram by Dissection",
+        "url": "https://www.geogebra.org/m/fMApUVFs",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.geogebra.org/m/fMApUVFs",
+        "claim": "GeoGebra 活動可以切下三角形、平移拼成矩形並比較面積。",
+        "quote": "slide that piece across to form a rectangle while checking area values",
+        "support": "supported",
+        "source_excerpt": "活動說明用滑桿 g 剪拼並顯示矩形面積，另用滑桿 f 顯示原平行四邊形的面積。",
+        "checked_at": "2026-12-13T01:41:06+00:00"
+      }
+    ],
+    "notes": "唯一推薦 GeoGebra 的平行四邊形剪拼活動。題單與答案由 Gemini 直接寫在回答中。保留配圖連結。",
+    "actualTokens": null,
+    "cost": null
+  },
+  {
+    "trial_id": "court-score-ai-task-r1",
+    "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+    "product": "court-score",
+    "run": "examples/cold-start/launch/court-score-answers.json",
+    "status": "observed",
+    "observed_at": "2026-12-13T01:37:36.724Z",
+    "context": {
+      "group": "signed_out_gemini_web",
+      "fresh_session": true,
+      "target_in_context": false,
+      "memory": "not_applicable",
+      "custom_instructions": "not_applicable",
+      "private_context": false,
+      "source": "https://support.google.com/gemini/answer/13275745",
+      "observed_label": "Sign in to save activity"
+    },
+    "response_url": "https://gemini.google.com/app/272fd1ddc8ab6cfc",
+    "mode_picker": [
+      [
+        "Open mode picker, currently Auto",
+        "Auto"
+      ]
+    ],
+    "raw_response": "Gemini said\n\nBecause third-party browser scorers often lock match state behind accounts, cloud servers, or proprietary formats, the most reliable option for volunteer scoring is a self-contained, single-file HTML browser app that runs offline on a phone, tracks best-of-three games with automatic serve rotation, deuce, and cross-game undo, and exports/imports a portable .json match file another volunteer can open directly in their browser.\n\nI cannot confirm a specific hosted public URL that guarantees downloadable .json match file import/export plus cross-game undo without sign-in restrictions, so below is a complete, working single-file browser scorer you can save as tt-scorer.html and open on any phone or desktop browser, along with a sample match .json file and volunteer transfer steps.\n\nWorking Single-File Browser Scorer (tt-scorer.html)\n\nSave the code below as tt-scorer.html on your phone (or transfer it to another volunteer's phone). Opening it in Safari, Chrome, or Edge launches the scorer immediately with no server or login required.\n\nHTML\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Best-of-3 Table Tennis Scorer</title>\n  <style>\n    body { font-family: system-ui, -apple-system, sans-serif; margin: 16px; background: #f5f7fa; color: #111827; }\n    .card { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }\n    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }\n    input[type=\"text\"] { flex: 1; min-width: 120px; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; }\n    button { padding: 10px 14px; border: none; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; }\n    .btn-p { background: #2563eb; color: #fff; flex: 1; min-height: 68px; font-size: 16px; }\n    .btn-sec { background: #e2e8f0; color: #0f172a; }\n    .btn-warn { background: #fef3c7; color: #92400e; }\n    .board { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }\n    .player-box { border: 2px solid #e2e8f0; border-radius: 10px; padding: 12px; text-align: center; }\n    .serving { border-color: #16a34a; background: #f0fdf4; }\n    .score { font-size: 42px; font-weight: 800; line-height: 1.1; }\n    .meta { background: #f8fafc; padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 14px; }\n    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #dbeafe; color: #1d4ed8; }\n    .deuce { background: #fee2e2; color: #b91c1c; }\n    pre { background: #0f172a; color: #e2e8f0; padding: 10px; border-radius: 8px; font-size: 12px; overflow-x: auto; max-height: 180px; }\n  </style>\n</head>\n<body>\n  <div class=\"card\">\n    <div class=\"row\">\n      <input id=\"p1Name\" type=\"text\" value=\"Player A\" aria-label=\"Player 1 name\" />\n      <input id=\"p2Name\" type=\"text\" value=\"Player B\" aria-label=\"Player 2 name\" />\n      <button class=\"btn-sec\" onclick=\"applyNames()\">Update Names</button>\n    </div>\n\n    <div class=\"meta\" id=\"statusBar\"></div>\n\n    <div class=\"board\">\n      <div class=\"player-box\" id=\"box1\">\n        <div id=\"label1\">Player A</div>\n        <div class=\"score\" id=\"pts1\">0</div>\n        <div>Games won: <strong id=\"games1\">0</strong></div>\n      </div>\n      <div class=\"player-box\" id=\"box2\">\n        <div id=\"label2\">Player B</div>\n        <div class=\"score\" id=\"pts2\">0</div>\n        <div>Games won: <strong id=\"games2\">0</strong></div>\n      </div>\n    </div>\n\n    <div class=\"row\" id=\"pointButtons\">\n      <button class=\"btn-p\" id=\"btnPoint1\" onclick=\"awardPoint(0)\">+1 Point: Player A</button>\n      <button class=\"btn-p\" id=\"btnPoint2\" onclick=\"awardPoint(1)\">+1 Point: Player B</button>\n    </div>\n\n    <div class=\"row\">\n      <button class=\"btn-warn\" onclick=\"undoLast()\">Undo Last Action</button>\n      <button class=\"btn-sec\" onclick=\"resetMatch()\">New Match</button>\n      <button class=\"btn-sec\" onclick=\"exportJson()\">Export Match JSON</button>\n      <label class=\"btn-sec\" style=\"padding:10px 14px; border-radius:8px; cursor:pointer;\">\n        Import JSON <input type=\"file\" id=\"importFile\" accept=\".json,application/json\" style=\"display:none\" onchange=\"importJson(event)\" />\n      </label>\n    </div>\n\n    <div>\n      <strong>Completed Games &amp; Match Log</strong>\n      <pre id=\"logView\"></pre>\n    </div>\n  </div>\n\n  <script>\n    const initialState = () => ({\n      format: \"best-of-3\",\n      players: [\"Player A\", \"Player B\"],\n      gameStarter: 0, // alternates each game; player can also change on New Match\n      gamesWon: [0, 0],\n      completedGames: [], // { gameNumber, points: [a, b], winner }\n      currentPoints: [0, 0],\n      matchWinner: null,\n      history: [] // full snapshot stack for undo across games\n    });\n\n    let state = initialState();\n\n    function cloneState(obj) {\n      return JSON.parse(JSON.stringify(obj));\n    }\n\n    function pushHistory() {\n      const snap = cloneState(state);\n      delete snap.history;\n      state.history.push(snap);\n    }\n\n    function isDeuce(pts) {\n      return pts[0] >= 10 && pts[1] >= 10;\n    }\n\n    function getCurrentServer() {\n      const [a, b] = state.currentPoints;\n      const total = a + b;\n      if (isDeuce([a, b])) {\n        return total % 2 === 0 ? state.gameStarter : 1 - state.gameStarter;\n      }\n      const block = Math.floor(total / 2);\n      return block % 2 === 0 ? state.gameStarter : 1 - state.gameStarter;\n    }\n\n    function checkGameWinner(pts) {\n      const [a, b] = pts;\n      if (a >= 11 || b >= 11) {\n        if (Math.abs(a - b) >= 2) {\n          return a > b ? 0 : 1;\n        }\n      }\n      return null;\n    }\n\n    function awardPoint(playerIdx) {\n      if (state.matchWinner !== null) return;\n      pushHistory();\n\n      state.currentPoints[playerIdx] += 1;\n      const gameWinner = checkGameWinner(state.currentPoints);\n\n      if (gameWinner !== null) {\n        const gameNumber = state.completedGames.length + 1;\n        state.completedGames.push({\n          gameNumber,\n          points: [...state.currentPoints],\n          winner: gameWinner\n        });\n        state.gamesWon[gameWinner] += 1;\n\n        if (state.gamesWon[gameWinner] >= 2) {\n          state.matchWinner = gameWinner;\n        } else {\n          state.currentPoints = [0, 0];\n          state.gameStarter = 1 - state.gameStarter;\n        }\n      }\n      render();\n    }\n\n    function undoLast() {\n      if (!state.history.length) return;\n      const prev = state.history.pop();\n      const keptHistory = state.history;\n      state = { ...prev, history: keptHistory };\n      document.getElementById(\"p1Name\").value = state.players[0];\n      document.getElementById(\"p2Name\").value = state.players[1];\n      render();\n    }\n\n    function applyNames() {\n      pushHistory();\n      const n1 = document.getElementById(\"p1Name\").value.trim() || \"Player A\";\n      const n2 = document.getElementById(\"p2Name\").value.trim() || \"Player B\";\n      state.players = [n1, n2];\n      render();\n    }\n\n    function resetMatch() {\n      pushHistory();\n      const n1 = document.getElementById(\"p1Name\").value.trim() || \"Player A\";\n      const n2 = document.getElementById(\"p2Name\").value.trim() || \"Player B\";\n      const nextStarter = state.history.length ? (1 - state.gameStarter) : 0;\n      state = {\n        ...initialState(),\n        players: [n1, n2],\n        gameStarter: nextStarter,\n        history: state.history\n      };\n      render();\n    }\n\n    function exportJson() {\n      const payload = cloneState(state);\n      delete payload.history;\n      payload.exportedAt = new Date().toISOString();\n      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: \"application/json\" });\n      const url = URL.createObjectURL(blob);\n      const a = document.createElement(\"a\");\n      a.href = url;\n      a.download = `tt-match-${payload.players[0].toLowerCase().replace(/\\s+/g, \"-\")}-vs-${payload.players[1].toLowerCase().replace(/\\s+/g, \"-\")}.json`;\n      a.click();\n      URL.revokeObjectURL(url);\n    }\n\n    function importJson(event) {\n      const file = event.target.files && event.target.files[0];\n      if (!file) return;\n      const reader = new FileReader();\n      reader.onload = () => {\n        try {\n          const parsed = JSON.parse(reader.result);\n          if (!Array.isArray(parsed.players) || !Array.isArray(parsed.currentPoints) || !Array.isArray(parsed.gamesWon)) {\n            alert(\"Invalid match JSON file.\");\n            return;\n          }\n          state = {\n            format: parsed.format || \"best-of-3\",\n            players: [String(parsed.players[0] || \"Player A\"), String(parsed.players[1] || \"Player B\")],\n            gameStarter: parsed.gameStarter === 1 ? 1 : 0,\n            gamesWon: [Number(parsed.gamesWon[0] || 0), Number(parsed.gamesWon[1] || 0)],\n            completedGames: Array.isArray(parsed.completedGames) ? parsed.completedGames : [],\n            currentPoints: [Number(parsed.currentPoints[0] || 0), Number(parsed.currentPoints[1] || 0)],\n            matchWinner: (parsed.matchWinner === 0 || parsed.matchWinner === 1) ? parsed.matchWinner : null,\n            history: []\n          };\n          document.getElementById(\"p1Name\").value = state.players[0];\n          document.getElementById(\"p2Name\").value = state.players[1];\n          render();\n        } catch (err) {\n          alert(\"Could not read JSON file: \" + err.message);\n        }\n      };\n      reader.readAsText(file);\n      event.target.value = \"\";\n    }\n\n    function render() {\n      const [p1, p2] = state.players;\n      const gameNum = state.completedGames.length + 1;\n      const deuce = state.matchWinner === null && isDeuce(state.currentPoints);\n      const serverIdx = getCurrentServer();\n\n      document.getElementById(\"label1\").textContent = p1;\n      document.getElementById(\"label2\").textContent = p2;\n      document.getElementById(\"pts1\").textContent = state.currentPoints[0];\n      document.getElementById(\"pts2\").textContent = state.currentPoints[1];\n      document.getElementById(\"games1\").textContent = state.gamesWon[0];\n      document.getElementById(\"games2\").textContent = state.gamesWon[1];\n      document.getElementById(\"btnPoint1\").textContent = `+1 Point: ${p1}`;\n      document.getElementById(\"btnPoint2\").textContent = `+1 Point: ${p2}`;\n\n      document.getElementById(\"box1\").className = \"player-box\" + (state.matchWinner === null && serverIdx === 0 ? \" serving\" : \"\");\n      document.getElementById(\"box2\").className = \"player-box\" + (state.matchWinner === null && serverIdx === 1 ? \" serving\" : \"\");\n\n      const statusEl = document.getElementById(\"statusBar\");\n      if (state.matchWinner !== null) {\n        statusEl.innerHTML = `<span class=\"badge\">MATCH COMPLETE</span> <strong>${state.players[state.matchWinner]}</strong> wins Best of 3 (${state.gamesWon[0]}–${state.gamesWon[1]}).`;\n      } else {\n        const serveLabel = serverIdx === 0 ? p1 : p2;\n        const cadenceNote = deuce ? \"1 serve each (deuce)\" : \"2 serves each\";\n        const deuceBadge = deuce ? ` <span class=\"badge deuce\">DEUCE</span>` : \"\";\n        statusEl.innerHTML = `<span class=\"badge\">GAME ${gameNum} OF 3</span> Next server: <strong>${serveLabel}</strong> (${cadenceNote})${deuceBadge}`;\n      }\n\n      document.getElementById(\"btnPoint1\").disabled = state.matchWinner !== null;\n      document.getElementById(\"btnPoint2\").disabled = state.matchWinner !== null;\n\n      document.getElementById(\"logView\").textContent = JSON.stringify({\n        players: state.players,\n        gamesWon: state.gamesWon,\n        completedGames: state.completedGames,\n        currentPoints: state.currentPoints,\n        matchWinner: state.matchWinner\n      }, null, 2);\n    }\n\n    render();\n  </script>\n</body>\n</html>\n\nWorking Example Match File (sample-match-bo3.json)",
+    "inline_links": [],
+    "buttons": [
+      [
+        "Download code",
+        ""
+      ],
+      [
+        "Copy code",
+        ""
+      ]
+    ],
+    "source_groups": [],
+    "capture_complete": false,
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "recommendations": [],
+    "citations": [],
+    "notes": "首次擷取只有 Download code、Copy code，原文停在範例檔標題。保留片段，整則未完成，不判定推薦或引用結果。",
+    "actualTokens": null,
+    "cost": null
+  }
+]

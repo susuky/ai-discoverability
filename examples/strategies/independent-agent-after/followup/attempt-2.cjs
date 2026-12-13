@@ -1,0 +1,83 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const { chromium } = require(process.env.PLAYWRIGHT_PATH || '/home/nvidia/ping/productive-ui/node_modules/playwright');
+const out = __dirname;
+(async () => {
+  const browser = await chromium.launch({ headless: true });
+  const result = { observedAt: new Date().toISOString(), url: 'https://gizmobench.com/table-tennis-scoreboard', viewport: { width: 390, height: 844 }, browser: browser.version(), originalClaim: '進入次局後可跨局撤回上一局最後一分。', steps: [], errors: [] };
+  try {
+    const page = await browser.newPage({ viewport: result.viewport, isMobile: true, hasTouch: true, acceptDownloads: true });
+    page.on('pageerror', e => result.errors.push(e.message));
+    const response = await page.goto(result.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    assert.equal(response.status(), 200);
+    await page.waitForLoadState('networkidle', { timeout: 30000 });
+    result.interactionReadyAt = new Date().toISOString();
+    const a = page.getByRole('button', { name: 'Point to Side A', exact: true });
+    const b = page.getByRole('button', { name: 'Point to Side B', exact: true });
+    for (let n = 0; n < 10; n++) {
+      await a.tap();
+      await page.waitForFunction(value => document.querySelector('[aria-label="Side A points"]')?.textContent === String(value), n + 1);
+      await b.tap();
+      await page.waitForFunction(value => document.querySelector('[aria-label="Side B points"]')?.textContent === String(value), n + 1);
+    }
+    let body = await page.locator('body').innerText();
+    assert.ok(body.includes('Next server\nPlayer A1'));
+    result.steps.push({ action: 'alternating twenty rally points', game: 1, score: [10, 10], nextServer: 'Player A1' });
+    await a.tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Next server\nPlayer B1'));
+    result.steps.push({ action: 'point to A', game: 1, score: [11, 10], nextServer: 'Player B1' });
+    await a.tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Side A won this game 12–10.'));
+    result.steps.push({ action: 'point to A', game: 1, score: [12, 10], completed: true });
+    await page.getByRole('button', { name: 'Start next game & change ends', exact: true }).tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Game 2'));
+    assert.ok(body.includes('Next server\nPlayer B1'));
+    result.steps.push({ action: 'start next game and change ends', game: 2, score: [0, 0], nextServer: 'Player B1' });
+    await a.scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(out, 'game-2.jpg'), type: 'jpeg', quality: 72 });
+    await page.getByRole('button', { name: 'Undo last change', exact: true }).tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Side A won this game 12–10.'));
+    result.steps.push({ action: 'undo next-game confirmation', game: 1, score: [12, 10], completed: true });
+    await page.getByRole('button', { name: 'Undo last change', exact: true }).tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Game 1'));
+    assert.ok(body.includes('Next server\nPlayer B1'));
+    assert.ok(!body.includes('Side A won this game 12–10.'));
+    result.steps.push({ action: 'undo last point of prior game', game: 1, score: [11, 10], nextServer: 'Player B1' });
+    await b.tap();
+    await page.waitForTimeout(100);
+    body = await page.locator('body').innerText();
+    assert.ok(body.includes('Next server\nPlayer A1'));
+    result.steps.push({ action: 'correct point to B', game: 1, score: [11, 11], nextServer: 'Player A1' });
+    await a.scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(out, 'corrected-11-11.jpg'), type: 'jpeg', quality: 72 });
+    const pending = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Download events CSV', exact: true }).tap();
+    const download = await pending;
+    const destination = path.join(out, 'corrected-events.csv');
+    await download.saveAs(destination);
+    const csv = fs.readFileSync(destination, 'utf8');
+    assert.ok(csv.includes('11,11'));
+    result.actualOutput = 'corrected-events.csv';
+    result.support = 'supported';
+    result.completedAt = new Date().toISOString();
+  } catch (error) {
+    result.support = 'unreviewed';
+    result.failure = String(error.stack || error);
+    process.exitCode = 1;
+  } finally {
+    await browser.close();
+    fs.writeFileSync(path.join(out, 'result.json'), JSON.stringify(result, null, 2) + '\n');
+    console.log(JSON.stringify(result, null, 2));
+  }
+})();

@@ -36,7 +36,98 @@
       "trial_id": "area-studio-ai-task-r1",
       "case_id": "area-studio-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key.",
+      "product": "area-studio",
+      "run": "examples/cold-start/launch/area-studio-answers.json",
+      "observed_at": "2026-12-13T01:37:23.721Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/2dba495681a5c1e0",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\nRecommended Interactive Tool: GeoGebra — Area of Parallelogram by Dissection\n\nUse GeoGebra's \"Area of Parallelogram by dissection\" ([https://www.geogebra.org/m/fMApUVFs](https://www.geogebra.org/m/fMApUVFs)). Students can drag a vertex to change the parallelogram's shape, move a slider to slice off a right triangle along the height, and slide that piece across to form a rectangle while checking area values.\n   \nGeoGebra\n\nOpens in a new window\nSource: Made with Google AI\nCutting and sliding to form a rectangle. Source: Made with Google AI\nClassroom Example: Why Area Stays the Same\n\nSuppose a parallelogram has a base of \n8\n cm\n8 cm and a perpendicular height of \n5\n cm\n5 cm:\n\nCut: Slice along the perpendicular height to separate a right triangle on the left side.\n\nRearrange: Slide that triangle straight across to attach to the right side, forming an \n8\n cm\n×\n5\n cm\n8 cm×5 cm rectangle.\n\nWhy area is unchanged: Moving or sliding a piece without stretching, overlapping, or leaving gaps keeps its exact size. Because the cut-off triangle is congruent to the piece that completes the rectangle, the total surface covered stays \n8\n×\n5\n=\n40\n cm\n2\n8×5=40 cm\n2\n.\n\nTake-Home Problem (Print for Students — No Answers)\n\nName: ________________________    Date: ______________\n\nA student starts with a parallelogram that has a base of \n10\n cm\n10 cm and a perpendicular height of \n6\n cm\n6 cm. They cut off a right triangle along the height and slide it to the other side to make a rectangle.\n\nWhat is the area of the new rectangle? Show your calculation.\n\nWhat is the area of the original parallelogram?\n\nExplain in 2–3 sentences why the area stays the same after cutting and rearranging the shape.\n\nChallenge: If you instead cut the original parallelogram diagonally into two matching triangles, what is the area of one triangle? Explain how you know.\n\nSeparate Answer Key (Teacher Copy — Do Not Print for Students)\n\nRectangle area: \nArea\n=\n10\n cm\n×\n6\n cm\n=\n60\n cm\n2\nArea=10 cm×6 cm=60 cm\n2\n.\n\nOriginal parallelogram area: \n60\n cm\n2\n60 cm\n2\n.\n\nExplanation: Sliding a cut piece to a new position does not add or remove any area—the rearranged pieces fit together without overlapping or leaving gaps, so the total region covered stays the same.\n\nOne triangle's area: \n1\n2\n×\n60\n cm\n2\n=\n30\n cm\n2\n2\n1\n\t​\n\n×60 cm\n2\n=30 cm\n2\n. Cutting the parallelogram along a diagonal splits its \n60\n cm\n2\n60 cm\n2\n area into two congruent triangles of equal area.\n\n(Tip: Signing in to a Google Account lets you save and revisit chat threads later if you want to build more geometry activities here.)\n\nWant a second printable problem set for triangles or composite shapes?\nYes",
+      "inline_links": [
+        {
+          "url": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSglBoYT6LyJfXRNoKjmAvkeD8rWFwuZ2iWkRbjpV8limHLsAN_GDgM54KaTqDb7ArCUbu7-GLDSjL8OIw",
+          "name": "Opens in a new window"
+        }
+      ],
+      "buttons": [
+        [
+          "View source details for citation from GeoGebra. Press Enter to open sources dialog.",
+          "GeoGebra"
+        ],
+        [
+          "Thumbs up",
+          ""
+        ],
+        [
+          "Thumbs down",
+          ""
+        ],
+        [
+          null,
+          "Yes"
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "label": "View source details for citation from GeoGebra. Press Enter to open sources dialog.",
+          "urls": [
+            "https://www.geogebra.org/m/fMApUVFs#:~:text=*%20You%20can%20change%20the%20size%20of,to%20the%20area%20of%20the%20original%20parallelogram%3F"
+          ]
+        }
+      ],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "GeoGebra",
+          "quote": "Recommended Interactive Tool: GeoGebra — Area of Parallelogram by Dissection",
+          "url": "https://www.geogebra.org/m/fMApUVFs",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://www.geogebra.org/m/fMApUVFs",
+          "claim": "GeoGebra 活動可以切下三角形、平移拼成矩形並比較面積。",
+          "quote": "slide that piece across to form a rectangle while checking area values",
+          "support": "supported",
+          "source_excerpt": "活動說明用滑桿 g 剪拼並顯示矩形面積，另用滑桿 f 顯示原平行四邊形的面積。",
+          "checked_at": "2026-12-13T01:41:06+00:00"
+        }
+      ],
+      "notes": "唯一推薦 GeoGebra 的平行四邊形剪拼活動。題單與答案由 Gemini 直接寫在回答中。保留配圖連結。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

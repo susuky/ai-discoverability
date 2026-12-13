@@ -36,7 +36,104 @@
       "trial_id": "subtitle-studio-ai-task-r1",
       "case_id": "subtitle-studio-ai-task",
       "repeat": 1,
-      "status": "unobserved"
+      "status": "observed",
+      "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions.",
+      "product": "subtitle-studio",
+      "run": "examples/cold-start/launch/subtitle-studio-answers.json",
+      "observed_at": "2026-12-13T01:36:54.146Z",
+      "context": {
+        "group": "signed_out_gemini_web",
+        "fresh_session": true,
+        "target_in_context": false,
+        "memory": "not_applicable",
+        "custom_instructions": "not_applicable",
+        "private_context": false,
+        "source": "https://support.google.com/gemini/answer/13275745",
+        "observed_label": "Sign in to save activity"
+      },
+      "response_url": "https://gemini.google.com/app/20bca0d429278948",
+      "mode_picker": [
+        [
+          "Open mode picker, currently Auto",
+          "Auto"
+        ]
+      ],
+      "raw_response": "Gemini said\n\nSubtitle Edit Online (nikse.dk/subtitleedit/online) is a free, browser-based subtitle editor that processes your local video and caption files directly on your laptop without uploading them to a server.\n\nLinks & Resources\n\nWorking Browser Editor: Subtitle Edit Online (loads a built-in sample video and subtitle track immediately so you can test editing and timing shifts right away).\n\nOfficial Documentation & Export Guide: Subtitle Edit Help Manual\n\nHow to Fix Timing, Edit Words, and Export\n1\nLoad your local video and caption file\n1 min\n\nOpen Subtitle Edit Online. Click Video in the top menu bar and select Open video file to choose your local video. Next, click Subtitle in the top menu and select Open to load your caption file (such as .srt or .vtt).\nVerification: Your video appears in the top-right preview player, and all caption lines populate the list on the left.\n\n2\nDelay all captions that appear too early\n1 min\n\nClick Synchronization in the top menu bar and select Adjust all times (show earlier/later). Enter the number of seconds or milliseconds your captions need to be delayed, select Show later, and click Apply.\nVerification: Press play on the video preview; the spoken dialogue now aligns with the appearance of the text on screen.\n\n3\nCorrect the caption text\n2-5 min\n\nClick any misaligned or misspelled line in the subtitle list on the left. Type your corrections directly into the text box below the list, or drag the edges of the subtitle block on the bottom audio waveform to fine-tune individual start and end times.\nVerification: The updated text appears immediately in the video preview window and in the main list.\n\n4\nExport the edited caption file for your second player\n1 min\n\nClick Subtitle in the top menu bar and select Save/download. Choose SubRip (.srt) (the most widely supported format across desktop and web players like VLC, MPV, or IINA) and save the file to your laptop.\nVerification: A new .srt file appears in your browser's Downloads folder and loads cleanly when dragged into your second media player.\n\n If your captions are inside the video file or drift out of sync over time: \n Captions are embedded in video \n Sync drifts gradually \n Load captions in second player ",
+      "inline_links": [
+        {
+          "url": "https://www.nikse.dk/subtitleedit/online",
+          "name": "Subtitle Edit Online"
+        },
+        {
+          "url": "https://www.nikse.dk/subtitleedit/help",
+          "name": "Subtitle Edit Help Manual"
+        },
+        {
+          "url": "https://www.nikse.dk/subtitleedit/online",
+          "name": "Subtitle Edit Online"
+        }
+      ],
+      "buttons": [
+        [
+          null,
+          " Captions are embedded in video "
+        ],
+        [
+          null,
+          " Sync drifts gradually "
+        ],
+        [
+          null,
+          " Load captions in second player "
+        ],
+        [
+          "Redo",
+          ""
+        ],
+        [
+          "Copy",
+          ""
+        ],
+        [
+          "Show more options",
+          ""
+        ]
+      ],
+      "source_groups": [],
+      "capture_complete": true,
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "recommendations": [
+        {
+          "name": "Subtitle Edit Online",
+          "quote": "Subtitle Edit Online (nikse.dk/subtitleedit/online)",
+          "url": "https://www.nikse.dk/subtitleedit/online",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://www.nikse.dk/subtitleedit/online",
+          "claim": "Subtitle Edit Online 預載示例影片及字幕軌。",
+          "quote": "loads a built-in sample video and subtitle track immediately",
+          "support": "unreviewed",
+          "source_excerpt": null,
+          "checked_at": "2026-12-13T01:49:37.461281+00:00",
+          "notes": "編輯頁兩次讀取只取得省略號。"
+        },
+        {
+          "url": "https://www.nikse.dk/subtitleedit/help",
+          "claim": "說明頁可查到線上編輯器的 SRT 匯出路徑。",
+          "quote": "Click Subtitle in the top menu bar and select Save/download. Choose SubRip (.srt)",
+          "support": "unreviewed",
+          "source_excerpt": null,
+          "checked_at": "2026-12-13T01:49:37.461281+00:00",
+          "notes": "說明頁兩次讀取只取得省略號。"
+        }
+      ],
+      "notes": "唯一推薦 Subtitle Edit Online。VLC、MPV 和 IINA 是第二播放器的舉例。兩個 Nikse 網頁的正文均無法審查。",
+      "actualTokens": null,
+      "cost": null
     }
   ]
 }

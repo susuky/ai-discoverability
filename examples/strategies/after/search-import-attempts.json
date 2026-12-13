@@ -1,0 +1,8 @@
+[
+  {
+    "command": "evaluate.py import --run productive-ui-search.json --capture productive-ui-search-import.json",
+    "exitCode": 2,
+    "error": "record response_url, or null when the surface exposes no URL",
+    "repair": "Added response_url:null. The search tool exposes source URLs but no results-page URL."
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "run_id": "github-api-after-site-recall",
+  "created_at": "2026-12-13T01:49:17+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "recall-work",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "cases": [
+      {
+        "id": "recall-task",
+        "kind": "search",
+        "stratum": "task",
+        "prompt": "offline flashcards CSV import spaced repetition phone no account",
+        "language": "en"
+      },
+      {
+        "id": "recall-branded",
+        "kind": "search",
+        "stratum": "branded",
+        "prompt": "Recall offline flashcards CSV productive ui",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "GitHub",
+    "model": "not applicable",
+    "surface": "GitHub REST repository search API",
+    "search_mode": "Literal query, best match, first page of 20",
+    "country": "not exposed",
+    "device": "gh CLI on Linux"
+  },
+  "trials": [
+    {
+      "trial_id": "recall-task-r1",
+      "case_id": "recall-task",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "offline flashcards CSV import spaced repetition phone no account",
+      "observed_at": "2026-12-13T01:49:17.251505+00:00",
+      "response_url": "https://api.github.com/search/repositories?q=offline+flashcards+CSV+import+spaced+repetition+phone+no+account&per_page=20",
+      "notes": "All first-page repository titles and URLs in API order; raw response in recall-recall-task-r1.provider.json",
+      "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+      "capture_complete": true,
+      "results_exhausted": true,
+      "results": []
+    },
+    {
+      "trial_id": "recall-branded-r1",
+      "case_id": "recall-branded",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Recall offline flashcards CSV productive ui",
+      "observed_at": "2026-12-13T01:49:17.781632+00:00",
+      "response_url": "https://api.github.com/search/repositories?q=Recall+offline+flashcards+CSV+productive+ui&per_page=20",
+      "notes": "All first-page repository titles and URLs in API order; raw response in recall-recall-branded-r1.provider.json",
+      "raw_response": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+      "capture_complete": true,
+      "results_exhausted": true,
+      "results": []
+    }
+  ]
+}
