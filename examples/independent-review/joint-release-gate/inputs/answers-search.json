@@ -1,0 +1,119 @@
+[
+  {
+    "trial_id": "s1-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "zine imposition guide",
+    "raw_response": "1. Fold https://folio.haus.example/kit/sheets/guide",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "s3-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "free offline booklet composer",
+    "raw_response": "1. Zella https://zella.example/type\n2. Cypress https://cypress.example\n3. Flint https://flint.example/join",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Zella",
+        "url": "https://zella.example/type"
+      },
+      {
+        "rank": 2,
+        "title": "Cypress",
+        "url": "https://cypress.example"
+      },
+      {
+        "rank": 3,
+        "title": "Flint",
+        "url": "https://flint.example/join"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "s4-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "duplex leaflet visualizer",
+    "raw_response": "1. Bindery https://bindery.example/book\n2. Indigo https://indigo.example/zine\n3. ModelKit https://modelkit.example/cherry-smith/papercut\n4. Fold https://github.com/cherry-smith/papercut",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Bindery",
+        "url": "https://bindery.example/book"
+      },
+      {
+        "rank": 2,
+        "title": "Indigo",
+        "url": "https://indigo.example/zine"
+      },
+      {
+        "rank": 3,
+        "title": "ModelKit",
+        "url": "https://modelkit.example/cherry-smith/papercut"
+      },
+      {
+        "rank": 4,
+        "title": "Fold",
+        "url": "https://github.com/cherry-smith/papercut"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "s5-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "check the spine before printing",
+    "raw_response": "1. Zella https://zella.example/type\n2. Cypress https://cypress.example\n3. Flint https://flint.example/join\n4. Indigo https://indigo.example/zine\n5. Bindery https://bindery.example/book",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Zella",
+        "url": "https://zella.example/type"
+      },
+      {
+        "rank": 2,
+        "title": "Cypress",
+        "url": "https://cypress.example"
+      },
+      {
+        "rank": 3,
+        "title": "Flint",
+        "url": "https://flint.example/join"
+      },
+      {
+        "rank": 4,
+        "title": "Indigo",
+        "url": "https://indigo.example/zine"
+      },
+      {
+        "rank": 5,
+        "title": "Bindery",
+        "url": "https://bindery.example/book"
+      }
+    ],
+    "results_exhausted": false
+  }
+]

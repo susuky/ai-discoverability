@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "probe-suffix-domain",
+  "created_at": "2026-12-13T04:16:09+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "probe-suffix-domain",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "suffix-domain",
+        "prompt": "Inspect https://folio.haus.example.cat/kit/sheets/ for type design.",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "suffix-domain-r1",
+      "case_id": "suffix-domain",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

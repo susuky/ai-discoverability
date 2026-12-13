@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-13T04:26:50.001682+00:00",
+  "retained": [
+    "review.md",
+    "review.json",
+    "first-findings.md",
+    "first-findings.json",
+    "actual",
+    "expected",
+    "inputs",
+    "commands",
+    "clean-install"
+  ],
+  "removed": [
+    {
+      "path": ".work/joint-release-gate/tmp",
+      "bytes": 119297590,
+      "reason": "Recreatable public checkout or package cache; unique commands, fixtures, outputs and original failures retained."
+    },
+    {
+      "path": ".work/joint-release-gate/public-tree",
+      "bytes": 88092388,
+      "reason": "Recreatable public checkout or package cache; unique commands, fixtures, outputs and original failures retained."
+    },
+    {
+      "path": ".work/joint-release-gate/npm-cache",
+      "bytes": 7867643,
+      "reason": "Recreatable public checkout or package cache; unique commands, fixtures, outputs and original failures retained."
+    }
+  ]
+}

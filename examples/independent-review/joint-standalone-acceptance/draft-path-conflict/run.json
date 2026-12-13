@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "run_id": "fern-diary-offline",
+  "created_at": "2026-12-13T04:27:53+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "watering-notes",
+    "target": {
+      "name": "Fern Diary",
+      "aliases": [
+        "Fern Diary"
+      ],
+      "urls": [
+        "https://fern-diary.example/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "search-1",
+        "kind": "search",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "陽台植物澆水記錄工具"
+      },
+      {
+        "id": "ask-1",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我常忘記上次何時澆水，能推薦一個記錄盆栽澆水時間的工具嗎？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Reviewer",
+    "model": "scripted offline sample",
+    "surface": "manual fixture",
+    "search_mode": "on",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "search-1-r1",
+      "case_id": "search-1",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "ask-1-r1",
+      "case_id": "ask-1",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

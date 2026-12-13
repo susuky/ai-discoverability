@@ -1,0 +1,171 @@
+{
+  "status": "changes_requested",
+  "審查日期": "2026-12-13T04:24:12.651112+00:00",
+  "版本": "a85a36c4f204caa9eeb678a6eb1d23f52400e11b",
+  "結論": "兩道發布測試通過，乾淨公開版歷史重播失敗",
+  "阻擋項目": [
+    {
+      "位置": "examples/independent-review/recheck/replay.py:20",
+      "命令": "python3 examples/independent-review/recheck/replay.py",
+      "預期": "單一公開專案可完整重播 20 組既有紀錄",
+      "實際": "缺少專案外 ../productive-ui/WORKING_PLAN.md，引發 FileNotFoundError",
+      "退出碼": 1,
+      "證據": "actual/public/replay.stderr",
+      "對照結果": "相同版本使用獨立的公開共同計畫後，14 句搜尋與 6 題 AI 均符合，重播 20 組成功",
+      "對照退出碼": 0,
+      "對照證據": "actual/with-plan/replay.stdout"
+    }
+  ],
+  "安裝": {
+    "路徑": "clean-install/.agents/skills/ai-discoverability",
+    "檔案數": 14,
+    "差異": [],
+    "額外安裝": "主安裝完成後以 Ctrl-C 結束額外 find-skills 提示"
+  },
+  "測試出口": {
+    "unittest": 0,
+    "benchmark": 0,
+    "replay": 1
+  },
+  "單元測試通過數": 90,
+  "基準測試": {
+    "kind": "controlled_local_http_fixture",
+    "observed_at_utc": "2026-12-13T04:22:01.785928+00:00",
+    "before": {
+      "fix": 4,
+      "review": 4,
+      "error": 2
+    },
+    "after": {},
+    "fixed_codes": [
+      "broken_internal_url",
+      "canonical_missing_or_ambiguous",
+      "googlebot_noindex",
+      "invalid_json_ld",
+      "little_server_html_text",
+      "missing_description",
+      "missing_title"
+    ],
+    "google_organic_rank": "unobserved",
+    "ai_answer_citations": "unobserved",
+    "reproduce": "python3 tests/run_fixture_benchmark.py"
+  },
+  "合成案例": {
+    "分類對照": 23,
+    "AI": 21,
+    "搜尋": 4,
+    "來源邊界": 15,
+    "核對通過": 146,
+    "核對總項": 146,
+    "預期與實際相同": {
+      "en-task": {
+        "captured": 11,
+        "usable": 9,
+        "presence": [
+          4,
+          9
+        ],
+        "top3": [
+          1,
+          7
+        ],
+        "top5": [
+          2,
+          6
+        ],
+        "cited": [
+          3,
+          9
+        ],
+        "supported": [
+          1,
+          8
+        ],
+        "precision": [
+          1,
+          2
+        ],
+        "coverage": [
+          2,
+          3
+        ]
+      },
+      "zh-TW-task": {
+        "captured": 3,
+        "usable": 1,
+        "presence": [
+          1,
+          1
+        ],
+        "top3": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "cited": [
+          0,
+          1
+        ]
+      },
+      "zh-TW-category": {
+        "captured": 1,
+        "usable": 0,
+        "presence": [
+          0,
+          0
+        ],
+        "top3": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ]
+      },
+      "search": {
+        "top3": [
+          1,
+          4
+        ],
+        "top5": [
+          2,
+          3
+        ]
+      },
+      "branded": {
+        "en": [
+          1,
+          1
+        ],
+        "zh-TW": [
+          2,
+          3
+        ]
+      }
+    },
+    "原始誤判": "兩項 --kind 子集比對已修正，保留 actual/local/comparisons-before-scope.json"
+  },
+  "實機觀察": {
+    "guessed": {
+      "入口": "https://susuky.github.io/productive-ui/apps/recall/",
+      "HTTP": 200,
+      "地圖": "https://susuky.github.io/productive-ui/apps/recall/sitemap.xml",
+      "地圖HTTP": 404,
+      "列入地圖": null
+    },
+    "explicit": {
+      "入口": "https://susuky.github.io/productive-ui/apps/recall/",
+      "HTTP": 200,
+      "地圖": "https://susuky.github.io/productive-ui/sitemap.xml",
+      "地圖HTTP": 200,
+      "列入地圖": true
+    }
+  },
+  "初判": "first-findings.md",
+  "actualTokens": null,
+  "costUSD": null
+}

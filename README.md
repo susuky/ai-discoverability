@@ -113,6 +113,8 @@ The [release review](examples/independent-review/joint-release/review.md) and [u
 
 Three fresh reviewers also supplied unseen English and Traditional Chinese citation cases. [Replay the original failures, repaired outputs and independent HTTP checks](examples/independent-review/urls-and-evidence/).
 
+The [standalone public-install acceptance](examples/independent-review/joint-standalone-acceptance/review.md) passes all three published checks, replays 20 historical runs and completes the CLI workflow for an unfamiliar product. The [original cross-project replay failure and repair](examples/independent-review/joint-release-gate/) remain available.
+
 ## Examples and development
 
 - [Four product studies and directory submissions](examples/discovery-study/) · [14 queries and six questions](skills/ai-discoverability/evals/productive-ui-study.json)

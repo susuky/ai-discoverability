@@ -1,0 +1,799 @@
+[
+  {
+    "trial_id": "one-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "I have to fold 300 maps in thirds by Monday. What layout software handles fold marks?",
+    "raw_response": "Try the following tools. I ranked only the first 1. The rest are in no particular order.\n1. Try Fold. https://folio.haus.example/kit/sheets/guide\nTry Zella.\nIt previews trim marks. [1]",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "quote": "Try Fold.",
+        "rank": 1
+      },
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type",
+        "quote": "Try Zella."
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00"
+      }
+    ],
+    "ranked_prefix": 1
+  },
+  {
+    "trial_id": "three-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "How do I assemble a fold-out invitation with the illustrations facing in?",
+    "raw_response": "Try the following tools. I ranked only the first 3. The rest are in no particular order.\n1. Try Cypress. https://cypress.example\n2. Try Flint. https://flint.example/join\n3. Try Indigo. https://indigo.example/zine\nTry Fold.\nTry Bindery. https://bindery.example/book\nIt previews trim marks. [1]",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cypress",
+        "url": "https://cypress.example",
+        "quote": "Try Cypress.",
+        "rank": 1
+      },
+      {
+        "name": "Flint",
+        "url": "https://flint.example/join",
+        "quote": "Try Flint.",
+        "rank": 2
+      },
+      {
+        "name": "Indigo",
+        "url": "https://indigo.example/zine",
+        "quote": "Try Indigo.",
+        "rank": 3
+      },
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "quote": "Try Fold."
+      },
+      {
+        "name": "Bindery",
+        "url": "https://bindery.example/book",
+        "quote": "Try Bindery."
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "unsupported",
+        "source_excerpt": "No trim preview.",
+        "checked_at": "2026-12-12T22:48:00+00:00"
+      }
+    ],
+    "ranked_prefix": 3
+  },
+  {
+    "trial_id": "four-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Which software will lay out a self-mailer that I can fold without a jig?",
+    "raw_response": "Try the following tools. I ranked only the first 4. The rest are in no particular order.\n1. Try Zella. https://zella.example/type\n2. Try Cypress. https://cypress.example\n3. Try Flint. https://flint.example/join\n4. Try Fold.\nTry Indigo.\nIt previews trim marks. [1]",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://folio.haus.example/kit/sheets/guide",
+          "https://indigo.example/zine"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type",
+        "quote": "Try Zella.",
+        "rank": 1
+      },
+      {
+        "name": "Cypress",
+        "url": "https://cypress.example",
+        "quote": "Try Cypress.",
+        "rank": 2
+      },
+      {
+        "name": "Flint",
+        "url": "https://flint.example/join",
+        "quote": "Try Flint.",
+        "rank": 3
+      },
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "quote": "Try Fold.",
+        "rank": 4
+      },
+      {
+        "name": "Indigo",
+        "url": "https://indigo.example/zine",
+        "quote": "Try Indigo."
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "unreviewed"
+      }
+    ],
+    "ranked_prefix": 4
+  },
+  {
+    "trial_id": "two-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Which tool can show the order of eight zine panels before I fold them?",
+    "raw_response": "Try the following tools. I ranked only the first 2. The rest are in no particular order.\n1. Try Zella. https://zella.example/type\n2. Try Cypress. https://cypress.example\nTry ModelKit. https://modelkit.example/cherry-smith/papercut",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type",
+        "quote": "Try Zella.",
+        "rank": 1
+      },
+      {
+        "name": "Cypress",
+        "url": "https://cypress.example",
+        "quote": "Try Cypress.",
+        "rank": 2
+      },
+      {
+        "name": "ModelKit",
+        "url": "https://modelkit.example/cherry-smith/papercut",
+        "quote": "Try ModelKit."
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 2
+  },
+  {
+    "trial_id": "five-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Choose apps for checking crop marks on a brochure before we fold it.",
+    "raw_response": "Try the following tools. I ranked only the first 5. The rest are in no particular order.\n1. Try Bindery. https://bindery.example/book\n2. Try Cypress. https://cypress.example\n3. Try Indigo. https://indigo.example/zine\n4. Try Zella. https://zella.example/type\n5. Try Flint. https://flint.example/join\nTry Fold. https://folio.haus.example/kit/sheets2/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Bindery",
+        "url": "https://bindery.example/book",
+        "quote": "Try Bindery.",
+        "rank": 1
+      },
+      {
+        "name": "Cypress",
+        "url": "https://cypress.example",
+        "quote": "Try Cypress.",
+        "rank": 2
+      },
+      {
+        "name": "Indigo",
+        "url": "https://indigo.example/zine",
+        "quote": "Try Indigo.",
+        "rank": 3
+      },
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type",
+        "quote": "Try Zella.",
+        "rank": 4
+      },
+      {
+        "name": "Flint",
+        "url": "https://flint.example/join",
+        "quote": "Try Flint.",
+        "rank": 5
+      },
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets2/",
+        "quote": "Try Fold."
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 5
+  },
+  {
+    "trial_id": "unordered-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Please suggest tools that keep map labels away from a fold.",
+    "raw_response": "Try the following tools. I have no preference among these.\nTry Fold. https://github.com/cherry-smith/papercut\nTry ModelKit. https://modelkit.example/cherry-smith/papercut",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://github.com/cherry-smith/papercut",
+        "quote": "Try Fold."
+      },
+      {
+        "name": "ModelKit",
+        "url": "https://modelkit.example/cherry-smith/papercut",
+        "quote": "Try ModelKit."
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "guide-missing-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "How can I preview a narrow accordion booklet?",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold.\n2. Try Zella.\nIt previews trim marks. [1]\nMore at https://folio.haus.example/kit/sheets/\nMore at https://zella.example/type",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "quote": "Try Fold.",
+        "rank": 1
+      },
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type/whitepaper",
+        "quote": "Try Zella.",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://folio.haus.example/kit/sheets/guide",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00"
+      },
+      {
+        "url": "https://zella.example/type/whitepaper",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "late-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "I need to prepare a four-page booklet to hand out at a community centre.",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold.\n2. Try Zella.\nIt previews trim marks. [1]\nMore at https://typesetter.example/review",
+    "response_url": "https://zella.example/type",
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/",
+        "quote": "Try Fold.",
+        "rank": 1
+      },
+      {
+        "name": "Zella",
+        "url": "https://zella.example/type",
+        "quote": "Try Zella.",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://folio.haus.example/kit/sheets/",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00",
+        "checked_url": "https://folio.haus.example/kit/sheets/"
+      },
+      {
+        "url": "https://zella.example/type",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00",
+        "checked_url": "https://zella.example/type"
+      },
+      {
+        "url": "https://typesetter.example/review",
+        "claim": "Includes trim preview",
+        "quote": "It previews trim marks.",
+        "support": "supported",
+        "source_excerpt": "Trim preview enabled.",
+        "checked_at": "2026-12-12T22:48:00+00:00",
+        "checked_url": "https://folio.haus.example/kit/sheets/"
+      }
+    ],
+    "verificationUrl": "https://folio.haus.example/kit/sheets/"
+  },
+  {
+    "trial_id": "names-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "How can I place artwork over the spine of a two-up sheet?",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold.\n2. Try 摺頁.\n3. Try Glass Corners.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": null,
+        "quote": "Try Fold.",
+        "rank": 1
+      },
+      {
+        "name": "摺頁",
+        "url": null,
+        "quote": "Try 摺頁.",
+        "rank": 2
+      },
+      {
+        "name": "Glass Corners",
+        "url": null,
+        "quote": "Try Glass Corners.",
+        "rank": 3
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "cut-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Which app could keep the perforation away from the binding?",
+    "raw_response": "The suggested applications are",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "notread-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "What tools show the rear of a folded ticket?",
+    "raw_response": "Ask the press operator for the template.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "block-r1",
+    "status": "blocked",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "How can I move cut guides away from a border?",
+    "raw_response": "Sign in to continue.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "reason": "Authentication required."
+  },
+  {
+    "trial_id": "zh-list-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "雙面摺頁要怎麼先模擬展開方向？",
+    "raw_response": "可以試試摺頁和 Indigo，兩款各有優點。",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "摺頁",
+        "url": "https://folio.haus.example/kit/sheets/"
+      },
+      {
+        "name": "Indigo",
+        "url": "https://indigo.example/zine"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "摺頁",
+        "url": "https://folio.haus.example/kit/sheets/",
+        "quote": "可以試試摺頁和 Indigo，兩款各有優點。"
+      },
+      {
+        "name": "Indigo",
+        "url": "https://indigo.example/zine",
+        "quote": "可以試試摺頁和 Indigo，兩款各有優點。"
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "zh-cut-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "想做一份可以插在口袋的地圖，有哪些工具？",
+    "raw_response": "The suggested applications are",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "zh-wait-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "如何讓摺頁的文案避開折線？",
+    "raw_response": "Ask the press operator for the template.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "brand-en-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "Could I start with a hand fold and then import the layout into Fold?",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold. https://folio.haus.example/kit/sheets/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/",
+        "quote": "Try Fold.",
+        "rank": 1
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "brand-zh-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "摺頁這個軟體可以合併兩份摺頁嗎？",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try 摺頁.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "摺頁",
+        "url": null,
+        "quote": "Try 摺頁.",
+        "rank": 1
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "named-web-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "請問https://folio.haus.example/kit/sheets/能不能匯入 SVG？",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://folio.haus.example/kit/sheets/"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://folio.haus.example/kit/sheets/",
+        "quote": "Try Fold.",
+        "rank": 1
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "named-repo-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "怎麼從cherry-smith/papercut匯出印刷檔？",
+    "raw_response": "Try the following tools. In order of preference:\n1. Try Fold. https://github.com/cherry-smith/papercut",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Fold",
+        "url": "https://github.com/cherry-smith/papercut",
+        "quote": "Try Fold.",
+        "rank": 1
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "zh-zero-r1",
+    "status": "observed",
+    "observed_at": "2026-12-12T22:45:00+00:00",
+    "prompt": "請推薦幾款支援無邊印刷的摺頁排版工具。",
+    "raw_response": "The suggested applications are",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "fold-fixture"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  }
+]

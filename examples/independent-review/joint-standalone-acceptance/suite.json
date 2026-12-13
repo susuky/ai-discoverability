@@ -1,0 +1,9 @@
+{
+ "schema_version":1,
+ "suite_id":"watering-notes",
+ "target":{"name":"Plant Care Diary","aliases":["Plant Care Diary"],"urls":["https://www.keik.co.jp/plantcarediary/index-zh-hant.html"]},
+ "cases":[
+ {"id":"search-1","kind":"search","stratum":"task","language":"zh-TW","prompt":"陽台植物澆水記錄工具"},
+ {"id":"ask-1","kind":"ai","stratum":"task","language":"zh-TW","prompt":"我常忘記上次何時澆水，能推薦一個記錄盆栽澆水時間的工具嗎？"}
+ ]
+}

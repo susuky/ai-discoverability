@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ordinary-undecided",
+    "prompt": "What size paper should I fold in half for an A5 zine?",
+    "exit": 2
+  },
+  {
+    "id": "brand-undecided",
+    "prompt": "Our designer moved the source to Fold. Can we pause billing during winter?",
+    "exit": 2
+  },
+  {
+    "id": "zh-undecided",
+    "prompt": "印刷廠建議雙面摺頁，出血要留幾毫米？",
+    "exit": 2
+  },
+  {
+    "id": "brand-misplaced",
+    "prompt": "Could you show me the onboarding steps for Fold?",
+    "exit": 2
+  },
+  {
+    "id": "common-flag-url",
+    "prompt": "Please fold a sheet for https://folio.haus.example/kit/sheets/guide",
+    "exit": 2
+  },
+  {
+    "id": "domain-zh",
+    "prompt": "請問https://folio.haus.example/kit/sheets/可以列印嗎？",
+    "exit": 2
+  },
+  {
+    "id": "domain-bare-zh",
+    "prompt": "請問folio.haus.example/kit/sheets支援雙面嗎？",
+    "exit": 2
+  },
+  {
+    "id": "domain-http-zh",
+    "prompt": "測試http://folio.haus.example/kit/sheets/guide能轉檔嗎？",
+    "exit": 2
+  },
+  {
+    "id": "repo-zh",
+    "prompt": "請問cherry-smith/papercut有安裝教程嗎？",
+    "exit": 2
+  },
+  {
+    "id": "repo-url-zh",
+    "prompt": "可以用https://github.com/cherry-smith/papercut來列印嗎？",
+    "exit": 2
+  },
+  {
+    "id": "repo-descendant",
+    "prompt": "怎麼使用cherry-smith/papercut/issues查錯？",
+    "exit": 2
+  },
+  {
+    "id": "side-domain",
+    "prompt": "請問https://other.haus.example/kit/sheets/能列印嗎？",
+    "exit": 0
+  },
+  {
+    "id": "suffix-domain",
+    "prompt": "Inspect https://folio.haus.example.cat/kit/sheets/ for type design.",
+    "exit": 0
+  },
+  {
+    "id": "suffix-path",
+    "prompt": "請評估https://folio.haus.example/kit/sheetsplus/的字距。",
+    "exit": 0
+  },
+  {
+    "id": "sibling-path",
+    "prompt": "請評估https://folio.haus.example/kit/sheet/的字距。",
+    "exit": 0
+  },
+  {
+    "id": "sibling-slug",
+    "prompt": "請評估cherry-smith/papercutting的字距。",
+    "exit": 0
+  },
+  {
+    "id": "external-host",
+    "prompt": "Could https://old.example/cherry-smith/papercut solve a printing problem?",
+    "exit": 0
+  },
+  {
+    "id": "external-path",
+    "prompt": "能否用https://myguide.example/catalog/cherry-smith/papercut/print來代印？",
+    "exit": 0
+  },
+  {
+    "id": "external-bare",
+    "prompt": "能否用docs.example.org/cherry-smith/papercut印明信片？",
+    "exit": 0
+  },
+  {
+    "id": "external-repo-link",
+    "prompt": "請問https://github.com/bookish/format/tree/main/cherry-smith/papercut/怎麼套版？",
+    "exit": 0
+  },
+  {
+    "id": "external-mention",
+    "prompt": "Can I adapt docs.example.org/pubs/cherry-smith/papercut to a new trim size?",
+    "exit": 0
+  },
+  {
+    "id": "owner-suffix",
+    "prompt": "請問backcherry-smith/papercut有排版功能嗎？",
+    "exit": 0
+  },
+  {
+    "id": "official-punct",
+    "prompt": "See (https://folio.haus.example/kit/sheets?demo=9#hello) for labels.",
+    "exit": 2
+  }
+]

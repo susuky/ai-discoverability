@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "probe-common-flag-url",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "common-flag-url",
+      "prompt": "Please fold a sheet for https://folio.haus.example/kit/sheets/guide",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task",
+      "ambiguous_name_usage": "common"
+    }
+  ]
+}

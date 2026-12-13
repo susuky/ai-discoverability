@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "run_id": "replay-search",
+  "created_at": "2026-12-13T04:21:29+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "fold-printing",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "s1",
+        "prompt": "zine imposition guide",
+        "language": "en",
+        "kind": "search",
+        "stratum": "category"
+      },
+      {
+        "id": "s3",
+        "prompt": "free offline booklet composer",
+        "language": "en",
+        "kind": "search",
+        "stratum": "category"
+      },
+      {
+        "id": "s4",
+        "prompt": "duplex leaflet visualizer",
+        "language": "en",
+        "kind": "search",
+        "stratum": "category"
+      },
+      {
+        "id": "s5",
+        "prompt": "check the spine before printing",
+        "language": "en",
+        "kind": "search",
+        "stratum": "category"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "s1-r1",
+      "case_id": "s1",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "s3-r1",
+      "case_id": "s3",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "s4-r1",
+      "case_id": "s4",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "s5-r1",
+      "case_id": "s5",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,0 +1,1612 @@
+[
+  {
+    "case": "probe-ordinary-undecided",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-brand-undecided",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-zh-undecided",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-brand-misplaced",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-common-flag-url",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-domain-zh",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-domain-bare-zh",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-domain-http-zh",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-repo-zh",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-repo-url-zh",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-repo-descendant",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "probe-side-domain",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-suffix-domain",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-suffix-path",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-sibling-path",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-sibling-slug",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-external-host",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-external-path",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-external-bare",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-external-repo-link",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-external-mention",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-owner-suffix",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "probe-official-punct",
+    "expected": 2,
+    "actual": 2,
+    "ok": true
+  },
+  {
+    "case": "ai suite and classifications",
+    "expected": true,
+    "actual": false,
+    "ok": false
+  },
+  {
+    "case": "ai replay blank and same suite",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai literal prompts",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai no classification",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai replay same text",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai one-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai three-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai four-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai two-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai five-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai unordered-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai guide-missing-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai late-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai names-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai cut-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai notread-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai block-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai zh-list-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai zh-cut-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai zh-wait-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai brand-en-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai brand-zh-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai named-web-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai named-repo-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "ai zh-zero-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search suite and classifications",
+    "expected": true,
+    "actual": false,
+    "ok": false
+  },
+  {
+    "case": "search replay blank and same suite",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search literal prompts",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search no classification",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search replay same text",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search s1-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search s3-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search s4-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "search s5-r1 originals",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "one top3, top5",
+    "expected": [
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "case": "three top3, top5",
+    "expected": [
+      false,
+      null
+    ],
+    "actual": [
+      false,
+      null
+    ],
+    "ok": true
+  },
+  {
+    "case": "four top3, top5",
+    "expected": [
+      false,
+      true
+    ],
+    "actual": [
+      false,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "case": "two top3, top5",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "ok": true
+  },
+  {
+    "case": "five top3, top5",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "case": "unordered top3, top5",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "ok": true
+  },
+  {
+    "case": "guide-missing top3, top5",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "case": "late top3, top5",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "case": "names top3, top5",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-list top3, top5",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ],
+    "ok": true
+  },
+  {
+    "case": "s1 top3, top5",
+    "expected": [
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "case": "s3 top3, top5",
+    "expected": [
+      false,
+      null
+    ],
+    "actual": [
+      false,
+      null
+    ],
+    "ok": true
+  },
+  {
+    "case": "s4 top3, top5",
+    "expected": [
+      false,
+      true
+    ],
+    "actual": [
+      false,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "case": "s5 top3, top5",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "case": "one recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "three recommendations",
+    "expected": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "four recommendations",
+    "expected": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "two recommendations",
+    "expected": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "five recommendations",
+    "expected": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "unordered recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "guide-missing recommendations",
+    "expected": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "late recommendations",
+    "expected": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "names recommendations",
+    "expected": [
+      [
+        "unresolved_name",
+        false
+      ],
+      [
+        "unresolved_name",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_name",
+        false
+      ],
+      [
+        "unresolved_name",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-list recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "brand-en recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "brand-zh recommendations",
+    "expected": [
+      [
+        "unresolved_name",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_name",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "named-web recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "named-repo recommendations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "one citations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "three citations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "four citations",
+    "expected": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "actual": [
+      [
+        "confirmed",
+        true
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "guide-missing citations",
+    "expected": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "late citations",
+    "expected": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "actual": [
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "unresolved_url",
+        false
+      ],
+      [
+        "other",
+        false
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "names only",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "case": "third name without URL",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "late unresolved positions",
+    "expected": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "actual": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "guide-missing unresolved positions",
+    "expected": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "actual": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "case": "cross-list overlap",
+    "expected": 7,
+    "actual": 7,
+    "ok": true
+  },
+  {
+    "case": "unresolved overlap",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "case": "en-task captured",
+    "expected": 11,
+    "actual": 11,
+    "ok": true
+  },
+  {
+    "case": "en-task usable",
+    "expected": 9,
+    "actual": 9,
+    "ok": true
+  },
+  {
+    "case": "en-task presence",
+    "expected": [
+      4,
+      9
+    ],
+    "actual": [
+      4,
+      9
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task top3",
+    "expected": [
+      1,
+      7
+    ],
+    "actual": [
+      1,
+      7
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task top5",
+    "expected": [
+      2,
+      6
+    ],
+    "actual": [
+      2,
+      6
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task cited",
+    "expected": [
+      3,
+      9
+    ],
+    "actual": [
+      3,
+      9
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task supported",
+    "expected": [
+      1,
+      8
+    ],
+    "actual": [
+      1,
+      8
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task precision",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "case": "en-task coverage",
+    "expected": [
+      2,
+      3
+    ],
+    "actual": [
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task captured",
+    "expected": 3,
+    "actual": 3,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task usable",
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task presence",
+    "expected": [
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task top3",
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task top3 null",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task top5",
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task top5 null",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-task cited",
+    "expected": [
+      0,
+      1
+    ],
+    "actual": [
+      0,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category captured",
+    "expected": 1,
+    "actual": 1,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category usable",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category presence",
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category presence null",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category top3",
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category top3 null",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category top5",
+    "expected": [
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW-category top5 null",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "case": "search top3",
+    "expected": [
+      1,
+      4
+    ],
+    "actual": [
+      1,
+      4
+    ],
+    "ok": true
+  },
+  {
+    "case": "search top5",
+    "expected": [
+      2,
+      3
+    ],
+    "actual": [
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": "en official_destination",
+    "expected": [
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1
+    ],
+    "ok": true
+  },
+  {
+    "case": "zh-TW official_destination",
+    "expected": [
+      2,
+      3
+    ],
+    "actual": [
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": "markdown Captured | Usable",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "markdown | en | task | 11 | 11 | 9 |",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "markdown | zh-TW | category | 1 | 1 | 0 | — (0 valid)",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "markdown | zh-TW | task | 3 | 3 | 1 | 1/1 (100.0%) | — (0 valid) | — (0 valid)",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "case": "edge punctuation",
+    "expected": [
+      "confirmed",
+      "confirmed"
+    ],
+    "actual": [
+      "confirmed",
+      "confirmed"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge attached",
+    "expected": [
+      "confirmed",
+      "confirmed"
+    ],
+    "actual": [
+      "confirmed",
+      "confirmed"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge markdown",
+    "expected": [
+      "confirmed",
+      "confirmed"
+    ],
+    "actual": [
+      "confirmed",
+      "confirmed"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge embedded",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge sibling",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge http",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge similar-host",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge different-query",
+    "expected": [
+      "confirmed",
+      "confirmed"
+    ],
+    "actual": [
+      "confirmed",
+      "confirmed"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge inline-root",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge panel-root",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge checked",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge inline-checked",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge quotation",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge same-competitor",
+    "expected": [
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "case": "edge other-competitor",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "case": "Recall guessed",
+    "expected": [
+      200,
+      404,
+      null,
+      true
+    ],
+    "actual": [
+      200,
+      404,
+      null,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "case": "Recall explicit",
+    "expected": [
+      200,
+      200,
+      true,
+      true
+    ],
+    "actual": [
+      200,
+      200,
+      true,
+      true
+    ],
+    "ok": true
+  }
+]

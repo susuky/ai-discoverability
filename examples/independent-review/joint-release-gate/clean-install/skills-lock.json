@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ai-discoverability": {
+      "commit": "a85a36c4f204caa9eeb678a6eb1d23f52400e11b",
+      "computedHash": "4dcc0455f13e9582c846e717906aa39485e355c71c73f06007872678202a9b4c",
+      "skillPath": "skills/ai-discoverability/SKILL.md",
+      "source": "susuky/ai-discoverability",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

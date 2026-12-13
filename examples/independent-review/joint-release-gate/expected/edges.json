@@ -1,0 +1,17 @@
+{
+  "punctuation": "confirmed",
+  "attached": "confirmed",
+  "markdown": "confirmed",
+  "embedded": "unresolved_url",
+  "sibling": "unresolved_url",
+  "http": "unresolved_url",
+  "similar-host": "unresolved_url",
+  "different-query": "confirmed",
+  "inline-root": "unresolved_url",
+  "panel-root": "unresolved_url",
+  "checked": "unresolved_url",
+  "inline-checked": "unresolved_url",
+  "quotation": "unresolved_url",
+  "same-competitor": "other",
+  "other-competitor": "unresolved_url"
+}

@@ -1,0 +1,20 @@
+{
+  "one": [
+    "target"
+  ],
+  "three": [
+    "target"
+  ],
+  "four": [
+    "target"
+  ],
+  "guide-missing": [
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "late": [
+    "unresolved_url",
+    "unresolved_url",
+    "other"
+  ]
+}

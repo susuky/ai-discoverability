@@ -1,0 +1,90 @@
+{
+  "en-task": {
+    "captured": 11,
+    "usable": 9,
+    "presence": [
+      4,
+      9
+    ],
+    "top3": [
+      1,
+      7
+    ],
+    "top5": [
+      2,
+      6
+    ],
+    "cited": [
+      3,
+      9
+    ],
+    "supported": [
+      1,
+      8
+    ],
+    "precision": [
+      1,
+      2
+    ],
+    "coverage": [
+      2,
+      3
+    ]
+  },
+  "zh-TW-task": {
+    "captured": 3,
+    "usable": 1,
+    "presence": [
+      1,
+      1
+    ],
+    "top3": [
+      0,
+      0
+    ],
+    "top5": [
+      0,
+      0
+    ],
+    "cited": [
+      0,
+      1
+    ]
+  },
+  "zh-TW-category": {
+    "captured": 1,
+    "usable": 0,
+    "presence": [
+      0,
+      0
+    ],
+    "top3": [
+      0,
+      0
+    ],
+    "top5": [
+      0,
+      0
+    ]
+  },
+  "search": {
+    "top3": [
+      1,
+      4
+    ],
+    "top5": [
+      2,
+      3
+    ]
+  },
+  "branded": {
+    "en": [
+      1,
+      1
+    ],
+    "zh-TW": [
+      2,
+      3
+    ]
+  }
+}

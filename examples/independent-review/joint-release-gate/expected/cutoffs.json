@@ -1,0 +1,58 @@
+{
+  "one": [
+    true,
+    true
+  ],
+  "three": [
+    false,
+    null
+  ],
+  "four": [
+    false,
+    true
+  ],
+  "two": [
+    null,
+    null
+  ],
+  "five": [
+    false,
+    false
+  ],
+  "unordered": [
+    null,
+    null
+  ],
+  "guide-missing": [
+    false,
+    false
+  ],
+  "late": [
+    false,
+    false
+  ],
+  "names": [
+    false,
+    false
+  ],
+  "zh-list": [
+    null,
+    null
+  ],
+  "s1": [
+    true,
+    true
+  ],
+  "s3": [
+    false,
+    null
+  ],
+  "s4": [
+    false,
+    true
+  ],
+  "s5": [
+    false,
+    false
+  ]
+}

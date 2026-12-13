@@ -1,0 +1,6 @@
+/home/nvidia/ping/ai-discoverability/.work/joint-standalone-acceptance/isolated/ai-discoverability
+https://github.com/susuky/ai-discoverability.git
+335d06cd824491026cf7d517622b4985785f83a9
+ai-discoverability
+Python 3.12.12
+Sun Dec 13 04:26:38 AM UTC 2026

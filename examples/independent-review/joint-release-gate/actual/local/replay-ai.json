@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "run_id": "replay-ai",
+  "created_at": "2026-12-13T04:17:15+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "fold-printing",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "one",
+        "prompt": "I have to fold 300 maps in thirds by Monday. What layout software handles fold marks?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "three",
+        "prompt": "How do I assemble a fold-out invitation with the illustrations facing in?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "four",
+        "prompt": "Which software will lay out a self-mailer that I can fold without a jig?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "two",
+        "prompt": "Which tool can show the order of eight zine panels before I fold them?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "five",
+        "prompt": "Choose apps for checking crop marks on a brochure before we fold it.",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "unordered",
+        "prompt": "Please suggest tools that keep map labels away from a fold.",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "guide-missing",
+        "prompt": "How can I preview a narrow accordion booklet?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "late",
+        "prompt": "I need to prepare a four-page booklet to hand out at a community centre.",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "names",
+        "prompt": "How can I place artwork over the spine of a two-up sheet?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "cut",
+        "prompt": "Which app could keep the perforation away from the binding?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "notread",
+        "prompt": "What tools show the rear of a folded ticket?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "block",
+        "prompt": "How can I move cut guides away from a border?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "planned",
+        "prompt": "Which editor preserves spot colours in a fold guide?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "zh-list",
+        "prompt": "雙面摺頁要怎麼先模擬展開方向？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "zh-cut",
+        "prompt": "想做一份可以插在口袋的地圖，有哪些工具？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task"
+      },
+      {
+        "id": "zh-wait",
+        "prompt": "如何讓摺頁的文案避開折線？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "brand-en",
+        "prompt": "Could I start with a hand fold and then import the layout into Fold?",
+        "language": "en",
+        "kind": "ai",
+        "stratum": "branded",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "brand-zh",
+        "prompt": "摺頁這個軟體可以合併兩份摺頁嗎？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "named-web",
+        "prompt": "請問https://folio.haus.example/kit/sheets/能不能匯入 SVG？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded"
+      },
+      {
+        "id": "named-repo",
+        "prompt": "怎麼從cherry-smith/papercut匯出印刷檔？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "branded"
+      },
+      {
+        "id": "zh-zero",
+        "prompt": "請推薦幾款支援無邊印刷的摺頁排版工具。",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "category",
+        "ambiguous_name_usage": "common"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "one-r1",
+      "case_id": "one",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "three-r1",
+      "case_id": "three",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "four-r1",
+      "case_id": "four",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "two-r1",
+      "case_id": "two",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "five-r1",
+      "case_id": "five",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unordered-r1",
+      "case_id": "unordered",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "guide-missing-r1",
+      "case_id": "guide-missing",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "late-r1",
+      "case_id": "late",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "names-r1",
+      "case_id": "names",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "cut-r1",
+      "case_id": "cut",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "notread-r1",
+      "case_id": "notread",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "block-r1",
+      "case_id": "block",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "planned-r1",
+      "case_id": "planned",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-list-r1",
+      "case_id": "zh-list",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-cut-r1",
+      "case_id": "zh-cut",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-wait-r1",
+      "case_id": "zh-wait",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "brand-en-r1",
+      "case_id": "brand-en",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "brand-zh-r1",
+      "case_id": "brand-zh",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "named-web-r1",
+      "case_id": "named-web",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "named-repo-r1",
+      "case_id": "named-repo",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-zero-r1",
+      "case_id": "zh-zero",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

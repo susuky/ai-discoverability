@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "probe-domain-bare-zh",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "domain-bare-zh",
+      "prompt": "請問folio.haus.example/kit/sheets支援雙面嗎？",
+      "language": "zh-TW",
+      "kind": "ai",
+      "stratum": "task"
+    }
+  ]
+}

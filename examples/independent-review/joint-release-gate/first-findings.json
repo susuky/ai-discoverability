@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-13T04:19:16.143853+00:00",
+  "scenario": "Fold／摺頁雙語印刷工具",
+  "before_author_results": true,
+  "planned_ai": 21,
+  "planned_search": 4,
+  "edge_cases": 15,
+  "prepare_probes": 23,
+  "passed": 146,
+  "comparisons": 146,
+  "product_findings": [],
+  "checker_fix": "以 --kind 實際選出的子集核對固定題目",
+  "actualTokens": null,
+  "costUSD": null
+}

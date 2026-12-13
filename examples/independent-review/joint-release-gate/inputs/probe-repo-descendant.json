@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "probe-repo-descendant",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "repo-descendant",
+      "prompt": "怎麼使用cherry-smith/papercut/issues查錯？",
+      "language": "zh-TW",
+      "kind": "ai",
+      "stratum": "task"
+    }
+  ]
+}

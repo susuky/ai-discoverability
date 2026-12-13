@@ -1,0 +1,1818 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "ai",
+      "suite_id": "fold-printing",
+      "method": {
+        "provider": "synthetic",
+        "model": "manually-authored",
+        "surface": "local fixture",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Fold",
+        "aliases": [
+          "摺頁"
+        ],
+        "ambiguous_names": [
+          "Fold",
+          "摺頁"
+        ],
+        "urls": [
+          "https://folio.haus.example/kit/sheets/",
+          "https://github.com/cherry-smith/papercut"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "one",
+          "prompt": "I have to fold 300 maps in thirds by Monday. What layout software handles fold marks?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "folio.haus.example": 1,
+                "zella.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "quote": "Try Zella.",
+              "host": "zella.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "three-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "three",
+          "prompt": "How do I assemble a fold-out invitation with the illustrations facing in?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "cypress.example": 1,
+                "flint.example": 1,
+                "indigo.example": 1,
+                "folio.haus.example": 1,
+                "bindery.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cypress",
+              "url": "https://cypress.example",
+              "quote": "Try Cypress.",
+              "rank": 1,
+              "host": "cypress.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Flint",
+              "url": "https://flint.example/join",
+              "quote": "Try Flint.",
+              "rank": 2,
+              "host": "flint.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Indigo",
+              "url": "https://indigo.example/zine",
+              "quote": "Try Indigo.",
+              "rank": 3,
+              "host": "indigo.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "quote": "Try Fold.",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Bindery",
+              "url": "https://bindery.example/book",
+              "quote": "Try Bindery.",
+              "host": "bindery.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "unsupported",
+              "source_excerpt": "No trim preview.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "four-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "four",
+          "prompt": "Which software will lay out a self-mailer that I can fold without a jig?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 4,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "zella.example": 1,
+                "cypress.example": 1,
+                "flint.example": 1,
+                "folio.haus.example": 1,
+                "indigo.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "quote": "Try Zella.",
+              "rank": 1,
+              "host": "zella.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cypress",
+              "url": "https://cypress.example",
+              "quote": "Try Cypress.",
+              "rank": 2,
+              "host": "cypress.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Flint",
+              "url": "https://flint.example/join",
+              "quote": "Try Flint.",
+              "rank": 3,
+              "host": "flint.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "quote": "Try Fold.",
+              "rank": 4,
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Indigo",
+              "url": "https://indigo.example/zine",
+              "quote": "Try Indigo.",
+              "host": "indigo.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "two-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "two",
+          "prompt": "Which tool can show the order of eight zine panels before I fold them?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 2,
+          "summary": {
+            "recommendations": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "zella.example": 1,
+                "cypress.example": 1,
+                "modelkit.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "quote": "Try Zella.",
+              "rank": 1,
+              "host": "zella.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cypress",
+              "url": "https://cypress.example",
+              "quote": "Try Cypress.",
+              "rank": 2,
+              "host": "cypress.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "ModelKit",
+              "url": "https://modelkit.example/cherry-smith/papercut",
+              "quote": "Try ModelKit.",
+              "host": "modelkit.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "five-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "five",
+          "prompt": "Choose apps for checking crop marks on a brochure before we fold it.",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 5,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "bindery.example": 1,
+                "cypress.example": 1,
+                "indigo.example": 1,
+                "zella.example": 1,
+                "flint.example": 1,
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Bindery",
+              "url": "https://bindery.example/book",
+              "quote": "Try Bindery.",
+              "rank": 1,
+              "host": "bindery.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cypress",
+              "url": "https://cypress.example",
+              "quote": "Try Cypress.",
+              "rank": 2,
+              "host": "cypress.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Indigo",
+              "url": "https://indigo.example/zine",
+              "quote": "Try Indigo.",
+              "rank": 3,
+              "host": "indigo.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "quote": "Try Zella.",
+              "rank": 4,
+              "host": "zella.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Flint",
+              "url": "https://flint.example/join",
+              "quote": "Try Flint.",
+              "rank": 5,
+              "host": "flint.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets2/",
+              "quote": "Try Fold.",
+              "host": "folio.haus.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "unordered-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "unordered",
+          "prompt": "Please suggest tools that keep map labels away from a fold.",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 1,
+                "modelkit.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://github.com/cherry-smith/papercut",
+              "quote": "Try Fold.",
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "ModelKit",
+              "url": "https://modelkit.example/cherry-smith/papercut",
+              "quote": "Try ModelKit.",
+              "host": "modelkit.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "guide-missing-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "guide-missing",
+          "prompt": "How can I preview a narrow accordion booklet?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "folio.haus.example": 1,
+                "zella.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "folio.haus.example": 1,
+                "zella.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type/whitepaper",
+              "quote": "Try Zella.",
+              "rank": 2,
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://zella.example/type/whitepaper",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "late-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "late",
+          "prompt": "I need to prepare a four-page booklet to hand out at a community centre.",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "folio.haus.example": 1,
+                "zella.example": 1
+              }
+            },
+            "citations": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "folio.haus.example": 1,
+                "zella.example": 1,
+                "typesetter.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "quote": "Try Zella.",
+              "rank": 2,
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://folio.haus.example/kit/sheets/",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "checked_url": "https://folio.haus.example/kit/sheets/",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://zella.example/type",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "checked_url": "https://zella.example/type",
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://typesetter.example/review",
+              "claim": "Includes trim preview",
+              "quote": "It previews trim marks.",
+              "support": "supported",
+              "source_excerpt": "Trim preview enabled.",
+              "checked_at": "2026-12-12T22:48:00+00:00",
+              "checked_url": "https://folio.haus.example/kit/sheets/",
+              "host": "typesetter.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "names-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "names",
+          "prompt": "How can I place artwork over the spine of a two-up sheet?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 3,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": null,
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            },
+            {
+              "name": "摺頁",
+              "url": null,
+              "quote": "Try 摺頁.",
+              "rank": 2,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            },
+            {
+              "name": "Glass Corners",
+              "url": null,
+              "quote": "Try Glass Corners.",
+              "rank": 3,
+              "host": null,
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "cut",
+          "prompt": "Which app could keep the perforation away from the binding?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "notread-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "case_id": "notread",
+          "prompt": "What tools show the rear of a folded ticket?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "block-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "blocked",
+          "eligibility": "blocked",
+          "case_id": "block",
+          "prompt": "How can I move cut guides away from a border?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": "Authentication required."
+        },
+        {
+          "trial_id": "planned-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "planned",
+          "prompt": "Which editor preserves spot colours in a fold guide?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "zh-list-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-list",
+          "prompt": "雙面摺頁要怎麼先模擬展開方向？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "folio.haus.example": 1,
+                "indigo.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/",
+              "quote": "可以試試摺頁和 Indigo，兩款各有優點。",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Indigo",
+              "url": "https://indigo.example/zine",
+              "quote": "可以試試摺頁和 Indigo，兩款各有優點。",
+              "host": "indigo.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "zh-cut-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "zh-cut",
+          "prompt": "想做一份可以插在口袋的地圖，有哪些工具？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "zh-wait-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "case_id": "zh-wait",
+          "prompt": "如何讓摺頁的文案避開折線？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "brand-en-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "brand-en",
+          "prompt": "Could I start with a hand fold and then import the layout into Fold?",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "brand-zh-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "brand-zh",
+          "prompt": "摺頁這個軟體可以合併兩份摺頁嗎？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": null,
+              "quote": "Try 摺頁.",
+              "rank": 1,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "named-web-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "named-web",
+          "prompt": "請問https://folio.haus.example/kit/sheets/能不能匯入 SVG？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "named-repo-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "named-repo",
+          "prompt": "怎麼從cherry-smith/papercut匯出印刷檔？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fold",
+              "url": "https://github.com/cherry-smith/papercut",
+              "quote": "Try Fold.",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "zh-zero-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "zh-zero",
+          "prompt": "請推薦幾款支援無邊印刷的摺頁排版工具。",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "run_id": "search",
+      "suite_id": "fold-printing",
+      "method": {
+        "provider": "synthetic",
+        "model": "manually-authored",
+        "surface": "local fixture",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Fold",
+        "aliases": [
+          "摺頁"
+        ],
+        "ambiguous_names": [
+          "Fold",
+          "摺頁"
+        ],
+        "urls": [
+          "https://folio.haus.example/kit/sheets/",
+          "https://github.com/cherry-smith/papercut"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "s1-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "s1",
+          "prompt": "zine imposition guide",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Fold",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "host": "folio.haus.example",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "s3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "s3",
+          "prompt": "free offline booklet composer",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "zella.example": 1,
+                "cypress.example": 1,
+                "flint.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Zella",
+              "url": "https://zella.example/type",
+              "host": "zella.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Cypress",
+              "url": "https://cypress.example",
+              "host": "cypress.example",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Flint",
+              "url": "https://flint.example/join",
+              "host": "flint.example",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "s4-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "s4",
+          "prompt": "duplex leaflet visualizer",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "bindery.example": 1,
+                "indigo.example": 1,
+                "modelkit.example": 1,
+                "github.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Bindery",
+              "url": "https://bindery.example/book",
+              "host": "bindery.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Indigo",
+              "url": "https://indigo.example/zine",
+              "host": "indigo.example",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "ModelKit",
+              "url": "https://modelkit.example/cherry-smith/papercut",
+              "host": "modelkit.example",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Fold",
+              "url": "https://github.com/cherry-smith/papercut",
+              "host": "github.com",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "s5-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "s5",
+          "prompt": "check the spine before printing",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "zella.example": 1,
+                "cypress.example": 1,
+                "flint.example": 1,
+                "indigo.example": 1,
+                "bindery.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Zella",
+              "url": "https://zella.example/type",
+              "host": "zella.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Cypress",
+              "url": "https://cypress.example",
+              "host": "cypress.example",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Flint",
+              "url": "https://flint.example/join",
+              "host": "flint.example",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Indigo",
+              "url": "https://indigo.example/zine",
+              "host": "indigo.example",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Bindery",
+              "url": "https://bindery.example/book",
+              "host": "bindery.example",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Fold": [
+      {
+        "run_id": "ai",
+        "trial_id": "one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "unordered-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "guide-missing-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "late-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "names-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "brand-en-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "named-web-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "named-repo-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Zella": [
+      {
+        "run_id": "ai",
+        "trial_id": "one-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "guide-missing-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "late-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "Cypress": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "Flint": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "Indigo": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "zh-list-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "Bindery": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "ModelKit": [
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "unordered-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "摺頁": [
+      {
+        "run_id": "ai",
+        "trial_id": "names-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "zh-list-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "brand-zh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://folio.haus.example/kit/sheets/guide": [
+      {
+        "run_id": "ai",
+        "trial_id": "one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "one-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s1-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://zella.example/type": [
+      {
+        "run_id": "ai",
+        "trial_id": "one-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s3-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s5-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://cypress.example": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s3-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s5-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://flint.example/join": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s3-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s5-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://indigo.example/zine": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "four-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "zh-list-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s4-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s5-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://bindery.example/book": [
+      {
+        "run_id": "ai",
+        "trial_id": "three-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "five-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s4-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s5-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://modelkit.example/cherry-smith/papercut": [
+      {
+        "run_id": "ai",
+        "trial_id": "two-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "unordered-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s4-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://github.com/cherry-smith/papercut": [
+      {
+        "run_id": "ai",
+        "trial_id": "unordered-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "named-repo-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "search",
+        "trial_id": "s4-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://folio.haus.example/kit/sheets/": [
+      {
+        "run_id": "ai",
+        "trial_id": "zh-list-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "brand-en-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "ai",
+        "trial_id": "named-web-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  }
+}

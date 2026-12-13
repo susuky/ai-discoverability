@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "run_id": "edges",
+  "created_at": "2026-12-13T04:21:29+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "folio-verbatim",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "punctuation",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第1頁的插圖？"
+      },
+      {
+        "id": "attached",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第2頁的插圖？"
+      },
+      {
+        "id": "markdown",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第3頁的插圖？"
+      },
+      {
+        "id": "embedded",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第4頁的插圖？"
+      },
+      {
+        "id": "sibling",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第5頁的插圖？"
+      },
+      {
+        "id": "http",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第6頁的插圖？"
+      },
+      {
+        "id": "similar-host",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第7頁的插圖？"
+      },
+      {
+        "id": "different-query",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第8頁的插圖？"
+      },
+      {
+        "id": "inline-root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第9頁的插圖？"
+      },
+      {
+        "id": "panel-root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第10頁的插圖？"
+      },
+      {
+        "id": "checked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第11頁的插圖？"
+      },
+      {
+        "id": "inline-checked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第12頁的插圖？"
+      },
+      {
+        "id": "quotation",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第13頁的插圖？"
+      },
+      {
+        "id": "same-competitor",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第14頁的插圖？"
+      },
+      {
+        "id": "other-competitor",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "印製小誌前，要怎麼試排第15頁的插圖？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "punctuation-r1",
+      "case_id": "punctuation",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第1頁的插圖？",
+      "raw_response": "請用摺頁 https://folio.haus.example/kit/sheets/guide。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "attached-r1",
+      "case_id": "attached",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第2頁的插圖？",
+      "raw_response": "請用摺頁，詳情見https://folio.haus.example/kit/sheets/guide。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "markdown-r1",
+      "case_id": "markdown",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第3頁的插圖？",
+      "raw_response": "請用[摺頁](https://folio.haus.example/kit/sheets/guide)。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "embedded-r1",
+      "case_id": "embedded",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第4頁的插圖？",
+      "raw_response": "請用摺頁，參見 https://catalog.example/about/folio.haus.example/kit/sheets/guide",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "sibling-r1",
+      "case_id": "sibling",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第5頁的插圖？",
+      "raw_response": "請用摺頁，參見 https://folio.haus.example/kit/sheets/guides",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "http-r1",
+      "case_id": "http",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第6頁的插圖？",
+      "raw_response": "請用摺頁，參見 http://folio.haus.example/kit/sheets/guide",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "similar-host-r1",
+      "case_id": "similar-host",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第7頁的插圖？",
+      "raw_response": "請用摺頁，參見 https://folio.haus.example.net/kit/sheets/guide",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "different-query-r1",
+      "case_id": "different-query",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第8頁的插圖？",
+      "raw_response": "請用摺頁，參見 https://folio.haus.example/kit/sheets/guide?format=pdf#section",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "inline-root-r1",
+      "case_id": "inline-root",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第9頁的插圖？",
+      "raw_response": "請用摺頁[1]",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/"
+        }
+      ],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "panel-root-r1",
+      "case_id": "panel-root",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第10頁的插圖？",
+      "raw_response": "請用摺頁[1]",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "urls": [
+            "https://folio.haus.example/kit/sheets/"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "checked-r1",
+      "case_id": "checked",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第11頁的插圖？",
+      "raw_response": "請用摺頁[1]",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 1,
+          "urls": [
+            "https://arts.example/editor-trial"
+          ],
+          "checkedUrl": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "verificationUrl": "https://folio.haus.example/kit/sheets/guide"
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "inline-checked-r1",
+      "case_id": "inline-checked",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第12頁的插圖？",
+      "raw_response": "請用摺頁[1]",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [
+        {
+          "name": "試用報告",
+          "url": "https://arts.example/editor-trial",
+          "checkedUrl": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "verificationUrl": "https://folio.haus.example/kit/sheets/guide"
+        }
+      ],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "quotation-r1",
+      "case_id": "quotation",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第13頁的插圖？",
+      "raw_response": "請用摺頁。",
+      "response_url": "https://folio.haus.example/kit/sheets/guide",
+      "capture_complete": true,
+      "notes": "https://folio.haus.example/kit/sheets/guide",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "rank": 1,
+          "quote": "摺頁"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用摺頁",
+          "quote": "摺頁",
+          "url": "https://folio.haus.example/kit/sheets/guide",
+          "checked_url": "https://folio.haus.example/kit/sheets/guide",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "same-competitor-r1",
+      "case_id": "same-competitor",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第14頁的插圖？",
+      "raw_response": "請用 Zella。https://zella.example/type。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Zella",
+          "url": "https://zella.example/type",
+          "rank": 1,
+          "quote": "Zella"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用Zella",
+          "quote": "Zella",
+          "url": "https://zella.example/type",
+          "checked_url": "https://zella.example/type",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "other-competitor-r1",
+      "case_id": "other-competitor",
+      "repeat": 1,
+      "status": "observed",
+      "observed_at": "2026-12-12T22:45:00+00:00",
+      "prompt": "印製小誌前，要怎麼試排第15頁的插圖？",
+      "raw_response": "請用 Zella。https://zella.example/types。",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "Synthetic training example for a CLI test. No inference or live recommendation.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "fold-fixture"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Zella",
+          "url": "https://zella.example/type",
+          "rank": 1,
+          "quote": "Zella"
+        }
+      ],
+      "citations": [
+        {
+          "claim": "建議使用Zella",
+          "quote": "Zella",
+          "url": "https://zella.example/type",
+          "checked_url": "https://zella.example/type",
+          "support": "unreviewed"
+        }
+      ]
+    }
+  ]
+}

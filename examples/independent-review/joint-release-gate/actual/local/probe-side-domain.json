@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "probe-side-domain",
+  "created_at": "2026-12-13T04:16:09+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "probe-side-domain",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "side-domain",
+        "prompt": "請問https://other.haus.example/kit/sheets/能列印嗎？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "side-domain-r1",
+      "case_id": "side-domain",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

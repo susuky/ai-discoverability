@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "probe-ordinary-undecided",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-undecided",
+      "prompt": "What size paper should I fold in half for an A5 zine?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    }
+  ]
+}

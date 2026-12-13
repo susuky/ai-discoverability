@@ -1,0 +1,1 @@
+python3 .agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite ../suite.json --run-id plant-care-diary-manual --provider OpenAI --model Codex\ reviewer --surface Web\ Search\ +\ reviewer --search-mode on --country unknown --device unknown --output ../run.json --prompts ../prompts.md 

@@ -1,0 +1,14 @@
+clean-install/.agents/skills/ai-discoverability/agents/openai.yaml
+clean-install/.agents/skills/ai-discoverability/evals/productive-ui-intents.json
+clean-install/.agents/skills/ai-discoverability/evals/productive-ui.json
+clean-install/.agents/skills/ai-discoverability/evals/productive-ui-study.json
+clean-install/.agents/skills/ai-discoverability/references/implementation.md
+clean-install/.agents/skills/ai-discoverability/references/measurement.md
+clean-install/.agents/skills/ai-discoverability/references/providers.md
+clean-install/.agents/skills/ai-discoverability/references/sources.md
+clean-install/.agents/skills/ai-discoverability/references/strategy.md
+clean-install/.agents/skills/ai-discoverability/scripts/audit.py
+clean-install/.agents/skills/ai-discoverability/scripts/evaluate.py
+clean-install/.agents/skills/ai-discoverability/scripts/evidence.py
+clean-install/.agents/skills/ai-discoverability/scripts/submit_indexnow.py
+clean-install/.agents/skills/ai-discoverability/SKILL.md

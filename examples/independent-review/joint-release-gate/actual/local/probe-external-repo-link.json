@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "probe-external-repo-link",
+  "created_at": "2026-12-13T04:16:09+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "probe-external-repo-link",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "external-repo-link",
+        "prompt": "請問https://github.com/bookish/format/tree/main/cherry-smith/papercut/怎麼套版？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "external-repo-link-r1",
+      "case_id": "external-repo-link",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

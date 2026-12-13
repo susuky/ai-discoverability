@@ -1,0 +1,995 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "edges",
+      "suite_id": "folio-verbatim",
+      "method": {
+        "provider": "synthetic",
+        "model": "manually-authored",
+        "surface": "local fixture",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Fold",
+        "aliases": [
+          "摺頁"
+        ],
+        "ambiguous_names": [
+          "Fold",
+          "摺頁"
+        ],
+        "urls": [
+          "https://folio.haus.example/kit/sheets/",
+          "https://github.com/cherry-smith/papercut"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "punctuation-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "punctuation",
+          "prompt": "印製小誌前，要怎麼試排第1頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "attached-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "attached",
+          "prompt": "印製小誌前，要怎麼試排第2頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "markdown-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "markdown",
+          "prompt": "印製小誌前，要怎麼試排第3頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "embedded-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "embedded",
+          "prompt": "印製小誌前，要怎麼試排第4頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "sibling-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "sibling",
+          "prompt": "印製小誌前，要怎麼試排第5頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "http-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "http",
+          "prompt": "印製小誌前，要怎麼試排第6頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "similar-host-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "similar-host",
+          "prompt": "印製小誌前，要怎麼試排第7頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "different-query-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "different-query",
+          "prompt": "印製小誌前，要怎麼試排第8頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline-root",
+          "prompt": "印製小誌前，要怎麼試排第9頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "panel-root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "panel-root",
+          "prompt": "印製小誌前，要怎麼試排第10頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "checked",
+          "prompt": "印製小誌前，要怎麼試排第11頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline-checked",
+          "prompt": "印製小誌前，要怎麼試排第12頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "quotation-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "quotation",
+          "prompt": "印製小誌前，要怎麼試排第13頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "folio.haus.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "rank": 1,
+              "quote": "摺頁",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用摺頁",
+              "quote": "摺頁",
+              "url": "https://folio.haus.example/kit/sheets/guide",
+              "checked_url": "https://folio.haus.example/kit/sheets/guide",
+              "support": "unreviewed",
+              "host": "folio.haus.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "same-competitor-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "same-competitor",
+          "prompt": "印製小誌前，要怎麼試排第14頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "zella.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "zella.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "rank": 1,
+              "quote": "Zella",
+              "host": "zella.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用Zella",
+              "quote": "Zella",
+              "url": "https://zella.example/type",
+              "checked_url": "https://zella.example/type",
+              "support": "unreviewed",
+              "host": "zella.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "other-competitor-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "other-competitor",
+          "prompt": "印製小誌前，要怎麼試排第15頁的插圖？",
+          "observed_at": "2026-12-12T22:45:00+00:00",
+          "context_group": "fold-fixture",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "zella.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "zella.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Zella",
+              "url": "https://zella.example/type",
+              "rank": 1,
+              "quote": "Zella",
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "建議使用Zella",
+              "quote": "Zella",
+              "url": "https://zella.example/type",
+              "checked_url": "https://zella.example/type",
+              "support": "unreviewed",
+              "host": "zella.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "摺頁": [
+      {
+        "run_id": "edges",
+        "trial_id": "punctuation-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "attached-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "markdown-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "embedded-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "sibling-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "http-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "similar-host-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "different-query-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "inline-root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "panel-root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "inline-checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "quotation-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Zella": [
+      {
+        "run_id": "edges",
+        "trial_id": "same-competitor-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "other-competitor-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://folio.haus.example/kit/sheets/guide": [
+      {
+        "run_id": "edges",
+        "trial_id": "punctuation-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "punctuation-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "attached-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "attached-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "markdown-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "markdown-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "different-query-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "edges",
+        "trial_id": "different-query-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ]
+  }
+}

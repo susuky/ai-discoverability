@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "suite_id": "folio-verbatim",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "punctuation",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第1頁的插圖？"
+    },
+    {
+      "id": "attached",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第2頁的插圖？"
+    },
+    {
+      "id": "markdown",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第3頁的插圖？"
+    },
+    {
+      "id": "embedded",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第4頁的插圖？"
+    },
+    {
+      "id": "sibling",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第5頁的插圖？"
+    },
+    {
+      "id": "http",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第6頁的插圖？"
+    },
+    {
+      "id": "similar-host",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第7頁的插圖？"
+    },
+    {
+      "id": "different-query",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第8頁的插圖？"
+    },
+    {
+      "id": "inline-root",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第9頁的插圖？"
+    },
+    {
+      "id": "panel-root",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第10頁的插圖？"
+    },
+    {
+      "id": "checked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第11頁的插圖？"
+    },
+    {
+      "id": "inline-checked",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第12頁的插圖？"
+    },
+    {
+      "id": "quotation",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第13頁的插圖？"
+    },
+    {
+      "id": "same-competitor",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第14頁的插圖？"
+    },
+    {
+      "id": "other-competitor",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "印製小誌前，要怎麼試排第15頁的插圖？"
+    }
+  ]
+}

@@ -113,6 +113,8 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 
 三位新審查代理另外提供了作者未見過的英文、繁中引用與 HTTP 案例。[重播原始失敗、修正結果及獨立證據檢查](examples/independent-review/urls-and-evidence/)。
 
+[公開版獨立安裝驗收](examples/independent-review/joint-standalone-acceptance/review.md)通過三道既有檢查、20 份歷史紀錄重播，以及陌生產品的完整 CLI 流程。[原先跨專案重播失敗與修正](examples/independent-review/joint-release-gate/)保留供重現。
+
 ## 案例與開發
 
 - [四個產品實驗與目錄投稿材料](examples/discovery-study/) · [14 組搜尋與六道推薦題](skills/ai-discoverability/evals/productive-ui-study.json)

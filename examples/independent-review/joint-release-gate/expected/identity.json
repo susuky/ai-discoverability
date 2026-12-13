@@ -1,0 +1,66 @@
+{
+  "one": [
+    "target",
+    "other"
+  ],
+  "three": [
+    "other",
+    "other",
+    "other",
+    "target",
+    "other"
+  ],
+  "four": [
+    "other",
+    "other",
+    "other",
+    "target",
+    "other"
+  ],
+  "two": [
+    "other",
+    "other",
+    "other"
+  ],
+  "five": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other"
+  ],
+  "unordered": [
+    "target",
+    "other"
+  ],
+  "guide-missing": [
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "late": [
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "names": [
+    "unresolved_name",
+    "unresolved_name",
+    "other non-target name, no URL"
+  ],
+  "zh-list": [
+    "target",
+    "other"
+  ],
+  "brand-en": [
+    "target"
+  ],
+  "brand-zh": [
+    "unresolved_name"
+  ],
+  "named-web": [
+    "target"
+  ],
+  "named-repo": [
+    "target"
+  ]
+}

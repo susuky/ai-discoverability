@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "probe-side-domain",
+  "target": {
+    "name": "Fold",
+    "aliases": [
+      "摺頁"
+    ],
+    "ambiguous_names": [
+      "Fold",
+      "摺頁"
+    ],
+    "urls": [
+      "https://folio.haus.example/kit/sheets/",
+      "https://github.com/cherry-smith/papercut"
+    ]
+  },
+  "cases": [
+    {
+      "id": "side-domain",
+      "prompt": "請問https://other.haus.example/kit/sheets/能列印嗎？",
+      "language": "zh-TW",
+      "kind": "ai",
+      "stratum": "task"
+    }
+  ]
+}

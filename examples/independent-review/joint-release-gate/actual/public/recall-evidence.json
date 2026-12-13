@@ -1,0 +1,20 @@
+{
+  "entry": {
+    "final_url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "status": 200,
+    "error": null,
+    "truncated": false,
+    "phrase": "two French flashcards",
+    "found": true
+  },
+  "source": "https://susuky.github.io/productive-ui/apps/recall/french.csv",
+  "linked": true,
+  "document": {
+    "final_url": "https://susuky.github.io/productive-ui/apps/recall/french.csv",
+    "status": 200,
+    "error": null,
+    "truncated": false,
+    "phrase": "le sentier,小徑",
+    "found": true
+  }
+}

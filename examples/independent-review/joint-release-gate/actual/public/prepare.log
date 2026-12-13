@@ -1,0 +1,25 @@
+probe-ordinary-undecided exit 2 expected 2 PASS error: Review ambiguous name use in ordinary-undecided: Fold. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator.
+probe-brand-undecided exit 2 expected 2 PASS error: target leaked into non-brand prompt: brand-undecided
+probe-zh-undecided exit 2 expected 2 PASS error: Review ambiguous name use in zh-undecided: 摺頁. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator.
+probe-brand-misplaced exit 2 expected 2 PASS error: target leaked into non-brand prompt: brand-misplaced
+probe-common-flag-url exit 2 expected 2 PASS error: target leaked into non-brand prompt: common-flag-url
+probe-domain-zh exit 2 expected 2 PASS error: target leaked into non-brand prompt: domain-zh
+probe-domain-bare-zh exit 2 expected 2 PASS error: target leaked into non-brand prompt: domain-bare-zh
+probe-domain-http-zh exit 2 expected 2 PASS error: target leaked into non-brand prompt: domain-http-zh
+probe-repo-zh exit 2 expected 2 PASS error: target leaked into non-brand prompt: repo-zh
+probe-repo-url-zh exit 2 expected 2 PASS error: target leaked into non-brand prompt: repo-url-zh
+probe-repo-descendant exit 2 expected 2 PASS error: target leaked into non-brand prompt: repo-descendant
+probe-side-domain exit 0 expected 0 PASS 
+probe-suffix-domain exit 0 expected 0 PASS 
+probe-suffix-path exit 0 expected 0 PASS 
+probe-sibling-path exit 0 expected 0 PASS 
+probe-sibling-slug exit 0 expected 0 PASS 
+probe-external-host exit 0 expected 0 PASS 
+probe-external-path exit 0 expected 0 PASS 
+probe-external-bare exit 0 expected 0 PASS 
+probe-external-repo-link exit 0 expected 0 PASS 
+probe-external-mention exit 0 expected 0 PASS 
+probe-owner-suffix exit 0 expected 0 PASS 
+probe-official-punct exit 2 expected 2 PASS error: target leaked into non-brand prompt: official-punct
+ai exit 0 expected 0 PASS 
+search exit 0 expected 0 PASS 

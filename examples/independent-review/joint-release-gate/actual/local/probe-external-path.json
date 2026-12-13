@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "probe-external-path",
+  "created_at": "2026-12-13T04:16:09+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "probe-external-path",
+    "target": {
+      "name": "Fold",
+      "aliases": [
+        "摺頁"
+      ],
+      "ambiguous_names": [
+        "Fold",
+        "摺頁"
+      ],
+      "urls": [
+        "https://folio.haus.example/kit/sheets/",
+        "https://github.com/cherry-smith/papercut"
+      ]
+    },
+    "cases": [
+      {
+        "id": "external-path",
+        "prompt": "能否用https://myguide.example/catalog/cherry-smith/papercut/print來代印？",
+        "language": "zh-TW",
+        "kind": "ai",
+        "stratum": "task"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "manually-authored",
+    "surface": "local fixture",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "external-path-r1",
+      "case_id": "external-path",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}
