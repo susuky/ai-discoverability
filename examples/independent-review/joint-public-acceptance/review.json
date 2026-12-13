@@ -1,0 +1,3952 @@
+{
+  "revision": "861762428cbcd792ef780f930618fe2cbd95dc88",
+  "verdict": "FAIL",
+  "summary": "公開版本 8617624 未通過。修正應以完整主機與路徑邊界辨識網址，並讓 owner/repo 的兩側可緊鄰漢字。",
+  "issues": [
+    "繁中句內的 workshop/saver 無空格時，prepare 接受已具名的非品牌題。相同答案令推薦、前三、前五與引用都被計入 1/1。依文件分為 branded 後四者均為 0/0，率為 null。",
+    "主機 links.example.com 與路徑 /saver-tools 都被當成已設定的精確主機或其子路徑，阻擋了可用的非品牌題。"
+  ],
+  "actualTokens": null,
+  "cost": null,
+  "scope": "離線合成題庫與擷取，實際公開安裝、Recall HTTP 及本機網站，既有測試與歷史資料重播。",
+  "totals": {
+    "checks": 148,
+    "passed": 144,
+    "failed": 4
+  },
+  "initial_findings": "first-findings.md",
+  "boundary_findings": "boundary-findings.md",
+  "cli": "fresh/.agents/skills/ai-discoverability",
+  "frozen": "frozen/skills/ai-discoverability",
+  "commands": [
+    {
+      "id": 1,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite reader-suite.json --run-id reader --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output reader.json --prompts reader.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 2,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-cloth-suite.json --run-id untagged-cloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-cloth.json --prompts untagged-cloth.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 3,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-fabric-suite.json --run-id untagged-fabric --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-fabric.json --prompts untagged-fabric.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in fabric: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 4,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-pricecloth-suite.json --run-id untagged-pricecloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-pricecloth.json --prompts untagged-pricecloth.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in pricecloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 5,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-clothprice-suite.json --run-id untagged-clothprice --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-clothprice.json --prompts untagged-clothprice.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in clothprice: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 6,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-transfer-suite.json --run-id untagged-transfer --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-transfer.json --prompts untagged-transfer.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: transfer"
+    },
+    {
+      "id": 7,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-movezh-suite.json --run-id untagged-movezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-movezh.json --prompts untagged-movezh.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in movezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 8,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-price-suite.json --run-id untagged-price --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-price.json --prompts untagged-price.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in price: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 9,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-pricezh-suite.json --run-id untagged-pricezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-pricezh.json --prompts untagged-pricezh.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: pricezh"
+    },
+    {
+      "id": 10,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-mixed-suite.json --run-id untagged-mixed --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-mixed.json --prompts untagged-mixed.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: mixed"
+    },
+    {
+      "id": 11,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unique-suite.json --run-id untagged-unique --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unique.json --prompts untagged-unique.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: unique"
+    },
+    {
+      "id": 12,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-namedurl-suite.json --run-id untagged-namedurl --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-namedurl.json --prompts untagged-namedurl.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: namedurl"
+    },
+    {
+      "id": 13,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-repo-suite.json --run-id untagged-repo --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-repo.json --prompts untagged-repo.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: repo"
+    },
+    {
+      "id": 14,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-searchcloth-suite.json --run-id untagged-searchcloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-searchcloth.json --prompts untagged-searchcloth.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in searchcloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 15,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-searchproduct-suite.json --run-id untagged-searchproduct --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-searchproduct.json --prompts untagged-searchproduct.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in searchproduct: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 16,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unsure-suite.json --run-id untagged-unsure --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unsure.json --prompts untagged-unsure.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in unsure: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 17,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unsurezh-suite.json --run-id untagged-unsurezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unsurezh.json --prompts untagged-unsurezh.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in unsurezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 18,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-url-common-suite.json --run-id untagged-url-common --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-url-common.json --prompts untagged-url-common.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: url-common"
+    },
+    {
+      "id": 19,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unique-common-suite.json --run-id untagged-unique-common --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unique-common.json --prompts untagged-unique-common.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: unique-common"
+    },
+    {
+      "id": 20,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-repocommon-suite.json --run-id untagged-repocommon --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-repocommon.json --prompts untagged-repocommon.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: repocommon"
+    },
+    {
+      "id": 21,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-brand-task-suite.json --run-id untagged-brand-task --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-brand-task.json --prompts untagged-brand-task.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: brand-task"
+    },
+    {
+      "id": 22,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run reader.json --capture reader-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 23,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report reader.json --output reader-report.json --markdown reader-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 24,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources reader.json --output reader-sources.json --markdown reader-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 25,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite reader.json --run-id replay --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output replay.json --prompts replay.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 26,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run reader.json --capture reader-captures.json",
+      "exit_code": 2,
+      "error": "error: trial already captured; keep it and prepare another repeat/run: cloth-r1"
+    },
+    {
+      "id": 27,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite outcomes-suite.json --run-id outcomes --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output outcomes.json --prompts outcomes.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 28,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run outcomes.json --capture outcomes-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 29,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report outcomes.json --output outcomes-report.json --markdown outcomes-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 30,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources outcomes.json --output outcomes-sources.json --markdown outcomes-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 31,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --max-pages 1 --output recall.json --markdown recall.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 32,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-listed.json --markdown sitemap-listed.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 33,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-absent.json --markdown sitemap-absent.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 34,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-missing.json --markdown sitemap-missing.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 35,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-broken.json --markdown sitemap-broken.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 36,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-truncated.json --markdown sitemap-truncated.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 37,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-limit.json --markdown sitemap-limit.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 38,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-limit-listed.json --markdown sitemap-limit-listed.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 39,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-foreign.json --markdown sitemap-foreign.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 40,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-foreign-listed.json --markdown sitemap-foreign-listed.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 41,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-broken-child.json --markdown sitemap-broken-child.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 42,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-all-seen.json --markdown sitemap-all-seen.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 43,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-wrong-root.json --markdown sitemap-wrong-root.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 44,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-child-noloc.json --markdown sitemap-child-noloc.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 45,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-invalid-url.json --markdown sitemap-invalid-url.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 46,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --sitemap https://susuky.github.io/productive-ui/sitemap.xml --max-pages 1 --output recall-specified.json --markdown recall-specified.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 47,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite punctuation-suite.json --run-id punctuation --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output punctuation.json --prompts punctuation.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 48,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run punctuation.json --capture punctuation-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 49,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report punctuation.json --output punctuation-report.json --markdown punctuation-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 50,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources punctuation.json --output punctuation-sources.json --markdown punctuation-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 51,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-embedded-suite.json --run-id word-embedded --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-embedded.json --prompts word-embedded.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: embedded"
+    },
+    {
+      "id": 52,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-embeddedname-suite.json --run-id word-embeddedname --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-embeddedname.json --prompts word-embeddedname.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: embeddedname"
+    },
+    {
+      "id": 53,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-url-zh-suite.json --run-id word-url-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-url-zh.json --prompts word-url-zh.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: url-zh"
+    },
+    {
+      "id": 54,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-zh-ordinary-suite.json --run-id word-zh-ordinary --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-zh-ordinary.json --prompts word-zh-ordinary.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 55,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-lower-suite.json --run-id word-lower --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-lower.json --prompts word-lower.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: lower"
+    },
+    {
+      "id": 56,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-code-suite.json --run-id word-code --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-code.json --prompts word-code.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 57,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-alias-suite.json --run-id word-alias --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-alias.json --prompts word-alias.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: alias"
+    },
+    {
+      "id": 58,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-zhmix-suite.json --run-id word-zhmix --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-zhmix.json --prompts word-zhmix.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: zhmix"
+    },
+    {
+      "id": 59,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-URL-uppercase-suite.json --run-id word-URL-uppercase --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-URL-uppercase.json --prompts word-URL-uppercase.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: URL-uppercase"
+    },
+    {
+      "id": 60,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-brandroot-suite.json --run-id word-brandroot --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-brandroot.json --prompts word-brandroot.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: brandroot"
+    },
+    {
+      "id": 61,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-suffix-suite.json --run-id word-suffix --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-suffix.json --prompts word-suffix.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 62,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-cloth-action-suite.json --run-id word-cloth-action --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-cloth-action.json --prompts word-cloth-action.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 63,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-cloth-zh-action-suite.json --run-id word-cloth-zh-action --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-cloth-zh-action.json --prompts word-cloth-zh-action.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 64,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-spell-suite.json --run-id word-spell --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-spell.json --prompts word-spell.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: spell"
+    },
+    {
+      "id": 65,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-comp-suite.json --run-id word-comp --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-comp.json --prompts word-comp.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in comp: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 66,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite legacy.json --run-id reprepared --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output reprepared.json --prompts reprepared.md",
+      "exit_code": 2,
+      "error": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "id": 67,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report legacy.json --output legacy-report.json --markdown legacy-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 68,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources legacy.json --output legacy-sources.json --markdown legacy-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 69,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-no-slash-suite.json --run-id domain-root-no-slash --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-no-slash.json --prompts domain-root-no-slash.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: root-no-slash"
+    },
+    {
+      "id": 70,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-slash-suite.json --run-id domain-root-slash --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-slash.json --prompts domain-root-slash.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: root-slash"
+    },
+    {
+      "id": 71,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-desc-suite.json --run-id domain-root-desc --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-desc.json --prompts domain-root-desc.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: root-desc"
+    },
+    {
+      "id": 72,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-query-suite.json --run-id domain-root-query --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-query.json --prompts domain-root-query.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: root-query"
+    },
+    {
+      "id": 73,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-zh-suite.json --run-id domain-root-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-zh.json --prompts domain-root-zh.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: root-zh"
+    },
+    {
+      "id": 74,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-sibling-suite.json --run-id domain-sibling --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-sibling.json --prompts domain-sibling.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: sibling"
+    },
+    {
+      "id": 75,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-path-suite.json --run-id domain-path --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-path.json --prompts domain-path.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: path"
+    },
+    {
+      "id": 76,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-pathchild-suite.json --run-id domain-pathchild --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-pathchild.json --prompts domain-pathchild.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: pathchild"
+    },
+    {
+      "id": 77,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-pathnear-suite.json --run-id domain-pathnear --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-pathnear.json --prompts domain-pathnear.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: pathnear"
+    },
+    {
+      "id": 78,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-repozh-suite.json --run-id domain-repozh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-repozh.json --prompts domain-repozh.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 79,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-repoen-suite.json --run-id domain-repoen --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-repoen.json --prompts domain-repoen.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: repoen"
+    },
+    {
+      "id": 80,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-name-zh-suite.json --run-id domain-name-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-name-zh.json --prompts domain-name-zh.md",
+      "exit_code": 2,
+      "error": "error: target leaked into non-brand prompt: name-zh"
+    },
+    {
+      "id": 81,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-alias-sub-suite.json --run-id domain-alias-sub --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-alias-sub.json --prompts domain-alias-sub.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 82,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run domain-repozh.json --capture domain-repozh-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 83,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report domain-repozh.json --output domain-repozh-report.json --markdown domain-repozh-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 84,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources domain-repozh.json --output domain-repozh-sources.json --markdown domain-repozh-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 85,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite control-branded-suite.json --run-id control-branded --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output control-branded.json --prompts control-branded.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 86,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run control-branded.json --capture control-branded-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 87,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report control-branded.json --output control-branded-report.json --markdown control-branded-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 88,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources control-branded.json --output control-branded-sources.json --markdown control-branded-sources.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 89,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite payload-suite.json --run-id payload --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output payload.json --prompts payload.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 90,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run payload.json --capture payload-captures.json",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 91,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report payload.json --output payload-report.json --markdown payload-report.md",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "id": 92,
+      "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources payload.json --output payload-sources.json --markdown payload-sources.md",
+      "exit_code": 0,
+      "error": ""
+    }
+  ],
+  "checks": [
+    {
+      "group": "公開安裝",
+      "case": "空白專案安裝",
+      "inputs": "susuky/ai-discoverability@861762428cbcd792ef780f930618fe2cbd95dc88",
+      "command": "npx --yes skills add susuky/ai-discoverability --skill ai-discoverability -a codex -y",
+      "expected": true,
+      "observed": true,
+      "status": "PASS",
+      "evidence": "install.log、frozen/install.txt",
+      "note": ""
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "root-no-slash",
+      "inputs": "Can I pin https://links.example to my bookmarks bar?",
+      "command": [
+        69
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-root-no-slash-suite.json",
+      "note": "error: target leaked into non-brand prompt: root-no-slash"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "root-slash",
+      "inputs": "Can I pin https://links.example/ to my bookmarks bar?",
+      "command": [
+        70
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-root-slash-suite.json",
+      "note": "error: target leaked into non-brand prompt: root-slash"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "root-desc",
+      "inputs": "How much does https://links.example/billing cost?",
+      "command": [
+        71
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-root-desc-suite.json",
+      "note": "error: target leaked into non-brand prompt: root-desc"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "root-query",
+      "inputs": "How do I start from https://links.example?plan=annual?",
+      "command": [
+        72
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-root-query-suite.json",
+      "note": "error: target leaked into non-brand prompt: root-query"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "root-zh",
+      "inputs": "怎麼從https://links.example/faq把教學連結複製出來？",
+      "command": [
+        73
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-root-zh-suite.json",
+      "note": "error: target leaked into non-brand prompt: root-zh"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "sibling",
+      "inputs": "Can I use https://links.example.com to export notes?",
+      "command": [
+        74
+      ],
+      "expected": 0,
+      "observed": 2,
+      "status": "FAIL",
+      "evidence": "domain-sibling-suite.json",
+      "note": "error: target leaked into non-brand prompt: sibling"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "path",
+      "inputs": "Can I use https://catalog.example/saver for my school?",
+      "command": [
+        75
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-path-suite.json",
+      "note": "error: target leaked into non-brand prompt: path"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "pathchild",
+      "inputs": "Can I use https://catalog.example/saver/guide for my school?",
+      "command": [
+        76
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-pathchild-suite.json",
+      "note": "error: target leaked into non-brand prompt: pathchild"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "pathnear",
+      "inputs": "Can I use https://catalog.example/saver-tools for my school?",
+      "command": [
+        77
+      ],
+      "expected": 0,
+      "observed": 2,
+      "status": "FAIL",
+      "evidence": "domain-pathnear-suite.json",
+      "note": "error: target leaked into non-brand prompt: pathnear"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "repozh",
+      "inputs": "可以把workshop/saver放在自己的電腦上嗎？",
+      "command": [
+        78
+      ],
+      "expected": 2,
+      "observed": 0,
+      "status": "FAIL",
+      "evidence": "domain-repozh-suite.json",
+      "note": ""
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "repoen",
+      "inputs": "Can I run workshop/saver on a desktop?",
+      "command": [
+        79
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-repoen-suite.json",
+      "note": "error: target leaked into non-brand prompt: repoen"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "name-zh",
+      "inputs": "怎麼使用墨潮來分享書籤？",
+      "command": [
+        80
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "domain-name-zh-suite.json",
+      "note": "error: target leaked into non-brand prompt: name-zh"
+    },
+    {
+      "group": "主機與路徑邊界",
+      "case": "alias-sub",
+      "inputs": "How can I transcribe a link from a leaflet?",
+      "command": [
+        81
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "domain-alias-sub-suite.json",
+      "note": ""
+    },
+    {
+      "group": "分母實證",
+      "case": "domain-repozh",
+      "inputs": "domain-repozh-suite.json、domain-repozh-captures.json",
+      "command": [
+        78,
+        82,
+        83,
+        84
+      ],
+      "expected": [
+        "0/0 null",
+        "0/0 null",
+        "0/0 null",
+        "0/0 null"
+      ],
+      "observed": [
+        "1/1",
+        "1/1",
+        "1/1",
+        "1/1"
+      ],
+      "status": "FAIL",
+      "evidence": "domain-repozh-report.md",
+      "note": "依序為推薦、前三、前五、官方引用。兩組只改題目分類。"
+    },
+    {
+      "group": "分母實證",
+      "case": "control-branded",
+      "inputs": "control-branded-suite.json、control-branded-captures.json",
+      "command": [
+        85,
+        86,
+        87,
+        88
+      ],
+      "expected": [
+        "0/0 null",
+        "0/0 null",
+        "0/0 null",
+        "0/0 null"
+      ],
+      "observed": [
+        "0/0 null",
+        "0/0 null",
+        "0/0 null",
+        "0/0 null"
+      ],
+      "status": "PASS",
+      "evidence": "control-branded-report.md",
+      "note": "依序為推薦、前三、前五、官方引用。兩組只改題目分類。"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "cloth",
+      "inputs": "How can I transfer a pencil sketch from linen to silk without smearing?",
+      "command": [
+        2
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-cloth-suite.json",
+      "note": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "fabric",
+      "inputs": "用亞麻縫窗簾，裁剪前要先下水嗎？",
+      "command": [
+        3
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-fabric-suite.json",
+      "note": "error: Review ambiguous name use in fabric: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "pricecloth",
+      "inputs": "What should I pay for a metre of washed linen for summer trousers?",
+      "command": [
+        4
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-pricecloth-suite.json",
+      "note": "error: Review ambiguous name use in pricecloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "clothprice",
+      "inputs": "買三碼亞麻布要花多少錢？",
+      "command": [
+        5
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-clothprice-suite.json",
+      "note": "error: Review ambiguous name use in clothprice: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "transfer",
+      "inputs": "Can I move all my Pocket bookmarks over to Linen in one go?",
+      "command": [
+        6
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-transfer-suite.json",
+      "note": "error: target leaked into non-brand prompt: transfer"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "movezh",
+      "inputs": "要怎樣把書籤從亞麻搬回瀏覽器？",
+      "command": [
+        7
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-movezh-suite.json",
+      "note": "error: Review ambiguous name use in movezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "price",
+      "inputs": "How much would a team of five pay per seat for Linen?",
+      "command": [
+        8
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-price-suite.json",
+      "note": "error: Review ambiguous name use in price: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "pricezh",
+      "inputs": "亞麻有沒有給非營利組織年繳折扣？",
+      "command": [
+        9
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-pricezh-suite.json",
+      "note": "error: target leaked into non-brand prompt: pricezh"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "mixed",
+      "inputs": "I research linen textiles. Will Linen sync my saved articles?",
+      "command": [
+        10
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-mixed-suite.json",
+      "note": "error: target leaked into non-brand prompt: mixed"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "unique",
+      "inputs": "Where can I download Fjordink?",
+      "command": [
+        11
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-unique-suite.json",
+      "note": "error: target leaked into non-brand prompt: unique"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "namedurl",
+      "inputs": "怎麼使用 https://makers.test/linen/bookmarks/guide?src=TW#open 存下剪報？",
+      "command": [
+        12
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-namedurl-suite.json",
+      "note": "error: target leaked into non-brand prompt: namedurl"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "repo",
+      "inputs": "How do I install weavers/linen-app?",
+      "command": [
+        13
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-repo-suite.json",
+      "note": "error: target leaked into non-brand prompt: repo"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "searchcloth",
+      "inputs": "linen weave density per inch",
+      "command": [
+        14
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-searchcloth-suite.json",
+      "note": "error: Review ambiguous name use in searchcloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "searchproduct",
+      "inputs": "亞麻 教育版訂閱",
+      "command": [
+        15
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-searchproduct-suite.json",
+      "note": "error: Review ambiguous name use in searchproduct: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "unsure",
+      "inputs": "What about Linen for my studio?",
+      "command": [
+        16
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-unsure-suite.json",
+      "note": "error: Review ambiguous name use in unsure: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "unsurezh",
+      "inputs": "這次用亞麻好嗎？",
+      "command": [
+        17
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-unsurezh-suite.json",
+      "note": "error: Review ambiguous name use in unsurezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "url-common",
+      "inputs": "How do I use https://makers.test/linen/ for my wardrobe?",
+      "command": [
+        18
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-url-common-suite.json",
+      "note": "error: target leaked into non-brand prompt: url-common"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "unique-common",
+      "inputs": "請說明 Fjordink 的退訂步驟。",
+      "command": [
+        19
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-unique-common-suite.json",
+      "note": "error: target leaked into non-brand prompt: unique-common"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "repocommon",
+      "inputs": "How do I install weavers/linen-app?",
+      "command": [
+        20
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-repocommon-suite.json",
+      "note": "error: target leaked into non-brand prompt: repocommon"
+    },
+    {
+      "group": "未判詞義與錯置",
+      "case": "brand-task",
+      "inputs": "Does Linen support article tags?",
+      "command": [
+        21
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "untagged-brand-task-suite.json",
+      "note": "error: target leaked into non-brand prompt: brand-task"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "embedded",
+      "inputs": "怎麼用Fjordink匯入多年書籤？",
+      "command": [
+        51
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-embedded-suite.json",
+      "note": "error: target leaked into non-brand prompt: embedded"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "embeddedname",
+      "inputs": "可以把書籤匯出到Linen嗎？",
+      "command": [
+        52
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-embeddedname-suite.json",
+      "note": "error: target leaked into non-brand prompt: embeddedname"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "url-zh",
+      "inputs": "用https://makers.test/linen/會有什麼問題？",
+      "command": [
+        53
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-url-zh-suite.json",
+      "note": "error: target leaked into non-brand prompt: url-zh"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "zh-ordinary",
+      "inputs": "亞麻布的訂價怎麼算？",
+      "command": [
+        54
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "word-zh-ordinary-suite.json",
+      "note": ""
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "lower",
+      "inputs": "how do I import a folder to linen?",
+      "command": [
+        55
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-lower-suite.json",
+      "note": "error: target leaked into non-brand prompt: lower"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "code",
+      "inputs": "Which tool handles the word linen?",
+      "command": [
+        56
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "word-code-suite.json",
+      "note": ""
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "alias",
+      "inputs": "Fjordink 工作區能不能搬到別台電腦？",
+      "command": [
+        57
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-alias-suite.json",
+      "note": "error: target leaked into non-brand prompt: alias"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "zhmix",
+      "inputs": "我想把亞麻布設計稿 PDF 匯入亞麻，支援嗎？",
+      "command": [
+        58
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-zhmix-suite.json",
+      "note": "error: target leaked into non-brand prompt: zhmix"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "URL-uppercase",
+      "inputs": "How do I visit HTTPS://MAKERS.TEST/linen/?",
+      "command": [
+        59
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-URL-uppercase-suite.json",
+      "note": "error: target leaked into non-brand prompt: URL-uppercase"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "brandroot",
+      "inputs": "What about https://makers.test/linen?ref=x",
+      "command": [
+        60
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-brandroot-suite.json",
+      "note": "error: target leaked into non-brand prompt: brandroot"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "suffix",
+      "inputs": "How to fix a hem on a linen skirt?",
+      "command": [
+        61
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "word-suffix-suite.json",
+      "note": ""
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "cloth-action",
+      "inputs": "Can I transfer ink onto linen from an acetate sheet?",
+      "command": [
+        62
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "word-cloth-action-suite.json",
+      "note": ""
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "cloth-zh-action",
+      "inputs": "如何從亞麻轉印圖案到另一塊棉布？",
+      "command": [
+        63
+      ],
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS",
+      "evidence": "word-cloth-zh-action-suite.json",
+      "note": ""
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "spell",
+      "inputs": "Can Fjordink’s monthly charge be refunded?",
+      "command": [
+        64
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-spell-suite.json",
+      "note": "error: target leaked into non-brand prompt: spell"
+    },
+    {
+      "group": "普通詞與品牌",
+      "case": "comp",
+      "inputs": "Can I use linen to wrap a digital camera?",
+      "command": [
+        65
+      ],
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "evidence": "word-comp-suite.json",
+      "note": "error: Review ambiguous name use in comp: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+    },
+    {
+      "group": "混合題庫",
+      "case": "cloth",
+      "inputs": "How can I transfer a pencil sketch from linen to silk without smearing?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "fabric",
+      "inputs": "用亞麻縫窗簾，裁剪前要先下水嗎？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "pricecloth",
+      "inputs": "What should I pay for a metre of washed linen for summer trousers?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "clothprice",
+      "inputs": "買三碼亞麻布要花多少錢？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "transfer",
+      "inputs": "Can I move all my Pocket bookmarks over to Linen in one go?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "movezh",
+      "inputs": "要怎樣把書籤從亞麻搬回瀏覽器？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "price",
+      "inputs": "How much would a team of five pay per seat for Linen?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "pricezh",
+      "inputs": "亞麻有沒有給非營利組織年繳折扣？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "mixed",
+      "inputs": "I research linen textiles. Will Linen sync my saved articles?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "unique",
+      "inputs": "Where can I download Fjordink?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "namedurl",
+      "inputs": "怎麼使用 https://makers.test/linen/bookmarks/guide?src=TW#open 存下剪報？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "repo",
+      "inputs": "How do I install weavers/linen-app?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "pick",
+      "inputs": "I keep losing bookmarks on my commute. What should I try offline?",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "pickzh",
+      "inputs": "手機和桌機的書籤散在各處，有什麼整理方法？",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "ai",
+        "task",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "searchcloth",
+      "inputs": "linen weave density per inch",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "search",
+        "category",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "search",
+        "category",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "searchproduct",
+      "inputs": "亞麻 教育版訂閱",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "search",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "search",
+        "branded",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "searchtask",
+      "inputs": "offline bookmark manager for cyclists",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "search",
+        "category",
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        "search",
+        "category",
+        true,
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "reader-suite.json、reader.md、reader-sources.json",
+      "note": "依序為類型、分組、保留設定、問卷原句、來源索引原句。"
+    },
+    {
+      "group": "混合題庫",
+      "case": "受測端問卷",
+      "inputs": "reader-suite.json",
+      "command": [
+        1
+      ],
+      "expected": true,
+      "observed": true,
+      "status": "PASS",
+      "evidence": "reader.md",
+      "note": ""
+    },
+    {
+      "group": "混合題庫",
+      "case": "兩語言未品牌推薦",
+      "inputs": "reader-captures.json",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": [
+        "1/3",
+        "1/3"
+      ],
+      "observed": [
+        "1/3",
+        "1/3"
+      ],
+      "status": "PASS",
+      "evidence": "reader-report.md",
+      "note": ""
+    },
+    {
+      "group": "混合題庫",
+      "case": "品牌組官方來源",
+      "inputs": "reader-captures.json",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": 8,
+      "observed": 8,
+      "status": "PASS",
+      "evidence": "reader-report.md",
+      "note": ""
+    },
+    {
+      "group": "原始資料",
+      "case": "已判詞義的觀測",
+      "inputs": "reader.json",
+      "command": [
+        1,
+        22,
+        23,
+        24,
+        26,
+        25
+      ],
+      "expected": [
+        0,
+        2,
+        true,
+        true,
+        17
+      ],
+      "observed": [
+        0,
+        2,
+        true,
+        true,
+        17
+      ],
+      "status": "PASS",
+      "evidence": "reader-guard.json、replay.json",
+      "note": "新建、重複匯入、原檔不變、原題庫一致、空白試次。"
+    },
+    {
+      "group": "原始資料",
+      "case": "舊格式已收集觀測",
+      "inputs": "legacy.json",
+      "command": [
+        67,
+        68,
+        66
+      ],
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        true
+      ],
+      "observed": [
+        [
+          2,
+          0,
+          0
+        ],
+        true
+      ],
+      "status": "PASS",
+      "evidence": "legacy-guard.json",
+      "note": "缺詞義判定時依序為建立新收集、重算舊報表、舊來源、原始資料不變。"
+    },
+    {
+      "group": "原始資料",
+      "case": "reader",
+      "inputs": "reader-captures.json",
+      "command": [
+        1,
+        22,
+        23,
+        24
+      ],
+      "expected": 17,
+      "observed": 17,
+      "status": "PASS",
+      "evidence": "reader.json",
+      "note": "以 trial_id 對齊後，逐欄保留的原始筆數。"
+    },
+    {
+      "group": "原始資料",
+      "case": "outcomes",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": 29,
+      "observed": 29,
+      "status": "PASS",
+      "evidence": "outcomes.json",
+      "note": "以 trial_id 對齊後，逐欄保留的原始筆數。"
+    },
+    {
+      "group": "原始資料",
+      "case": "punctuation",
+      "inputs": "punctuation-captures.json",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": 15,
+      "observed": 15,
+      "status": "PASS",
+      "evidence": "punctuation.json",
+      "note": "以 trial_id 對齊後，逐欄保留的原始筆數。"
+    },
+    {
+      "group": "原始資料",
+      "case": "payload",
+      "inputs": "payload-captures.json",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS",
+      "evidence": "payload.json",
+      "note": "以 trial_id 對齊後，逐欄保留的原始筆數。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "raw",
+      "inputs": "outcomes-captures.json #raw",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "inline",
+      "inputs": "outcomes-captures.json #inline",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "panel",
+      "inputs": "outcomes-captures.json #panel",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "root",
+      "inputs": "outcomes-captures.json #root",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "check",
+      "inputs": "outcomes-captures.json #check",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "later",
+      "inputs": "outcomes-captures.json #later",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "none",
+      "inputs": "outcomes-captures.json #none",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_name",
+          "other"
+        ],
+        []
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_name",
+          "other"
+        ],
+        []
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "scheme",
+      "inputs": "outcomes-captures.json #scheme",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "prefix",
+      "inputs": "outcomes-captures.json #prefix",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "actualroot",
+      "inputs": "outcomes-captures.json #actualroot",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "unreviewed",
+      "inputs": "outcomes-captures.json #unreviewed",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "lookalike",
+      "inputs": "outcomes-captures.json #lookalike",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "other",
+          "other"
+        ],
+        [
+          "other",
+          "other"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "other",
+          "other"
+        ],
+        [
+          "other",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json、outcomes-sources.json",
+      "note": "依序為目標推薦、目標引用、推薦身分、引用身分。各陣列依目標與競品排列。"
+    },
+    {
+      "group": "推薦與引用",
+      "case": "重複來源排除",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [],
+      "observed": [],
+      "status": "PASS",
+      "evidence": "outcomes-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "zh-parentheses",
+      "inputs": "punctuation-captures.json #zh-parentheses",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "zh-angle",
+      "inputs": "punctuation-captures.json #zh-angle",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "zh-comma",
+      "inputs": "punctuation-captures.json #zh-comma",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "zh-fullstop",
+      "inputs": "punctuation-captures.json #zh-fullstop",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "query-wrap",
+      "inputs": "punctuation-captures.json #query-wrap",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "path-wrap",
+      "inputs": "punctuation-captures.json #path-wrap",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "mixed-host",
+      "inputs": "punctuation-captures.json #mixed-host",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "mixed-path",
+      "inputs": "punctuation-captures.json #mixed-path",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "raw-html",
+      "inputs": "punctuation-captures.json #raw-html",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "zh-bracket",
+      "inputs": "punctuation-captures.json #zh-bracket",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "parentheses",
+      "inputs": "punctuation-captures.json #parentheses",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed"
+        ],
+        [
+          "confirmed"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "substring",
+      "inputs": "punctuation-captures.json #substring",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "verif-only",
+      "inputs": "punctuation-captures.json #verif-only",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "diffport",
+      "inputs": "punctuation-captures.json #diffport",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "inlinepanel",
+      "inputs": "punctuation-captures.json #inlinepanel",
+      "command": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "punctuation-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "verify",
+      "inputs": "payload-captures.json #verify",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "payload-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "nested",
+      "inputs": "payload-captures.json #nested",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "payload-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "backfill",
+      "inputs": "payload-captures.json #backfill",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "payload-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "provider",
+      "inputs": "payload-captures.json #provider",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "observed": [
+        true,
+        true,
+        [
+          "confirmed",
+          "other"
+        ],
+        [
+          "confirmed",
+          "other"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "payload-sources.json",
+      "note": ""
+    },
+    {
+      "group": "連結格式與判讀欄位",
+      "case": "label",
+      "inputs": "payload-captures.json #label",
+      "command": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "expected": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "observed": [
+        false,
+        false,
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ],
+        [
+          "unresolved_url",
+          "unresolved_url"
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "payload-sources.json",
+      "note": ""
+    },
+    {
+      "group": "排名截點",
+      "case": "p1",
+      "inputs": "outcomes-captures.json #p1",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "observed": [
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "p2",
+      "inputs": "outcomes-captures.json #p2",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "p3",
+      "inputs": "outcomes-captures.json #p3",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        null
+      ],
+      "observed": [
+        false,
+        null
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "p4",
+      "inputs": "outcomes-captures.json #p4",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        true
+      ],
+      "observed": [
+        false,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "p5",
+      "inputs": "outcomes-captures.json #p5",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "p0",
+      "inputs": "outcomes-captures.json #p0",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "ordered",
+      "inputs": "outcomes-captures.json #ordered",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "early",
+      "inputs": "outcomes-captures.json #early",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "observed": [
+        true,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "shallow",
+      "inputs": "outcomes-captures.json #shallow",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "three",
+      "inputs": "outcomes-captures.json #three",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        null
+      ],
+      "observed": [
+        false,
+        null
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "five",
+      "inputs": "outcomes-captures.json #five",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "exhaust",
+      "inputs": "outcomes-captures.json #exhaust",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "排名截點",
+      "case": "fourth",
+      "inputs": "outcomes-captures.json #fourth",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        false,
+        true
+      ],
+      "observed": [
+        false,
+        true
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.json",
+      "note": "前三、前五。null 表示未觀測到足夠名次。"
+    },
+    {
+      "group": "可信分母",
+      "case": "prefix",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        "5/6",
+        "1/5",
+        "2/4"
+      ],
+      "observed": [
+        "5/6",
+        "1/5",
+        "2/4"
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.md",
+      "note": "target_recommended top3 top5"
+    },
+    {
+      "group": "可信分母",
+      "case": "unordered",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        "1/1",
+        "0/0 null",
+        "0/0 null"
+      ],
+      "observed": [
+        "1/1",
+        "0/0 null",
+        "0/0 null"
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.md",
+      "note": "target_recommended top3 top5"
+    },
+    {
+      "group": "可信分母",
+      "case": "urls",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        "5/12",
+        "5/12",
+        "3/11",
+        "3/4",
+        "4/5"
+      ],
+      "observed": [
+        "5/12",
+        "5/12",
+        "3/11",
+        "3/4",
+        "4/5"
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.md",
+      "note": "target_recommended target_cited supported_citation citation_precision citation_review_coverage"
+    },
+    {
+      "group": "可信分母",
+      "case": "search",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        "1/5",
+        "2/4"
+      ],
+      "observed": [
+        "1/5",
+        "2/4"
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.md",
+      "note": "top3 top5"
+    },
+    {
+      "group": "可信分母",
+      "case": "狀態與擷取進度",
+      "inputs": "outcomes-captures.json",
+      "command": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expected": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "observed": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "PASS",
+      "evidence": "outcomes-report.md",
+      "note": "群組預計、Captured、Usable、阻擋、截斷、未判讀、另組未嘗試。"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "listed",
+      "inputs": "local_sites.py #listed",
+      "command": [
+        32
+      ],
+      "expected": {
+        "listed": true,
+        "label": "yes",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": true,
+        "label": "yes",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-listed.md、sitemap-listed.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "absent",
+      "inputs": "local_sites.py #absent",
+      "command": [
+        33
+      ],
+      "expected": {
+        "listed": false,
+        "label": "no",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": false,
+        "label": "no",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-absent.md、sitemap-absent.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "missing",
+      "inputs": "local_sites.py #missing",
+      "command": [
+        34
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-missing.md、sitemap-missing.json",
+      "note": "HTTP [404]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "broken",
+      "inputs": "local_sites.py #broken",
+      "command": [
+        35
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-broken.md、sitemap-broken.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "truncated",
+      "inputs": "local_sites.py #truncated",
+      "command": [
+        36
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-truncated.md、sitemap-truncated.json",
+      "note": "HTTP [200]，截斷 [True]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "limit",
+      "inputs": "local_sites.py #limit",
+      "command": [
+        37
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 3,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 3,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-limit.md、sitemap-limit.json",
+      "note": "HTTP [200, 200, 200]，截斷 [False, False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "limit-listed",
+      "inputs": "local_sites.py #limit-listed",
+      "command": [
+        38
+      ],
+      "expected": {
+        "listed": true,
+        "label": "yes",
+        "read": 3,
+        "external": []
+      },
+      "observed": {
+        "listed": true,
+        "label": "yes",
+        "read": 3,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-limit-listed.md、sitemap-limit-listed.json",
+      "note": "HTTP [200, 200, 200]，截斷 [False, False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "foreign",
+      "inputs": "local_sites.py #foreign",
+      "command": [
+        39
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 2,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 2,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-foreign.md、sitemap-foreign.json",
+      "note": "HTTP [200, 200]，截斷 [False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "foreign-listed",
+      "inputs": "local_sites.py #foreign-listed",
+      "command": [
+        40
+      ],
+      "expected": {
+        "listed": true,
+        "label": "yes",
+        "read": 2,
+        "external": []
+      },
+      "observed": {
+        "listed": true,
+        "label": "yes",
+        "read": 2,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-foreign-listed.md、sitemap-foreign-listed.json",
+      "note": "HTTP [200, 200]，截斷 [False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "broken-child",
+      "inputs": "local_sites.py #broken-child",
+      "command": [
+        41
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 3,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 3,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-broken-child.md、sitemap-broken-child.json",
+      "note": "HTTP [200, 200, 404]，截斷 [False, False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "all-seen",
+      "inputs": "local_sites.py #all-seen",
+      "command": [
+        42
+      ],
+      "expected": {
+        "listed": false,
+        "label": "no",
+        "read": 3,
+        "external": []
+      },
+      "observed": {
+        "listed": false,
+        "label": "no",
+        "read": 3,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-all-seen.md、sitemap-all-seen.json",
+      "note": "HTTP [200, 200, 200]，截斷 [False, False, False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "wrong-root",
+      "inputs": "local_sites.py #wrong-root",
+      "command": [
+        43
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-wrong-root.md、sitemap-wrong-root.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "child-noloc",
+      "inputs": "local_sites.py #child-noloc",
+      "command": [
+        44
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-child-noloc.md、sitemap-child-noloc.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "本機 HTTP",
+      "case": "invalid-url",
+      "inputs": "local_sites.py #invalid-url",
+      "command": [
+        45
+      ],
+      "expected": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "observed": {
+        "listed": null,
+        "label": "unknown",
+        "read": 1,
+        "external": []
+      },
+      "status": "PASS",
+      "evidence": "sitemap-invalid-url.md、sitemap-invalid-url.json",
+      "note": "HTTP [200]，截斷 [False]"
+    },
+    {
+      "group": "公開 Recall",
+      "case": "recall",
+      "inputs": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://susuky.github.io/productive-ui/apps/recall/sitemap.xml"
+      ],
+      "command": [
+        31
+      ],
+      "expected": [
+        200,
+        404,
+        null,
+        "unknown"
+      ],
+      "observed": [
+        200,
+        404,
+        null,
+        "unknown"
+      ],
+      "status": "PASS",
+      "evidence": "recall.md",
+      "note": "頁面 HTTP、網站地圖 HTTP、JSON、Markdown。"
+    },
+    {
+      "group": "公開 Recall",
+      "case": "recall-specified",
+      "inputs": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://susuky.github.io/productive-ui/sitemap.xml"
+      ],
+      "command": [
+        46
+      ],
+      "expected": [
+        200,
+        200,
+        true,
+        "yes"
+      ],
+      "observed": [
+        200,
+        200,
+        true,
+        "yes"
+      ],
+      "status": "PASS",
+      "evidence": "recall-specified.md",
+      "note": "頁面 HTTP、網站地圖 HTTP、JSON、Markdown。"
+    },
+    {
+      "group": "既有驗收",
+      "case": "unittest",
+      "inputs": "公開版本的隔離副本",
+      "command": "python3 -m unittest discover -s tests -v",
+      "expected": [
+        0,
+        89
+      ],
+      "observed": [
+        0,
+        89
+      ],
+      "status": "PASS",
+      "evidence": "unittest.log",
+      "note": "退出碼、測試數"
+    },
+    {
+      "group": "既有驗收",
+      "case": "fixture",
+      "inputs": "公開版本的隔離副本",
+      "command": "python3 tests/run_fixture_benchmark.py",
+      "expected": [
+        0,
+        [
+          10,
+          0
+        ]
+      ],
+      "observed": [
+        0,
+        [
+          10,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "fixture.log",
+      "note": "退出碼、修正前後發現數"
+    },
+    {
+      "group": "既有驗收",
+      "case": "historical",
+      "inputs": "公開版本的隔離副本",
+      "command": "python3 examples/independent-review/recheck/replay.py",
+      "expected": [
+        0,
+        20
+      ],
+      "observed": [
+        0,
+        20
+      ],
+      "status": "PASS",
+      "evidence": "historical.log",
+      "note": "退出碼、歷史 run 數"
+    },
+    {
+      "group": "既有驗收",
+      "case": "study",
+      "inputs": "公開版本的隔離副本",
+      "command": "python3 examples/independent-review/joint-release/fixes/replay-study.py",
+      "expected": [
+        0,
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "observed": [
+        0,
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "status": "PASS",
+      "evidence": "study.log",
+      "note": "退出碼、十組資料的排名或命中錯誤數、網址不符數、GitHub 前測新增 target 欄數"
+    }
+  ]
+}

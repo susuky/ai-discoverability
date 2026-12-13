@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "control-branded",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Fjordink",
+        "aliases": [
+          "墨潮"
+        ],
+        "urls": [
+          "https://links.example/",
+          "https://catalog.example/saver/",
+          "https://github.com/workshop/saver"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 1
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top5": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "target_cited": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "repozh-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": null,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": null,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 1
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 1
+          },
+          "context_group": "raw-repo",
+          "context_class": "brand_prompt",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": [],
+          "official_destination": true
+        }
+      ]
+    }
+  ]
+}

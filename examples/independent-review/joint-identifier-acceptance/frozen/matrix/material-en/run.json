@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "run_id": "cedar-board",
+  "created_at": "2026-12-13T04:01:50+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "cedar-board-qa",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    },
+    "cases": [
+      {
+        "id": "material-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I use cedar for outdoor benches without staining it?",
+        "ambiguous_name_usage": "common"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "offline",
+    "surface": "synthetic-fixtures",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "material-en-r1",
+      "case_id": "material-en",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

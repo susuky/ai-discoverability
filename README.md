@@ -86,7 +86,7 @@ python3 "$SKILL_DIR/scripts/evaluate.py" sources \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-Use the run created above. Add another saved run after it to compare search results and AI answers together. [See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A confirmed recommendation needs an official URL in the original answer, inline links or source panels. Name-only and unobserved URLs stay unresolved in the assessed sample. A known first place in a partially ranked answer counts at both cutoffs. Keep review articles in the citations list.
+Use the run created above. Add another saved run after it to compare search results and AI answers together. [See the source analysis](examples/productive-ui/discovery/SOURCES.md). The index preserves ties and partially ranked answers. A confirmed recommendation needs an official URL in the original answer, inline links or source panels. Entries matching the target name without a URL, and all URLs absent from the captured answer, stay unresolved. Other names without URLs remain listed without a confirmed project destination. A known first place in a partially ranked answer counts at both cutoffs. Keep review articles in the citations list.
 
 ## Audit the public site
 
@@ -109,7 +109,7 @@ The [four-product strategy study](examples/strategies/README.md) follows real se
 
 The [post-publication observations](examples/strategies/after/README.md) preserve the fixed four-product search and Gemini results, separate launch baselines, GitHub repository ranks and 13 independent-agent answers. The original targets received 0/20 search hits and 0/9 Gemini recommendations. Public product journeys, source judgments and actual exported files remain available alongside those observations.
 
-The [release review](examples/independent-review/joint-release/review.md) and [unfamiliar wording recheck](examples/independent-review/joint-final-recheck/review.md) retain the original failures. [Current fixes and replay](examples/independent-review/joint-final-recheck/fixes/README.md) cover source provenance, sitemap coverage and frozen common-word intent; 89 tests pass.
+The [release review](examples/independent-review/joint-release/review.md) and [unfamiliar wording recheck](examples/independent-review/joint-final-recheck/review.md) retain the original failures. [Current fixes and replay](examples/independent-review/joint-final-recheck/fixes/README.md) cover source provenance, sitemap coverage and frozen common-word intent. [Identifier boundary fixes](examples/independent-review/joint-identifier-acceptance/fixes/README.md) replay the independent domain, path and Chinese repository cases; 90 tests pass.
 
 Three fresh reviewers also supplied unseen English and Traditional Chinese citation cases. [Replay the original failures, repaired outputs and independent HTTP checks](examples/independent-review/urls-and-evidence/).
 

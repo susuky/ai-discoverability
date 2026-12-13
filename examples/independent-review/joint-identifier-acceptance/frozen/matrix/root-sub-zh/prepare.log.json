@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/root-sub-zh/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/matrix/root-sub-zh/run.json --prompts frozen/matrix/root-sub-zh/prompts.md",
+  "stdout": "",
+  "stderr": "error: target leaked into non-brand prompt: root-sub-zh\n",
+  "code": 2
+}

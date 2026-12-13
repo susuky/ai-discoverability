@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py sources frozen/flow/run.json --output frozen/flow/sources.json --markdown frozen/flow/sources.md",
+  "stdout": "",
+  "stderr": "",
+  "code": 0
+}

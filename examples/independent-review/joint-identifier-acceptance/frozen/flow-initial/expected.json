@@ -1,0 +1,516 @@
+{
+  "raw": {
+    "r": [
+      "target",
+      "other"
+    ],
+    "c": [
+      "target",
+      "other"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "inline": {
+    "r": [
+      "target",
+      "other"
+    ],
+    "c": [
+      "target",
+      "other"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": null,
+    "top5": null,
+    "ineligible": null,
+    "branded": false
+  },
+  "panel": {
+    "r": [
+      "target",
+      "other"
+    ],
+    "c": [
+      "target",
+      "other"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "root-only": {
+    "r": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "c": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "checked-only": {
+    "r": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "c": [
+      "unresolved_url",
+      "unresolved_url",
+      "other"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "name-only": {
+    "r": [
+      "unresolved_name",
+      "unresolved_name"
+    ],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "wrong-host": {
+    "r": [
+      "other",
+      "other"
+    ],
+    "c": [
+      "other",
+      "other"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "zh-root": {
+    "r": [
+      "target"
+    ],
+    "c": [
+      "target"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "zh-guide": {
+    "r": [
+      "target",
+      "other"
+    ],
+    "c": [
+      "target",
+      "other"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "zh-inline": {
+    "r": [
+      "target"
+    ],
+    "c": [
+      "target"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "en-common": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "zh-brand": {
+    "r": [
+      "target"
+    ],
+    "c": [
+      "target"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": true
+  },
+  "en-brand": {
+    "r": [
+      "target"
+    ],
+    "c": [
+      "target"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": true
+  },
+  "added-later": {
+    "r": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "c": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "other-path": {
+    "r": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "c": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "child-only": {
+    "r": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "c": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "pending": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": "incomplete",
+    "branded": false
+  },
+  "unjudged": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": "unassessed",
+    "branded": false
+  },
+  "blocked": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": "blocked",
+    "branded": false
+  },
+  "missing": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": "unobserved",
+    "branded": false
+  },
+  "unknown": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": null,
+    "top5": null,
+    "ineligible": null,
+    "branded": false
+  },
+  "supplied": {
+    "r": [
+      "target"
+    ],
+    "c": [
+      "target"
+    ],
+    "hit": true,
+    "cited": true,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "personalized": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "zero": {
+    "r": [],
+    "c": [],
+    "hit": false,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": "incomplete",
+    "branded": false
+  },
+  "rank-a": {
+    "r": [
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-b": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": null,
+    "top5": null,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-c": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": null,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-d": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-e": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-f": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-g": {
+    "r": [
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-h": {
+    "r": [
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": true,
+    "top5": true,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-j": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": null,
+    "ineligible": null,
+    "branded": false
+  },
+  "rank-k": {
+    "r": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other"
+    ],
+    "c": [],
+    "hit": true,
+    "cited": false,
+    "top3": false,
+    "top5": false,
+    "ineligible": null,
+    "branded": false
+  }
+}

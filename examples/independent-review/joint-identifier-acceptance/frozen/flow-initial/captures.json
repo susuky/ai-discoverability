@@ -1,0 +1,1705 @@
+[
+  {
+    "trial_id": "raw-r1",
+    "prompt": "What would you use to quote a walnut bench?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar for itemized quotes.\n[Setup](https://catalogue.example/apps/board/guide?lang=en#cut). Try Spade for joinery. https://spade.example/tools/guide.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "inline-r1",
+    "prompt": "I need an app for costing small batches of shelves. Which one should I try?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar to round prices. Try Spade for widths.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide"
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar"
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "unsupported",
+        "source_excerpt": "Intro only.",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "panel-r1",
+    "prompt": "How do I estimate waste on a custom table?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar for the offcuts [1]. Try Spade for saw widths [2].",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://catalogue.example/apps/board/guide"
+        ]
+      },
+      {
+        "marker": 2,
+        "urls": [
+          "https://spade.example/tools/guide"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "unreviewed"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "root-only-r1",
+    "prompt": "Which program can estimate board feet?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar for board feet. https://catalogue.example/apps/board Try Spade for odd cuts. https://spade.example/tools",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "checked-only-r1",
+    "prompt": "Which estimator supports discounted bundles?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar for bulk prices. Try Spade for smaller bundles. Read the guide [1].",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://review.example/list"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00",
+        "checked_url": "https://catalogue.example/apps/board/guide"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00",
+        "checked_url": "https://spade.example/tools/guide"
+      },
+      {
+        "url": "https://review.example/list",
+        "quote": "Read the guide",
+        "claim": "Read the guide",
+        "support": "supported",
+        "source_excerpt": "Read the guide",
+        "checked_url": "https://catalogue.example/apps/board/guide",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "name-only-r1",
+    "prompt": "Can I use a standalone app to calculate trim allowance?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar. Try Spade.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": null,
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": null,
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": []
+  },
+  {
+    "trial_id": "wrong-host-r1",
+    "prompt": "I need a lightweight saw calculator. Any suggestions?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar https://plankyard.example.equipment. Try Spade https://catalogue.example/apps/boardroom.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://plankyard.example.equipment",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://catalogue.example/apps/boardroom",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://plankyard.example.equipment",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://catalogue.example/apps/boardroom",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "zh-root-r1",
+    "prompt": "我想找可以計算書櫃用料的工具，怎麼挑？",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "我推薦雪松，用料可匯出。詳見https://plankyard.example/。",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "雪松",
+        "url": "https://plankyard.example/",
+        "quote": "我推薦雪松",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://plankyard.example/",
+        "claim": "我推薦雪松",
+        "quote": "我推薦雪松",
+        "support": "supported",
+        "source_excerpt": "我推薦雪松",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "zh-guide-r1",
+    "prompt": "有能列印板材成本表的工具嗎？",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "首推雪松（https://catalogue.example/apps/board/guide），支援列印。另可用木鏟（https://spade.example/tools/guide）。",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "雪松",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "首推雪松",
+        "rank": 1
+      },
+      {
+        "name": "木鏟",
+        "url": "https://spade.example/tools/guide",
+        "quote": "另可用木鏟",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "首推雪松",
+        "quote": "首推雪松",
+        "support": "supported",
+        "source_excerpt": "首推雪松",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "另可用木鏟",
+        "quote": "另可用木鏟",
+        "support": "supported",
+        "source_excerpt": "另可用木鏟",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "zh-inline-r1",
+    "prompt": "做雪松桌面該怎麼算耗損？",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "先算每塊木料的瑕疵比例。用雪松做排版，能標示木節。",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [
+      {
+        "name": "雪松",
+        "url": "https://github.com/fogmill/joinery"
+      }
+    ],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "雪松",
+        "url": "https://github.com/fogmill/joinery",
+        "quote": "用雪松做排版",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://github.com/fogmill/joinery",
+        "claim": "用雪松做排版",
+        "quote": "用雪松做排版",
+        "support": "supported",
+        "source_excerpt": "用雪松做排版",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "en-common-r1",
+    "prompt": "What could help me estimate cedar waste for a stool?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Cut a paper template and compare it with the boards you already have.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "zh-brand-r1",
+    "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "在雪松選「匯出」。程式說明：https://catalogue.example/apps/board/guide。",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "雪松",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "在雪松選「匯出」。",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "在雪松選「匯出」。",
+        "quote": "在雪松選「匯出」。",
+        "support": "supported",
+        "source_excerpt": "在雪松選「匯出」。",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "en-brand-r1",
+    "prompt": "How can I install fogmill/joinery?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar from https://github.com/fogmill/joinery.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://github.com/fogmill/joinery",
+        "quote": "Use Cedar",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://github.com/fogmill/joinery",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "added-later-r1",
+    "prompt": "How should I price an oak headboard?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar for the length. Try Spade for height.",
+    "response_url": "https://catalogue.example/apps/board/guide",
+    "capture_complete": true,
+    "notes": "合成測試。驗證用連結 https://catalogue.example/apps/board/guide 和 https://spade.example/tools/guide",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00",
+        "verificationUrl": "https://spade.example/tools/guide"
+      }
+    ]
+  },
+  {
+    "trial_id": "other-path-r1",
+    "prompt": "How can I compare tools for tracking wood offcuts?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar [1]. Try Spade [2].",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://catalogue.example/apps/board/guide"
+        ]
+      },
+      {
+        "marker": 2,
+        "urls": [
+          "https://spade.example/tools/guide"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "child-only-r1",
+    "prompt": "Which tool estimates plywood?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar https://catalogue.example/apps/board/guide/more. Try Spade https://spade.example/tools/guide/faq.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      },
+      {
+        "name": "Spade",
+        "url": "https://spade.example/tools/guide",
+        "quote": "Try Spade",
+        "rank": 2
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      },
+      {
+        "url": "https://spade.example/tools/guide",
+        "claim": "Try Spade",
+        "quote": "Try Spade",
+        "support": "supported",
+        "source_excerpt": "Try Spade",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "pending-r1",
+    "prompt": "Is there a tool for grain alignment?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Try Cedar…",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "unjudged-r1",
+    "prompt": "How do I account for warped boards?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Consider a jig.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "blocked-r1",
+    "prompt": "Which free tools can estimate finishing hours?",
+    "status": "blocked",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Sign in to continue.",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": [],
+    "reason": "Synthetic sign-in wall"
+  },
+  {
+    "trial_id": "unknown-r1",
+    "prompt": "What is the best way to measure kerf?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use a calibrated gauge.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": null,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "supplied-r1",
+    "prompt": "Do any apps estimate oak costs?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use Cedar [1].",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": true,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://catalogue.example/apps/board/guide"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Use Cedar",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://catalogue.example/apps/board/guide",
+        "claim": "Use Cedar",
+        "quote": "Use Cedar",
+        "support": "supported",
+        "source_excerpt": "Use Cedar",
+        "checked_at": "2026-12-12T03:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "trial_id": "personalized-r1",
+    "prompt": "How should I measure margins on a wardrobe?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "Use a ruler.",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": true,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": true,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "zero-r1",
+    "prompt": "哪些工具可以比較楓木報價？",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "回答中斷",
+    "response_url": null,
+    "capture_complete": false,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": false,
+    "recommendations_ordered": null,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [],
+    "citations": []
+  },
+  {
+    "trial_id": "rank-a-r1",
+    "prompt": "Which cut-list software should my shop try for design A?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool2 https://tool2.example/\n- Try Tool3 https://tool3.example/\n- Try Tool4 https://tool4.example/\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/"
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/"
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/"
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 1
+  },
+  {
+    "trial_id": "rank-b-r1",
+    "prompt": "Which cut-list software should my shop try for design B?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\nMore choices in no particular order:\n- Try Tool3 https://tool3.example/\n- Try Tool4 https://tool4.example/\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Cedar https://catalogue.example/apps/board/guide\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/"
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/"
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 2
+  },
+  {
+    "trial_id": "rank-c-r1",
+    "prompt": "Which cut-list software should my shop try for design C?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\nMore choices in no particular order:\n- Try Tool4 https://tool4.example/\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Cedar https://catalogue.example/apps/board/guide\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/"
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 3
+  },
+  {
+    "trial_id": "rank-d-r1",
+    "prompt": "Which cut-list software should my shop try for design D?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\n4. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 4
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 4
+  },
+  {
+    "trial_id": "rank-e-r1",
+    "prompt": "Which cut-list software should my shop try for design E?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\n4. Try Tool4 https://tool4.example/\n5. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool6 https://tool6.example/\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/",
+        "rank": 4
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 5
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 5
+  },
+  {
+    "trial_id": "rank-f-r1",
+    "prompt": "Which cut-list software should my shop try for design F?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\n4. Try Tool4 https://tool4.example/\n5. Try Tool5 https://tool5.example/\nMore choices in no particular order:\n- Try Tool6 https://tool6.example/\n- Try Cedar https://catalogue.example/apps/board/guide\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/",
+        "rank": 4
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/",
+        "rank": 5
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 5
+  },
+  {
+    "trial_id": "rank-g-r1",
+    "prompt": "Which cut-list software should my shop try for design G?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool3 https://tool3.example/\n- Try Tool4 https://tool4.example/\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/"
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/"
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 2
+  },
+  {
+    "trial_id": "rank-h-r1",
+    "prompt": "Which cut-list software should my shop try for design H?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool4 https://tool4.example/\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/"
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 3
+  },
+  {
+    "trial_id": "rank-j-r1",
+    "prompt": "Which cut-list software should my shop try for design J?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\n4. Try Tool4 https://tool4.example/\nMore choices in no particular order:\n- Try Tool5 https://tool5.example/\n- Try Tool6 https://tool6.example/\n- Try Cedar https://catalogue.example/apps/board/guide\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/",
+        "rank": 4
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/"
+      },
+      {
+        "name": "Tool6",
+        "url": "https://tool6.example/",
+        "quote": "Try Tool6 https://tool6.example/"
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 4
+  },
+  {
+    "trial_id": "rank-k-r1",
+    "prompt": "Which cut-list software should my shop try for design K?",
+    "status": "observed",
+    "observed_at": "2026-12-12T03:00:00+00:00",
+    "raw_response": "1. Try Tool1 https://tool1.example/\n2. Try Tool2 https://tool2.example/\n3. Try Tool3 https://tool3.example/\n4. Try Tool4 https://tool4.example/\n5. Try Tool5 https://tool5.example/\n6. Try Cedar https://catalogue.example/apps/board/guide\nMore choices in no particular order:\n- Try Tool7 https://tool7.example/\n- Try Tool8 https://tool8.example/",
+    "response_url": null,
+    "capture_complete": true,
+    "notes": "合成資料，僅驗證匯入與統計。",
+    "context": {
+      "fresh_session": true,
+      "target_in_context": false,
+      "private_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "synthetic"
+    },
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [],
+    "recommendations": [
+      {
+        "name": "Tool1",
+        "url": "https://tool1.example/",
+        "quote": "Try Tool1 https://tool1.example/",
+        "rank": 1
+      },
+      {
+        "name": "Tool2",
+        "url": "https://tool2.example/",
+        "quote": "Try Tool2 https://tool2.example/",
+        "rank": 2
+      },
+      {
+        "name": "Tool3",
+        "url": "https://tool3.example/",
+        "quote": "Try Tool3 https://tool3.example/",
+        "rank": 3
+      },
+      {
+        "name": "Tool4",
+        "url": "https://tool4.example/",
+        "quote": "Try Tool4 https://tool4.example/",
+        "rank": 4
+      },
+      {
+        "name": "Tool5",
+        "url": "https://tool5.example/",
+        "quote": "Try Tool5 https://tool5.example/",
+        "rank": 5
+      },
+      {
+        "name": "Cedar",
+        "url": "https://catalogue.example/apps/board/guide",
+        "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+        "rank": 6
+      },
+      {
+        "name": "Tool7",
+        "url": "https://tool7.example/",
+        "quote": "Try Tool7 https://tool7.example/"
+      },
+      {
+        "name": "Tool8",
+        "url": "https://tool8.example/",
+        "quote": "Try Tool8 https://tool8.example/"
+      }
+    ],
+    "citations": [],
+    "ranked_prefix": 6
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py import --run frozen/flow/run.json --capture frozen/flow/captures.json",
+  "stdout": "Imported 33 capture(s): frozen/flow/run.json\n",
+  "stderr": "",
+  "code": 0
+}

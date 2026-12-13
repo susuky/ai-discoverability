@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "legacy",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Linen",
+        "aliases": [
+          "亞麻",
+          "Fjordink"
+        ],
+        "urls": [
+          "https://makers.test/linen/",
+          "https://github.com/weavers/linen-app"
+        ],
+        "ambiguous_names": [
+          "Linen",
+          "亞麻"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "cloth-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "cloth",
+          "prompt": "How can I transfer a pencil sketch from linen to silk without smearing?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "fabric-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "fabric",
+          "prompt": "用亞麻縫窗簾，裁剪前要先下水嗎？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "pricecloth-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "pricecloth",
+          "prompt": "What should I pay for a metre of washed linen for summer trousers?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "clothprice-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "clothprice",
+          "prompt": "買三碼亞麻布要花多少錢？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "transfer-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "transfer",
+          "prompt": "Can I move all my Pocket bookmarks over to Linen in one go?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "movezh-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "movezh",
+          "prompt": "要怎樣把書籤從亞麻搬回瀏覽器？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "price-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "price",
+          "prompt": "How much would a team of five pay per seat for Linen?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "pricezh-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "pricezh",
+          "prompt": "亞麻有沒有給非營利組織年繳折扣？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "mixed-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "mixed",
+          "prompt": "I research linen textiles. Will Linen sync my saved articles?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "unique-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "unique",
+          "prompt": "Where can I download Fjordink?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "namedurl-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "namedurl",
+          "prompt": "怎麼使用 https://makers.test/linen/bookmarks/guide?src=TW#open 存下剪報？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "repo-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "repo",
+          "prompt": "How do I install weavers/linen-app?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "pick-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "pick",
+          "prompt": "I keep losing bookmarks on my commute. What should I try offline?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "pickzh-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "pickzh",
+          "prompt": "手機和桌機的書籤散在各處，有什麼整理方法？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "reader",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "searchcloth-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "searchcloth",
+          "prompt": "linen weave density per inch",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "other.test": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "host": "other.test",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "searchproduct-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "searchproduct",
+          "prompt": "亞麻 教育版訂閱",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "searchtask-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "searchtask",
+          "prompt": "offline bookmark manager for cyclists",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "other.test": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "host": "other.test",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Linen": [
+      {
+        "run_id": "legacy",
+        "trial_id": "transfer-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "movezh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "price-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pricezh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "mixed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "unique-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "namedurl-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "repo-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pick-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pickzh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://makers.test/linen/bookmarks/guide": [
+      {
+        "run_id": "legacy",
+        "trial_id": "transfer-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "transfer-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "movezh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "movezh-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "price-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "price-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pricezh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pricezh-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "mixed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "mixed-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "unique-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "unique-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "namedurl-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "namedurl-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "repo-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "repo-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pick-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pick-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pickzh-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "pickzh-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "searchproduct-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://other.test/pleat/faq": [
+      {
+        "run_id": "legacy",
+        "trial_id": "searchcloth-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "legacy",
+        "trial_id": "searchtask-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  }
+}

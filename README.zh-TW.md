@@ -86,7 +86,7 @@ python3 "$SKILL_DIR/scripts/evaluate.py" sources \
   --markdown .work/sources.md --output .work/sources.json
 ```
 
-沿用上面建立的執行紀錄；在它後面加上另一份已儲存紀錄，就能一起比對搜尋結果及 AI 回答。[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。推薦的官方網址需能從原始回答、行內連結或來源面板核對才計入命中。僅同名或僅在判讀時補上的網址會標為身分未明，完整回答保留在分母。若答案只排出前兩名，第一名已能計入前 3 和前 5。第三方評測文章歸入引用來源。
+沿用上面建立的執行紀錄；在它後面加上另一份已儲存紀錄，就能一起比對搜尋結果及 AI 回答。[看實際來源分析](examples/productive-ui/discovery/SOURCES.md)。索引保留並列和部分排名。推薦的官方網址需能從原始回答、行內連結或來源面板核對才計入命中。與目標同名而無網址、或網址未出現在原始回答中的項目，標為身分未明；其他名字的無網址項目仍保留原名，未確認其產品入口。完整回答保留在分母。若答案只排出前兩名，第一名已能計入前 3 和前 5。第三方評測文章歸入引用來源。
 
 ## 檢查公開網站
 
@@ -109,7 +109,7 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 
 [公開改版後觀察](examples/strategies/after/README.md)保存原四產品固定後測、新工具獨立上市基準、GitHub 儲存庫名次及 13 份獨立代理回答。原四產品搜尋命中 0／20、Gemini 推薦 0／9；實際公開操作、逐項來源判讀與匯出檔案一併保留。
 
-[發布審查](examples/independent-review/joint-release/review.md)與[陌生句型複驗](examples/independent-review/joint-final-recheck/review.md)保留原始失敗。[目前修正與重播](examples/independent-review/joint-final-recheck/fixes/README.md)涵蓋來源、網站地圖與收題前詞義判定，89 個測試通過。
+[發布審查](examples/independent-review/joint-release/review.md)與[陌生句型複驗](examples/independent-review/joint-final-recheck/review.md)保留原始失敗。[目前修正與重播](examples/independent-review/joint-final-recheck/fixes/README.md)涵蓋來源、網站地圖與收題前詞義判定。[產品識別邊界修正](examples/independent-review/joint-identifier-acceptance/fixes/README.md)重播獨立提出的網域、路徑及中文 Repository 案例，90 個測試通過。
 
 三位新審查代理另外提供了作者未見過的英文、繁中引用與 HTTP 案例。[重播原始失敗、修正結果及獨立證據檢查](examples/independent-review/urls-and-evidence/)。
 

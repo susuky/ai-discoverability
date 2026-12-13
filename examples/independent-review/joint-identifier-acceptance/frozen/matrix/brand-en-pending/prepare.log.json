@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/brand-en-pending/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/matrix/brand-en-pending/run.json --prompts frozen/matrix/brand-en-pending/prompts.md",
+  "stdout": "",
+  "stderr": "error: Review ambiguous name use in brand-en-pending: Cedar. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator.\n",
+  "code": 2
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "suite_id": "cedar-board-qa",
+  "target": {
+    "name": "Cedar",
+    "aliases": [
+      "雪松"
+    ],
+    "ambiguous_names": [
+      "Cedar",
+      "雪松"
+    ],
+    "urls": [
+      "https://plankyard.example/",
+      "https://catalogue.example/apps/board/",
+      "https://github.com/fogmill/joinery",
+      "https://gitlab.com/fogmill/handoff"
+    ]
+  },
+  "cases": [
+    {
+      "id": "url-common-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請用plankyard.example估雪松價格。",
+      "ambiguous_name_usage": "common"
+    }
+  ]
+}

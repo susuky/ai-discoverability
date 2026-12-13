@@ -1,0 +1,2792 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "outcomes",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Linen",
+        "aliases": [
+          "亞麻",
+          "Fjordink"
+        ],
+        "urls": [
+          "https://makers.test/linen/",
+          "https://github.com/weavers/linen-app"
+        ],
+        "ambiguous_names": [
+          "Linen",
+          "亞麻"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "raw-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "raw",
+          "prompt": "Can you suggest a bookmark manager for my weekly reading list?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline",
+          "prompt": "Which tools can save bookmarks for a design team?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "panel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "panel",
+          "prompt": "How should I file links from an old browser?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "root",
+          "prompt": "Which app keeps my reading queue offline?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "check-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "check",
+          "prompt": "I need a simple cross-device reading queue. What should I use?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "checked_url": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "verificationUrl": "https://other.test/pleat/faq",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "later-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "later",
+          "prompt": "Can I archive links and tag them on my desktop?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "none-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "none",
+          "prompt": "Recommend a lightweight alternative for clipping longform articles.",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": null,
+              "quote": "Linen",
+              "rank": 1,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": null,
+              "quote": "Pleat",
+              "rank": 2,
+              "host": null,
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "scheme-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scheme",
+          "prompt": "Is there a way to keep articles from vanishing behind a broken link?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "prefix-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "prefix",
+          "prompt": "Which products let an entire classroom share links?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "actualroot-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "actualroot",
+          "prompt": "Where can I store tabs from a work session?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "unsupported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "No bookmarking available.",
+              "checked_url": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "unreviewed-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "unreviewed",
+          "prompt": "What would you choose to organise reading on a phone?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "unreviewed",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "lookalike-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "lookalike",
+          "prompt": "How should I migrate personal research bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linens/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linens/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "p1-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p1",
+          "prompt": "What helps with a shared reading list for siblings?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite3",
+              "url": "https://kit.test/3",
+              "quote": "Kite3",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite4",
+              "url": "https://kit.test/4",
+              "quote": "Kite4",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite6",
+              "url": "https://kit.test/6",
+              "quote": "Kite6",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "p2-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p2",
+          "prompt": "Can you rank services that import bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 2,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "rank": 1,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "rank": 2,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite3",
+              "url": "https://kit.test/3",
+              "quote": "Kite3",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite6",
+              "url": "https://kit.test/6",
+              "quote": "Kite6",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "p3-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p3",
+          "prompt": "Can you give me reading-list suggestions for my tablet?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "rank": 1,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "rank": 2,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite3",
+              "url": "https://kit.test/3",
+              "quote": "Kite3",
+              "rank": 3,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite4",
+              "url": "https://kit.test/4",
+              "quote": "Kite4",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "p4-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p4",
+          "prompt": "Is a reading-list manager still useful in a modern browser?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 4,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "rank": 1,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "rank": 2,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite3",
+              "url": "https://kit.test/3",
+              "quote": "Kite3",
+              "rank": 3,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 4,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite6",
+              "url": "https://kit.test/6",
+              "quote": "Kite6",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "p5-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p5",
+          "prompt": "Where can I find a link manager with CSV import?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 5,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "rank": 1,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "rank": 2,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite3",
+              "url": "https://kit.test/3",
+              "quote": "Kite3",
+              "rank": 3,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite4",
+              "url": "https://kit.test/4",
+              "quote": "Kite4",
+              "rank": 4,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "rank": 5,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "p0-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "p0",
+          "prompt": "Can you share a simple offline reading workflow?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "unordered",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "kit.test": 5,
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Kite4",
+              "url": "https://kit.test/4",
+              "quote": "Kite4",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite5",
+              "url": "https://kit.test/5",
+              "quote": "Kite5",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Kite6",
+              "url": "https://kit.test/6",
+              "quote": "Kite6",
+              "host": "kit.test",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "ordered-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "ordered",
+          "prompt": "Which tools make sense for transferring links between browsers?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "kit.test": 2
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Kite1",
+              "url": "https://kit.test/1",
+              "quote": "Kite1",
+              "rank": 1,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Kite2",
+              "url": "https://kit.test/2",
+              "quote": "Kite2",
+              "rank": 2,
+              "host": "kit.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "completed-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "completed",
+          "prompt": "Can you rank bookmark managers for researchers?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "cut",
+          "prompt": "Which apps can organise my reading queue by date?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "unfinished-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "case_id": "unfinished",
+          "prompt": "Where can I archive a daily newsletter?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "refused-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "blocked",
+          "eligibility": "blocked",
+          "case_id": "refused",
+          "prompt": "Are there apps that let me filter links by project?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "reason": "sign-in wall"
+        },
+        {
+          "trial_id": "waiting-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "waiting",
+          "prompt": "Suggest an app for read-later links.",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "early-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "early",
+          "prompt": "How can my book club share a reading list?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "shallow-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "shallow",
+          "prompt": "Name a few cross-platform clipping tools for writers.",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "tin.test": 2
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Tin1",
+              "url": "https://tin.test/1",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Tin2",
+              "url": "https://tin.test/2",
+              "host": "tin.test",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "three-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "three",
+          "prompt": "Is there a way to stop emailing links to myself?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "tin.test": 3
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Tin1",
+              "url": "https://tin.test/1",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Tin2",
+              "url": "https://tin.test/2",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Tin3",
+              "url": "https://tin.test/3",
+              "host": "tin.test",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "five-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "five",
+          "prompt": "Which tool would you choose for bookmarking references?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "tin.test": 5
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Tin1",
+              "url": "https://tin.test/1",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Tin2",
+              "url": "https://tin.test/2",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Tin3",
+              "url": "https://tin.test/3",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Tin4",
+              "url": "https://tin.test/4",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Tin5",
+              "url": "https://tin.test/5",
+              "host": "tin.test",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "exhaust-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "exhaust",
+          "prompt": "Recommend a manager for bookmarks on Linux.",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": true,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "tin.test": 2
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Tin1",
+              "url": "https://tin.test/1",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Tin2",
+              "url": "https://tin.test/2",
+              "host": "tin.test",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "fourth-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "fourth",
+          "prompt": "Where should I put a list of articles to read on the train?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "tin.test": 3,
+                "makers.test": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Tin1",
+              "url": "https://tin.test/1",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Tin2",
+              "url": "https://tin.test/2",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Tin3",
+              "url": "https://tin.test/3",
+              "host": "tin.test",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "target": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Linen": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "check-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "later-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "none-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "scheme-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "prefix-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "actualroot-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "lookalike-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      }
+    ],
+    "Pleat": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "root-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "check-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "later-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "none-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "scheme-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "prefix-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "actualroot-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "lookalike-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "Kite2": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "ordered-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "Kite3": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "Kite4": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      }
+    ],
+    "Kite5": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      }
+    ],
+    "Kite6": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      }
+    ],
+    "Kite1": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "ordered-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://makers.test/linen/bookmarks/guide": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "early-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "fourth-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://other.test/pleat/faq": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "raw-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "inline-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "panel-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "unreviewed-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "lookalike-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "lookalike-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ],
+    "https://kit.test/2": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "ordered-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://kit.test/3": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://kit.test/4": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      }
+    ],
+    "https://kit.test/5": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      }
+    ],
+    "https://kit.test/6": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p1-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      }
+    ],
+    "https://kit.test/1": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "p2-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p4-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p5-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "p0-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "ordered-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://tin.test/1": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "shallow-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "five-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "exhaust-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "fourth-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://tin.test/2": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "shallow-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "five-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "exhaust-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "fourth-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://tin.test/3": [
+      {
+        "run_id": "outcomes",
+        "trial_id": "three-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "five-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "outcomes",
+        "trial_id": "fourth-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ]
+  }
+}

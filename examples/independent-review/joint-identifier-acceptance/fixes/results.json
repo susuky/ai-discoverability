@@ -1,0 +1,488 @@
+{
+  "observedAt": "2026-12-13T04:15:27.607722+00:00",
+  "commands": [
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-no-slash-suite.json",
+        "--run-id",
+        "root-no-slash",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-no-slash-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: root-no-slash\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-slash-suite.json",
+        "--run-id",
+        "root-slash",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-slash-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: root-slash\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-desc-suite.json",
+        "--run-id",
+        "root-desc",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-desc-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: root-desc\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-query-suite.json",
+        "--run-id",
+        "root-query",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-query-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: root-query\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-zh-suite.json",
+        "--run-id",
+        "root-zh",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/root-zh-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: root-zh\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/sibling-suite.json",
+        "--run-id",
+        "sibling",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/sibling-run.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/sibling-run.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/path-suite.json",
+        "--run-id",
+        "path",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/path-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: path\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/pathchild-suite.json",
+        "--run-id",
+        "pathchild",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/pathchild-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: pathchild\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/pathnear-suite.json",
+        "--run-id",
+        "pathnear",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/pathnear-run.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/pathnear-run.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/repozh-suite.json",
+        "--run-id",
+        "repozh",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/repozh-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: repozh\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/repoen-suite.json",
+        "--run-id",
+        "repoen",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/repoen-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: repoen\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/name-zh-suite.json",
+        "--run-id",
+        "name-zh",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/name-zh-run.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: name-zh\n"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/alias-sub-suite.json",
+        "--run-id",
+        "alias-sub",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/alias-sub-run.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/alias-sub-run.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-suite.json",
+        "--run-id",
+        "repo-branded",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-run.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-run.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-run.json",
+        "--capture",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-public-acceptance/domain-repozh-captures.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Imported 1 capture(s): /home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-run.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-run.json",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-report.json",
+        "--markdown",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/branded-report.md"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "# Discovery observations\n\nEach run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.\nCaptured counts include incomplete answers; usable counts require complete captures and assessments.\nRecommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recommendation order. Context classes come from session settings; collection labels stay separate.\nCitation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.\n\n## repo-branded · Fjordink\n\nsynthetic · not exposed · fixture · unknown · unknown · unknown\n\nBranded answers with an official destination 1/1 (100.0%).\n\n### Search, branded and strict cold-session observations\n\nStrict cold-session recommendations: presence — (0 valid); top 3 — (0 valid); top 5 — (0 valid).\n\n| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |\n| --- | ---: | ---: | ---: | ---: | --- | --- | --- |\n| ai/branded/zh-TW | 1 | 1 | 0 | 0 | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) |\n\nCitation outcomes for the branded and strict cold-session groups:\n\n| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |\n| --- | --- | --- | --- | --- | --- |\n| ai / branded / zh-TW | 1/1 (100.0%) | — (0 valid) | — (0 valid) | 0/1 (0.0%) | 0 / 0 / 1 |\n\nEligibility: ai/branded/zh-TW {\"eligible\": 1}.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-identifier-acceptance/cases.py",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/identifier",
+        "matrix"
+      ],
+      "exit_code": 0,
+      "log": "cases.py.log"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-identifier-acceptance/impact.py",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/identifier"
+      ],
+      "exit_code": 0,
+      "log": "impact.py.log"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-identifier-acceptance/workflow.py",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/identifier"
+      ],
+      "exit_code": 0,
+      "log": "workflow.py.log"
+    },
+    {
+      "command": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "-B",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-identifier-acceptance/verify.py",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-identifier-fixes/replay-glk2gj36/identifier"
+      ],
+      "exit_code": 0,
+      "log": "verify.py.log"
+    }
+  ],
+  "original_domain_cases": 13,
+  "new_matrix_cases": 60,
+  "flow_checks": 174,
+  "branded": {
+    "target_recommended": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "top3": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "top5": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "target_cited": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "supported_citation": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_precision": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_review_coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    }
+  },
+  "ordinary": {
+    "target_recommended": {
+      "hits": 2,
+      "denominator": 6,
+      "rate": 0.3333333333333333
+    },
+    "top3": {
+      "hits": 2,
+      "denominator": 6,
+      "rate": 0.3333333333333333
+    },
+    "top5": {
+      "hits": 2,
+      "denominator": 6,
+      "rate": 0.3333333333333333
+    },
+    "target_cited": {
+      "hits": 0,
+      "denominator": 6,
+      "rate": 0.0
+    },
+    "supported_citation": {
+      "hits": 0,
+      "denominator": 6,
+      "rate": 0.0
+    },
+    "citation_precision": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_review_coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "rate": null
+    }
+  },
+  "retained_initial_expectation_disagreements": {
+    "matrix": [
+      {
+        "id": "root-other-scheme",
+        "prompt": "What does http://plankyard.example offer?",
+        "expected": "accept",
+        "actual": "block",
+        "exit_code": 2,
+        "ok": false,
+        "detail": "error: target leaked into non-brand prompt: root-other-scheme"
+      }
+    ],
+    "flow": [
+      {
+        "id": "name-only-r",
+        "expected": [
+          "unresolved_name",
+          "unresolved_name"
+        ],
+        "actual": [
+          "unresolved_name",
+          "other"
+        ],
+        "ok": false
+      },
+      {
+        "id": "name-only-unresolved-recs",
+        "expected": [
+          1,
+          2
+        ],
+        "actual": [
+          1
+        ],
+        "ok": false
+      }
+    ]
+  },
+  "interpretation": "The original reviewer accepted same-domain protocol changes as branded. Name-only target versus other names keep their existing identities; README and Skill wording now match those fields. All numeric and provenance checks pass.",
+  "status": "passed"
+}

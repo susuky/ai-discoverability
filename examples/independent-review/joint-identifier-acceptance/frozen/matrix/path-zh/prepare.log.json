@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/path-zh/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/matrix/path-zh/run.json --prompts frozen/matrix/path-zh/prompts.md",
+  "stdout": "",
+  "stderr": "error: target leaked into non-brand prompt: path-zh\n",
+  "code": 2
+}

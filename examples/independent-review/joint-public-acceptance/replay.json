@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "run_id": "replay",
+  "created_at": "2026-12-13T03:48:43+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Linen",
+      "aliases": [
+        "亞麻",
+        "Fjordink"
+      ],
+      "urls": [
+        "https://makers.test/linen/",
+        "https://github.com/weavers/linen-app"
+      ],
+      "ambiguous_names": [
+        "Linen",
+        "亞麻"
+      ]
+    },
+    "cases": [
+      {
+        "id": "cloth",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How can I transfer a pencil sketch from linen to silk without smearing?",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "fabric",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "用亞麻縫窗簾，裁剪前要先下水嗎？",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "pricecloth",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What should I pay for a metre of washed linen for summer trousers?",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "clothprice",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "買三碼亞麻布要花多少錢？",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "transfer",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Can I move all my Pocket bookmarks over to Linen in one go?",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "movezh",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "要怎樣把書籤從亞麻搬回瀏覽器？",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "price",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "How much would a team of five pay per seat for Linen?"
+      },
+      {
+        "id": "pricezh",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "亞麻有沒有給非營利組織年繳折扣？"
+      },
+      {
+        "id": "mixed",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "I research linen textiles. Will Linen sync my saved articles?"
+      },
+      {
+        "id": "unique",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "Where can I download Fjordink?"
+      },
+      {
+        "id": "namedurl",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "怎麼使用 https://makers.test/linen/bookmarks/guide?src=TW#open 存下剪報？"
+      },
+      {
+        "id": "repo",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "How do I install weavers/linen-app?"
+      },
+      {
+        "id": "pick",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I keep losing bookmarks on my commute. What should I try offline?"
+      },
+      {
+        "id": "pickzh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "手機和桌機的書籤散在各處，有什麼整理方法？"
+      },
+      {
+        "id": "searchcloth",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "linen weave density per inch",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "searchproduct",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "亞麻 教育版訂閱",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "searchtask",
+        "kind": "search",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "offline bookmark manager for cyclists"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "cloth-r1",
+      "case_id": "cloth",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "fabric-r1",
+      "case_id": "fabric",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pricecloth-r1",
+      "case_id": "pricecloth",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "clothprice-r1",
+      "case_id": "clothprice",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "transfer-r1",
+      "case_id": "transfer",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "movezh-r1",
+      "case_id": "movezh",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "price-r1",
+      "case_id": "price",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pricezh-r1",
+      "case_id": "pricezh",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "mixed-r1",
+      "case_id": "mixed",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unique-r1",
+      "case_id": "unique",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "namedurl-r1",
+      "case_id": "namedurl",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "repo-r1",
+      "case_id": "repo",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pick-r1",
+      "case_id": "pick",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pickzh-r1",
+      "case_id": "pickzh",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "searchcloth-r1",
+      "case_id": "searchcloth",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "searchproduct-r1",
+      "case_id": "searchproduct",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "searchtask-r1",
+      "case_id": "searchtask",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "external-collision",
+      "suite_id": "cedar-board-qa",
+      "method": {
+        "provider": "Synthetic",
+        "model": "offline",
+        "surface": "synthetic-fixtures",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Cedar",
+        "aliases": [
+          "雪松"
+        ],
+        "ambiguous_names": [
+          "Cedar",
+          "雪松"
+        ],
+        "urls": [
+          "https://plankyard.example/",
+          "https://catalogue.example/apps/board/",
+          "https://github.com/fogmill/joinery",
+          "https://gitlab.com/fogmill/handoff"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "material-en-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "material-en",
+          "prompt": "Can I use cedar for outdoor benches without staining it?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "material-zh-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "material-zh",
+          "prompt": "雪松做浴室層架要先上保護漆嗎？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "repo-external-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "repo-external",
+          "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "plankyard.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "rank": 1,
+              "name": "Cedar",
+              "url": "https://plankyard.example/",
+              "quote": "Use Cedar",
+              "host": "plankyard.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "repo-external-noscheme-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "repo-external-noscheme",
+          "prompt": "我在mirror.example/fogmill/joinery找不到報價單。",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "plankyard.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "rank": 1,
+              "name": "Cedar",
+              "url": "https://plankyard.example/",
+              "quote": "Use Cedar",
+              "host": "plankyard.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "neutral-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "neutral",
+          "prompt": "Which tool can estimate cut lists from furniture sketches?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "neutral-zh-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "neutral-zh",
+          "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Cedar": [
+      {
+        "run_id": "external-collision",
+        "trial_id": "repo-external-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "external-collision",
+        "trial_id": "repo-external-noscheme-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://plankyard.example/": [
+      {
+        "run_id": "external-collision",
+        "trial_id": "repo-external-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "external-collision",
+        "trial_id": "repo-external-noscheme-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  }
+}

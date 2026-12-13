@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "run_id": "cedar-board",
+  "created_at": "2026-12-13T04:01:51+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "cedar-board-qa",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    },
+    "cases": [
+      {
+        "id": "brand-zh",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+        "ambiguous_name_usage": "brand"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "offline",
+    "surface": "synthetic-fixtures",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "brand-zh-r1",
+      "case_id": "brand-zh",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

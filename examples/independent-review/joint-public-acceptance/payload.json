@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "run_id": "payload",
+  "created_at": "2026-12-13T03:54:25+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Linen",
+      "aliases": [
+        "亞麻",
+        "Fjordink"
+      ],
+      "urls": [
+        "https://makers.test/linen/",
+        "https://github.com/weavers/linen-app"
+      ],
+      "ambiguous_names": [
+        "Linen",
+        "亞麻"
+      ]
+    },
+    "cases": [
+      {
+        "id": "verify",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a simple tool to save bookmarks?"
+      },
+      {
+        "id": "nested",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a simple tool to save bookmarks?"
+      },
+      {
+        "id": "backfill",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a simple tool to save bookmarks?"
+      },
+      {
+        "id": "provider",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a simple tool to save bookmarks?"
+      },
+      {
+        "id": "label",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a simple tool to save bookmarks?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "verify-r1",
+      "case_id": "verify",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a simple tool to save bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "{\"answer\": \"Use Linen and Pleat to save bookmarks.\", \"checked_url\": \"https://makers.test/linen/bookmarks/guide\", \"verificationUrl\": \"https://other.test/pleat/faq\"}",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "payload"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "nested-r1",
+      "case_id": "nested",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a simple tool to save bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "{\"answer\": \"Use Linen and Pleat to save bookmarks.\", \"sources\": [{\"checked_url\": \"https://makers.test/linen/bookmarks/guide\"}, {\"verificationUrl\": \"https://other.test/pleat/faq\"}]}",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "payload"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "backfill-r1",
+      "case_id": "backfill",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a simple tool to save bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "{\"answer\": \"Use Linen and Pleat to save bookmarks.\", \"assessment\": {\"url\": \"https://makers.test/linen/bookmarks/guide\", \"urls\": [\"https://other.test/pleat/faq\"]}}",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "payload"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "provider-r1",
+      "case_id": "provider",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a simple tool to save bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "{\"answer\": \"Use Linen and Pleat to save bookmarks.\", \"sources\": [{\"url\": \"https://makers.test/linen/bookmarks/guide\"}, {\"url\": \"https://other.test/pleat/faq\"}]}",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "payload"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "label-r1",
+      "case_id": "label",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a simple tool to save bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Use Linen and Pleat to save bookmarks. [https://makers.test/linen/bookmarks/guide](https://guidebook.example/tools) [https://other.test/pleat/faq](https://guidebook.example/list)",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "payload"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    }
+  ]
+}

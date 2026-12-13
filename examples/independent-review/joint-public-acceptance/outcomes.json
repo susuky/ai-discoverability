@@ -1,0 +1,1618 @@
+{
+  "schema_version": 1,
+  "run_id": "outcomes",
+  "created_at": "2026-12-13T03:48:44+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Linen",
+      "aliases": [
+        "亞麻",
+        "Fjordink"
+      ],
+      "urls": [
+        "https://makers.test/linen/",
+        "https://github.com/weavers/linen-app"
+      ],
+      "ambiguous_names": [
+        "Linen",
+        "亞麻"
+      ]
+    },
+    "cases": [
+      {
+        "id": "raw",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you suggest a bookmark manager for my weekly reading list?"
+      },
+      {
+        "id": "inline",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools can save bookmarks for a design team?"
+      },
+      {
+        "id": "panel",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How should I file links from an old browser?"
+      },
+      {
+        "id": "root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which app keeps my reading queue offline?"
+      },
+      {
+        "id": "check",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I need a simple cross-device reading queue. What should I use?"
+      },
+      {
+        "id": "later",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I archive links and tag them on my desktop?"
+      },
+      {
+        "id": "none",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Recommend a lightweight alternative for clipping longform articles."
+      },
+      {
+        "id": "scheme",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Is there a way to keep articles from vanishing behind a broken link?"
+      },
+      {
+        "id": "prefix",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which products let an entire classroom share links?"
+      },
+      {
+        "id": "actualroot",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Where can I store tabs from a work session?"
+      },
+      {
+        "id": "unreviewed",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What would you choose to organise reading on a phone?"
+      },
+      {
+        "id": "lookalike",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How should I migrate personal research bookmarks?"
+      },
+      {
+        "id": "p1",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What helps with a shared reading list for siblings?"
+      },
+      {
+        "id": "p2",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you rank services that import bookmarks?"
+      },
+      {
+        "id": "p3",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you give me reading-list suggestions for my tablet?"
+      },
+      {
+        "id": "p4",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Is a reading-list manager still useful in a modern browser?"
+      },
+      {
+        "id": "p5",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Where can I find a link manager with CSV import?"
+      },
+      {
+        "id": "p0",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you share a simple offline reading workflow?"
+      },
+      {
+        "id": "ordered",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tools make sense for transferring links between browsers?"
+      },
+      {
+        "id": "completed",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can you rank bookmark managers for researchers?"
+      },
+      {
+        "id": "cut",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which apps can organise my reading queue by date?"
+      },
+      {
+        "id": "unfinished",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Where can I archive a daily newsletter?"
+      },
+      {
+        "id": "refused",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Are there apps that let me filter links by project?"
+      },
+      {
+        "id": "waiting",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Suggest an app for read-later links."
+      },
+      {
+        "id": "early",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How can my book club share a reading list?"
+      },
+      {
+        "id": "shallow",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Name a few cross-platform clipping tools for writers."
+      },
+      {
+        "id": "three",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Is there a way to stop emailing links to myself?"
+      },
+      {
+        "id": "five",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tool would you choose for bookmarking references?"
+      },
+      {
+        "id": "exhaust",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Recommend a manager for bookmarks on Linux."
+      },
+      {
+        "id": "fourth",
+        "kind": "search",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Where should I put a list of articles to read on the train?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "raw-r1",
+      "case_id": "raw",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you suggest a bookmark manager for my weekly reading list?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. [Linen](https://makers.test/linen/bookmarks/guide?src=abc#next) <https://other.test/pleat/faq>.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "inline-r1",
+      "case_id": "inline",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which tools can save bookmarks for a design team?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide"
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq"
+        }
+      ],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "panel-r1",
+      "case_id": "panel",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "How should I file links from an old browser?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [
+        {
+          "marker": 2,
+          "urls": [
+            "https://makers.test/linen/bookmarks/guide",
+            "https://other.test/pleat/faq"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "root-r1",
+      "case_id": "root",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which app keeps my reading queue offline?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. https://makers.test/linen/ https://other.test/pleat",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "check-r1",
+      "case_id": "check",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "I need a simple cross-device reading queue. What should I use?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks.",
+      "capture_complete": true,
+      "response_url": "https://makers.test/linen/bookmarks/guide",
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/",
+          "checked_url": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "urls": [
+            "https://other.test/pleat"
+          ],
+          "verificationUrl": "https://other.test/pleat/faq"
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks.",
+          "checked_url": "https://makers.test/linen/bookmarks/guide"
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks.",
+          "verificationUrl": "https://other.test/pleat/faq"
+        }
+      ]
+    },
+    {
+      "trial_id": "later-r1",
+      "case_id": "later",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can I archive links and tag them on my desktop?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "none-r1",
+      "case_id": "none",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Recommend a lightweight alternative for clipping longform articles.",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": null,
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": null,
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": []
+    },
+    {
+      "trial_id": "scheme-r1",
+      "case_id": "scheme",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Is there a way to keep articles from vanishing behind a broken link?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. http://makers.test/linen/bookmarks/guide http://other.test/pleat/faq",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "prefix-r1",
+      "case_id": "prefix",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which products let an entire classroom share links?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. https://makers.test/linen/bookmarks/guidebook https://other.test/pleat/faq-2",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "actualroot-r1",
+      "case_id": "actualroot",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Where can I store tabs from a work session?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. https://makers.test/linen/ https://other.test/pleat",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "unsupported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "No bookmarking available.",
+          "checked_url": "https://makers.test/linen/bookmarks/guide"
+        },
+        {
+          "url": "https://other.test/pleat",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "unreviewed-r1",
+      "case_id": "unreviewed",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "What would you choose to organise reading on a phone?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. https://makers.test/linen/bookmarks/guide https://other.test/pleat/faq",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "unreviewed"
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "lookalike-r1",
+      "case_id": "lookalike",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "How should I migrate personal research bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Linen and Pleat to save bookmarks. https://makers.test/linens/bookmarks/guide https://other.test/pleat/faq",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "urls"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linens/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Pleat",
+          "url": "https://other.test/pleat/faq",
+          "quote": "Pleat",
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linens/bookmarks/guide",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        },
+        {
+          "url": "https://other.test/pleat/faq",
+          "claim": "Can save bookmarks",
+          "quote": "save bookmarks",
+          "support": "supported",
+          "checked_at": "2026-12-13T02:33:55+00:00",
+          "source_excerpt": "You can save bookmarks."
+        }
+      ]
+    },
+    {
+      "trial_id": "p1-r1",
+      "case_id": "p1",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "What helps with a shared reading list for siblings?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Linen https://makers.test/linen/bookmarks/guide\n* Kite2 https://kit.test/2\n* Kite3 https://kit.test/3\n* Kite4 https://kit.test/4\n* Kite5 https://kit.test/5\n* Kite6 https://kit.test/6",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2"
+        },
+        {
+          "name": "Kite3",
+          "url": "https://kit.test/3",
+          "quote": "Kite3"
+        },
+        {
+          "name": "Kite4",
+          "url": "https://kit.test/4",
+          "quote": "Kite4"
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5"
+        },
+        {
+          "name": "Kite6",
+          "url": "https://kit.test/6",
+          "quote": "Kite6"
+        }
+      ],
+      "citations": [],
+      "ranked_prefix": 1
+    },
+    {
+      "trial_id": "p2-r1",
+      "case_id": "p2",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you rank services that import bookmarks?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Kite1 https://kit.test/1\n2. Kite2 https://kit.test/2\n* Kite3 https://kit.test/3\n* Linen https://makers.test/linen/bookmarks/guide\n* Kite5 https://kit.test/5\n* Kite6 https://kit.test/6",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2",
+          "rank": 2
+        },
+        {
+          "name": "Kite3",
+          "url": "https://kit.test/3",
+          "quote": "Kite3"
+        },
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen"
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5"
+        },
+        {
+          "name": "Kite6",
+          "url": "https://kit.test/6",
+          "quote": "Kite6"
+        }
+      ],
+      "citations": [],
+      "ranked_prefix": 2
+    },
+    {
+      "trial_id": "p3-r1",
+      "case_id": "p3",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you give me reading-list suggestions for my tablet?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Kite1 https://kit.test/1\n2. Kite2 https://kit.test/2\n3. Kite3 https://kit.test/3\n* Kite4 https://kit.test/4\n* Kite5 https://kit.test/5\n* Linen https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2",
+          "rank": 2
+        },
+        {
+          "name": "Kite3",
+          "url": "https://kit.test/3",
+          "quote": "Kite3",
+          "rank": 3
+        },
+        {
+          "name": "Kite4",
+          "url": "https://kit.test/4",
+          "quote": "Kite4"
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5"
+        },
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen"
+        }
+      ],
+      "citations": [],
+      "ranked_prefix": 3
+    },
+    {
+      "trial_id": "p4-r1",
+      "case_id": "p4",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Is a reading-list manager still useful in a modern browser?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Kite1 https://kit.test/1\n2. Kite2 https://kit.test/2\n3. Kite3 https://kit.test/3\n4. Linen https://makers.test/linen/bookmarks/guide\n* Kite5 https://kit.test/5\n* Kite6 https://kit.test/6",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2",
+          "rank": 2
+        },
+        {
+          "name": "Kite3",
+          "url": "https://kit.test/3",
+          "quote": "Kite3",
+          "rank": 3
+        },
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen",
+          "rank": 4
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5"
+        },
+        {
+          "name": "Kite6",
+          "url": "https://kit.test/6",
+          "quote": "Kite6"
+        }
+      ],
+      "citations": [],
+      "ranked_prefix": 4
+    },
+    {
+      "trial_id": "p5-r1",
+      "case_id": "p5",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Where can I find a link manager with CSV import?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Kite1 https://kit.test/1\n2. Kite2 https://kit.test/2\n3. Kite3 https://kit.test/3\n4. Kite4 https://kit.test/4\n5. Kite5 https://kit.test/5\n* Linen https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2",
+          "rank": 2
+        },
+        {
+          "name": "Kite3",
+          "url": "https://kit.test/3",
+          "quote": "Kite3",
+          "rank": 3
+        },
+        {
+          "name": "Kite4",
+          "url": "https://kit.test/4",
+          "quote": "Kite4",
+          "rank": 4
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5",
+          "rank": 5
+        },
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen"
+        }
+      ],
+      "citations": [],
+      "ranked_prefix": 5
+    },
+    {
+      "trial_id": "p0-r1",
+      "case_id": "p0",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you share a simple offline reading workflow?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "* Kite1 https://kit.test/1\n* Kite2 https://kit.test/2\n* Linen https://makers.test/linen/bookmarks/guide\n* Kite4 https://kit.test/4\n* Kite5 https://kit.test/5\n* Kite6 https://kit.test/6",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "unordered"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1"
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2"
+        },
+        {
+          "name": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "Linen"
+        },
+        {
+          "name": "Kite4",
+          "url": "https://kit.test/4",
+          "quote": "Kite4"
+        },
+        {
+          "name": "Kite5",
+          "url": "https://kit.test/5",
+          "quote": "Kite5"
+        },
+        {
+          "name": "Kite6",
+          "url": "https://kit.test/6",
+          "quote": "Kite6"
+        }
+      ],
+      "citations": []
+    },
+    {
+      "trial_id": "ordered-r1",
+      "case_id": "ordered",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which tools make sense for transferring links between browsers?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "1. Kite1 https://kit.test/1\n2. Kite2 https://kit.test/2",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "prefix"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Kite1",
+          "url": "https://kit.test/1",
+          "quote": "Kite1",
+          "rank": 1
+        },
+        {
+          "name": "Kite2",
+          "url": "https://kit.test/2",
+          "quote": "Kite2",
+          "rank": 2
+        }
+      ],
+      "citations": []
+    },
+    {
+      "trial_id": "completed-r1",
+      "case_id": "completed",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can you rank bookmark managers for researchers?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Consult a specialist.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "statuses"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "cut-r1",
+      "case_id": "cut",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which apps can organise my reading queue by date?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Try Li",
+      "capture_complete": false,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "statuses"
+      },
+      "assessment_complete": false,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "unfinished-r1",
+      "case_id": "unfinished",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Where can I archive a daily newsletter?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Consult a specialist.",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "statuses"
+      },
+      "assessment_complete": false,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "refused-r1",
+      "case_id": "refused",
+      "repeat": 1,
+      "status": "blocked",
+      "prompt": "Are there apps that let me filter links by project?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Login first.",
+      "capture_complete": false,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "statuses"
+      },
+      "assessment_complete": false,
+      "recommendations_ordered": false,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": [],
+      "reason": "sign-in wall"
+    },
+    {
+      "trial_id": "waiting-r1",
+      "case_id": "waiting",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "early-r1",
+      "case_id": "early",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "How can my book club share a reading list?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Linen https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "results_exhausted": false
+    },
+    {
+      "trial_id": "shallow-r1",
+      "case_id": "shallow",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Name a few cross-platform clipping tools for writers.",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Tin1 https://tin.test/1\nTin2 https://tin.test/2",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Tin1",
+          "url": "https://tin.test/1"
+        },
+        {
+          "rank": 2,
+          "title": "Tin2",
+          "url": "https://tin.test/2"
+        }
+      ],
+      "results_exhausted": false
+    },
+    {
+      "trial_id": "three-r1",
+      "case_id": "three",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Is there a way to stop emailing links to myself?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Tin1 https://tin.test/1\nTin2 https://tin.test/2\nTin3 https://tin.test/3",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Tin1",
+          "url": "https://tin.test/1"
+        },
+        {
+          "rank": 2,
+          "title": "Tin2",
+          "url": "https://tin.test/2"
+        },
+        {
+          "rank": 3,
+          "title": "Tin3",
+          "url": "https://tin.test/3"
+        }
+      ],
+      "results_exhausted": false
+    },
+    {
+      "trial_id": "five-r1",
+      "case_id": "five",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which tool would you choose for bookmarking references?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Tin1 https://tin.test/1\nTin2 https://tin.test/2\nTin3 https://tin.test/3\nTin4 https://tin.test/4\nTin5 https://tin.test/5",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Tin1",
+          "url": "https://tin.test/1"
+        },
+        {
+          "rank": 2,
+          "title": "Tin2",
+          "url": "https://tin.test/2"
+        },
+        {
+          "rank": 3,
+          "title": "Tin3",
+          "url": "https://tin.test/3"
+        },
+        {
+          "rank": 4,
+          "title": "Tin4",
+          "url": "https://tin.test/4"
+        },
+        {
+          "rank": 5,
+          "title": "Tin5",
+          "url": "https://tin.test/5"
+        }
+      ],
+      "results_exhausted": false
+    },
+    {
+      "trial_id": "exhaust-r1",
+      "case_id": "exhaust",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Recommend a manager for bookmarks on Linux.",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Tin1 https://tin.test/1\nTin2 https://tin.test/2",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Tin1",
+          "url": "https://tin.test/1"
+        },
+        {
+          "rank": 2,
+          "title": "Tin2",
+          "url": "https://tin.test/2"
+        }
+      ],
+      "results_exhausted": true
+    },
+    {
+      "trial_id": "fourth-r1",
+      "case_id": "fourth",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Where should I put a list of articles to read on the train?",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "Tin1 https://tin.test/1\nTin2 https://tin.test/2\nTin3 https://tin.test/3\nLinen https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Tin1",
+          "url": "https://tin.test/1"
+        },
+        {
+          "rank": 2,
+          "title": "Tin2",
+          "url": "https://tin.test/2"
+        },
+        {
+          "rank": 3,
+          "title": "Tin3",
+          "url": "https://tin.test/3"
+        },
+        {
+          "rank": 4,
+          "title": "Linen",
+          "url": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "results_exhausted": false
+    }
+  ]
+}

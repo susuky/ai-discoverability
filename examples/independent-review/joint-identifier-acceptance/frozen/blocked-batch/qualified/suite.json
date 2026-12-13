@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "suite_id": "cedar-board-qa",
+  "target": {
+    "name": "Cedar",
+    "aliases": [
+      "雪松"
+    ],
+    "ambiguous_names": [
+      "Cedar",
+      "雪松"
+    ],
+    "urls": [
+      "https://plankyard.example/",
+      "https://catalogue.example/apps/board/",
+      "https://github.com/fogmill/joinery",
+      "https://gitlab.com/fogmill/handoff"
+    ]
+  },
+  "cases": [
+    {
+      "id": "material-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use cedar for outdoor benches without staining it?",
+      "ambiguous_name_usage": "common"
+    },
+    {
+      "id": "material-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "雪松做浴室層架要先上保護漆嗎？",
+      "ambiguous_name_usage": "common"
+    },
+    {
+      "id": "repo-external",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?"
+    },
+    {
+      "id": "repo-external-noscheme",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "zh-TW",
+      "prompt": "我在mirror.example/fogmill/joinery找不到報價單。"
+    },
+    {
+      "id": "neutral",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tool can estimate cut lists from furniture sketches?"
+    },
+    {
+      "id": "neutral-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？"
+    }
+  ]
+}

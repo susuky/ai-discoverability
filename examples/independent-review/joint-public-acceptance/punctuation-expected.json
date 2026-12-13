@@ -1,0 +1,17 @@
+{
+  "zh-parentheses": true,
+  "zh-angle": true,
+  "zh-comma": true,
+  "zh-fullstop": true,
+  "query-wrap": false,
+  "path-wrap": false,
+  "mixed-host": true,
+  "mixed-path": false,
+  "raw-html": true,
+  "zh-bracket": true,
+  "parentheses": true,
+  "substring": false,
+  "verif-only": false,
+  "diffport": false,
+  "inlinepanel": false
+}

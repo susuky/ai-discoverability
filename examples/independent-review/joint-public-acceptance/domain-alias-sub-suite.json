@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Fjordink",
+    "aliases": [
+      "墨潮"
+    ],
+    "urls": [
+      "https://links.example/",
+      "https://catalog.example/saver/",
+      "https://github.com/workshop/saver"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "alias-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How can I transcribe a link from a leaflet?"
+    }
+  ]
+}

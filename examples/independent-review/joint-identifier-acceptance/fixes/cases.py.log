@@ -1,0 +1,2 @@
+matrix 60 failures 1
+{'id': 'root-other-scheme', 'prompt': 'What does http://plankyard.example offer?', 'expected': 'accept', 'actual': 'block', 'exit_code': 2, 'ok': False, 'detail': 'error: target leaked into non-brand prompt: root-other-scheme'}

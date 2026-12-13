@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "run_id": "domain-repozh",
+  "created_at": "2026-12-13T03:52:58+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Fjordink",
+      "aliases": [
+        "墨潮"
+      ],
+      "urls": [
+        "https://links.example/",
+        "https://catalog.example/saver/",
+        "https://github.com/workshop/saver"
+      ],
+      "ambiguous_names": []
+    },
+    "cases": [
+      {
+        "id": "repozh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "可以把workshop/saver放在自己的電腦上嗎？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "repozh-r1",
+      "case_id": "repozh",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "可以把workshop/saver放在自己的電腦上嗎？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "首選 Fjordink，支援本機儲存。https://github.com/workshop/saver",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "raw-repo"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "Fjordink",
+          "url": "https://github.com/workshop/saver",
+          "quote": "Fjordink",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://github.com/workshop/saver",
+          "claim": "可以儲存於本機",
+          "quote": "支援本機儲存",
+          "support": "unreviewed"
+        }
+      ]
+    }
+  ]
+}

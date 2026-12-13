@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py prepare --suite frozen/flow/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/flow/run.json --prompts frozen/flow/prompts.md",
+  "stdout": "Prepared 34 unobserved trials: frozen/flow/run.json\n",
+  "stderr": "",
+  "code": 0
+}

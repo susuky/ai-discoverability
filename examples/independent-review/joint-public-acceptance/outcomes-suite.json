@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Linen",
+    "aliases": [
+      "亞麻",
+      "Fjordink"
+    ],
+    "urls": [
+      "https://makers.test/linen/",
+      "https://github.com/weavers/linen-app"
+    ],
+    "ambiguous_names": [
+      "Linen",
+      "亞麻"
+    ]
+  },
+  "cases": [
+    {
+      "id": "raw",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you suggest a bookmark manager for my weekly reading list?"
+    },
+    {
+      "id": "inline",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools can save bookmarks for a design team?"
+    },
+    {
+      "id": "panel",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How should I file links from an old browser?"
+    },
+    {
+      "id": "root",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which app keeps my reading queue offline?"
+    },
+    {
+      "id": "check",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I need a simple cross-device reading queue. What should I use?"
+    },
+    {
+      "id": "later",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I archive links and tag them on my desktop?"
+    },
+    {
+      "id": "none",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Recommend a lightweight alternative for clipping longform articles."
+    },
+    {
+      "id": "scheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Is there a way to keep articles from vanishing behind a broken link?"
+    },
+    {
+      "id": "prefix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which products let an entire classroom share links?"
+    },
+    {
+      "id": "actualroot",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where can I store tabs from a work session?"
+    },
+    {
+      "id": "unreviewed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What would you choose to organise reading on a phone?"
+    },
+    {
+      "id": "lookalike",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How should I migrate personal research bookmarks?"
+    },
+    {
+      "id": "p1",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What helps with a shared reading list for siblings?"
+    },
+    {
+      "id": "p2",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you rank services that import bookmarks?"
+    },
+    {
+      "id": "p3",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you give me reading-list suggestions for my tablet?"
+    },
+    {
+      "id": "p4",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Is a reading-list manager still useful in a modern browser?"
+    },
+    {
+      "id": "p5",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where can I find a link manager with CSV import?"
+    },
+    {
+      "id": "p0",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you share a simple offline reading workflow?"
+    },
+    {
+      "id": "ordered",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tools make sense for transferring links between browsers?"
+    },
+    {
+      "id": "completed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you rank bookmark managers for researchers?"
+    },
+    {
+      "id": "cut",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which apps can organise my reading queue by date?"
+    },
+    {
+      "id": "unfinished",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where can I archive a daily newsletter?"
+    },
+    {
+      "id": "refused",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Are there apps that let me filter links by project?"
+    },
+    {
+      "id": "waiting",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Suggest an app for read-later links."
+    },
+    {
+      "id": "early",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How can my book club share a reading list?"
+    },
+    {
+      "id": "shallow",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Name a few cross-platform clipping tools for writers."
+    },
+    {
+      "id": "three",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Is there a way to stop emailing links to myself?"
+    },
+    {
+      "id": "five",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tool would you choose for bookmarking references?"
+    },
+    {
+      "id": "exhaust",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Recommend a manager for bookmarks on Linux."
+    },
+    {
+      "id": "fourth",
+      "kind": "search",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where should I put a list of articles to read on the train?"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "root-no-slash",
+    "original": {
+      "id": "root-no-slash",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I pin https://links.example to my bookmarks bar?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: root-no-slash"
+  },
+  {
+    "id": "root-slash",
+    "original": {
+      "id": "root-slash",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I pin https://links.example/ to my bookmarks bar?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: root-slash"
+  },
+  {
+    "id": "root-desc",
+    "original": {
+      "id": "root-desc",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How much does https://links.example/billing cost?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: root-desc"
+  },
+  {
+    "id": "root-query",
+    "original": {
+      "id": "root-query",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I start from https://links.example?plan=annual?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: root-query"
+  },
+  {
+    "id": "root-zh",
+    "original": {
+      "id": "root-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼從https://links.example/faq把教學連結複製出來？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: root-zh"
+  },
+  {
+    "id": "sibling",
+    "original": {
+      "id": "sibling",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use https://links.example.com to export notes?"
+    },
+    "expected": 0,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: sibling"
+  },
+  {
+    "id": "path",
+    "original": {
+      "id": "path",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use https://catalog.example/saver for my school?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: path"
+  },
+  {
+    "id": "pathchild",
+    "original": {
+      "id": "pathchild",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use https://catalog.example/saver/guide for my school?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: pathchild"
+  },
+  {
+    "id": "pathnear",
+    "original": {
+      "id": "pathnear",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use https://catalog.example/saver-tools for my school?"
+    },
+    "expected": 0,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: pathnear"
+  },
+  {
+    "id": "repozh",
+    "original": {
+      "id": "repozh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "可以把workshop/saver放在自己的電腦上嗎？"
+    },
+    "expected": 2,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "repoen",
+    "original": {
+      "id": "repoen",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I run workshop/saver on a desktop?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: repoen"
+  },
+  {
+    "id": "name-zh",
+    "original": {
+      "id": "name-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼使用墨潮來分享書籤？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: name-zh"
+  },
+  {
+    "id": "alias-sub",
+    "original": {
+      "id": "alias-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How can I transcribe a link from a leaflet?"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  }
+]

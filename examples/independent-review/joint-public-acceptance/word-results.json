@@ -1,0 +1,205 @@
+[
+  {
+    "id": "embedded",
+    "original": {
+      "id": "embedded",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼用Fjordink匯入多年書籤？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: embedded"
+  },
+  {
+    "id": "embeddedname",
+    "original": {
+      "id": "embeddedname",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "可以把書籤匯出到Linen嗎？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: embeddedname"
+  },
+  {
+    "id": "url-zh",
+    "original": {
+      "id": "url-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "用https://makers.test/linen/會有什麼問題？",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: url-zh"
+  },
+  {
+    "id": "zh-ordinary",
+    "original": {
+      "id": "zh-ordinary",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "亞麻布的訂價怎麼算？",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "lower",
+    "original": {
+      "id": "lower",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "how do I import a folder to linen?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: lower"
+  },
+  {
+    "id": "code",
+    "original": {
+      "id": "code",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tool handles the word linen?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "alias",
+    "original": {
+      "id": "alias",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "Fjordink 工作區能不能搬到別台電腦？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: alias"
+  },
+  {
+    "id": "zhmix",
+    "original": {
+      "id": "zhmix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我想把亞麻布設計稿 PDF 匯入亞麻，支援嗎？"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: zhmix"
+  },
+  {
+    "id": "URL-uppercase",
+    "original": {
+      "id": "URL-uppercase",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I visit HTTPS://MAKERS.TEST/linen/?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: URL-uppercase"
+  },
+  {
+    "id": "brandroot",
+    "original": {
+      "id": "brandroot",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What about https://makers.test/linen?ref=x",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: brandroot"
+  },
+  {
+    "id": "suffix",
+    "original": {
+      "id": "suffix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How to fix a hem on a linen skirt?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "cloth-action",
+    "original": {
+      "id": "cloth-action",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I transfer ink onto linen from an acetate sheet?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "cloth-zh-action",
+    "original": {
+      "id": "cloth-zh-action",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "如何從亞麻轉印圖案到另一塊棉布？",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": 0,
+    "observed": 0,
+    "reason": ""
+  },
+  {
+    "id": "spell",
+    "original": {
+      "id": "spell",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can Fjordink’s monthly charge be refunded?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: target leaked into non-brand prompt: spell"
+  },
+  {
+    "id": "comp",
+    "original": {
+      "id": "comp",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use linen to wrap a digital camera?"
+    },
+    "expected": 2,
+    "observed": 2,
+    "reason": "error: Review ambiguous name use in comp: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  }
+]

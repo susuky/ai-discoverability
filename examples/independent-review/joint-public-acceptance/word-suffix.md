@@ -1,0 +1,7 @@
+# Observation prompts
+
+Start each session outside the target project. Copy only the prompt body.
+
+## Prompt 1 (en)
+
+How to fix a hem on a linen skirt?

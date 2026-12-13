@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/search-brand/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind search --output frozen/matrix/search-brand/run.json --prompts frozen/matrix/search-brand/prompts.md",
+  "stdout": "Prepared 1 unobserved trials: frozen/matrix/search-brand/run.json\n",
+  "stderr": "",
+  "code": 0
+}

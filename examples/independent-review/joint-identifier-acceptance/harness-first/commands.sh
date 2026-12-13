@@ -1,0 +1,1 @@
+python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/material-en/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/matrix/material-en/run.json --prompts frozen/matrix/material-en/prompts.md

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "domain-repozh",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Fjordink",
+        "aliases": [
+          "墨潮"
+        ],
+        "urls": [
+          "https://links.example/",
+          "https://catalog.example/saver/",
+          "https://github.com/workshop/saver"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "repozh-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "repozh",
+          "prompt": "可以把workshop/saver放在自己的電腦上嗎？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "raw-repo",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Fjordink",
+              "url": "https://github.com/workshop/saver",
+              "quote": "Fjordink",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/workshop/saver",
+              "claim": "可以儲存於本機",
+              "quote": "支援本機儲存",
+              "support": "unreviewed",
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

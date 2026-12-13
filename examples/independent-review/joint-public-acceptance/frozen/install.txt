@@ -1,0 +1,10 @@
+2026-12-13 UTC
+公開分支 main 與當時本機 HEAD
+861762428cbcd792ef780f930618fe2cbd95dc88
+Node v24.15.0
+Python 3.12.12
+git ls-remote https://github.com/susuky/ai-discoverability.git refs/heads/main
+npx --yes skills add susuky/ai-discoverability --skill ai-discoverability -a codex -y
+安裝位置 fresh/.agents/skills/ai-discoverability
+diff -qr --exclude=__pycache__ ../../../skills/ai-discoverability .agents/skills/ai-discoverability
+命令皆在空白 fresh 專案執行，安裝成功，與該版來源逐檔比對無差異。凍結副本來自已實際操作的安裝目錄。

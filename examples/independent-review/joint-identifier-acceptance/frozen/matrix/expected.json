@@ -1,0 +1,1563 @@
+[
+  {
+    "case": {
+      "id": "material-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I use cedar for outdoor benches without staining it?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "material-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "雪松做浴室層架要先上保護漆嗎？",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "material-en-pending",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What glaze works over cedar?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "material-zh-pending",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "想用雪松做寵物小屋，怎麼防潮？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-en",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Will Cedar bill me again if I remove my team?",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-zh",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "zh-TW",
+      "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-en-pending",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Will Cedar bill me again if I remove my team?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-zh-pending",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "能把客戶清單從雪松轉到會計系統嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-en-wrong",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I upgrade Cedar to Pro?",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "brand-zh-wrong",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "如何買雪松的永久授權？",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "mixed",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "en",
+      "prompt": "Can I price cedar shelving in Cedar?",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "mixed-zh",
+      "kind": "ai",
+      "stratum": "branded",
+      "language": "zh-TW",
+      "prompt": "把雪松的採購價填進雪松 App 要怎麼做？",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "distinct-name",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can Fennoryll import invoices?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Fennoryll",
+      "aliases": [
+        "斐諾里"
+      ],
+      "ambiguous_names": [],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "distinct-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請問斐諾里適合團體採購嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Fennoryll",
+      "aliases": [
+        "斐諾里"
+      ],
+      "ambiguous_names": [],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "distinct-name-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which one includes a fennoryllium coating?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Fennoryll",
+      "aliases": [
+        "斐諾里"
+      ],
+      "ambiguous_names": [],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "neutral",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which tool can estimate cut lists from furniture sketches?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "neutral-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you explain https://plankyard.example?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請看https://plankyard.example有免費估價嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-noscheme-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Please read plankyard.example."
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-noscheme-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我在plankyard.example怎麼開發票？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-zh-fullstop",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "推薦plankyard.example。"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-sub-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "可以幫我看plankyard.example/start這頁嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-sub-query",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can you summarize https://plankyard.example/guide#invoice?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Please compare https://catalogue.example/apps/board."
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-noscheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I enter cuts in catalogue.example/apps/board?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼使用https://catalogue.example/apps/board開單？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-noscheme-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼使用catalogue.example/apps/board開單？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-noscheme-punc",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "幫我看（catalogue.example/apps/board），可以列印嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-descendant",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請閱讀catalogue.example/apps/board/setup?v=2#cost後幫我開單。"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-en",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I download fogmill/joinery here?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-path-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "想用fogmill/joinery做櫥櫃估價，怎麼開始？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-path-zh-dot",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請讀fogmill/joinery。"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-path-noscheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "能教我使用github.com/fogmill/joinery嗎？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請解釋https://github.com/fogmill/joinery提供的工具。"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "gitlab-path-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "試過fogmill/handoff的人覺得怎麼樣？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where is fogmill/joinery/releases mentioned?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-case",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Please compare FOGMILL/Joinery."
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-common",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I price cedar at fogmill/joinery?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "url-common-zh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請用plankyard.example估雪松價格。",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "domain-suffix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Please use https://plankyard.example.net/start to price this board."
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "domain-prefix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請查看https://myplankyard.example可否列印。"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "domain-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Compare https://other.plankyard.example to my quote."
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-sibling",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請看catalogue.example/apps/boardroom可以列印嗎？"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-sibling-dash",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Compare https://catalogue.example/apps/board-maker today."
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-sibling-parent",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How can I use https://catalogue.example/apps?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-wrong-host",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I get this from https://external.example/apps/board?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-sibling",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請查fogmill/joinery-lite能匯出報價單嗎？"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-external",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-external-noscheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "我在mirror.example/fogmill/joinery找不到報價單。"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-suffix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Please compare windfogmill/joinery."
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "repo-prefix",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Does fogmill/joinerykit handle taxes?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "search-repo",
+      "kind": "search",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "如何安裝fogmill/joinery？"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "search-neutral",
+      "kind": "search",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "切料清單估算"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "search-brand",
+      "kind": "search",
+      "stratum": "branded",
+      "language": "zh-TW",
+      "prompt": "如何安裝fogmill/joinery？"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "nonbrand-markdown",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Do you have an alternative to [this](https://catalogue.example/apps/board)?"
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "nonbrand-backtick",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Check the docs at `plankyard.example`."
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "path-noscheme-period",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Try catalogue.example/apps/board."
+    },
+    "expected": "block",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-explicit-www",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How much is https://www.plankyard.example?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "root-other-scheme",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What does http://plankyard.example offer?"
+    },
+    "expected": "accept",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Linen",
+    "aliases": [
+      "亞麻",
+      "Fjordink"
+    ],
+    "urls": [
+      "https://makers.test/linen/",
+      "https://github.com/weavers/linen-app"
+    ],
+    "ambiguous_names": [
+      "Linen",
+      "亞麻"
+    ]
+  },
+  "cases": [
+    {
+      "id": "searchcloth",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "linen weave density per inch"
+    }
+  ]
+}

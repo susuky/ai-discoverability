@@ -1,0 +1,3896 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "cedar-board",
+      "suite_id": "cedar-board-qa",
+      "method": {
+        "provider": "Synthetic",
+        "model": "offline",
+        "surface": "synthetic-fixtures",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Cedar",
+        "aliases": [
+          "雪松"
+        ],
+        "ambiguous_names": [
+          "Cedar",
+          "雪松"
+        ],
+        "urls": [
+          "https://plankyard.example/",
+          "https://catalogue.example/apps/board/",
+          "https://github.com/fogmill/joinery",
+          "https://gitlab.com/fogmill/handoff"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "raw-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "raw",
+          "prompt": "What would you use to quote a walnut bench?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline",
+          "prompt": "I need an app for costing small batches of shelves. Which one should I try?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "host": "spade.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "unsupported",
+              "source_excerpt": "Intro only.",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "panel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "panel",
+          "prompt": "How do I estimate waste on a custom table?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "unreviewed",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "root-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "root-only",
+          "prompt": "Which program can estimate board feet?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "checked-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "checked-only",
+          "prompt": "Which estimator supports discounted bundles?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1,
+                "review.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "checked_url": "https://catalogue.example/apps/board/guide",
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "checked_url": "https://spade.example/tools/guide",
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://review.example/list",
+              "quote": "Read the guide",
+              "claim": "Read the guide",
+              "support": "supported",
+              "source_excerpt": "Read the guide",
+              "checked_url": "https://catalogue.example/apps/board/guide",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "review.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "name-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "name-only",
+          "prompt": "Can I use a standalone app to calculate trim allowance?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": null,
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": null,
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": null,
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "wrong-host-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "wrong-host",
+          "prompt": "I need a lightweight saw calculator. Any suggestions?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "plankyard.example.equipment": 1,
+                "catalogue.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "plankyard.example.equipment": 1,
+                "catalogue.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://plankyard.example.equipment",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "plankyard.example.equipment",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://catalogue.example/apps/boardroom",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "catalogue.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://plankyard.example.equipment",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "plankyard.example.equipment",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://catalogue.example/apps/boardroom",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-root",
+          "prompt": "我想找可以計算書櫃用料的工具，怎麼挑？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "plankyard.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "plankyard.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "雪松",
+              "url": "https://plankyard.example/",
+              "quote": "我推薦雪松",
+              "rank": 1,
+              "host": "plankyard.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://plankyard.example/",
+              "claim": "我推薦雪松",
+              "quote": "我推薦雪松",
+              "support": "supported",
+              "source_excerpt": "我推薦雪松",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "plankyard.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-guide-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-guide",
+          "prompt": "有能列印板材成本表的工具嗎？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "雪松",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "首推雪松",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "木鏟",
+              "url": "https://spade.example/tools/guide",
+              "quote": "另可用木鏟",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "首推雪松",
+              "quote": "首推雪松",
+              "support": "supported",
+              "source_excerpt": "首推雪松",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "另可用木鏟",
+              "quote": "另可用木鏟",
+              "support": "supported",
+              "source_excerpt": "另可用木鏟",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-inline-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-inline",
+          "prompt": "做雪松桌面該怎麼算耗損？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "雪松",
+              "url": "https://github.com/fogmill/joinery",
+              "quote": "用雪松做排版",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/fogmill/joinery",
+              "claim": "用雪松做排版",
+              "quote": "用雪松做排版",
+              "support": "supported",
+              "source_excerpt": "用雪松做排版",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "en-common-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "en-common",
+          "prompt": "What could help me estimate cedar waste for a stool?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "zh-brand-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-brand",
+          "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "catalogue.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "catalogue.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "雪松",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "在雪松選「匯出」。",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "在雪松選「匯出」。",
+              "quote": "在雪松選「匯出」。",
+              "support": "supported",
+              "source_excerpt": "在雪松選「匯出」。",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "en-brand-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "en-brand",
+          "prompt": "How can I install fogmill/joinery?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://github.com/fogmill/joinery",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/fogmill/joinery",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "github.com",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "added-later-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "added-later",
+          "prompt": "How should I price an oak headboard?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "verificationUrl": "https://spade.example/tools/guide",
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "other-path-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "other-path",
+          "prompt": "How can I compare tools for tracking wood offcuts?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://spade.example/tools",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "child-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "child-only",
+          "prompt": "Which tool estimates plywood?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "catalogue.example": 1,
+                "spade.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Spade",
+              "url": "https://spade.example/tools/guide",
+              "quote": "Try Spade",
+              "rank": 2,
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://spade.example/tools/guide",
+              "claim": "Try Spade",
+              "quote": "Try Spade",
+              "support": "supported",
+              "source_excerpt": "Try Spade",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "spade.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "pending-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "pending",
+          "prompt": "Is there a tool for grain alignment?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "unjudged-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "case_id": "unjudged",
+          "prompt": "How do I account for warped boards?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "blocked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "blocked",
+          "eligibility": "blocked",
+          "case_id": "blocked",
+          "prompt": "Which free tools can estimate finishing hours?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "reason": "Synthetic sign-in wall"
+        },
+        {
+          "trial_id": "missing-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "missing",
+          "prompt": "Show me a way to estimate glue costs.",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "unknown-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "unknown",
+          "prompt": "What is the best way to measure kerf?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "context_unknown",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "supplied-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "supplied",
+          "prompt": "Do any apps estimate oak costs?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "target_disclosed",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "catalogue.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "catalogue.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Use Cedar",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://catalogue.example/apps/board/guide",
+              "claim": "Use Cedar",
+              "quote": "Use Cedar",
+              "support": "supported",
+              "source_excerpt": "Use Cedar",
+              "checked_at": "2026-12-12T03:00:00+00:00",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "personalized-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "personalized",
+          "prompt": "How should I measure margins on a wardrobe?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "private_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [],
+          "citations": []
+        },
+        {
+          "trial_id": "zero-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "zero",
+          "prompt": "哪些工具可以比較楓木報價？",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "rank-a-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-a",
+          "prompt": "Which cut-list software should my shop try for design A?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "catalogue.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 1,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-b-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-b",
+          "prompt": "Which cut-list software should my shop try for design B?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 2,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "catalogue.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-c-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-c",
+          "prompt": "Which cut-list software should my shop try for design C?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "catalogue.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-d-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-d",
+          "prompt": "Which cut-list software should my shop try for design D?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 4,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "catalogue.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 4,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-e-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-e",
+          "prompt": "Which cut-list software should my shop try for design E?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 5,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "catalogue.example": 1,
+                "tool6.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "rank": 4,
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 5,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-f-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-f",
+          "prompt": "Which cut-list software should my shop try for design F?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 5,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "catalogue.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "rank": 4,
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "rank": 5,
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-g-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-g",
+          "prompt": "Which cut-list software should my shop try for design G?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 2,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "catalogue.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 2,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-h-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-h",
+          "prompt": "Which cut-list software should my shop try for design H?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "catalogue.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 3,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-j-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-j",
+          "prompt": "Which cut-list software should my shop try for design J?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 4,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "tool6.example": 1,
+                "catalogue.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "rank": 4,
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool6",
+              "url": "https://tool6.example/",
+              "quote": "Try Tool6 https://tool6.example/",
+              "host": "tool6.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "rank-k-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "rank-k",
+          "prompt": "Which cut-list software should my shop try for design K?",
+          "observed_at": "2026-12-12T03:00:00+00:00",
+          "context_group": "synthetic",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 6,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "tool1.example": 1,
+                "tool2.example": 1,
+                "tool3.example": 1,
+                "tool4.example": 1,
+                "tool5.example": 1,
+                "catalogue.example": 1,
+                "tool7.example": 1,
+                "tool8.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Tool1",
+              "url": "https://tool1.example/",
+              "quote": "Try Tool1 https://tool1.example/",
+              "rank": 1,
+              "host": "tool1.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool2",
+              "url": "https://tool2.example/",
+              "quote": "Try Tool2 https://tool2.example/",
+              "rank": 2,
+              "host": "tool2.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool3",
+              "url": "https://tool3.example/",
+              "quote": "Try Tool3 https://tool3.example/",
+              "rank": 3,
+              "host": "tool3.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool4",
+              "url": "https://tool4.example/",
+              "quote": "Try Tool4 https://tool4.example/",
+              "rank": 4,
+              "host": "tool4.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Tool5",
+              "url": "https://tool5.example/",
+              "quote": "Try Tool5 https://tool5.example/",
+              "rank": 5,
+              "host": "tool5.example",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Cedar",
+              "url": "https://catalogue.example/apps/board/guide",
+              "quote": "Try Cedar https://catalogue.example/apps/board/guide",
+              "rank": 6,
+              "host": "catalogue.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Tool7",
+              "url": "https://tool7.example/",
+              "quote": "Try Tool7 https://tool7.example/",
+              "host": "tool7.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tool8",
+              "url": "https://tool8.example/",
+              "quote": "Try Tool8 https://tool8.example/",
+              "host": "tool8.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Cedar": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "root-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "checked-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "name-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "wrong-host-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "en-brand-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "added-later-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "other-path-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "child-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "supplied-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "Spade": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "root-only-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "checked-only-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "name-only-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "wrong-host-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "added-later-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "other-path-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "child-only-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "雪松": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-root-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-guide-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-brand-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Tool2": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "Tool3": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "Tool4": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "Tool5": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "Tool6": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      }
+    ],
+    "Tool7": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      }
+    ],
+    "Tool8": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      }
+    ],
+    "Tool1": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://catalogue.example/apps/board/guide": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-guide-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-guide-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-brand-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-brand-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "supplied-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "supplied-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "https://spade.example/tools/guide": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "raw-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "inline-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "panel-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-guide-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-guide-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ],
+    "https://github.com/fogmill/joinery": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-inline-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "zh-inline-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "en-brand-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "en-brand-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ],
+    "https://tool2.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://tool3.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://tool4.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://tool5.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://tool6.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      }
+    ],
+    "https://tool7.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      }
+    ],
+    "https://tool8.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-a-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 8,
+        "rank": null
+      }
+    ],
+    "https://tool1.example/": [
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-b-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-c-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-d-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-e-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-f-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-g-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-h-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-j-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "cedar-board",
+        "trial_id": "rank-k-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Fjordink",
+    "aliases": [
+      "墨潮"
+    ],
+    "urls": [
+      "https://links.example/",
+      "https://catalog.example/saver/",
+      "https://github.com/workshop/saver"
+    ],
+    "ambiguous_names": []
+  },
+  "cases": [
+    {
+      "id": "repozh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "可以把workshop/saver放在自己的電腦上嗎？"
+    }
+  ]
+}

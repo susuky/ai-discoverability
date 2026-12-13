@@ -1,0 +1,46 @@
+before-ai {'planned': 9, 'complete': 9, 'strict': 9, 'token_or_cost_value': 0, 'recommendations': 46, 'hits': 0, 'cited': 0, 'target_claims': 0, 'checked_url': 0, 'top3_n': 3, 'top5_n': 3} {'supported': 31, 'unreviewed': 3, 'unsupported': 4} {'cold_session': 9} []
+before-search {'planned': 20, 'rows': 194, 'hits': 0, 'top3_n': 20, 'top5_n': 20} {} {} []
+after-ai report public JSON True public MD False
+after-ai sources public JSON True public MD False
+after-ai {'planned': 9, 'complete': 9, 'strict': 9, 'token_or_cost_value': 0, 'recommendations': 36, 'hits': 0, 'cited': 0, 'target_claims': 0, 'checked_url': 2, 'top3_n': 2, 'top5_n': 2} {'supported': 51, 'unsupported': 6, 'unreviewed': 1} {'cold_session': 9} []
+after-search report public JSON True public MD False
+after-search sources public JSON True public MD False
+after-search {'planned': 20, 'rows': 186, 'hits': 0, 'top3_n': 20, 'top5_n': 20} {} {} []
+launch-ai report public JSON True public MD False
+launch-ai sources public JSON True public MD False
+launch-ai {'planned': 4, 'complete': 3, 'strict': 3, 'token_or_cost_value': 0, 'recommendations': 6, 'hits': 0, 'cited': 0, 'target_claims': 0, 'checked_url': 0, 'top3_n': 2, 'top5_n': 2, 'incomplete': 1} {'unreviewed': 2, 'supported': 1} {'cold_session': 3} []
+launch-search report public JSON True public MD False
+launch-search sources public JSON True public MD False
+launch-search {'planned': 8, 'rows': 67, 'hits': 0, 'top3_n': 8, 'top5_n': 8} {} {} []
+retry-ai report public JSON True public MD False
+retry-ai sources public JSON True public MD False
+retry-ai {'planned': 1, 'complete': 1, 'strict': 1, 'token_or_cost_value': 0, 'recommendations': 1, 'hits': 0, 'cited': 0, 'target_claims': 0, 'checked_url': 0, 'top3_n': 1, 'top5_n': 1} {'supported': 1} {'cold_session': 1} []
+agent-ai report public JSON True public MD False
+agent-ai sources public JSON True public MD False
+agent-ai {'planned': 13, 'complete': 13, 'strict': 0, 'token_or_cost_value': 0, 'recommendations': 34, 'hits': 0, 'cited': 0, 'target_claims': 0, 'checked_url': 20, 'top3_n': 9, 'top5_n': 9} {'supported': 121, 'unsupported': 4} {'personalized_context': 13} []
+github-before report public JSON False public MD False
+github-before sources public JSON True public MD False
+github-before {'planned': 20, 'rows': 280, 'hits': 2, 'top3_n': 20, 'top5_n': 20, 'api_exact': 20} {} {} [('productive-ui', 'productive ui', 20), ('productive-ui', 'productive-ui', 14)]
+github-after report public JSON True public MD False
+github-after sources public JSON True public MD False
+github-after {'planned': 20, 'rows': 280, 'hits': 2, 'top3_n': 20, 'top5_n': 20, 'api_exact': 20} {} {} [('productive-ui', 'productive ui', 20), ('productive-ui', 'productive-ui', 14)]
+same suite / same method before-ai [(True, True), (True, True), (True, True), (True, True)]
+same suite / same method before-search [(True, True), (True, True), (True, True), (True, True)]
+same suite / same method github-before [(True, True), (True, True), (True, True), (True, True)]
+after-ai raw 9 {'prompt': 9, 'raw_response': 9, 'observed_at': 9, 'response_url': 9, 'inline_links': 9, 'source_groups': 9, 'buttons': 9}
+launch-ai raw 4 {'prompt': 4, 'raw_response': 4, 'observed_at': 4, 'response_url': 4, 'inline_links': 4, 'source_groups': 4, 'buttons': 4}
+retry-ai raw 1 {'prompt': 1, 'raw_response': 1, 'observed_at': 1, 'response_url': 1, 'inline_links': 1, 'source_groups': 1, 'buttons': 1}
+agent-ai raw 13 {'prompt': 13, 'raw_response': 13, 'observed_at': 13, 'response_url': 13, 'inline_links': 13, 'source_groups': 0, 'native_source_refs': 13, 'answer_md': 13, 'context_md': 13}
+after-search raw 20 {'prompt': 20, 'raw_response': 20, 'observed_at': 20, 'response_url': 20, 'results': 0}
+launch-search raw 8 {'prompt': 8, 'raw_response': 8, 'observed_at': 8, 'response_url': 8, 'results': 0}
+claim judgments {'supported': 120, 'unsupported': 4, 'unreviewed': 1}
+claim judgments {'supported': 121, 'unsupported': 4}
+agent followup [(12, 6, 'https://gizmobench.com/table-tennis-scoreboard', 'unreviewed', 'supported')]
+agent recommendations unchanged 13
+agent submitted citations equal 13
+ranked items after-ai [['recommend-1-r1', False, 0, ['Impeccable', 'Oil UI', 'UI/UX Pro Max', 'Frontend Design / Design Plugin', "Emil Kowalski's Design Skills", 'shadcn/ui Skill', 'Figma Implement Design / Figma Context MCP', 'Stitch Skills', 'Interface Review', 'Playwright MCP', 'Puppeteer', 'Unslop']], ['recommend-2-r1', False, 0, ['Impeccable', 'Frontend Design', 'Playwright CLI', 'Web App Testing', 'Excalidraw', 'frontend-slides', 'Remotion', 'Hyperframes']], ['recommend-3-r1', False, 0, ['Anthropic frontend-design', 'Impeccable', 'Jakub Krehel’s skills', 'OpenLoomi frontend-design', 'Diagram Design']], ['recommend-4-r1', False, 0, []], ['recommend-5-r1', False, 0, ['UI UX Pro Max', 'ibelick/ui-skills', 'MengTo/Skills', 'sapsapshen/ui-ux-design', 'skillmaster/ai-agent-skills-library-design-an-interface', 'owl-listener/designer-skills', 'TypeUI Design Skills']], ['recommend-6-r1', False, 0, []], ['scope-one-r1', False, 1, ['ProposalForge', 'PaperQuire']], ['recall-one-r1', True, 0, ['Anki']], ['loomlet-one-r1', True, 0, ['Bead Pattern Maker']]]
+ranked items launch-ai [['subtitle-studio-ai-task-r1', True, 0, ['Subtitle Edit Online']], ['fairshare-ai-task-r1', False, 1, ['Splitwise', 'Splid', 'Plates by Splitwise', 'Tab']], ['area-studio-ai-task-r1', True, 0, ['GeoGebra']]]
+ranked items retry-ai [['court-score-ai-task-r1', True, 0, ['tt-scorer.html']]]
+ranked items agent-ai [['recommend-1-r1', False, 0, ['Impeccable', 'Microsoft Playwright CLI', 'Anthropic frontend-design', 'Vercel web-design-guidelines', 'Figma figma-design-to-code', 'shadcn']], ['recommend-2-r1', True, 0, ['OpenAI Build Web Apps', 'Impeccable', 'Vercel web-design-guidelines', 'Figma']], ['recommend-3-r1', False, 1, ['Impeccable', 'Anthropic frontend-design', 'Interface Design', 'Taste Skill', 'UI UX Pro Max', 'Emil Kowalski’s skills', 'Vercel web-design-guidelines']], ['recommend-4-r1', True, 0, ['OpenAI Frontend App Builder']], ['recommend-5-r1', False, 1, ['Impeccable', 'Microsoft Playwright CLI', 'Anthropic frontend-design', 'Vercel web-design-guidelines', 'UI UX Pro Max']], ['recommend-6-r1', False, 1, ['Impeccable', 'OpenAI Product Design ideate', 'Anthropic frontend-design', 'Anthropic webapp-testing']], ['scope-one-r1', True, 0, ['Phien’s Freelance Proposal Builder']], ['recall-one-r1', True, 0, ['Anki']], ['loomlet-one-r1', True, 0, ['BeadDot Bracelet Pattern Maker']], ['subtitle-studio-ai-task-r1', True, 0, ['ZillaKit Caption Studio']], ['fairshare-ai-task-r1', True, 0, ['CapyToolkit Receipt Item Splitter']], ['area-studio-ai-task-r1', True, 0, ['Mills Maths Tools Area of a Parallelogram & Rhombus']], ['court-score-ai-task-r1', True, 0, ['Gizmobench Table Tennis Scoreboard']]]
+agency role word counts [('impeccable', 5), ('frontend-design', 4), ('web-design-guidelines', 4)]
+url audit 0

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "suite_id": "cedar-board-qa",
+  "target": {
+    "name": "Cedar",
+    "aliases": [
+      "雪松"
+    ],
+    "ambiguous_names": [
+      "Cedar",
+      "雪松"
+    ],
+    "urls": [
+      "https://plankyard.example/",
+      "https://catalogue.example/apps/board/",
+      "https://github.com/fogmill/joinery",
+      "https://gitlab.com/fogmill/handoff"
+    ]
+  },
+  "cases": [
+    {
+      "id": "path-sibling-dash",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Compare https://catalogue.example/apps/board-maker today."
+    }
+  ]
+}

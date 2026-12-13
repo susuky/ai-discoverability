@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/path-sibling-dash/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/matrix/path-sibling-dash/run.json --prompts frozen/matrix/path-sibling-dash/prompts.md",
+  "stdout": "Prepared 1 unobserved trials: frozen/matrix/path-sibling-dash/run.json\n",
+  "stderr": "",
+  "code": 0
+}

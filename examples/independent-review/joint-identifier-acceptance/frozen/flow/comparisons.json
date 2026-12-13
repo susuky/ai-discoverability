@@ -1,0 +1,1851 @@
+[
+  {
+    "id": "qualified",
+    "expected": [
+      0,
+      4
+    ],
+    "actual": [
+      0,
+      4
+    ],
+    "ok": true
+  },
+  {
+    "id": "control",
+    "expected": [
+      2,
+      6
+    ],
+    "actual": [
+      2,
+      6
+    ],
+    "ok": true
+  },
+  {
+    "id": "ordinary-batch",
+    "expected": 0,
+    "actual": 2,
+    "ok": false
+  },
+  {
+    "id": "suite-retained",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "replay-under-new-id",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "no-classification-in-prompts",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "bodies",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "answer-preserved",
+    "expected": 33,
+    "actual": 33,
+    "ok": true
+  },
+  {
+    "id": "raw-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "raw-r",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "raw-c",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "raw-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "raw-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "inline-hit",
+    "expected": [
+      true,
+      null,
+      null,
+      true
+    ],
+    "actual": [
+      true,
+      null,
+      null,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "inline-r",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "inline-c",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "inline-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "inline-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "panel-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "panel-r",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "panel-c",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "panel-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "panel-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "root-only-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "root-only-r",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "root-only-c",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "root-only-unresolved-cites",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "root-only-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "checked-only-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "checked-only-r",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "checked-only-c",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url",
+      "other"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "checked-only-unresolved-cites",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "checked-only-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "name-only-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "name-only-r",
+    "expected": [
+      "unresolved_name",
+      "unresolved_name"
+    ],
+    "actual": [
+      "unresolved_name",
+      "other"
+    ],
+    "ok": false
+  },
+  {
+    "id": "name-only-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "name-only-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "name-only-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1
+    ],
+    "ok": false
+  },
+  {
+    "id": "wrong-host-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "wrong-host-r",
+    "expected": [
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "wrong-host-c",
+    "expected": [
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "wrong-host-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "wrong-host-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-root-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-root-r",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-root-c",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-root-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-root-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-guide-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-guide-r",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-guide-c",
+    "expected": [
+      "target",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-guide-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-guide-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-inline-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-inline-r",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-inline-c",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-inline-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-inline-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-common-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "en-common-r",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-common-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-common-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-common-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-brand-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-brand-official",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "zh-brand-r",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-brand-c",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-brand-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zh-brand-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-brand-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "en-brand-official",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "en-brand-r",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "en-brand-c",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "en-brand-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "en-brand-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "added-later-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "added-later-r",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "added-later-c",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "added-later-unresolved-cites",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "added-later-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "other-path-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "other-path-r",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "other-path-c",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "other-path-unresolved-cites",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "other-path-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "child-only-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "child-only-r",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "child-only-c",
+    "expected": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "actual": [
+      "unresolved_url",
+      "unresolved_url"
+    ],
+    "ok": true
+  },
+  {
+    "id": "child-only-unresolved-cites",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "child-only-unresolved-recs",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ],
+    "ok": true
+  },
+  {
+    "id": "pending-eligibility",
+    "expected": "incomplete_capture",
+    "actual": "incomplete_capture",
+    "ok": true
+  },
+  {
+    "id": "pending-no-source",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "unjudged-eligibility",
+    "expected": "unassessed",
+    "actual": "unassessed",
+    "ok": true
+  },
+  {
+    "id": "unjudged-no-source",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "blocked-eligibility",
+    "expected": "blocked",
+    "actual": "blocked",
+    "ok": true
+  },
+  {
+    "id": "blocked-no-source",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "missing-eligibility",
+    "expected": "unobserved",
+    "actual": "unobserved",
+    "ok": true
+  },
+  {
+    "id": "missing-no-source",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "unknown-hit",
+    "expected": [
+      false,
+      null,
+      null,
+      false
+    ],
+    "actual": [
+      false,
+      null,
+      null,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "unknown-notcold",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "id": "unknown-r",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "unknown-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "unknown-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "unknown-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "supplied-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "ok": true
+  },
+  {
+    "id": "supplied-notcold",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "id": "supplied-r",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "supplied-c",
+    "expected": [
+      "target"
+    ],
+    "actual": [
+      "target"
+    ],
+    "ok": true
+  },
+  {
+    "id": "supplied-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "supplied-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "personalized-hit",
+    "expected": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "personalized-notcold",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "id": "personalized-r",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "personalized-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "personalized-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "personalized-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "zero-eligibility",
+    "expected": "incomplete_capture",
+    "actual": "incomplete_capture",
+    "ok": true
+  },
+  {
+    "id": "zero-no-source",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "rank-a-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-a-r",
+    "expected": [
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-a-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-a-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-a-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-b-hit",
+    "expected": [
+      true,
+      null,
+      null,
+      false
+    ],
+    "actual": [
+      true,
+      null,
+      null,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-b-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-b-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-b-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-b-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-c-hit",
+    "expected": [
+      true,
+      false,
+      null,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      null,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-c-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-c-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-c-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-c-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-d-hit",
+    "expected": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-d-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-d-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-d-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-d-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-e-hit",
+    "expected": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-e-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-e-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-e-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-e-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-f-hit",
+    "expected": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-f-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-f-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-f-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-f-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-g-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-g-r",
+    "expected": [
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-g-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-g-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-g-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-h-hit",
+    "expected": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "actual": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-h-r",
+    "expected": [
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "target",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-h-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-h-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-h-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-j-hit",
+    "expected": [
+      true,
+      false,
+      null,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      null,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-j-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-j-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-j-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-j-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-k-hit",
+    "expected": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "actual": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-k-r",
+    "expected": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other"
+    ],
+    "actual": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "target",
+      "other",
+      "other"
+    ],
+    "ok": true
+  },
+  {
+    "id": "rank-k-c",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-k-unresolved-cites",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "rank-k-unresolved-recs",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "no-unresolved-url-repeat",
+    "expected": [],
+    "actual": [],
+    "ok": true
+  },
+  {
+    "id": "strict",
+    "expected": {
+      "target_recommended": [
+        16,
+        24
+      ],
+      "top3": [
+        8,
+        22
+      ],
+      "top5": [
+        10,
+        20
+      ],
+      "target_cited": [
+        6,
+        24
+      ],
+      "supported_citation": [
+        4,
+        23
+      ],
+      "citation_precision": [
+        4,
+        5
+      ],
+      "citation_review_coverage": [
+        5,
+        6
+      ]
+    },
+    "actual": {
+      "target_recommended": [
+        16,
+        24
+      ],
+      "top3": [
+        8,
+        22
+      ],
+      "top5": [
+        10,
+        20
+      ],
+      "target_cited": [
+        6,
+        24
+      ],
+      "supported_citation": [
+        4,
+        23
+      ],
+      "citation_precision": [
+        4,
+        5
+      ],
+      "citation_review_coverage": [
+        5,
+        6
+      ]
+    },
+    "ok": true
+  },
+  {
+    "id": "en/category-partial",
+    "expected": [
+      [
+        10,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "actual": [
+      [
+        10,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ok": true
+  },
+  {
+    "id": "en/task-captured-usable",
+    "expected": [
+      13,
+      11
+    ],
+    "actual": [
+      13,
+      11
+    ],
+    "ok": true
+  },
+  {
+    "id": "zh-TW/category-zero",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  },
+  {
+    "id": "markdown-captured-usable",
+    "expected": true,
+    "actual": true,
+    "ok": true
+  }
+]

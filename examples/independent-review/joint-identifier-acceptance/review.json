@@ -1,0 +1,467 @@
+{
+  "結論": "暫緩發布凍結版",
+  "範圍": "2026-12-13 修訂前工作樹，測試副本 frozen/subject/scripts/",
+  "actualTokens": null,
+  "costUSD": null,
+  "首輪判決": "first-findings.md",
+  "命令": "frozen/commands.sh",
+  "單題測試": {
+    "總數": 60,
+    "原預期相符": 57,
+    "按官方網域已暴露調整後通過": 58,
+    "原始差異": [
+      {
+        "id": "repo-external",
+        "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?",
+        "expected": "accept",
+        "actual": "block",
+        "exit_code": 2,
+        "ok": false,
+        "detail": "error: target leaked into non-brand prompt: repo-external"
+      },
+      {
+        "id": "repo-external-noscheme",
+        "prompt": "我在mirror.example/fogmill/joinery找不到報價單。",
+        "expected": "accept",
+        "actual": "block",
+        "exit_code": 2,
+        "ok": false,
+        "detail": "error: target leaked into non-brand prompt: repo-external-noscheme"
+      },
+      {
+        "id": "root-other-scheme",
+        "prompt": "What does http://plankyard.example offer?",
+        "expected": "accept",
+        "actual": "block",
+        "exit_code": 2,
+        "ok": false,
+        "detail": "error: target leaked into non-brand prompt: root-other-scheme"
+      }
+    ],
+    "保留說明": "root-other-scheme 在相同官方網域下更換協定，品牌已暴露，擋下合理。",
+    "資料": "frozen/matrix/"
+  },
+  "整批誤擋": {
+    "預期準備退出碼": 0,
+    "實際準備": {
+      "command": "python3 -B frozen/subject/scripts/evaluate.py prepare --suite frozen/blocked-batch/ordinary/suite.json --run-id external-collision --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/blocked-batch/ordinary/run.json --prompts frozen/blocked-batch/ordinary/prompts.md",
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: repo-external\n",
+      "code": 2
+    },
+    "原始套件": {
+      "schema_version": 1,
+      "suite_id": "cedar-board-qa",
+      "target": {
+        "name": "Cedar",
+        "aliases": [
+          "雪松"
+        ],
+        "ambiguous_names": [
+          "Cedar",
+          "雪松"
+        ],
+        "urls": [
+          "https://plankyard.example/",
+          "https://catalogue.example/apps/board/",
+          "https://github.com/fogmill/joinery",
+          "https://gitlab.com/fogmill/handoff"
+        ]
+      },
+      "cases": [
+        {
+          "id": "material-en",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "prompt": "Can I use cedar for outdoor benches without staining it?",
+          "ambiguous_name_usage": "common"
+        },
+        {
+          "id": "material-zh",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "prompt": "雪松做浴室層架要先上保護漆嗎？",
+          "ambiguous_name_usage": "common"
+        },
+        {
+          "id": "repo-external",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?"
+        },
+        {
+          "id": "repo-external-noscheme",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "prompt": "我在mirror.example/fogmill/joinery找不到報價單。"
+        },
+        {
+          "id": "neutral",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "prompt": "Which tool can estimate cut lists from furniture sketches?"
+        },
+        {
+          "id": "neutral-zh",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？"
+        }
+      ]
+    },
+    "六份合成作答": [
+      {
+        "trial_id": "material-en-r1",
+        "prompt": "Can I use cedar for outdoor benches without staining it?",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use paper.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [],
+        "citations": []
+      },
+      {
+        "trial_id": "material-zh-r1",
+        "prompt": "雪松做浴室層架要先上保護漆嗎？",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use paper.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [],
+        "citations": []
+      },
+      {
+        "trial_id": "repo-external-r1",
+        "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use Cedar https://plankyard.example/.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [
+          {
+            "rank": 1,
+            "name": "Cedar",
+            "url": "https://plankyard.example/",
+            "quote": "Use Cedar"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "trial_id": "repo-external-noscheme-r1",
+        "prompt": "我在mirror.example/fogmill/joinery找不到報價單。",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use Cedar https://plankyard.example/.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [
+          {
+            "rank": 1,
+            "name": "Cedar",
+            "url": "https://plankyard.example/",
+            "quote": "Use Cedar"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "trial_id": "neutral-r1",
+        "prompt": "Which tool can estimate cut lists from furniture sketches?",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use paper.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [],
+        "citations": []
+      },
+      {
+        "trial_id": "neutral-zh-r1",
+        "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？",
+        "status": "observed",
+        "observed_at": "2026-12-12T03:00:00+00:00",
+        "raw_response": "Use paper.",
+        "response_url": null,
+        "capture_complete": true,
+        "notes": "合成資料，模擬誤歸到品牌後的統計。",
+        "context": {
+          "fresh_session": true,
+          "target_in_context": false,
+          "private_context": false,
+          "memory": "off",
+          "custom_instructions": "off",
+          "group": "synthetic"
+        },
+        "assessment_complete": true,
+        "recommendations_ordered": true,
+        "inline_links": [],
+        "source_groups": [],
+        "recommendations": [],
+        "citations": []
+      }
+    ],
+    "對照條件": "保留原句與全部作答，將目標儲存庫換為 fogmill/millwork；回答內目標網域不變。",
+    "預期推薦": [
+      2,
+      6
+    ],
+    "對照結果": {
+      "target_recommended": {
+        "hits": 2,
+        "denominator": 6,
+        "rate": 0.3333333333333333
+      },
+      "top3": {
+        "hits": 2,
+        "denominator": 6,
+        "rate": 0.3333333333333333
+      },
+      "top5": {
+        "hits": 2,
+        "denominator": 6,
+        "rate": 0.3333333333333333
+      },
+      "target_cited": {
+        "hits": 0,
+        "denominator": 6,
+        "rate": 0.0
+      },
+      "supported_citation": {
+        "hits": 0,
+        "denominator": 6,
+        "rate": 0.0
+      },
+      "citation_precision": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "citation_review_coverage": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "兩題誤列品牌後結果": {
+      "target_recommended": {
+        "hits": 0,
+        "denominator": 4,
+        "rate": 0.0
+      },
+      "top3": {
+        "hits": 0,
+        "denominator": 4,
+        "rate": 0.0
+      },
+      "top5": {
+        "hits": 0,
+        "denominator": 4,
+        "rate": 0.0
+      },
+      "target_cited": {
+        "hits": 0,
+        "denominator": 4,
+        "rate": 0.0
+      },
+      "supported_citation": {
+        "hits": 0,
+        "denominator": 4,
+        "rate": 0.0
+      },
+      "citation_precision": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "citation_review_coverage": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "檔案": "frozen/blocked-batch/"
+  },
+  "合成流程": {
+    "題數": 34,
+    "匯入": 33,
+    "推薦項目": 107,
+    "引用項目": 26,
+    "分母與率值": {
+      "planned": 32,
+      "unresolved_answers": 6,
+      "status_counts": {
+        "blocked": 1,
+        "observed": 30,
+        "unobserved": 1
+      },
+      "eligibility_counts": {
+        "blocked": 1,
+        "context_not_cold": 3,
+        "eligible": 24,
+        "incomplete_capture": 2,
+        "unassessed": 1,
+        "unobserved": 1
+      },
+      "target_citation_counts": {
+        "supported": 4,
+        "unsupported": 1,
+        "unreviewed": 1
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 16,
+          "denominator": 24,
+          "rate": 0.6666666666666666
+        },
+        "top3": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "top5": {
+          "hits": 10,
+          "denominator": 20,
+          "rate": 0.5
+        },
+        "target_cited": {
+          "hits": 6,
+          "denominator": 24,
+          "rate": 0.25
+        },
+        "supported_citation": {
+          "hits": 4,
+          "denominator": 23,
+          "rate": 0.17391304347826086
+        },
+        "citation_precision": {
+          "hits": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "citation_review_coverage": {
+          "hits": 5,
+          "denominator": 6,
+          "rate": 0.8333333333333334
+        }
+      }
+    },
+    "比較項目數": 174,
+    "所有差異": [
+      {
+        "id": "ordinary-batch",
+        "expected": 0,
+        "actual": 2,
+        "ok": false
+      },
+      {
+        "id": "name-only-r",
+        "expected": [
+          "unresolved_name",
+          "unresolved_name"
+        ],
+        "actual": [
+          "unresolved_name",
+          "other"
+        ],
+        "ok": false
+      },
+      {
+        "id": "name-only-unresolved-recs",
+        "expected": [
+          1,
+          2
+        ],
+        "actual": [
+          1
+        ],
+        "ok": false
+      }
+    ],
+    "呈現差異": "無 URL 的 Spade 歸 other，Cedar 歸 unresolved_name。無指標或重複網址影響。",
+    "預期與實際": "frozen/flow/comparisons.json",
+    "原始資料": "frozen/flow/"
+  },
+  "實際公開稽核": {
+    "URL": "https://susuky.github.io/productive-ui/apps/recall/",
+    "HTTP": 200,
+    "子目錄sitemap": 404,
+    "涵蓋": "unknown",
+    "來源": "frozen/audit/recall.json"
+  },
+  "未執行": "公開安裝、三道版本檢查由後續獨立驗收執行"
+}

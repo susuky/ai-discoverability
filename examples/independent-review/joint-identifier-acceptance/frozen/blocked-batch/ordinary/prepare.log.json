@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py prepare --suite frozen/blocked-batch/ordinary/suite.json --run-id external-collision --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/blocked-batch/ordinary/run.json --prompts frozen/blocked-batch/ordinary/prompts.md",
+  "stdout": "",
+  "stderr": "error: target leaked into non-brand prompt: repo-external\n",
+  "code": 2
+}

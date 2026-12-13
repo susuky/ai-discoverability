@@ -1,0 +1,554 @@
+[
+  {
+    "id": 1,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite reader-suite.json --run-id reader --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output reader.json --prompts reader.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 2,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-cloth-suite.json --run-id untagged-cloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-cloth.json --prompts untagged-cloth.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 3,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-fabric-suite.json --run-id untagged-fabric --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-fabric.json --prompts untagged-fabric.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in fabric: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 4,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-pricecloth-suite.json --run-id untagged-pricecloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-pricecloth.json --prompts untagged-pricecloth.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in pricecloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 5,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-clothprice-suite.json --run-id untagged-clothprice --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-clothprice.json --prompts untagged-clothprice.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in clothprice: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 6,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-transfer-suite.json --run-id untagged-transfer --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-transfer.json --prompts untagged-transfer.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: transfer"
+  },
+  {
+    "id": 7,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-movezh-suite.json --run-id untagged-movezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-movezh.json --prompts untagged-movezh.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in movezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 8,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-price-suite.json --run-id untagged-price --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-price.json --prompts untagged-price.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in price: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 9,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-pricezh-suite.json --run-id untagged-pricezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-pricezh.json --prompts untagged-pricezh.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: pricezh"
+  },
+  {
+    "id": 10,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-mixed-suite.json --run-id untagged-mixed --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-mixed.json --prompts untagged-mixed.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: mixed"
+  },
+  {
+    "id": 11,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unique-suite.json --run-id untagged-unique --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unique.json --prompts untagged-unique.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: unique"
+  },
+  {
+    "id": 12,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-namedurl-suite.json --run-id untagged-namedurl --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-namedurl.json --prompts untagged-namedurl.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: namedurl"
+  },
+  {
+    "id": 13,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-repo-suite.json --run-id untagged-repo --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-repo.json --prompts untagged-repo.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: repo"
+  },
+  {
+    "id": 14,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-searchcloth-suite.json --run-id untagged-searchcloth --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-searchcloth.json --prompts untagged-searchcloth.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in searchcloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 15,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-searchproduct-suite.json --run-id untagged-searchproduct --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-searchproduct.json --prompts untagged-searchproduct.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in searchproduct: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 16,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unsure-suite.json --run-id untagged-unsure --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unsure.json --prompts untagged-unsure.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in unsure: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 17,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unsurezh-suite.json --run-id untagged-unsurezh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unsurezh.json --prompts untagged-unsurezh.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in unsurezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 18,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-url-common-suite.json --run-id untagged-url-common --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-url-common.json --prompts untagged-url-common.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: url-common"
+  },
+  {
+    "id": 19,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-unique-common-suite.json --run-id untagged-unique-common --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-unique-common.json --prompts untagged-unique-common.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: unique-common"
+  },
+  {
+    "id": 20,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-repocommon-suite.json --run-id untagged-repocommon --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-repocommon.json --prompts untagged-repocommon.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: repocommon"
+  },
+  {
+    "id": 21,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite untagged-brand-task-suite.json --run-id untagged-brand-task --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output untagged-brand-task.json --prompts untagged-brand-task.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: brand-task"
+  },
+  {
+    "id": 22,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run reader.json --capture reader-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 23,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report reader.json --output reader-report.json --markdown reader-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 24,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources reader.json --output reader-sources.json --markdown reader-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 25,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite reader.json --run-id replay --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output replay.json --prompts replay.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 26,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run reader.json --capture reader-captures.json",
+    "exit_code": 2,
+    "error": "error: trial already captured; keep it and prepare another repeat/run: cloth-r1"
+  },
+  {
+    "id": 27,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite outcomes-suite.json --run-id outcomes --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output outcomes.json --prompts outcomes.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 28,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run outcomes.json --capture outcomes-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 29,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report outcomes.json --output outcomes-report.json --markdown outcomes-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 30,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources outcomes.json --output outcomes-sources.json --markdown outcomes-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 31,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --max-pages 1 --output recall.json --markdown recall.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 32,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-listed.json --markdown sitemap-listed.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 33,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-absent.json --markdown sitemap-absent.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 34,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-missing.json --markdown sitemap-missing.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 35,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-broken.json --markdown sitemap-broken.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 36,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-truncated.json --markdown sitemap-truncated.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 37,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-limit.json --markdown sitemap-limit.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 38,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-limit-listed.json --markdown sitemap-limit-listed.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 39,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-foreign.json --markdown sitemap-foreign.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 40,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-foreign-listed.json --markdown sitemap-foreign-listed.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 41,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-broken-child.json --markdown sitemap-broken-child.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 42,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-all-seen.json --markdown sitemap-all-seen.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 43,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-wrong-root.json --markdown sitemap-wrong-root.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 44,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-child-noloc.json --markdown sitemap-child-noloc.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 45,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py http://127.0.0.1:33033/index.html --max-pages 1 --output sitemap-invalid-url.json --markdown sitemap-invalid-url.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 46,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --sitemap https://susuky.github.io/productive-ui/sitemap.xml --max-pages 1 --output recall-specified.json --markdown recall-specified.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 47,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite punctuation-suite.json --run-id punctuation --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output punctuation.json --prompts punctuation.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 48,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run punctuation.json --capture punctuation-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 49,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report punctuation.json --output punctuation-report.json --markdown punctuation-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 50,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources punctuation.json --output punctuation-sources.json --markdown punctuation-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 51,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-embedded-suite.json --run-id word-embedded --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-embedded.json --prompts word-embedded.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: embedded"
+  },
+  {
+    "id": 52,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-embeddedname-suite.json --run-id word-embeddedname --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-embeddedname.json --prompts word-embeddedname.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: embeddedname"
+  },
+  {
+    "id": 53,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-url-zh-suite.json --run-id word-url-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-url-zh.json --prompts word-url-zh.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: url-zh"
+  },
+  {
+    "id": 54,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-zh-ordinary-suite.json --run-id word-zh-ordinary --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-zh-ordinary.json --prompts word-zh-ordinary.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 55,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-lower-suite.json --run-id word-lower --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-lower.json --prompts word-lower.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: lower"
+  },
+  {
+    "id": 56,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-code-suite.json --run-id word-code --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-code.json --prompts word-code.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 57,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-alias-suite.json --run-id word-alias --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-alias.json --prompts word-alias.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: alias"
+  },
+  {
+    "id": 58,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-zhmix-suite.json --run-id word-zhmix --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-zhmix.json --prompts word-zhmix.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: zhmix"
+  },
+  {
+    "id": 59,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-URL-uppercase-suite.json --run-id word-URL-uppercase --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-URL-uppercase.json --prompts word-URL-uppercase.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: URL-uppercase"
+  },
+  {
+    "id": 60,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-brandroot-suite.json --run-id word-brandroot --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-brandroot.json --prompts word-brandroot.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: brandroot"
+  },
+  {
+    "id": 61,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-suffix-suite.json --run-id word-suffix --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-suffix.json --prompts word-suffix.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 62,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-cloth-action-suite.json --run-id word-cloth-action --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-cloth-action.json --prompts word-cloth-action.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 63,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-cloth-zh-action-suite.json --run-id word-cloth-zh-action --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-cloth-zh-action.json --prompts word-cloth-zh-action.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 64,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-spell-suite.json --run-id word-spell --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-spell.json --prompts word-spell.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: spell"
+  },
+  {
+    "id": 65,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite word-comp-suite.json --run-id word-comp --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output word-comp.json --prompts word-comp.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in comp: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 66,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite legacy.json --run-id reprepared --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output reprepared.json --prompts reprepared.md",
+    "exit_code": 2,
+    "error": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": 67,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report legacy.json --output legacy-report.json --markdown legacy-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 68,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources legacy.json --output legacy-sources.json --markdown legacy-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 69,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-no-slash-suite.json --run-id domain-root-no-slash --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-no-slash.json --prompts domain-root-no-slash.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: root-no-slash"
+  },
+  {
+    "id": 70,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-slash-suite.json --run-id domain-root-slash --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-slash.json --prompts domain-root-slash.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: root-slash"
+  },
+  {
+    "id": 71,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-desc-suite.json --run-id domain-root-desc --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-desc.json --prompts domain-root-desc.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: root-desc"
+  },
+  {
+    "id": 72,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-query-suite.json --run-id domain-root-query --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-query.json --prompts domain-root-query.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: root-query"
+  },
+  {
+    "id": 73,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-root-zh-suite.json --run-id domain-root-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-root-zh.json --prompts domain-root-zh.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: root-zh"
+  },
+  {
+    "id": 74,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-sibling-suite.json --run-id domain-sibling --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-sibling.json --prompts domain-sibling.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: sibling"
+  },
+  {
+    "id": 75,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-path-suite.json --run-id domain-path --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-path.json --prompts domain-path.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: path"
+  },
+  {
+    "id": 76,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-pathchild-suite.json --run-id domain-pathchild --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-pathchild.json --prompts domain-pathchild.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: pathchild"
+  },
+  {
+    "id": 77,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-pathnear-suite.json --run-id domain-pathnear --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-pathnear.json --prompts domain-pathnear.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: pathnear"
+  },
+  {
+    "id": 78,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-repozh-suite.json --run-id domain-repozh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-repozh.json --prompts domain-repozh.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 79,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-repoen-suite.json --run-id domain-repoen --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-repoen.json --prompts domain-repoen.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: repoen"
+  },
+  {
+    "id": 80,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-name-zh-suite.json --run-id domain-name-zh --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-name-zh.json --prompts domain-name-zh.md",
+    "exit_code": 2,
+    "error": "error: target leaked into non-brand prompt: name-zh"
+  },
+  {
+    "id": 81,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite domain-alias-sub-suite.json --run-id domain-alias-sub --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output domain-alias-sub.json --prompts domain-alias-sub.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 82,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run domain-repozh.json --capture domain-repozh-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 83,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report domain-repozh.json --output domain-repozh-report.json --markdown domain-repozh-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 84,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources domain-repozh.json --output domain-repozh-sources.json --markdown domain-repozh-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 85,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite control-branded-suite.json --run-id control-branded --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output control-branded.json --prompts control-branded.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 86,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run control-branded.json --capture control-branded-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 87,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report control-branded.json --output control-branded-report.json --markdown control-branded-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 88,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources control-branded.json --output control-branded-sources.json --markdown control-branded-sources.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 89,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py prepare --suite payload-suite.json --run-id payload --provider Synthetic --model scripted --surface 'offline constructed examples' --search-mode off --country TW --device desktop --output payload.json --prompts payload.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 90,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py import --run payload.json --capture payload-captures.json",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 91,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py report payload.json --output payload-report.json --markdown payload-report.md",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "id": 92,
+    "command": "python3 fresh/.agents/skills/ai-discoverability/scripts/evaluate.py sources payload.json --output payload-sources.json --markdown payload-sources.md",
+    "exit_code": 0,
+    "error": ""
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "suite_id": "cedar-board-qa",
+  "target": {
+    "name": "Fennoryll",
+    "aliases": [
+      "斐諾里"
+    ],
+    "ambiguous_names": [],
+    "urls": [
+      "https://plankyard.example/",
+      "https://catalogue.example/apps/board/",
+      "https://github.com/fogmill/joinery",
+      "https://gitlab.com/fogmill/handoff"
+    ]
+  },
+  "cases": [
+    {
+      "id": "distinct-name-sub",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Which one includes a fennoryllium coating?"
+    }
+  ]
+}

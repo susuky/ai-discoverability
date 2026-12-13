@@ -1,0 +1,1516 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "outcomes",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Linen",
+        "aliases": [
+          "亞麻",
+          "Fjordink"
+        ],
+        "urls": [
+          "https://makers.test/linen/",
+          "https://github.com/weavers/linen-app"
+        ],
+        "ambiguous_names": [
+          "Linen",
+          "亞麻"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 24,
+        "unresolved_answers": 6,
+        "status_counts": {
+          "blocked": 1,
+          "observed": 22,
+          "unobserved": 1
+        },
+        "eligibility_counts": {
+          "blocked": 1,
+          "eligible": 20,
+          "incomplete_capture": 1,
+          "unassessed": 1,
+          "unobserved": 1
+        },
+        "target_citation_counts": {
+          "supported": 3,
+          "unsupported": 1,
+          "unreviewed": 1
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 11,
+            "denominator": 20,
+            "rate": 0.55
+          },
+          "top3": {
+            "hits": 6,
+            "denominator": 17,
+            "rate": 0.35294117647058826
+          },
+          "top5": {
+            "hits": 7,
+            "denominator": 16,
+            "rate": 0.4375
+          },
+          "target_cited": {
+            "hits": 5,
+            "denominator": 20,
+            "rate": 0.25
+          },
+          "supported_citation": {
+            "hits": 3,
+            "denominator": 19,
+            "rate": 0.15789473684210525
+          },
+          "citation_precision": {
+            "hits": 3,
+            "denominator": 4,
+            "rate": 0.75
+          },
+          "citation_review_coverage": {
+            "hits": 4,
+            "denominator": 5,
+            "rate": 0.8
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 0,
+            "unobserved": 1
+          },
+          "eligibility_counts": {
+            "unobserved": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "language": "en",
+          "stratum": "task",
+          "planned": 6,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 6,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 6
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 5,
+              "denominator": 6,
+              "rate": 0.8333333333333334
+            },
+            "top3": {
+              "hits": 1,
+              "denominator": 5,
+              "rate": 0.2
+            },
+            "top5": {
+              "hits": 2,
+              "denominator": 4,
+              "rate": 0.5
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 6,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 6,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "language": "en",
+          "stratum": "task",
+          "planned": 4,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 1,
+            "observed": 3,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "blocked": 1,
+            "eligible": 1,
+            "incomplete_capture": 1,
+            "unassessed": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "context_group": "unordered",
+          "context_class": "cold_session",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 1,
+              "denominator": 1,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "language": "en",
+          "stratum": "task",
+          "planned": 12,
+          "unresolved_answers": 6,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 12,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 12
+          },
+          "target_citation_counts": {
+            "supported": 3,
+            "unsupported": 1,
+            "unreviewed": 1
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 5,
+              "denominator": 12,
+              "rate": 0.4166666666666667
+            },
+            "top3": {
+              "hits": 5,
+              "denominator": 12,
+              "rate": 0.4166666666666667
+            },
+            "top5": {
+              "hits": 5,
+              "denominator": 12,
+              "rate": 0.4166666666666667
+            },
+            "target_cited": {
+              "hits": 5,
+              "denominator": 12,
+              "rate": 0.4166666666666667
+            },
+            "supported_citation": {
+              "hits": 3,
+              "denominator": 11,
+              "rate": 0.2727272727272727
+            },
+            "citation_precision": {
+              "hits": 3,
+              "denominator": 4,
+              "rate": 0.75
+            },
+            "citation_review_coverage": {
+              "hits": 4,
+              "denominator": 5,
+              "rate": 0.8
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 24,
+          "unresolved_answers": 6,
+          "status_counts": {
+            "blocked": 1,
+            "observed": 22,
+            "unobserved": 1
+          },
+          "eligibility_counts": {
+            "blocked": 1,
+            "eligible": 20,
+            "incomplete_capture": 1,
+            "unassessed": 1,
+            "unobserved": 1
+          },
+          "target_citation_counts": {
+            "supported": 3,
+            "unsupported": 1,
+            "unreviewed": 1
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 11,
+              "denominator": 20,
+              "rate": 0.55
+            },
+            "top3": {
+              "hits": 6,
+              "denominator": 17,
+              "rate": 0.35294117647058826
+            },
+            "top5": {
+              "hits": 7,
+              "denominator": 16,
+              "rate": 0.4375
+            },
+            "target_cited": {
+              "hits": 5,
+              "denominator": 20,
+              "rate": 0.25
+            },
+            "supported_citation": {
+              "hits": 3,
+              "denominator": 19,
+              "rate": 0.15789473684210525
+            },
+            "citation_precision": {
+              "hits": 3,
+              "denominator": 4,
+              "rate": 0.75
+            },
+            "citation_review_coverage": {
+              "hits": 4,
+              "denominator": 5,
+              "rate": 0.8
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 6,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 6,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 6
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 1,
+              "denominator": 5,
+              "rate": 0.2
+            },
+            "top5": {
+              "hits": 2,
+              "denominator": 4,
+              "rate": 0.5
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "raw-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": true,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": true,
+          "target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "inline-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": true,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": true,
+          "target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "panel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": true,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": true,
+          "target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 1,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "root-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1,
+            2
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "trial_id": "check-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1,
+            2
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "trial_id": "later-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1,
+            2
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "trial_id": "none-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "scheme-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1,
+            2
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "trial_id": "prefix-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [
+            1,
+            2
+          ],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": [
+            1,
+            2
+          ]
+        },
+        {
+          "trial_id": "actualroot-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 1,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 1,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "unreviewed-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": true,
+          "supported_citation": null,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": true,
+          "observed_supported_citation": null,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 1
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 1
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "lookalike-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "urls",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p1-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": true,
+          "top3": true,
+          "top5": true,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": true,
+          "observed_top5": true,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p2-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": true,
+          "top3": null,
+          "top5": null,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "ranked_prefix": 2,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p3-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": true,
+          "top3": false,
+          "top5": null,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": false,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p4-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 4,
+          "target_recommended": true,
+          "top3": false,
+          "top5": true,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": false,
+          "observed_top5": true,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "ranked_prefix": 4,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p5-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": true,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "ranked_prefix": 5,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "p0-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": true,
+          "top3": null,
+          "top5": null,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": true,
+          "observed_target_recommended": true,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "unordered",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "ordered-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": false,
+          "top5": false,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "prefix",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 2,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "completed-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": false,
+          "top3": null,
+          "top5": null,
+          "target_cited": false,
+          "supported_citation": false,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "statuses",
+          "context_class": "cold_session",
+          "unresolved_entries": [],
+          "recommendations_inspected": 0,
+          "recommendations_ordered": false,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "statuses",
+          "context_class": "cold_session"
+        },
+        {
+          "trial_id": "unfinished-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "statuses",
+          "context_class": "cold_session"
+        },
+        {
+          "trial_id": "refused-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "blocked",
+          "eligibility": "blocked",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "statuses",
+          "context_class": "cold_session"
+        },
+        {
+          "trial_id": "waiting-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown"
+        },
+        {
+          "trial_id": "early-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 1,
+          "target_recommended": null,
+          "top3": true,
+          "top5": true,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "How can my book club share a reading list?",
+          "inspected_count": 1
+        },
+        {
+          "trial_id": "shallow-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Name a few cross-platform clipping tools for writers.",
+          "inspected_count": 2
+        },
+        {
+          "trial_id": "three-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Is there a way to stop emailing links to myself?",
+          "inspected_count": 3
+        },
+        {
+          "trial_id": "five-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Which tool would you choose for bookmarking references?",
+          "inspected_count": 5
+        },
+        {
+          "trial_id": "exhaust-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Recommend a manager for bookmarks on Linux.",
+          "inspected_count": 2
+        },
+        {
+          "trial_id": "fourth-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 4,
+          "target_recommended": null,
+          "top3": false,
+          "top5": true,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Where should I put a list of articles to read on the train?",
+          "inspected_count": 4
+        }
+      ]
+    }
+  ]
+}

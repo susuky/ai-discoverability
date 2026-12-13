@@ -1,0 +1,1 @@
+Test fixture KeyError: code expected trials[0].prompt. Prompt is correctly stored in suite.cases[0].prompt.

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Linen",
+    "aliases": [
+      "亞麻",
+      "Fjordink"
+    ],
+    "urls": [
+      "https://makers.test/linen/",
+      "https://github.com/weavers/linen-app"
+    ],
+    "ambiguous_names": [
+      "Linen",
+      "亞麻"
+    ]
+  },
+  "cases": [
+    {
+      "id": "pricezh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "亞麻有沒有給非營利組織年繳折扣？"
+    }
+  ]
+}

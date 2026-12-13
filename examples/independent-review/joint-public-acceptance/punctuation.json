@@ -1,0 +1,759 @@
+{
+  "schema_version": 1,
+  "run_id": "punctuation",
+  "created_at": "2026-12-13T03:50:19+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Linen",
+      "aliases": [
+        "亞麻",
+        "Fjordink"
+      ],
+      "urls": [
+        "https://makers.test/linen/",
+        "https://github.com/weavers/linen-app"
+      ],
+      "ambiguous_names": [
+        "Linen",
+        "亞麻"
+      ]
+    },
+    "cases": [
+      {
+        "id": "zh-parentheses",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "zh-angle",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "zh-comma",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "zh-fullstop",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "query-wrap",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "path-wrap",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "mixed-host",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "mixed-path",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "raw-html",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "zh-bracket",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "parentheses",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "substring",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "verif-only",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "diffport",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      },
+      {
+        "id": "inlinepanel",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "要怎樣管理大量中文書籤？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "zh-parentheses-r1",
+      "case_id": "zh-parentheses",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤（https://makers.test/linen/bookmarks/guide），支援分類。",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "zh-angle-r1",
+      "case_id": "zh-angle",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤，請看《https://makers.test/linen/bookmarks/guide》。",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "zh-comma-r1",
+      "case_id": "zh-comma",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://makers.test/linen/bookmarks/guide，下次開啟。",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "zh-fullstop-r1",
+      "case_id": "zh-fullstop",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://makers.test/linen/bookmarks/guide。",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "query-wrap-r1",
+      "case_id": "query-wrap",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://reviews.test/articles?forward=https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "path-wrap-r1",
+      "case_id": "path-wrap",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://archive.test/20260101/https://makers.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "mixed-host-r1",
+      "case_id": "mixed-host",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://MAKERS.test/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "mixed-path-r1",
+      "case_id": "mixed-path",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://makers.test/linen/BOOKMARKS/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "raw-html-r1",
+      "case_id": "raw-html",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。<a href=\"https://makers.test/linen/bookmarks/guide\">教學</a>",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "zh-bracket-r1",
+      "case_id": "zh-bracket",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤【https://makers.test/linen/bookmarks/guide】",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "parentheses-r1",
+      "case_id": "parentheses",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤，[教學](https://makers.test/linen/bookmarks/guide(TW))",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide(TW)",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide(TW)",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "substring-r1",
+      "case_id": "substring",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://makers.test/linen/bookmarks/guide/extra",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "verif-only-r1",
+      "case_id": "verif-only",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。",
+      "capture_complete": true,
+      "response_url": "https://makers.test/linen/bookmarks/guide",
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1,
+          "checked_url": "https://makers.test/linen/bookmarks/guide",
+          "verificationUrl": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed",
+          "checked_url": "https://makers.test/linen/bookmarks/guide",
+          "verificationUrl": "https://makers.test/linen/bookmarks/guide"
+        }
+      ]
+    },
+    {
+      "trial_id": "diffport-r1",
+      "case_id": "diffport",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。https://makers.test:3080/linen/bookmarks/guide",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    },
+    {
+      "trial_id": "inlinepanel-r1",
+      "case_id": "inlinepanel",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "要怎樣管理大量中文書籤？",
+      "observed_at": "2026-12-13T02:33:55+00:00",
+      "raw_response": "用亞麻存書籤。",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic CLI acceptance example.",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "punctuation"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [
+        {
+          "name": "亞麻",
+          "url": "https://makers.test/linen/",
+          "verificationUrl": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "source_groups": [
+        {
+          "marker": 1,
+          "urls": [
+            "https://makers.test/linen/"
+          ],
+          "checked_url": "https://makers.test/linen/bookmarks/guide"
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "亞麻",
+          "quote": "亞麻",
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://makers.test/linen/bookmarks/guide",
+          "quote": "存書籤",
+          "claim": "可存書籤",
+          "support": "unreviewed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+control prepare 0 
+control import 0 
+control report 0 
+control sources 0 
+DIFF name-only-r ['unresolved_name', 'unresolved_name'] ['unresolved_name', 'other']
+DIFF name-only-unresolved-recs [1, 2] [1]
+checks 174 differences 2
+matrix accepted 24
+sources totals 107 26

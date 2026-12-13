@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py prepare --suite frozen/blocked-batch/control/suite.json --run-id external-control --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind ai --output frozen/blocked-batch/control/run.json --prompts frozen/blocked-batch/control/prompts.md",
+  "stdout": "Prepared 6 unobserved trials: frozen/blocked-batch/control/run.json\n",
+  "stderr": "",
+  "code": 0
+}

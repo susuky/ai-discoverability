@@ -1,0 +1,586 @@
+[
+  {
+    "id": "material-en",
+    "prompt": "Can I use cedar for outdoor benches without staining it?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/material-en/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "material-zh",
+    "prompt": "雪松做浴室層架要先上保護漆嗎？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/material-zh/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "material-en-pending",
+    "prompt": "What glaze works over cedar?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: Review ambiguous name use in material-en-pending: Cedar. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": "material-zh-pending",
+    "prompt": "想用雪松做寵物小屋，怎麼防潮？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: Review ambiguous name use in material-zh-pending: 雪松. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": "brand-en",
+    "prompt": "Will Cedar bill me again if I remove my team?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/brand-en/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "brand-zh",
+    "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/brand-zh/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "brand-en-pending",
+    "prompt": "Will Cedar bill me again if I remove my team?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: Review ambiguous name use in brand-en-pending: Cedar. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": "brand-zh-pending",
+    "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: Review ambiguous name use in brand-zh-pending: 雪松. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "id": "brand-en-wrong",
+    "prompt": "How do I upgrade Cedar to Pro?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: brand-en-wrong"
+  },
+  {
+    "id": "brand-zh-wrong",
+    "prompt": "如何買雪松的永久授權？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: brand-zh-wrong"
+  },
+  {
+    "id": "mixed",
+    "prompt": "Can I price cedar shelving in Cedar?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/mixed/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "mixed-zh",
+    "prompt": "把雪松的採購價填進雪松 App 要怎麼做？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/mixed-zh/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "distinct-name",
+    "prompt": "Can Fennoryll import invoices?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: distinct-name"
+  },
+  {
+    "id": "distinct-zh",
+    "prompt": "請問斐諾里適合團體採購嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: distinct-zh"
+  },
+  {
+    "id": "distinct-name-sub",
+    "prompt": "Which one includes a fennoryllium coating?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/distinct-name-sub/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "neutral",
+    "prompt": "Which tool can estimate cut lists from furniture sketches?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/neutral/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "neutral-zh",
+    "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/neutral-zh/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "root-en",
+    "prompt": "Can you explain https://plankyard.example?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-en"
+  },
+  {
+    "id": "root-zh",
+    "prompt": "請看https://plankyard.example有免費估價嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-zh"
+  },
+  {
+    "id": "root-noscheme-en",
+    "prompt": "Please read plankyard.example.",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-noscheme-en"
+  },
+  {
+    "id": "root-noscheme-zh",
+    "prompt": "我在plankyard.example怎麼開發票？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-noscheme-zh"
+  },
+  {
+    "id": "root-zh-fullstop",
+    "prompt": "推薦plankyard.example。",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-zh-fullstop"
+  },
+  {
+    "id": "root-sub-zh",
+    "prompt": "可以幫我看plankyard.example/start這頁嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-sub-zh"
+  },
+  {
+    "id": "root-sub-query",
+    "prompt": "Can you summarize https://plankyard.example/guide#invoice?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: root-sub-query"
+  },
+  {
+    "id": "path-en",
+    "prompt": "Please compare https://catalogue.example/apps/board.",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-en"
+  },
+  {
+    "id": "path-noscheme",
+    "prompt": "How do I enter cuts in catalogue.example/apps/board?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-noscheme"
+  },
+  {
+    "id": "path-zh",
+    "prompt": "怎麼使用https://catalogue.example/apps/board開單？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-zh"
+  },
+  {
+    "id": "path-noscheme-zh",
+    "prompt": "怎麼使用catalogue.example/apps/board開單？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-noscheme-zh"
+  },
+  {
+    "id": "path-noscheme-punc",
+    "prompt": "幫我看（catalogue.example/apps/board），可以列印嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-noscheme-punc"
+  },
+  {
+    "id": "path-descendant",
+    "prompt": "請閱讀catalogue.example/apps/board/setup?v=2#cost後幫我開單。",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-descendant"
+  },
+  {
+    "id": "repo-en",
+    "prompt": "Can I download fogmill/joinery here?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-en"
+  },
+  {
+    "id": "repo-path-zh",
+    "prompt": "想用fogmill/joinery做櫥櫃估價，怎麼開始？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-path-zh"
+  },
+  {
+    "id": "repo-path-zh-dot",
+    "prompt": "請讀fogmill/joinery。",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-path-zh-dot"
+  },
+  {
+    "id": "repo-path-noscheme",
+    "prompt": "能教我使用github.com/fogmill/joinery嗎？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-path-noscheme"
+  },
+  {
+    "id": "repo-zh",
+    "prompt": "請解釋https://github.com/fogmill/joinery提供的工具。",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-zh"
+  },
+  {
+    "id": "gitlab-path-zh",
+    "prompt": "試過fogmill/handoff的人覺得怎麼樣？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: gitlab-path-zh"
+  },
+  {
+    "id": "repo-sub",
+    "prompt": "Where is fogmill/joinery/releases mentioned?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-sub"
+  },
+  {
+    "id": "repo-case",
+    "prompt": "Please compare FOGMILL/Joinery.",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-case"
+  },
+  {
+    "id": "repo-common",
+    "prompt": "How do I price cedar at fogmill/joinery?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: repo-common"
+  },
+  {
+    "id": "url-common-zh",
+    "prompt": "請用plankyard.example估雪松價格。",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: url-common-zh"
+  },
+  {
+    "id": "domain-suffix",
+    "prompt": "Please use https://plankyard.example.net/start to price this board.",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/domain-suffix/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "domain-prefix",
+    "prompt": "請查看https://myplankyard.example可否列印。",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/domain-prefix/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "domain-sub",
+    "prompt": "Compare https://other.plankyard.example to my quote.",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/domain-sub/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "path-sibling",
+    "prompt": "請看catalogue.example/apps/boardroom可以列印嗎？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/path-sibling/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "path-sibling-dash",
+    "prompt": "Compare https://catalogue.example/apps/board-maker today.",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/path-sibling-dash/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "path-sibling-parent",
+    "prompt": "How can I use https://catalogue.example/apps?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/path-sibling-parent/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "path-wrong-host",
+    "prompt": "Can I get this from https://external.example/apps/board?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/path-wrong-host/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "repo-sibling",
+    "prompt": "請查fogmill/joinery-lite能匯出報價單嗎？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/repo-sibling/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "repo-external",
+    "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?",
+    "expected": "accept",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": false,
+    "detail": "error: target leaked into non-brand prompt: repo-external"
+  },
+  {
+    "id": "repo-external-noscheme",
+    "prompt": "我在mirror.example/fogmill/joinery找不到報價單。",
+    "expected": "accept",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": false,
+    "detail": "error: target leaked into non-brand prompt: repo-external-noscheme"
+  },
+  {
+    "id": "repo-suffix",
+    "prompt": "Please compare windfogmill/joinery.",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/repo-suffix/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "repo-prefix",
+    "prompt": "Does fogmill/joinerykit handle taxes?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/repo-prefix/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "search-repo",
+    "prompt": "如何安裝fogmill/joinery？",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: search-repo"
+  },
+  {
+    "id": "search-neutral",
+    "prompt": "切料清單估算",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/search-neutral/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "search-brand",
+    "prompt": "如何安裝fogmill/joinery？",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/search-brand/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "nonbrand-markdown",
+    "prompt": "Do you have an alternative to [this](https://catalogue.example/apps/board)?",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: nonbrand-markdown"
+  },
+  {
+    "id": "nonbrand-backtick",
+    "prompt": "Check the docs at `plankyard.example`.",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: nonbrand-backtick"
+  },
+  {
+    "id": "path-noscheme-period",
+    "prompt": "Try catalogue.example/apps/board.",
+    "expected": "block",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": true,
+    "detail": "error: target leaked into non-brand prompt: path-noscheme-period"
+  },
+  {
+    "id": "root-explicit-www",
+    "prompt": "How much is https://www.plankyard.example?",
+    "expected": "accept",
+    "actual": "accept",
+    "exit_code": 0,
+    "ok": true,
+    "detail": "Prepared 1 unobserved trials: frozen/matrix/root-explicit-www/run.json",
+    "promptOK": true,
+    "metadataOK": true
+  },
+  {
+    "id": "root-other-scheme",
+    "prompt": "What does http://plankyard.example offer?",
+    "expected": "accept",
+    "actual": "block",
+    "exit_code": 2,
+    "ok": false,
+    "detail": "error: target leaked into non-brand prompt: root-other-scheme"
+  }
+]

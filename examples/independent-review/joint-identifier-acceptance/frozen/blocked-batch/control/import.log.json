@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B frozen/subject/scripts/evaluate.py import --run frozen/blocked-batch/control/run.json --capture frozen/blocked-batch/qualified/captures.json",
+  "stdout": "Imported 6 capture(s): frozen/blocked-batch/control/run.json\n",
+  "stderr": "",
+  "code": 0
+}

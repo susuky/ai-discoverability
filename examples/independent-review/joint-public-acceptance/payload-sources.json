@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "payload",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Linen",
+        "aliases": [
+          "亞麻",
+          "Fjordink"
+        ],
+        "urls": [
+          "https://makers.test/linen/",
+          "https://github.com/weavers/linen-app"
+        ],
+        "ambiguous_names": [
+          "Linen",
+          "亞麻"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "verify-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "verify",
+          "prompt": "Can you suggest a simple tool to save bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "payload",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "nested-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "nested",
+          "prompt": "Can you suggest a simple tool to save bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "payload",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "backfill-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "backfill",
+          "prompt": "Can you suggest a simple tool to save bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "payload",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "provider-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "provider",
+          "prompt": "Can you suggest a simple tool to save bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "payload",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "label-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "label",
+          "prompt": "Can you suggest a simple tool to save bookmarks?",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "payload",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "makers.test": 1,
+                "other.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Linen",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "Linen",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "name": "Pleat",
+              "url": "https://other.test/pleat/faq",
+              "quote": "Pleat",
+              "rank": 2,
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "url": "https://other.test/pleat/faq",
+              "claim": "Can save bookmarks",
+              "quote": "save bookmarks",
+              "support": "supported",
+              "checked_at": "2026-12-13T02:33:55+00:00",
+              "source_excerpt": "You can save bookmarks.",
+              "host": "other.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Linen": [
+      {
+        "run_id": "payload",
+        "trial_id": "verify-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "nested-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "backfill-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "provider-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "label-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Pleat": [
+      {
+        "run_id": "payload",
+        "trial_id": "verify-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "nested-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "backfill-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "provider-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "payload",
+        "trial_id": "label-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ]
+  },
+  "repeated_urls": {}
+}

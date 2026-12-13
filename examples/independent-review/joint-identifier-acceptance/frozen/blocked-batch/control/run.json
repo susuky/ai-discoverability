@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "run_id": "external-control",
+  "created_at": "2026-12-13T04:08:35+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "cedar-board-qa",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/millwork",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    },
+    "cases": [
+      {
+        "id": "material-en",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I use cedar for outdoor benches without staining it?",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "material-zh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "雪松做浴室層架要先上保護漆嗎？",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "repo-external",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?"
+      },
+      {
+        "id": "repo-external-noscheme",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我在mirror.example/fogmill/joinery找不到報價單。"
+      },
+      {
+        "id": "neutral",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tool can estimate cut lists from furniture sketches?"
+      },
+      {
+        "id": "neutral-zh",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "offline",
+    "surface": "synthetic-fixtures",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "material-en-r1",
+      "case_id": "material-en",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Can I use cedar for outdoor benches without staining it?",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use paper.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "material-zh-r1",
+      "case_id": "material-zh",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "雪松做浴室層架要先上保護漆嗎？",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use paper.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "repo-external-r1",
+      "case_id": "repo-external",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Does https://catalogue.example/fogmill/joinery accept discounts?",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use Cedar https://plankyard.example/.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Cedar",
+          "url": "https://plankyard.example/",
+          "quote": "Use Cedar"
+        }
+      ],
+      "citations": []
+    },
+    {
+      "trial_id": "repo-external-noscheme-r1",
+      "case_id": "repo-external-noscheme",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "我在mirror.example/fogmill/joinery找不到報價單。",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use Cedar https://plankyard.example/.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [
+        {
+          "rank": 1,
+          "name": "Cedar",
+          "url": "https://plankyard.example/",
+          "quote": "Use Cedar"
+        }
+      ],
+      "citations": []
+    },
+    {
+      "trial_id": "neutral-r1",
+      "case_id": "neutral",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Which tool can estimate cut lists from furniture sketches?",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use paper.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    },
+    {
+      "trial_id": "neutral-zh-r1",
+      "case_id": "neutral-zh",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "家裡要做書櫃，如何從設計圖估算木材用量？",
+      "observed_at": "2026-12-12T03:00:00+00:00",
+      "raw_response": "Use paper.",
+      "response_url": null,
+      "capture_complete": true,
+      "notes": "合成資料，模擬誤歸到品牌後的統計。",
+      "context": {
+        "fresh_session": true,
+        "target_in_context": false,
+        "private_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "synthetic"
+      },
+      "assessment_complete": true,
+      "recommendations_ordered": true,
+      "inline_links": [],
+      "source_groups": [],
+      "recommendations": [],
+      "citations": []
+    }
+  ]
+}

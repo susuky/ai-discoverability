@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "suite_id": "reader-linen-v1",
+  "target": {
+    "name": "Linen",
+    "aliases": [
+      "亞麻",
+      "Fjordink"
+    ],
+    "urls": [
+      "https://makers.test/linen/",
+      "https://github.com/weavers/linen-app"
+    ],
+    "ambiguous_names": [
+      "Linen",
+      "亞麻"
+    ]
+  },
+  "cases": [
+    {
+      "id": "zh-parentheses",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "zh-angle",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "zh-comma",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "zh-fullstop",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "query-wrap",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "path-wrap",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "mixed-host",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "mixed-path",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "raw-html",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "zh-bracket",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "parentheses",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "substring",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "verif-only",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "diffport",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    },
+    {
+      "id": "inlinepanel",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣管理大量中文書籤？"
+    }
+  ]
+}

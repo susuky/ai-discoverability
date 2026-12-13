@@ -1,0 +1,47 @@
+[
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "startedAt": "2026-12-13T04:15:27.635989+00:00",
+    "endedAt": "2026-12-13T04:15:45.444514+00:00",
+    "exit_code": 0,
+    "log": "check-1.log"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/run_fixture_benchmark.py"
+    ],
+    "startedAt": "2026-12-13T04:15:45.444557+00:00",
+    "endedAt": "2026-12-13T04:15:46.112270+00:00",
+    "exit_code": 0,
+    "log": "check-2.log"
+  },
+  {
+    "command": [
+      "python3",
+      "examples/independent-review/recheck/replay.py"
+    ],
+    "startedAt": "2026-12-13T04:15:46.112311+00:00",
+    "endedAt": "2026-12-13T04:15:48.139064+00:00",
+    "exit_code": 0,
+    "log": "check-3.log"
+  },
+  {
+    "command": [
+      "python3",
+      "examples/independent-review/joint-release/fixes/replay-study.py"
+    ],
+    "startedAt": "2026-12-13T04:15:48.139099+00:00",
+    "endedAt": "2026-12-13T04:15:49.625015+00:00",
+    "exit_code": 0,
+    "log": "check-4.log"
+  }
+]

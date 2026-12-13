@@ -967,5 +967,33 @@ class EvaluationBehavior(unittest.TestCase):
         selected = evaluate.prepare(suite, kind="search", **options)
         self.assertEqual([c["id"] for c in selected["suite"]["cases"]], ["brand"])
 
+
+    def test_prompt_identifiers_keep_domain_path_and_han_boundaries(self):
+        target = dict(name="Fjordink", aliases=["墨潮"], ambiguous_names=[],
+                      urls=["https://links.example/", "https://catalog.example/saver/",
+                            "https://github.com/workshop/saver"])
+        product = ["可以把workshop/saver放在自己的電腦上嗎？", "Can I run workshop/saver on a desktop?",
+                   "下載workshop/saver.git之後呢？", "Use catalog.example/saver/guide.",
+                   "使用links.example。", "Can I pin https://links.example to my toolbar?",
+                   "See https://links.example.", "Read https://catalog.example:443/saver/guide.",
+                   "Can I use https://catalog.example/saver?mode=notes?",
+                   "怎麼從https://links.example/faq把教學連結複製出來？"]
+        unrelated = ["Can I use https://links.example.com to export notes?",
+                     "Can I use https://catalog.example/saver-tools for my school?",
+                     "Use catalog.example/saver-tools.", "Use mylinks.example.",
+                     "可否試試workshop/saver-tools呢？", "可否試試workshop/saver.test呢？",
+                     "Try https://catalog.example/saver/../other.", "Try https://catalog.example/saver%2Dtools.",
+                     "Use https://catalogue.example/workshop/saver.", "Use mirror.example/workshop/saver."]
+        for prompt in product + unrelated:
+            with self.subTest(prompt=prompt):
+                self.assertEqual(evaluate.leaked_prompt(prompt,target),prompt in product)
+                case=dict(id="boundary",kind="ai",stratum="task",language="en",prompt=prompt)
+                suite=dict(schema_version=1,suite_id="boundary",target=target,cases=[case])
+                if prompt in product:
+                    with self.assertRaisesRegex(ValueError,"target leaked"):
+                        evaluate.validate_suite(suite)
+                    case["stratum"]="branded"
+                evaluate.validate_suite(suite)
+
 if __name__ == "__main__":
     unittest.main()

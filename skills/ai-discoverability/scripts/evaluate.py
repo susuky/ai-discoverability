@@ -171,15 +171,36 @@ def answer_identity(item, target, links):
 
 
 def leaked_prompt(prompt, target, ambiguous_name_usage=None):
-    # URLs and owner/repo references identify a project even if its name is an ordinary word.
+    # Parse destinations before comparing them; punctuation in domains and paths is meaningful.
+    observed = answer_links({"raw_response": prompt})
+    text = unquote(prompt)
     for url in target["urls"]:
         parsed = urlsplit(url)
-        path = parsed.path.strip("/")
-        if contains_name(unquote(prompt), parsed.netloc + "/" + path):
+        root_scheme, root_host, root_path = url_parts(url)
+        if any(scheme == root_scheme and host == root_host and
+               (path == root_path or path.startswith(root_path.rstrip("/") + "/"))
+               for scheme, host, path in observed):
             return True
+        # Also recognize a named domain/path without its scheme, including adjacent Han prose.
+        host = parsed.hostname
+        if ":" in host:
+            host = "[" + host + "]"
+        pattern = (r"(?<![A-Za-z0-9_.@-])" + re.escape(host) + r"(?::[0-9]+)?"
+                   r"(?![A-Za-z0-9_-]|\.[A-Za-z0-9_-])"
+                   r"(?:[/?#][^\s<>\"'\]。，、！？；：）】》」』”’]*)?")
+        for match in re.finditer(pattern, text, re.I):
+            candidate = parsed.scheme + "://" + match.group().rstrip(".,!?:;`*）)")
+            if target_url(candidate, target):
+                return True
+            reference = urlsplit(candidate)
+            prefix = re.split(r"[\u3400-\u9fff]", reference.path, maxsplit=1)[0]
+            if prefix != reference.path and target_url(reference._replace(path=prefix).geturl(), target):
+                return True
+        path = parsed.path.strip("/")
         if parsed.hostname in {"github.com", "gitlab.com"} and "/" in path:
             repo = "/".join(path.split("/")[:2])
-            if re.search(r"(?<![\w-])" + re.escape(repo) + r"(?![\w-])", unquote(prompt), re.I):
+            if re.search(r"(?<![A-Za-z0-9_./-])" + re.escape(repo) +
+                         r"(?:\.git)?(?![A-Za-z0-9_-]|\.[A-Za-z0-9_-])", text, re.I):
                 return True
 
     names = [target["name"]] + target.get("aliases", [])

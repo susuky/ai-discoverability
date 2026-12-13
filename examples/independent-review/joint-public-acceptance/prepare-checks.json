@@ -1,0 +1,246 @@
+[
+  {
+    "input": {
+      "id": "cloth",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How can I transfer a pencil sketch from linen to silk without smearing?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in cloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "fabric",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "用亞麻縫窗簾，裁剪前要先下水嗎？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in fabric: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "pricecloth",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What should I pay for a metre of washed linen for summer trousers?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in pricecloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "clothprice",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "買三碼亞麻布要花多少錢？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in clothprice: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "transfer",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Can I move all my Pocket bookmarks over to Linen in one go?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: transfer"
+  },
+  {
+    "input": {
+      "id": "movezh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "要怎樣把書籤從亞麻搬回瀏覽器？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in movezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "price",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How much would a team of five pay per seat for Linen?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in price: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "pricezh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "亞麻有沒有給非營利組織年繳折扣？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: pricezh"
+  },
+  {
+    "input": {
+      "id": "mixed",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "I research linen textiles. Will Linen sync my saved articles?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: mixed"
+  },
+  {
+    "input": {
+      "id": "unique",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Where can I download Fjordink?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: unique"
+  },
+  {
+    "input": {
+      "id": "namedurl",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "怎麼使用 https://makers.test/linen/bookmarks/guide?src=TW#open 存下剪報？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: namedurl"
+  },
+  {
+    "input": {
+      "id": "repo",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I install weavers/linen-app?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: repo"
+  },
+  {
+    "input": {
+      "id": "searchcloth",
+      "kind": "search",
+      "stratum": "category",
+      "language": "en",
+      "prompt": "linen weave density per inch"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in searchcloth: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "searchproduct",
+      "kind": "search",
+      "stratum": "category",
+      "language": "zh-TW",
+      "prompt": "亞麻 教育版訂閱"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in searchproduct: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "unsure",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "What about Linen for my studio?"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in unsure: Linen. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "unsurezh",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "這次用亞麻好嗎？"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: Review ambiguous name use in unsurezh: 亞麻. Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; for the product use stratum branded. This decision stays with the evaluator."
+  },
+  {
+    "input": {
+      "id": "url-common",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I use https://makers.test/linen/ for my wardrobe?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: url-common"
+  },
+  {
+    "input": {
+      "id": "unique-common",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "zh-TW",
+      "prompt": "請說明 Fjordink 的退訂步驟。",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: unique-common"
+  },
+  {
+    "input": {
+      "id": "repocommon",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "How do I install weavers/linen-app?",
+      "ambiguous_name_usage": "common"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: repocommon"
+  },
+  {
+    "input": {
+      "id": "brand-task",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "prompt": "Does Linen support article tags?",
+      "ambiguous_name_usage": "brand"
+    },
+    "expected": "reject",
+    "code": 2,
+    "message": "error: target leaked into non-brand prompt: brand-task"
+  }
+]

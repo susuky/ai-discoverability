@@ -1,0 +1,424 @@
+[
+  {
+    "id": "listed",
+    "pass": true,
+    "expected": {
+      "listed": true,
+      "label": "yes",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": true,
+      "label": "yes",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:33033/index.html</loc></url></urlset>"
+  },
+  {
+    "id": "absent",
+    "pass": true,
+    "expected": {
+      "listed": false,
+      "label": "no",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": false,
+      "label": "no",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:33033/two.html</loc></url></urlset>"
+  },
+  {
+    "id": "missing",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      404
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "Unavailable"
+  },
+  {
+    "id": "broken",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<urlset><url><loc>http://127.0.0.1:33033/index.html</urlset>"
+  },
+  {
+    "id": "truncated",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      true
+    ],
+    "input": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:33033/two.html</loc></url></urlset>                                                                                                                                                                                                                                                                                      "
+  },
+  {
+    "id": "limit",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 3,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 3,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "http": [
+      200,
+      200,
+      200
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/b.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/c.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "limit-listed",
+    "pass": true,
+    "expected": {
+      "listed": true,
+      "label": "yes",
+      "read": 3,
+      "external": []
+    },
+    "observed": {
+      "listed": true,
+      "label": "yes",
+      "read": 3,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/c.xml",
+      "/a.xml"
+    ],
+    "http": [
+      200,
+      200,
+      200
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/c.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/b.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "foreign",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 2,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 2,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/a.xml"
+    ],
+    "http": [
+      200,
+      200
+    ],
+    "truncated": [
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33205/other.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "foreign-listed",
+    "pass": true,
+    "expected": {
+      "listed": true,
+      "label": "yes",
+      "read": 2,
+      "external": []
+    },
+    "observed": {
+      "listed": true,
+      "label": "yes",
+      "read": 2,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/c.xml"
+    ],
+    "http": [
+      200,
+      200
+    ],
+    "truncated": [
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/c.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33205/other.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "broken-child",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 3,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 3,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/a.xml",
+      "/dead.xml"
+    ],
+    "http": [
+      200,
+      200,
+      404
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/dead.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "all-seen",
+    "pass": true,
+    "expected": {
+      "listed": false,
+      "label": "no",
+      "read": 3,
+      "external": []
+    },
+    "observed": {
+      "listed": false,
+      "label": "no",
+      "read": 3,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "http": [
+      200,
+      200,
+      200
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ],
+    "input": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:33033/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:33033/b.xml</loc></sitemap></sitemapindex>"
+  },
+  {
+    "id": "wrong-root",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<html><head/><body>Redirect</body></html>"
+  },
+  {
+    "id": "child-noloc",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<sitemapindex><sitemap><lastmod>2026-02-02</lastmod></sitemap></sitemapindex>"
+  },
+  {
+    "id": "invalid-url",
+    "pass": true,
+    "expected": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "observed": {
+      "listed": null,
+      "label": "unknown",
+      "read": 1,
+      "external": []
+    },
+    "requests": [
+      "/index.html",
+      "/robots.txt",
+      "/one.xml"
+    ],
+    "http": [
+      200
+    ],
+    "truncated": [
+      false
+    ],
+    "input": "<urlset><url><lastmod>2026-02-02</lastmod></url></urlset>"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "command": "python3 -B ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite frozen/matrix/search-repo/suite.json --run-id cedar-board --provider Synthetic --model offline --surface synthetic-fixtures --search-mode off --country TW --device desktop --kind search --output frozen/matrix/search-repo/run.json --prompts frozen/matrix/search-repo/prompts.md",
+  "stdout": "",
+  "stderr": "error: target leaked into non-brand prompt: search-repo\n",
+  "code": 2
+}

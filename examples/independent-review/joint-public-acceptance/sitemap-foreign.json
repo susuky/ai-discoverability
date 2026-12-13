@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-13T03:49:46.771851+00:00",
+  "request": {
+    "url": "http://127.0.0.1:33033/index.html",
+    "scope": "/",
+    "max_pages": 1,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:33033/robots.txt",
+    "final_url": "http://127.0.0.1:33033/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [
+      "http://127.0.0.1:33033/one.xml"
+    ],
+    "body_excerpt": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:33033/one.xml\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:33033/one.xml",
+      "final_url": "http://127.0.0.1:33033/one.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [],
+      "kind": "sitemapindex",
+      "loc_count": 2,
+      "invalid_urls": []
+    },
+    {
+      "url": "http://127.0.0.1:33033/a.xml",
+      "final_url": "http://127.0.0.1:33033/a.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:33033/two.html"
+      ],
+      "kind": "urlset",
+      "loc_count": 1,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:33033/index.html",
+      "final_url": "http://127.0.0.1:33033/index.html",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Sun, 13 Dec 2026 03:49:46 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": null,
+      "title": "Shore: bookmarks",
+      "description": [],
+      "canonical": [
+        "http://127.0.0.1:33033/index.html"
+      ],
+      "lang": "en",
+      "h1_text": "Bookmarks",
+      "server_html_text_characters": 46,
+      "server_html_text_excerpt": "Shore: bookmarks Bookmarks Organise your tabs.",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [],
+      "links": [],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "http://127.0.0.1:33033/index.html",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:33033/index.html",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 2,
+    "unvisited_urls": [
+      "http://127.0.0.1:33033/two.html"
+    ],
+    "pending_sitemaps": [
+      "http://127.0.0.1:33205/other.xml"
+    ],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

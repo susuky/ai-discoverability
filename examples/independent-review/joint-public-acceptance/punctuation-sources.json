@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "punctuation",
+      "suite_id": "reader-linen-v1",
+      "method": {
+        "provider": "Synthetic",
+        "model": "scripted",
+        "surface": "offline constructed examples",
+        "search_mode": "off",
+        "country": "TW",
+        "device": "desktop"
+      },
+      "target": {
+        "name": "Linen",
+        "aliases": [
+          "亞麻",
+          "Fjordink"
+        ],
+        "urls": [
+          "https://makers.test/linen/",
+          "https://github.com/weavers/linen-app"
+        ],
+        "ambiguous_names": [
+          "Linen",
+          "亞麻"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "zh-parentheses-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-parentheses",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-angle-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-angle",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-comma-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-comma",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-fullstop-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-fullstop",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "query-wrap-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-wrap",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "path-wrap-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "path-wrap",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "mixed-host-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "mixed-host",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "mixed-path-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "mixed-path",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "raw-html-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "raw-html",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "zh-bracket-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "zh-bracket",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "parentheses-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "parentheses",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide(TW)",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide(TW)",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "substring-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "substring",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "verif-only-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "verif-only",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "checked_url": "https://makers.test/linen/bookmarks/guide",
+              "verificationUrl": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "checked_url": "https://makers.test/linen/bookmarks/guide",
+              "verificationUrl": "https://makers.test/linen/bookmarks/guide",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "diffport-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "diffport",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inlinepanel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inlinepanel",
+          "prompt": "要怎樣管理大量中文書籤？",
+          "observed_at": "2026-12-13T02:33:55+00:00",
+          "context_group": "punctuation",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "makers.test": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "亞麻",
+              "quote": "亞麻",
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "rank": 1,
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://makers.test/linen/bookmarks/guide",
+              "quote": "存書籤",
+              "claim": "可存書籤",
+              "support": "unreviewed",
+              "host": "makers.test",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "亞麻": [
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-parentheses-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-angle-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-comma-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-fullstop-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "query-wrap-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "path-wrap-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "mixed-host-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "mixed-path-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "raw-html-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-bracket-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "parentheses-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "substring-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "verif-only-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "diffport-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "inlinepanel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://makers.test/linen/bookmarks/guide": [
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-parentheses-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-parentheses-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-angle-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-angle-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-comma-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-comma-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-fullstop-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-fullstop-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "mixed-host-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "mixed-host-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "raw-html-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "raw-html-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-bracket-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "punctuation",
+        "trial_id": "zh-bracket-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ]
+  }
+}

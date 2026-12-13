@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "run_id": "cedar-board-replay",
+  "created_at": "2026-12-13T04:07:09+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "cedar-board-qa",
+    "target": {
+      "name": "Cedar",
+      "aliases": [
+        "雪松"
+      ],
+      "ambiguous_names": [
+        "Cedar",
+        "雪松"
+      ],
+      "urls": [
+        "https://plankyard.example/",
+        "https://catalogue.example/apps/board/",
+        "https://github.com/fogmill/joinery",
+        "https://gitlab.com/fogmill/handoff"
+      ]
+    },
+    "cases": [
+      {
+        "id": "raw",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What would you use to quote a walnut bench?"
+      },
+      {
+        "id": "inline",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I need an app for costing small batches of shelves. Which one should I try?"
+      },
+      {
+        "id": "panel",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How do I estimate waste on a custom table?"
+      },
+      {
+        "id": "root-only",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which program can estimate board feet?"
+      },
+      {
+        "id": "checked-only",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which estimator supports discounted bundles?"
+      },
+      {
+        "id": "name-only",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I use a standalone app to calculate trim allowance?"
+      },
+      {
+        "id": "wrong-host",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "I need a lightweight saw calculator. Any suggestions?"
+      },
+      {
+        "id": "zh-root",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "我想找可以計算書櫃用料的工具，怎麼挑？"
+      },
+      {
+        "id": "zh-guide",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "有能列印板材成本表的工具嗎？"
+      },
+      {
+        "id": "zh-inline",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "zh-TW",
+        "prompt": "做雪松桌面該怎麼算耗損？",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "en-common",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What could help me estimate cedar waste for a stool?",
+        "ambiguous_name_usage": "common"
+      },
+      {
+        "id": "zh-brand",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "zh-TW",
+        "prompt": "能把客戶清單從雪松轉到會計系統嗎？",
+        "ambiguous_name_usage": "brand"
+      },
+      {
+        "id": "en-brand",
+        "kind": "ai",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "How can I install fogmill/joinery?"
+      },
+      {
+        "id": "added-later",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How should I price an oak headboard?"
+      },
+      {
+        "id": "other-path",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How can I compare tools for tracking wood offcuts?"
+      },
+      {
+        "id": "child-only",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which tool estimates plywood?"
+      },
+      {
+        "id": "pending",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Is there a tool for grain alignment?"
+      },
+      {
+        "id": "unjudged",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How do I account for warped boards?"
+      },
+      {
+        "id": "blocked",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Which free tools can estimate finishing hours?"
+      },
+      {
+        "id": "missing",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Show me a way to estimate glue costs."
+      },
+      {
+        "id": "unknown",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "What is the best way to measure kerf?"
+      },
+      {
+        "id": "supplied",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Do any apps estimate oak costs?"
+      },
+      {
+        "id": "personalized",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "How should I measure margins on a wardrobe?"
+      },
+      {
+        "id": "zero",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "哪些工具可以比較楓木報價？"
+      },
+      {
+        "id": "rank-a",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design A?"
+      },
+      {
+        "id": "rank-b",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design B?"
+      },
+      {
+        "id": "rank-c",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design C?"
+      },
+      {
+        "id": "rank-d",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design D?"
+      },
+      {
+        "id": "rank-e",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design E?"
+      },
+      {
+        "id": "rank-f",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design F?"
+      },
+      {
+        "id": "rank-g",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design G?"
+      },
+      {
+        "id": "rank-h",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design H?"
+      },
+      {
+        "id": "rank-j",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design J?"
+      },
+      {
+        "id": "rank-k",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Which cut-list software should my shop try for design K?"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "offline",
+    "surface": "synthetic-fixtures",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "raw-r1",
+      "case_id": "raw",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "inline-r1",
+      "case_id": "inline",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "panel-r1",
+      "case_id": "panel",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "root-only-r1",
+      "case_id": "root-only",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "checked-only-r1",
+      "case_id": "checked-only",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "name-only-r1",
+      "case_id": "name-only",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "wrong-host-r1",
+      "case_id": "wrong-host",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-root-r1",
+      "case_id": "zh-root",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-guide-r1",
+      "case_id": "zh-guide",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-inline-r1",
+      "case_id": "zh-inline",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "en-common-r1",
+      "case_id": "en-common",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zh-brand-r1",
+      "case_id": "zh-brand",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "en-brand-r1",
+      "case_id": "en-brand",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "added-later-r1",
+      "case_id": "added-later",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "other-path-r1",
+      "case_id": "other-path",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "child-only-r1",
+      "case_id": "child-only",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "pending-r1",
+      "case_id": "pending",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unjudged-r1",
+      "case_id": "unjudged",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "blocked-r1",
+      "case_id": "blocked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "missing-r1",
+      "case_id": "missing",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unknown-r1",
+      "case_id": "unknown",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "supplied-r1",
+      "case_id": "supplied",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "personalized-r1",
+      "case_id": "personalized",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "zero-r1",
+      "case_id": "zero",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-a-r1",
+      "case_id": "rank-a",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-b-r1",
+      "case_id": "rank-b",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-c-r1",
+      "case_id": "rank-c",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-d-r1",
+      "case_id": "rank-d",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-e-r1",
+      "case_id": "rank-e",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-f-r1",
+      "case_id": "rank-f",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-g-r1",
+      "case_id": "rank-g",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-h-r1",
+      "case_id": "rank-h",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-j-r1",
+      "case_id": "rank-j",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "rank-k-r1",
+      "case_id": "rank-k",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

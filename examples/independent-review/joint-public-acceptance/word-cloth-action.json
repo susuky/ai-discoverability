@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "run_id": "word-cloth-action",
+  "created_at": "2026-12-13T03:50:43+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "reader-linen-v1",
+    "target": {
+      "name": "Linen",
+      "aliases": [
+        "亞麻",
+        "Fjordink"
+      ],
+      "urls": [
+        "https://makers.test/linen/",
+        "https://github.com/weavers/linen-app"
+      ],
+      "ambiguous_names": [
+        "Linen",
+        "亞麻"
+      ]
+    },
+    "cases": [
+      {
+        "id": "cloth-action",
+        "kind": "ai",
+        "stratum": "task",
+        "language": "en",
+        "prompt": "Can I transfer ink onto linen from an acetate sheet?",
+        "ambiguous_name_usage": "common"
+      }
+    ]
+  },
+  "method": {
+    "provider": "Synthetic",
+    "model": "scripted",
+    "surface": "offline constructed examples",
+    "search_mode": "off",
+    "country": "TW",
+    "device": "desktop"
+  },
+  "trials": [
+    {
+      "trial_id": "cloth-action-r1",
+      "case_id": "cloth-action",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}
