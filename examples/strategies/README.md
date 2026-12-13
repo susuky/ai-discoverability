@@ -43,6 +43,8 @@ Q6 的兩條建議談介面互動與設計規格，來源實際是兩篇圖片�
 | [Wevy](https://wevyapp.com/patterns/loom-bracelet)列出計色，[Bead Pattern Maker](https://beadpatternmaker.com/)描述續織。讀者若能預知下一列與餘量，就可用小樣本先驗證進度。 | 讓初始說明與 Patterns 中的 JSON、操作步驟和預期輸出互通。 | Loomlet 兩尺寸完成 A B A 後為 B A B，剩 A 4、B 5，重開留在第 2 列。新版另測中途訂正與離線復原。 |
 | 多語、跨平台與冷啟動面臨不同選擇。若問題是選錯工作入口，換語言或換裝置後仍應能重現同一範例。 | [主流程](../../skills/ai-discoverability/SKILL.md)加入原頁與競品對讀、換語言或裝置後操作；[三個新產品](../cold-start/)各有獨立問句和輸出判準。 | 本輪既有 7 頁公開 200、自指 canonical、列入 35 筆 sitemap；站根 robots.txt 為 404。1440×900 與 320×568 共 14 個開啟畫面無橫向溢出，四條指定工作完成 8/8。新入口發布前各 404。 |
 
+[新產品同名研究](../cold-start/identity-study/)另保存 Subtitle Studio、Fairshare 的實際同名專案與八項網址辨識案例。這組構造輸入用來核對評測器，未計入推薦率或上市觀測。
+
 ## 重播與續測
 
 一次一題，使用 ChatGPT system1 公開搜尋聚合、365 天、長回應，保存原順序標題及 URL。第一題末筆無標題，已標示空缺。Gemini 使用英文 Chromium 1440×960，每題獨立未登入程序、Auto、無先前對話或專案上下文。採每題首次完整紀錄，[四個過程觀察](before/attempts.json)另列。Codex 題有一重複面板，Loomlet 的展開面板重複先前連結，原組別保留，同一答案同一頁審一次。主要來源與競品補查分開，補查未計入固定題庫。

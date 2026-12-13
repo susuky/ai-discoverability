@@ -11,6 +11,10 @@
 
 Court Score 隨本輪將歷史記分原型整理為獨立產品；[發布前入口觀測](court-score-prelaunch.json)與前三款分開保存。其第一次公開可操作版本同樣採下列流程建立上市基準。
 
+## 產品身分
+
+Subtitle Studio 與 Fairshare 各有同領域的同名開源產品。[原始 Repository 與八個辨識案例](identity-study/)記錄名稱、作者、網址及判定結果。後續推薦以回答實際引用的官方入口辨識，單獨出現名稱列為未確認；固定題目及首次公開測量保留原設定。
+
 ## 重播流程
 
 使用 Python 3.10+。將第一個參數換成套件檔名，以下示範搜尋。推薦題沿用[前測](../strategies/before/scope-answers.json)的未登入 Gemini Auto 方法。每題新開瀏覽器設定檔，只送出問句，保存完整回答、連結與來源面板。比較條件或入口有變更時另建 run。

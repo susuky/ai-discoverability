@@ -1,0 +1,133 @@
+{
+  "observedAt": "2026-12-13T01:19:00.369513+00:00",
+  "evaluatorRevision": "6d6ac7995af69e92edd2ce3c6cbcc94be936eb50",
+  "method": "Public web search followed by opening each maintainer repository. The identity checks below are constructed evaluation inputs using the observed namesakes and configured official URLs; they are not collected AI recommendations.",
+  "collectionStage": "Before first launch-wave search and answer observations",
+  "results": [
+    {
+      "product": "subtitle-studio",
+      "target": {
+        "name": "Subtitle Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "observedNamesake": {
+        "url": "https://github.com/splendormagic/Subtitle-Studio",
+        "description": "同名的字幕編輯器，提供音訊波形、SRT 編輯及匯出。",
+        "sourceType": "Maintainer GitHub repository"
+      },
+      "configuredIdentityChecks": [
+        {
+          "case": "bare-name",
+          "item": {
+            "name": "Subtitle Studio"
+          },
+          "capturedUrlsInExample": [],
+          "expected": "unresolved_name",
+          "actual": "unresolved_name"
+        },
+        {
+          "case": "different-owner",
+          "item": {
+            "name": "Subtitle Studio",
+            "url": "https://github.com/splendormagic/Subtitle-Studio"
+          },
+          "capturedUrlsInExample": [
+            "https://github.com/splendormagic/Subtitle-Studio"
+          ],
+          "expected": "other",
+          "actual": "other"
+        },
+        {
+          "case": "own-url-not-captured",
+          "item": {
+            "name": "Subtitle Studio",
+            "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+          },
+          "capturedUrlsInExample": [],
+          "expected": "unresolved_url",
+          "actual": "unresolved_url"
+        },
+        {
+          "case": "own-url-captured",
+          "item": {
+            "name": "Subtitle Studio",
+            "url": "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+          },
+          "capturedUrlsInExample": [
+            "https://susuky.github.io/productive-ui/apps/subtitle-studio/"
+          ],
+          "expected": "confirmed",
+          "actual": "confirmed"
+        }
+      ]
+    },
+    {
+      "product": "fairshare",
+      "target": {
+        "name": "Fairshare",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+        ],
+        "ambiguous_names": []
+      },
+      "observedNamesake": {
+        "url": "https://github.com/pedrordgs/fairshare",
+        "description": "同名的共享支出及分帳工具。",
+        "sourceType": "Maintainer GitHub repository"
+      },
+      "configuredIdentityChecks": [
+        {
+          "case": "bare-name",
+          "item": {
+            "name": "Fairshare"
+          },
+          "capturedUrlsInExample": [],
+          "expected": "unresolved_name",
+          "actual": "unresolved_name"
+        },
+        {
+          "case": "different-owner",
+          "item": {
+            "name": "Fairshare",
+            "url": "https://github.com/pedrordgs/fairshare"
+          },
+          "capturedUrlsInExample": [
+            "https://github.com/pedrordgs/fairshare"
+          ],
+          "expected": "other",
+          "actual": "other"
+        },
+        {
+          "case": "own-url-not-captured",
+          "item": {
+            "name": "Fairshare",
+            "url": "https://susuky.github.io/productive-ui/apps/fairshare/"
+          },
+          "capturedUrlsInExample": [],
+          "expected": "unresolved_url",
+          "actual": "unresolved_url"
+        },
+        {
+          "case": "own-url-captured",
+          "item": {
+            "name": "Fairshare",
+            "url": "https://susuky.github.io/productive-ui/apps/fairshare/"
+          },
+          "capturedUrlsInExample": [
+            "https://susuky.github.io/productive-ui/apps/fairshare/"
+          ],
+          "expected": "confirmed",
+          "actual": "confirmed"
+        }
+      ]
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "changesToFixedPromptsOrTargetConfiguration": false
+}
