@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/",
+      "https://github.com/palette-lab/canvas"
+    ]
+  },
+  "cases": [
+    {
+      "id": "tw-ordinary",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "哪種紙的觸感最接近畫布？",
+      "language": "zh-TW"
+    }
+  ]
+}

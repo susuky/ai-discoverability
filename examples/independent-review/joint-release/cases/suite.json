@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "loose",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "What tools can I use to digitize my hand drawings?",
+      "language": "en"
+    },
+    {
+      "id": "lead",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "Which painting apps work well with a pressure pen?",
+      "language": "en"
+    },
+    {
+      "id": "tail",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "How should I choose an app for vector portraits?",
+      "language": "en"
+    },
+    {
+      "id": "only-check",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "How can I transfer layered drawings to my phone?",
+      "language": "en"
+    },
+    {
+      "id": "wrong-path",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "哪一款繪圖工具能分層輸出？",
+      "language": "zh-TW"
+    },
+    {
+      "id": "review",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "我用觸控筆上色，工具怎麼選？",
+      "language": "zh-TW"
+    },
+    {
+      "id": "same-name",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "I need a grading system for classes.",
+      "language": "en"
+    },
+    {
+      "id": "no-url",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "Where should I draw a diagram?",
+      "language": "en"
+    },
+    {
+      "id": "branded",
+      "kind": "ai",
+      "stratum": "branded",
+      "prompt": "Canvas 的筆刷能免費下載嗎？",
+      "language": "zh-TW"
+    },
+    {
+      "id": "unknown",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "Which pen app can I try from a browser?",
+      "language": "en"
+    },
+    {
+      "id": "private",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "What should I use for a colored sketch?",
+      "language": "en"
+    },
+    {
+      "id": "empty",
+      "kind": "ai",
+      "stratum": "category",
+      "prompt": "Which app supports pigment mixing?",
+      "language": "en"
+    },
+    {
+      "id": "blocked",
+      "kind": "ai",
+      "stratum": "category",
+      "prompt": "Can I preserve a scan as a vector?",
+      "language": "en"
+    },
+    {
+      "id": "cut",
+      "kind": "ai",
+      "stratum": "category",
+      "prompt": "How do artists choose pigment sets?",
+      "language": "en"
+    },
+    {
+      "id": "miss3",
+      "kind": "search",
+      "stratum": "category",
+      "prompt": "無網路繪圖軟體",
+      "language": "zh-TW"
+    },
+    {
+      "id": "hit1",
+      "kind": "search",
+      "stratum": "category",
+      "prompt": "drawing with pen tools",
+      "language": "en"
+    },
+    {
+      "id": "miss2",
+      "kind": "search",
+      "stratum": "category",
+      "prompt": "watercolour sheets",
+      "language": "en"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+        button(m,'Undo').tap()
+        snap(m,'phone-05')
+        m.reload()
+        snap(m,'phone-06')
+        phone.close()

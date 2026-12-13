@@ -1,0 +1,20 @@
+examples/strategies/after rank, title and url match 186 186 source_ref retained in search-captures
+examples/cold-start/launch rank, title and url match 67 67 source_ref retained in search-captures
+source refs, markers, urls 68 54 84
+group refs 13 of 13
+source count 55
+urls preserved 13
+corrected events {'Event': '22', 'Game': '1', 'Action': 'Point to Side B', 'Side A points': '11', 'Side B points': '11', 'Next server ID': '1', 'Next receiver ID': '3', 'Left side': 'A'}
+github-api-before-productive-ui changed keys ['target']
+github-api-before-scope changed keys ['target']
+github-api-before-recall changed keys ['target']
+github-api-before-loomlet changed keys ['target']
+examples/strategy-benchmark {'revealedAt': '2026-12-12T18:35:11.045546+00:00', 'afterAllFirstJudgments': True, 'mapping': [{'id': 's09', '
+area-teaching-first-judgments.json [['P08'], ['P09'], ['P03']] area-teaching
+fairshare-first-judgments.json [['P06'], ['P04'], ['P02']] fairshare-identity
+subtitle-launch-first-judgments.json [['P07'], ['P01'], ['P05']] subtitle-launch
+examples/strategy-benchmark/second [{'id': 't07', 'case': 'court-launch', 'condition': 'release', 'alias': 'U01'}, {'id': 't08', 'case': 'mend-ha
+court-launch-first-judgments.json [['U01'], ['U08'], ['U09']] court-launch
+frame-studio-quote-first-judgments.json [['U06'], ['U04'], ['U03']] frame-studio-quote
+mend-handoff-first-judgments.json [['U02'], ['U05'], ['U07']] mend-handoff
+false overlap other {'https://class.example/canvas/': [{'run_id': 'followup', 'trial_id': 'loose-r1', 'role': 'recommendations', 'entry': 1, 'rank': None}, {'run_id': 'followup', 'trial_id': 'miss2-r1', 'role': 'results', 'entry': 1, 'rank': 1}]}

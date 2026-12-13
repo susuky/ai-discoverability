@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "followup",
+      "suite_id": "canvas-classes",
+      "method": {
+        "provider": "synthetic",
+        "model": "not exposed",
+        "surface": "fixture",
+        "search_mode": "unknown",
+        "country": "unknown",
+        "device": "unknown"
+      },
+      "target": {
+        "name": "Canvas",
+        "aliases": [
+          "畫布"
+        ],
+        "ambiguous_names": [
+          "Canvas",
+          "畫布"
+        ],
+        "urls": [
+          "https://paint.example/apps/canvas/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "loose-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loose",
+          "prompt": "What tools can I use to digitize my hand drawings?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "class.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "magazine.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperClass",
+              "url": "https://class.example/canvas/",
+              "quote": "PaperClass",
+              "host": "class.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://magazine.example/pen-review",
+              "claim": "paper sketches",
+              "quote": "paper sketches",
+              "support": "unreviewed",
+              "host": "magazine.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "miss2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "miss2",
+          "prompt": "watercolour sheets",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "class.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "url": "https://class.example/canvas/",
+              "title": "Page 1",
+              "host": "class.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "url": "https://other.example",
+              "title": "Page 2",
+              "host": "other.example",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

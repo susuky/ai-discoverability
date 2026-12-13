@@ -1,0 +1,5 @@
+[
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/impact/suite.json --run-id impact --provider fixture --surface offline --output wt/impact/run.json --prompts wt/impact/prompts.md",
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py import --run wt/impact/run.json --capture wt/impact/captures.json",
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py report wt/impact/run.json --output wt/impact/report.json --markdown wt/impact/report.md"
+]

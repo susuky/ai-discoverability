@@ -1,0 +1,16 @@
+        snap(p,'desk-05')
+        with p.expect_download() as dl:
+            button(p,'Export all decks as JSON').press('Enter')
+        dl.value.save_as('progress.json')
+        print('exported',Path('progress.json').read_text())
+        c.close()
+        phone=br.new_context(viewport={'width':320,'height':568},has_touch=True,is_mobile=True,locale='zh-TW',timezone_id='Asia/Taipei')
+        m=phone.new_page()
+        m.set_default_timeout(6000)
+        print('mobile',m.goto(url,timeout=25000).status)
+        snap(m,'phone-01')
+        with m.expect_file_chooser() as fc:
+            m.get_by_role('button',name='Import backup').or_(m.get_by_role('button',name='匯入備份')).tap()
+        fc.value.set_files('progress.json')
+        m.wait_for_timeout(250)
+        snap(m,'phone-02')

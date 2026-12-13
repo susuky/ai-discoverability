@@ -1,0 +1,113 @@
+[
+  {
+    "trial_id": "loose-r1",
+    "prompt": "What tools can I use to digitize my hand drawings?",
+    "raw_response": "Use Canvas alongside Sketch. SVG export. No fee. CMYK printing.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas"
+      },
+      {
+        "name": "Sketch",
+        "url": null,
+        "quote": "Sketch"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "SVG export",
+        "quote": "SVG export",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "supported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+        "checked_url": "https://paint.example/apps/canvas/proof.csv"
+      },
+      {
+        "claim": "No fee",
+        "quote": "No fee",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unsupported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary."
+      },
+      {
+        "claim": "CMYK printing",
+        "quote": "CMYK printing",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unreviewed"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      }
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://paint.example/apps/canvas/data"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "lead-r1",
+    "prompt": "Changed prompt",
+    "raw_response": "My first pick is Canvas https://paint.example/apps/canvas/ . Also try Ink and Pen.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      },
+      {
+        "name": "Ink",
+        "url": null,
+        "quote": "Ink"
+      },
+      {
+        "name": "Pen",
+        "url": null,
+        "quote": "Pen"
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "ranked_prefix": 1
+  }
+]

@@ -1,0 +1,140 @@
+# Discovery observations
+
+Each run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.
+Recommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recommendation order. Context classes come from session settings; collection labels stay separate.
+Citation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.
+
+## productive-ui-answers-joint-after · Productive UI
+
+Google · Auto (underlying model not exposed) · Gemini web, signed out · Default web interface, no search override · not exposed · Chromium desktop, fresh profile for each prompt, 1440x960, en-US
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| signed_out_gemini_web / cold_session | en | category | 4 | 4 | 0/4 (0.0%) | — (0 valid) | — (0 valid) |
+| signed_out_gemini_web / cold_session | zh-TW | category | 2 | 2 | 0/2 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| signed_out_gemini_web / cold_session / en / category | 0/4 (0.0%) | 0/4 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| signed_out_gemini_web / cold_session / zh-TW / category | 0/2 (0.0%) | 0/2 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence 0/6 (0.0%); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/category/en | 4 | 4 | 0 | 0 | 0/4 (0.0%) | — (0 valid) | — (0 valid) |
+| ai/category/zh-TW | 2 | 2 | 0 | 0 | 0/2 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / category / en | 0/4 (0.0%) | 0/4 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+| ai / category / zh-TW | 0/2 (0.0%) | 0/2 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/category/en {"eligible": 4}; ai/category/zh-TW {"eligible": 2}.
+
+## scope-answers-joint-after · Scope
+
+Google · Auto (underlying model not exposed) · Gemini web, signed out · Default web interface, no search override · not exposed · Chromium desktop, fresh profile for each prompt, 1440x960, en-US
+
+An explicit rank establishes every cutoff it meets. A miss requires ranking through the cutoff or a fully ordered answer.
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| signed_out_gemini_web / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| signed_out_gemini_web / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence 0/1 (0.0%); top 3 — (0 valid); top 5 — (0 valid).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/task/en | 1 | 1 | 0 | 0 | 0/1 (0.0%) | — (0 valid) | — (0 valid) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / task / en | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/task/en {"eligible": 1}.
+
+## recall-answers-joint-after · Recall
+
+Google · Auto (underlying model not exposed) · Gemini web, signed out · Default web interface, no search override · not exposed · Chromium desktop, fresh profile for each prompt, 1440x960, en-US
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| signed_out_gemini_web / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| signed_out_gemini_web / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence 0/1 (0.0%); top 3 0/1 (0.0%); top 5 0/1 (0.0%).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/task/en | 1 | 1 | 0 | 0 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / task / en | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/task/en {"eligible": 1}.
+
+## loomlet-answers-joint-after · Loomlet
+
+Google · Auto (underlying model not exposed) · Gemini web, signed out · Default web interface, no search override · not exposed · Chromium desktop, fresh profile for each prompt, 1440x960, en-US
+
+### Complete non-brand answers by collection, context, language and stratum
+
+| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| signed_out_gemini_web / cold_session | en | task | 1 | 1 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+
+Citation outcomes for these complete answers:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| signed_out_gemini_web / cold_session / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+### Search, branded and strict cold-session observations
+
+Strict cold-session recommendations: presence 0/1 (0.0%); top 3 0/1 (0.0%); top 5 0/1 (0.0%).
+
+| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| ai/task/en | 1 | 1 | 0 | 0 | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
+
+Citation outcomes for the branded and strict cold-session groups:
+
+| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |
+| --- | --- | --- | --- | --- | --- |
+| ai / task / en | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |
+
+Eligibility: ai/task/en {"eligible": 1}.
+

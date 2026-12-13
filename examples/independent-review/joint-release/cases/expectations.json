@@ -1,0 +1,86 @@
+[
+  {
+    "issue": "third-party-url",
+    "input": [
+      "followup.json",
+      "followup-capture.json"
+    ],
+    "actual_output": [
+      "followup-sources.json",
+      "followup-sources.md"
+    ],
+    "actual": {
+      "identity": "other",
+      "mentioned_in_search_and_answer": true
+    },
+    "expected": {
+      "identity": "unresolved_url",
+      "mentioned_in_search_and_answer": false,
+      "retain_annotation_url": true,
+      "retain_original_citation": "https://magazine.example/pen-review"
+    }
+  },
+  {
+    "issue": "ambiguous-name",
+    "actual_output": [
+      "classify.txt",
+      "class-tw-score.md"
+    ],
+    "cases": [
+      {
+        "input": "class-tw-generic-verb.json",
+        "prompt": "我想在畫布上寫書法，用哪一種筆？",
+        "expected": "unbranded",
+        "actual_exit": 2,
+        "actual": "blocked as named product"
+      },
+      {
+        "input": "class-en-generic-prep.json",
+        "prompt": "How do I transfer a drawing from paper to canvas?",
+        "expected": "unbranded",
+        "actual_exit": 2,
+        "actual": "blocked as named product"
+      },
+      {
+        "input": "class-tw-branded-noun.json",
+        "prompt": "Canvas 的月費是多少？",
+        "expected": "branded",
+        "actual_exit": 0,
+        "actual": "accepted as unbranded"
+      },
+      {
+        "input": "class-en-branded-verb.json",
+        "prompt": "Does Canvas offer a student discount?",
+        "expected": "branded",
+        "actual_exit": 0,
+        "actual": "accepted as unbranded"
+      }
+    ],
+    "expected": "User can preserve verbatim generic wording and explicitly classify genuine ambiguities. Named questions must stay outside the unassisted denominator."
+  },
+  {
+    "issue": "complete-vs-observed",
+    "input": [
+      "suite.json",
+      "captures.json"
+    ],
+    "actual_output": [
+      "report.md"
+    ],
+    "actual": "cut-r1 is incomplete. Complete non-brand answers heading shows Observed 1.",
+    "expected": "Show observed and assessed counts separately or clarify that Observed includes incomplete responses. No denominator change."
+  },
+  {
+    "issue": "missing-sitemap",
+    "entry": "https://susuky.github.io/productive-ui/apps/recall/",
+    "control": "https://susuky.github.io/productive-ui/sitemap.xml",
+    "actual_output": [
+      "../recall-audit.json",
+      "../recall-audit.md",
+      "../recall-sitemap.json",
+      "../recall-sitemap.md"
+    ],
+    "actual": "404 on the guessed /apps/recall/sitemap.xml yields no; specifying the working project sitemap yields yes.",
+    "expected": "Unknown or not checked if no sitemap was read. Report the inspected URL. A verified listing is yes."
+  }
+]

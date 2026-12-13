@@ -1,0 +1,2269 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "productive-ui-search-joint-before",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "query-1-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-1",
+          "prompt": "productive ui",
+          "observed_at": "2026-12-12T15:42:20.074Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "dribbble.com": 2,
+                "swipefile.design": 1,
+                "screensdesign.com": 1,
+                "anahitaazari.com": 1,
+                "uilane.com": 1,
+                "www.uilane.com": 1,
+                "apps.apple.com": 1,
+                "www.ripplix.com": 1,
+                "developer.productive.io": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Productive — Design reference | Swipefile",
+              "url": "https://swipefile.design/ref/mobile-productive/",
+              "host": "swipefile.design",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase",
+              "url": "https://screensdesign.com/showcase/productive-habit-tracker",
+              "host": "screensdesign.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Productive App",
+              "url": "https://anahitaazari.com/work/productive-app",
+              "host": "anahitaazari.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+              "url": "https://uilane.com/categories/productivity/",
+              "host": "uilane.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+              "url": "https://www.uilane.com/categories/productivity/",
+              "host": "www.uilane.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Productive designs, themes, templates and downloadable graphic elements on Dribbble",
+              "url": "https://dribbble.com/tags/productive",
+              "host": "dribbble.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "‎Productive - Habit Tracker - Ratings & Reviews - App Store",
+              "url": "https://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews",
+              "host": "apps.apple.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "FocusFlow – AI Productivity App UI Design by Mateen Haider on Dribbble",
+              "url": "https://dribbble.com/shots/26903838-FocusFlow-AI-Productivity-App-UI-Design",
+              "host": "dribbble.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Productive UI Animations | Ripplix",
+              "url": "https://www.ripplix.com/apps/productive-ui-animations",
+              "host": "www.ripplix.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "[No title supplied]",
+              "url": "https://developer.productive.io/reference/download_spec?format=json",
+              "host": "developer.productive.io",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-2",
+          "prompt": "ui agent skill",
+          "observed_at": "2026-12-12T15:42:21.592Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "skillhub-psi-beryl.vercel.app": 1,
+                "appsgit.com": 1,
+                "skill-sets.md": 1,
+                "marketplace.agentscli.com": 1,
+                "www.agentskills.in": 1,
+                "skillmd.com": 1,
+                "help.agentui.ai": 1,
+                "yicheng-yvonne.com": 1,
+                "learn.microsoft.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Ui — AI Agent Skill | SkillHub",
+              "url": "https://skillhub-psi-beryl.vercel.app/skills/ui/",
+              "host": "skillhub-psi-beryl.vercel.app",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Frontend UI Engineering Skill by addyosmani · appsgit",
+              "url": "https://appsgit.com/skills/addyosmani-frontend-ui-engineering",
+              "host": "appsgit.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Design and UI agent skills — skill-sets.md",
+              "url": "https://skill-sets.md/skills/topic/design-ui/",
+              "host": "skill-sets.md",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Ui agent skill - agentscli marketplace",
+              "url": "https://marketplace.agentscli.com/items/recusive-skills-ui",
+              "host": "marketplace.agentscli.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "ui — AI Agent Skill for Cursor, Claude & Copilot | agentskills.in | Agent Skills",
+              "url": "https://www.agentskills.in/marketplace/%40Chachamaru127%2Fui",
+              "host": "www.agentskills.in",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "UI Skills by ibelick — Agent Skill · SkillMD",
+              "url": "https://skillmd.com/skills/ibelick/ui-skills",
+              "host": "skillmd.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Building an App with Skills",
+              "url": "https://help.agentui.ai/doc/utilize-skills-in-agent-ui",
+              "host": "help.agentui.ai",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "哪些 UI／UX Agent Skills 真正值得用？ - Yi Cheng Perspective",
+              "url": "https://yicheng-yvonne.com/posts/2026/09/ui-ux-agent-skills-ranking-2026/",
+              "host": "yicheng-yvonne.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Automate browser tasks with Foundry agents - Microsoft Foundry | Microsoft Learn",
+              "url": "https://learn.microsoft.com/en-au/azure/ai-foundry/agents/how-to/tools/browser-automation?pivots=python&view=foundry",
+              "host": "learn.microsoft.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-3",
+          "prompt": "uiux skill",
+          "observed_at": "2026-12-12T15:42:21.871Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 11,
+              "unique_urls": 11,
+              "hosts": {
+                "www.hrsd.gov.sa": 1,
+                "www.nngroup.com": 1,
+                "5034483.fs1.hubspotusercontent-na1.net": 1,
+                "nextleap.app": 1,
+                "krizo.ai": 1,
+                "www.andacademy.com": 1,
+                "www.lhh.com": 1,
+                "openskills.app": 1,
+                "space-ei.sokolinski.com": 1,
+                "blog.tithimondal.in": 1,
+                "police.un.org": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Digital //Skills dictionary",
+              "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160",
+              "host": "www.hrsd.gov.sa",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "UX Disciplines: Glossary - NN/G",
+              "url": "https://www.nngroup.com/articles/ux-disciplines-glossary/",
+              "host": "www.nngroup.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "State of UX Hiring Report 2024_UX Design Institute",
+              "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14",
+              "host": "5034483.fs1.hubspotusercontent-na1.net",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+              "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/",
+              "host": "nextleap.app",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "UI/UX Designer Skills, Tools and Career Path | Krizo",
+              "url": "https://krizo.ai/careers/roles/ui-ux-designer",
+              "host": "krizo.ai",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Guide to UI UX Designer Job Descriptions in 2025 | AND Academy",
+              "url": "https://www.andacademy.com/resources/blog/ui-ux-design/ui-ux-designer-job-descriptions/",
+              "host": "www.andacademy.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "UI/UX Designer Job Description, Skills and Responsibilities | LHH",
+              "url": "https://www.lhh.com/en-us/insights/job-descriptions/ui-ux-designer",
+              "host": "www.lhh.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Ui Ux Designer Skill by Nick: How to Install | Open Skills",
+              "url": "https://openskills.app/skills/ui-ux-designer",
+              "host": "openskills.app",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "uiux: a Claude skill · Skills Library",
+              "url": "https://space-ei.sokolinski.com/skille/en/s/uiux-4dc279",
+              "host": "space-ei.sokolinski.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "UI UX Designer Skills: A Practical List for Beginners",
+              "url": "https://blog.tithimondal.in/ui-ux-designer-skills-list",
+              "host": "blog.tithimondal.in",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "UX Design Principles & Best Practices Guidelines",
+              "url": "https://police.un.org/sites/default/files/2025-09/UX%20Design%20Principles%20%20Best%20Practices%20Guidelines%20SS.pdf#page=6",
+              "host": "police.un.org",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-4-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-4",
+          "prompt": "llm ui",
+          "observed_at": "2026-12-12T15:42:23.208Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "github.com": 4,
+                "llm-ui.com": 1,
+                "languagegui.com": 1,
+                "www.typingmind.com": 1,
+                "opsily.com": 1,
+                "aitetic.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "llm-ui | React library for LLMs",
+              "url": "https://llm-ui.com/",
+              "host": "llm-ui.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "GitHub - richardgill/llm-ui: The React library for LLMs · GitHub",
+              "url": "https://github.com/richardgill/llm-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "GitHub - axim2/llm-ui: Native UI for Large Language Models · GitHub",
+              "url": "https://github.com/axim2/llm-ui",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "GitHub - Wojtekb30/JS-LLM-UI: A JavaScript, HTML and CSS GUI for chatting with LLMs. Runs entirely on client storing data encrypted in localstorage. It has no server backend. · GitHub",
+              "url": "https://github.com/Wojtekb30/JS-LLM-UI",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "LanguageGUI — A UI Kit for LLMs",
+              "url": "https://languagegui.com/",
+              "host": "languagegui.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Best LLM frontends in 2026: 7 AI chat UIs compared | TypingMind",
+              "url": "https://www.typingmind.com/blog/best-llm-frontends",
+              "host": "www.typingmind.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "7 Best Open Source LLM UIs in 2026 (Self-Hosted & Free)",
+              "url": "https://opsily.com/self-hosted-ai-llm-ui/best-open-source-llm-ui",
+              "host": "opsily.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "User Interfaces (UI) for LLMs: a practical Overview",
+              "url": "https://aitetic.com/user-interfaces-for-llms-practical-overview.html",
+              "host": "aitetic.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "GitHub - archestack/best-of-ai: Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day. · GitHub",
+              "url": "https://github.com/archestack/best-of-ai",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-5-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-5",
+          "prompt": "UI design skill",
+          "observed_at": "2026-12-12T15:42:23.532Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 12,
+              "unique_urls": 12,
+              "hosts": {
+                "www.nobledesktop.com": 2,
+                "www.indeed.com": 1,
+                "assets.interaction-design.org": 1,
+                "www.imda.gov.sg": 1,
+                "www.hrsd.gov.sa": 1,
+                "www.netguru.com": 1,
+                "www.jobscan.co": 1,
+                "www.coursera.org": 1,
+                "www.franklin.edu": 1,
+                "nextleap.app": 1,
+                "blog.nobledesktop.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "UI Designer Skills: Definition and Examples | Indeed.com",
+              "url": "https://www.indeed.com/career-advice/career-development/ui-designer-skills",
+              "host": "www.indeed.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "What Does a User Interface (UI) Designer Do? | IxDF",
+              "url": "https://assets.interaction-design.org/literature/article/user-interface-designer",
+              "host": "assets.interaction-design.org",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "UI Designer Job Description & Responsibilities",
+              "url": "https://www.nobledesktop.com/careers/ui-designer/job-description",
+              "host": "www.nobledesktop.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Skills Framework",
+              "url": "https://www.imda.gov.sg/-/media/imtalent-portal-revamp/3-guidances/skills-planning/sf-ict/ict-navigation-tool-2020.pdf#page=111",
+              "host": "www.imda.gov.sg",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Digital //Skills dictionary",
+              "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160",
+              "host": "www.hrsd.gov.sa",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "10 Essential UI Skills Needed for Success in 2025",
+              "url": "https://www.netguru.com/blog/ui-designer-skills",
+              "host": "www.netguru.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Top UI Designer Resume Skills for 2026",
+              "url": "https://www.jobscan.co/skills/ui-designer",
+              "host": "www.jobscan.co",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "What Does a User Interface (UI) Designer Do? Role Explained | Coursera",
+              "url": "https://www.coursera.org/articles/what-is-a-user-interface-ui-designer-guide",
+              "host": "www.coursera.org",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "What Do UI Designers Do: Daily Work & Skills",
+              "url": "https://www.franklin.edu/career-guide/web-developers/what-do-ui-designers-do",
+              "host": "www.franklin.edu",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "UI Designer Requirements & Qualifications",
+              "url": "https://www.nobledesktop.com/careers/ui-designer/requirements",
+              "host": "www.nobledesktop.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+              "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/",
+              "host": "nextleap.app",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "Skills Needed for a UI Design Career — UX Design",
+              "url": "https://blog.nobledesktop.com/skills-needed-for-a-ui-design-career",
+              "host": "blog.nobledesktop.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-6-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-6",
+          "prompt": "design skill",
+          "observed_at": "2026-12-12T15:42:23.160Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "uk.indeed.com": 2,
+                "designskill.site": 1,
+                "designskills.dev": 1,
+                "www.figma.com": 1,
+                "www.edx.org": 1,
+                "www.cmu.edu": 1,
+                "design.knowhy.net": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Introduction | Design Skill",
+              "url": "https://designskill.site/docs/",
+              "host": "designskill.site",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "What is a design skill | Design Skills",
+              "url": "https://designskills.dev/what-is-a-design-skill",
+              "host": "designskills.dev",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "5 Design Skills To Sharpen in the AI Era | Figma Blog",
+              "url": "https://www.figma.com/blog/skills-for-the-ai-era/",
+              "host": "www.figma.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Learn design | edX",
+              "url": "https://www.edx.org/learn/design?index=product",
+              "host": "www.edx.org",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Carnegie Mellon University",
+              "url": "https://www.cmu.edu/career/documents/industry-guides/design-tip-sheet.pdf#page=1",
+              "host": "www.cmu.edu",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "What does a designer do? (Definition, duties and skills) | Indeed.com UK",
+              "url": "https://uk.indeed.com/career-advice/finding-a-job/what-does-a-designer-do",
+              "host": "uk.indeed.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "What is the difference between development vs design? | Indeed.com UK",
+              "url": "https://uk.indeed.com/career-advice/career-development/development-vs-design",
+              "host": "uk.indeed.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Skill 空间 · 设计技巧查询 · KNOWHY",
+              "url": "https://design.knowhy.net/skills/",
+              "host": "design.knowhy.net",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "query-7-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "query-7",
+          "prompt": "productive-ui",
+          "observed_at": "2026-12-12T15:42:25.014Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "productive.io": 3,
+                "dribbble.com": 1,
+                "www.ripplix.com": 1,
+                "byo-ui.com": 1,
+                "anahitaazari.com": 1,
+                "help.productive.io": 1,
+                "www.capterra.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Productive App UI by Tushar Imran on Dribbble",
+              "url": "https://dribbble.com/shots/19382567-Productive-App-UI",
+              "host": "dribbble.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Productive UI Animations | Ripplix",
+              "url": "https://www.ripplix.com/apps/productive-ui-animations",
+              "host": "www.ripplix.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Productive Profile — BYO-UI",
+              "url": "https://byo-ui.com/platforms/productive/",
+              "host": "byo-ui.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Productive App",
+              "url": "https://anahitaazari.com/work/productive-app",
+              "host": "anahitaazari.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Agency Management & Professional Services Automation Software",
+              "url": "https://productive.io/?pix=6f_0_0",
+              "host": "productive.io",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Desktop and Mobile Apps | Productive Help Center",
+              "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps",
+              "host": "help.productive.io",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Productive Reviews 2026. Verified Reviews, Pros & Cons | Capterra",
+              "url": "https://www.capterra.com/p/169710/Productive/reviews/",
+              "host": "www.capterra.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Agency Management & Professional Services Automation Software",
+              "url": "https://productive.io/?content_language=English",
+              "host": "productive.io",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Pricing & Plans - Productive",
+              "url": "https://productive.io/pricing/",
+              "host": "productive.io",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-8-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-8",
+          "prompt": "frontend design skill",
+          "observed_at": "2026-12-12T15:42:24.809Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "github.com": 6,
+                "t.co": 1,
+                "26015972.fs1.hubspotusercontent-eu1.net": 1,
+                "designcodejobs.com": 1,
+                "jobs.ashbyhq.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "skills/frontend-design/SKILL.md at main · JetBrains/skills · GitHub",
+              "url": "https://github.com/JetBrains/skills/blob/main/frontend-design/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "agent-skills/frontend-design/SKILL.md at main · PracticalSwan/agent-skills · GitHub",
+              "url": "https://github.com/PracticalSwan/agent-skills/blob/main/frontend-design/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "react-frontend-skills/skills/ui-design/SKILL.md at main · PyModel/react-frontend-skills · GitHub",
+              "url": "https://github.com/PyModel/react-frontend-skills/blob/main/skills/ui-design/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "codex-skills/codex-skills/skills/frontend-design/SKILL.md at main · hichammt/codex-skills · GitHub",
+              "url": "https://github.com/hichammt/codex-skills/blob/main/codex-skills/skills/frontend-design/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "frontend-agent-skills/accessibility-inclusive-design/SKILL.md at main · hueyexe/frontend-agent-skills · GitHub",
+              "url": "https://github.com/hueyexe/frontend-agent-skills/blob/main/accessibility-inclusive-design/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "skills/skills/frontend-designer/SKILL.md at main · jamesrochabrun/skills · GitHub",
+              "url": "https://github.com/jamesrochabrun/skills/blob/main/skills/frontend-designer/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Designing delightful frontends with GPT-5.4 | OpenAI Developers",
+              "url": "https://t.co/6Jgwcmqd9f",
+              "host": "t.co",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Backend and Frontend Developers",
+              "url": "https://26015972.fs1.hubspotusercontent-eu1.net/hubfs/26015972/DevSkiller%20Future%20Skills%20Report%202025.pdf#page=34",
+              "host": "26015972.fs1.hubspotusercontent-eu1.net",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Design engineer vs frontend engineer: skills, work and salary",
+              "url": "https://designcodejobs.com/guides/design-engineer-vs-frontend-engineer",
+              "host": "designcodejobs.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Senior Design Engineer @ Front",
+              "url": "https://jobs.ashbyhq.com/frontcareers/a74eaf4f-92c0-4b1e-915b-c55fa1f4f537/",
+              "host": "jobs.ashbyhq.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-9-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-9",
+          "prompt": "AI design skill",
+          "observed_at": "2026-12-12T15:42:24.861Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "www.figma.com": 3,
+                "adsknews.autodesk.com": 1,
+                "help.figma.com": 1,
+                "certifiedprofessional.adobe.com": 1,
+                "www.adobe.com": 1,
+                "medo.dev": 1,
+                "ahel.ai": 1,
+                "tools.wingzero.tw": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "5 Design Skills To Sharpen in the AI Era | Figma Blog",
+              "url": "https://www.figma.com/blog/skills-for-the-ai-era/",
+              "host": "www.figma.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Most In-Demand Skills for AI Roles",
+              "url": "https://adsknews.autodesk.com/app/uploads/2025/06/2025-Autodesk-AI-Jobs-Trends-Report-AI-The-Future-of-Work.pdf#page=6",
+              "host": "adsknews.autodesk.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "8 of the Best AI Design Tools to Try in 2027 | Figma",
+              "url": "https://www.figma.com/resource-library/ai-design-tools/",
+              "host": "www.figma.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "AI Design Assistant Built Into the Figma canvas | Figma",
+              "url": "https://www.figma.com/solutions/ai-design-assistant/",
+              "host": "www.figma.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Work with the Figma agent in design files – Figma Learn - Help Center",
+              "url": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
+              "host": "help.figma.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Adobe Firefly Certification | Adobe Certified Professional",
+              "url": "https://certifiedprofessional.adobe.com/firefly",
+              "host": "certifiedprofessional.adobe.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "How AI is redistributing creative work | Adobe Labs",
+              "url": "https://www.adobe.com/ai/research/202606/ai-is-redistributing-creative-work.html",
+              "host": "www.adobe.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Best AI Design Skills for Claude Code in 2026: Honest Comparison | MeDo Blog",
+              "url": "https://medo.dev/blog/best-ai-design-skills/",
+              "host": "medo.dev",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "frontend-design: Skill · ahel",
+              "url": "https://ahel.ai/catalog/item/frontend-design-3",
+              "host": "ahel.ai",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "AI 設計 10 大 Skill 推薦：從 UI 設計、審美到動效與落地頁 | 教學與資訊 | DeTools 工具翼零",
+              "url": "https://tools.wingzero.tw/articles/4043",
+              "host": "tools.wingzero.tw",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-10-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-10",
+          "prompt": "UI UX agent skill",
+          "observed_at": "2026-12-12T15:42:26.503Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "skillmd.com": 4,
+                "github.com": 1,
+                "developers.openai.com": 1,
+                "openai.com": 1,
+                "www.uiarchives.com": 1,
+                "yicheng-yvonne.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "UI UX by chris2ao — Agent Skill · SkillMD",
+              "url": "https://skillmd.com/skills/chris2ao/ui-ux",
+              "host": "skillmd.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "UI UX Design by swestash — Agent Skill · SkillMD",
+              "url": "https://skillmd.com/skills/swestash/ui-ux-design",
+              "host": "skillmd.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "UI UX Design by majiayu000 — Agent Skill · SkillMD",
+              "url": "https://skillmd.com/skills/majiayu000/ui-ux-design-3",
+              "host": "skillmd.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "UI Design Agent by majiayu000 — Agent Skill · SkillMD",
+              "url": "https://skillmd.com/skills/majiayu000/ui-design-agent",
+              "host": "skillmd.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "agent-skills/skills/ui-ux-pro-max/SKILL.md at main · haxsd/agent-skills · GitHub",
+              "url": "https://github.com/haxsd/agent-skills/blob/main/skills/ui-ux-pro-max/SKILL.md",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Designing delightful frontends with GPT-5.4 | OpenAI Developers",
+              "url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4?site_locale=en",
+              "host": "developers.openai.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "ChatGPT Work for Design teams | OpenAI",
+              "url": "https://openai.com/business/solutions/design/",
+              "host": "openai.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "The 7 Best Agent Skills for UI Design in 2026",
+              "url": "https://www.uiarchives.com/blog/best-agent-skills-for-ui-design",
+              "host": "www.uiarchives.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Which UI/UX Agent Skills Are Actually Worth Using? - Yi Cheng Perspective",
+              "url": "https://yicheng-yvonne.com/en/posts/2026/09/ui-ux-agent-skills-ranking-2026/",
+              "host": "yicheng-yvonne.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-11-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-11",
+          "prompt": "Codex UI skill",
+          "observed_at": "2026-12-12T15:42:26.354Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "developers.openai.com": 2,
+                "github.com": 2,
+                "openai.com": 1,
+                "t.co": 1,
+                "qai.io": 1,
+                "codexdesign.io": 1,
+                "codexstacks.com": 1,
+                "help.openai.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Introducing the Codex app | OpenAI",
+              "url": "https://openai.com/index/introducing-the-codex-app/",
+              "host": "openai.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Skills – Plugins | OpenAI Developers",
+              "url": "https://developers.openai.com/plugins/concepts/skills",
+              "host": "developers.openai.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Testing Agent Skills Systematically with Evals | OpenAI Developers",
+              "url": "https://developers.openai.com/blog/eval-skills",
+              "host": "developers.openai.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Introducing the Codex app | OpenAI",
+              "url": "https://t.co/2z6SVN3svm",
+              "host": "t.co",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "ui-skills skill for Claude Code, Codex and Cursor - QAI",
+              "url": "https://qai.io/skills/nexu-io/open-design/ui-skills",
+              "host": "qai.io",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "GitHub - atuizz/codex-ui-ux-skill: Unofficial Codex skill for frontend UI/UX quality gates and governance · GitHub",
+              "url": "https://github.com/atuizz/codex-ui-ux-skill",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Codex Skills: Install, Use, and Write Your Own (2026) | Codex Design",
+              "url": "https://codexdesign.io/guides/codex-skills",
+              "host": "codexdesign.io",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "UI Craft skill for Codex: install command | CodexStacks",
+              "url": "https://codexstacks.com/p/ui-craft/",
+              "host": "codexstacks.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Skills in ChatGPT | OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+              "host": "help.openai.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "GitHub - minimumeffort-dev/learn-ui-design-engineering: Portable design-engineering skill synthesized from Learn UI for Codex, Claude, Gemini, and other agents. · GitHub",
+              "url": "https://github.com/minimumeffort-dev/learn-ui-design-engineering",
+              "host": "github.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-12-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-12",
+          "prompt": "Claude Code design skill",
+          "observed_at": "2026-12-12T15:42:26.376Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 12,
+              "unique_urls": 12,
+              "hosts": {
+                "resources.anthropic.com": 2,
+                "www.anthropic.com": 2,
+                "www.reddit.com": 2,
+                "kite.new": 1,
+                "drydock.si": 1,
+                "www.subframe.com": 1,
+                "illos.dev": 1,
+                "emblematic.dev": 1,
+                "cthcommunity.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "## Start with us",
+              "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=#page=8",
+              "host": "resources.anthropic.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "A",
+              "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en#page=5",
+              "host": "resources.anthropic.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Equipping agents with Agent Skills \\ Anthropic",
+              "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+              "host": "www.anthropic.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Best design skills for Claude Code and Codex (2026): 14 checked",
+              "url": "https://kite.new/alternatives/design-skills",
+              "host": "kite.new",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Best Design Skills for Claude Code (2026) | Drydock",
+              "url": "https://drydock.si/guides/best-design-skills-for-claude-code",
+              "host": "drydock.si",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Best Claude Code Skills for UI Design (2026, Tested)",
+              "url": "https://www.subframe.com/tips/best-claude-code-skills-for-ui-design",
+              "host": "www.subframe.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Best Claude Code design skills: 9 compared · Illos.dev",
+              "url": "https://illos.dev/guides/best-claude-code-design-skills",
+              "host": "illos.dev",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Best Claude Code skills for UI design · Emblematic",
+              "url": "https://emblematic.dev/guides/best-claude-code-skills-for-design",
+              "host": "emblematic.dev",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Introducing Claude Design by Anthropic Labs \\ Anthropic",
+              "url": "https://www.anthropic.com/news/claude-design-anthropic-labs?_sm_nck=1",
+              "host": "www.anthropic.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Claude Code adds a /design skill with built-in artboards",
+              "url": "https://cthcommunity.com/en/news/claude-code-design-skill/",
+              "host": "cthcommunity.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Two Essential Claude Skills for Frontend Development",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1qh56pl/two_essential_claude_skills_for_frontend/",
+              "host": "www.reddit.com",
+              "target": false
+            },
+            {
+              "rank": 12,
+              "title": "missing \"frontend-design skill\" plugin in claude code",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1qmv835/missing_frontenddesign_skill_plugin_in_claude_code/",
+              "host": "www.reddit.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-13-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-13",
+          "prompt": "best UI UX skills",
+          "observed_at": "2026-12-12T15:42:27.958Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "5034483.fs1.hubspotusercontent-na1.net": 1,
+                "nextleap.app": 1,
+                "krizo.ai": 1,
+                "assets.swoogo.com": 1,
+                "www.cisco.com": 1,
+                "www.edx.org": 1,
+                "ustackschool.com": 1,
+                "api.domestika.org": 1,
+                "www.coursera.org": 1,
+                "www.adaface.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "State of UX Hiring Report 2024_UX Design Institute",
+              "url": "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14",
+              "host": "5034483.fs1.hubspotusercontent-na1.net",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
+              "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/",
+              "host": "nextleap.app",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "UI/UX Designer Skills, Tools and Career Path | Krizo",
+              "url": "https://krizo.ai/careers/roles/ui-ux-designer",
+              "host": "krizo.ai",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "UX Designers | Skill intelligence",
+              "url": "https://assets.swoogo.com/uploads/3889250-663529c949de5.pdf#page=83",
+              "host": "assets.swoogo.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Job Canvas Design and User Experience Roles",
+              "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf#page=97",
+              "host": "www.cisco.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Core UX design skills to jumpstart your career | edX",
+              "url": "https://www.edx.org/resources/ux-design-skills-to-launch-your-career",
+              "host": "www.edx.org",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "UX/UI Designer Skills & Tools You Need in 2026 | UstackSchool",
+              "url": "https://ustackschool.com/learn/ux-ui-design-skills",
+              "host": "ustackschool.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Essential UX Designer Skills: A Beginner’s Guide (2026)",
+              "url": "https://api.domestika.org/en/reports/essential-ux-designer-skills",
+              "host": "api.domestika.org",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "What Are Essential UX Designer Skills? | Coursera",
+              "url": "https://www.coursera.org/articles/essential-skills-for-ux-designers?msockid=3e7e885eeae26cdc327f9e9eeb966dd3",
+              "host": "www.coursera.org",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Skills required for UI/UX Designer and how to assess them",
+              "url": "https://www.adaface.com/blog/skills-required-for-ui-ux-designer/",
+              "host": "www.adaface.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "intent-14-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "intent-14",
+          "prompt": "AI frontend engineering skill",
+          "observed_at": "2026-12-12T15:42:27.775Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 9,
+              "unique_urls": 9,
+              "hosts": {
+                "mettlespark.com": 1,
+                "coursecrit.com": 1,
+                "www.cisco.com": 1,
+                "www.greatfrontend.com": 1,
+                "www.horizon-ai.ai": 1,
+                "job-boards.greenhouse.io": 1,
+                "jobs.a16z.com": 1,
+                "openskills.app": 1,
+                "open-design.ai": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Frontend Engineer skill map (December 2026)",
+              "url": "https://mettlespark.com/roles/frontend-engineer/skill-map",
+              "host": "mettlespark.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Frontend Developer Skills in 2026: What 688 Job Postings Ask For – Coursecrit",
+              "url": "https://coursecrit.com/careers/frontend-developer",
+              "host": "coursecrit.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "# Design and User Experience",
+              "url": "https://www.cisco.com/content/dam/cisco-cdc/site/m/ai-workforce-consortium/documents/2025-ai-workforce-consortium-full-report.pdf?regcode=MFMETA#page=32",
+              "host": "www.cisco.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Frontend Developer to AI Engineer: How to Make the Move | Blog",
+              "url": "https://www.greatfrontend.com/blog/frontend-developer-to-ai-engineer",
+              "host": "www.greatfrontend.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Frontend Engineer: Next.js & AI-assisted Development | Horizon AI",
+              "url": "https://www.horizon-ai.ai/en/careers/frontend-engineer",
+              "host": "www.horizon-ai.ai",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Job Application for Front End AI Engineer at G-P",
+              "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7979219003?gh_src=remote-work.app",
+              "host": "job-boards.greenhouse.io",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Frontend Software Engineer, Dots at OpenAI | Andreessen Horowitz",
+              "url": "https://jobs.a16z.com/jobs/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981--frontend-software-engineer-dots",
+              "host": "jobs.a16z.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Frontend UI Engineering Skill by Addy Osmani | Open Skills",
+              "url": "https://openskills.app/skills/frontend-ui-engineering",
+              "host": "openskills.app",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "frontend-ui-engineering Skill for Claude Code & Codex | OpenDesign",
+              "url": "https://open-design.ai/skills/frontend-ui-engineering/",
+              "host": "open-design.ai",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "scope-search-joint-before",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-task",
+          "prompt": "offline freelance proposal builder PDF JSON export no account",
+          "observed_at": "2026-12-12T15:42:27.908Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "fwdtools.com": 1,
+                "chenphiengmailcom.itch.io": 1,
+                "nifkit.com": 1,
+                "league-beta.gentletools.com": 1,
+                "tools.launchllama.co": 1,
+                "jikimy.gumroad.com": 1,
+                "soloos.in": 1,
+                "tools.qbmfx.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Freelance Proposal Builder — Free, No Signup, No Login | FWD Tools",
+              "url": "https://fwdtools.com/proposal-builder/",
+              "host": "fwdtools.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "host": "chenphiengmailcom.itch.io",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Proposal Generator | Nifkit",
+              "url": "https://nifkit.com/en/proposal-generator/",
+              "host": "nifkit.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Proposal & Contract Bank · GentleTools",
+              "url": "https://league-beta.gentletools.com/business/proposal-contract-bank/",
+              "host": "league-beta.gentletools.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+              "url": "https://tools.launchllama.co/products/scopecraft",
+              "host": "tools.launchllama.co",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+              "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder",
+              "host": "jikimy.gumroad.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Free Invoice, Proposal & Contract Generator | Solo OS",
+              "url": "https://soloos.in/",
+              "host": "soloos.in",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Proposal and Scope-of-Work Generator | QBMFX Tools",
+              "url": "https://tools.qbmfx.com/proposal-sow-generator/",
+              "host": "tools.qbmfx.com",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "scope-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-branded",
+          "prompt": "Scope offline proposal builder freelancer productive ui",
+          "observed_at": "2026-12-12T15:42:30.083Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 11,
+              "unique_urls": 11,
+              "hosts": {
+                "www.orkely.com": 2,
+                "play.google.com": 2,
+                "github.com": 1,
+                "gigglegang.itch.io": 1,
+                "ktalltt1.itch.io": 1,
+                "tools.launchllama.co": 1,
+                "chenphiengmailcom.itch.io": 1,
+                "andywong16168.itch.io": 1,
+                "jikimy.gumroad.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "proposal-builder · GitHub Topics · GitHub",
+              "url": "https://github.com/topics/proposal-builder",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Scopeprint — Offline Proposal Builder for Freelance Designers by Gigglegang",
+              "url": "https://gigglegang.itch.io/scopeprint",
+              "host": "gigglegang.itch.io",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "ScopeDesk — Offline Brief & Quote Builder by Ktalltt1",
+              "url": "https://ktalltt1.itch.io/scopedesk",
+              "host": "ktalltt1.itch.io",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "ScopeCraft – Offline Proposal Builder for Freelancers",
+              "url": "https://tools.launchllama.co/products/scopecraft",
+              "host": "tools.launchllama.co",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Frequently Asked Questions | Orkely",
+              "url": "https://www.orkely.com/faq",
+              "host": "www.orkely.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "The Whole Business in One Offline Windows App | Orkely",
+              "url": "https://www.orkely.com/windows-business-app",
+              "host": "www.orkely.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Freelance Proposal Builder: 1-Page Summary + 3 Pricing Options by Phien",
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "host": "chenphiengmailcom.itch.io",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Freelancer OS — Client Pipeline, Project Pricing & Proposal Workspace by andywong",
+              "url": "https://andywong16168.itch.io/freelancer-os",
+              "host": "andywong16168.itch.io",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Freelance Quote & Scope Builder - Offline HTML Tool",
+              "url": "https://jikimy.gumroad.com/l/black-k-quote-scope-builder",
+              "host": "jikimy.gumroad.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "ScopeDraft Builder - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.scopedraft.builder",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Proposal Builder - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.advance.proposal_builder",
+              "host": "play.google.com",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "recall-search-joint-before",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recall-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-task",
+          "prompt": "offline flashcards CSV import spaced repetition phone no account",
+          "observed_at": "2026-12-12T15:42:29.285Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 11,
+              "unique_urls": 11,
+              "hosts": {
+                "play.google.com": 3,
+                "apps.apple.com": 2,
+                "github.com": 1,
+                "edenroye.github.io": 1,
+                "www.tathyalabs.com": 1,
+                "nifkit.com": 1,
+                "www.pascualsoft.com": 1,
+                "flashside.app": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Loci: Flashcards & Study - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+              "url": "https://github.com/djpeach/free-flashcards",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Flashcards: Spaced Repetition - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.locomotiveteam.flashcards",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "sumi — Flashcards & Spaced Repetition for iPhone & iPad",
+              "url": "https://edenroye.github.io/sumi/",
+              "host": "edenroye.github.io",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Cards by Tathya — Spaced repetition flashcards",
+              "url": "https://www.tathyalabs.com/tathyacards/",
+              "host": "www.tathyalabs.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Flashcards | Nifkit",
+              "url": "https://nifkit.com/en/flashcards/",
+              "host": "nifkit.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Flashcards: Spaced Study | Pascual Soft",
+              "url": "https://www.pascualsoft.com/apps/flashcards/",
+              "host": "www.pascualsoft.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Memoro: Flashcards & Focus - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.nax.learn",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "‎Flashcards · Baro App - App Store",
+              "url": "https://apps.apple.com/tn/app/flashcards-baro/id6775906948",
+              "host": "apps.apple.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "‎MintDeck: Flashcards & Quizzes App - App Store",
+              "url": "https://apps.apple.com/us/app/mintdeck-flashcards-quizzes/id6754179049",
+              "host": "apps.apple.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Flashcards app for phone and web, free | Flashside",
+              "url": "https://flashside.app/flashcards-app",
+              "host": "flashside.app",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recall-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-branded",
+          "prompt": "Recall offline flashcards CSV productive ui",
+          "observed_at": "2026-12-12T15:42:29.260Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 10,
+              "unique_urls": 10,
+              "hosts": {
+                "github.com": 4,
+                "play.google.com": 2,
+                "nifkit.com": 1,
+                "www.cniflash.com": 1,
+                "docs.ankiweb.net": 1,
+                "www.mindomax.com": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Recall: Flashcards & FSRS - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=works.lumenlabs.recall",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "GitHub - fellobello/flashcard-study-app: Free offline flashcard study app in plain HTML/CSS/JS: flashcards, multiple choice, matching and speed quiz modes, CSV decks with tags, progress tracking and a pomodoro timer. No dependencies. · GitHub",
+              "url": "https://github.com/fellobello/flashcard-study-app",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "GitHub - djpeach/free-flashcards: Free, local-only flashcards with spaced repetition. Installable on iPhone and Android. · GitHub",
+              "url": "https://github.com/djpeach/free-flashcards",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "GitHub - LurieJoe/flashcards-app: Installable offline flashcards PWA (multi-deck, .docx/.csv/.json import) for iPhone/iPad · GitHub",
+              "url": "https://github.com/LurieJoe/flashcards-app",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "GitHub - elijahcroft/flashcards: Recall — a minimal Anki-style spaced-repetition flashcard PWA. Vanilla JS, offline, no backend. · GitHub",
+              "url": "https://github.com/elijahcroft/flashcards",
+              "host": "github.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Loci: Flashcards & Study - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Flashcards | Nifkit",
+              "url": "https://nifkit.com/en/flashcards/",
+              "host": "nifkit.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Cniflash — Free Notes-to-Flashcards App with Spaced Repetition",
+              "url": "https://www.cniflash.com/",
+              "host": "www.cniflash.com",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Importing - Anki Manual",
+              "url": "https://docs.ankiweb.net/importing/intro.html",
+              "host": "docs.ankiweb.net",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Best Offline Flashcard App 2027: 23 Apps Checked",
+              "url": "https://www.mindomax.com/best-offline-flashcard-app",
+              "host": "www.mindomax.com",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "loomlet-search-joint-before",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "not applicable",
+        "surface": "ChatGPT public search aggregation system1",
+        "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+        "country": "not exposed",
+        "device": "cloud tool"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-task",
+          "prompt": "bead loom bracelet pattern maker repeat color count row tracker",
+          "observed_at": "2026-12-12T15:42:32.466Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 11,
+              "unique_urls": 11,
+              "hosts": {
+                "wevyapp.com": 2,
+                "beadpattern.net": 1,
+                "purlgrid.com": 1,
+                "play.google.com": 1,
+                "patternblend.com": 1,
+                "pixvael.com": 1,
+                "madegooddesigns.com": 1,
+                "shinebead.org": 1,
+                "beaddot.com": 1,
+                "fusebeadpatterns.art": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Bead Loom Bracelet Pattern Maker, Free Online | Wevy",
+              "url": "https://wevyapp.com/patterns/loom-bracelet",
+              "host": "wevyapp.com",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Bead Loom Pattern Maker | Loom Bracelet Patterns",
+              "url": "https://beadpattern.net/bead-loom-pattern-maker",
+              "host": "beadpattern.net",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Free Bead Pattern Maker – Peyote, Loom & Brick | Purlgrid",
+              "url": "https://purlgrid.com/tools/bead-pattern-maker/",
+              "host": "purlgrid.com",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "Beadsketch: Bead Pattern Maker - Apps on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.sceapps.beadsketch",
+              "host": "play.google.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "Bead Loom Pattern Maker: Free Miyuki & TOHO Grid Tool",
+              "url": "https://patternblend.com/bead-loom-pattern-maker/",
+              "host": "patternblend.com",
+              "target": false
+            },
+            {
+              "rank": 6,
+              "title": "Free Bead Loom Pattern Maker — Miyuki Delica 11/0 Bracelet Designer",
+              "url": "https://pixvael.com/bead-loom-pattern-maker",
+              "host": "pixvael.com",
+              "target": false
+            },
+            {
+              "rank": 7,
+              "title": "Bead Pattern Maker: Loom, Peyote and Brick Stitch Patterns from Photos | Free Tool - Made Good Designs",
+              "url": "https://madegooddesigns.com/tools/bead-pattern-maker/",
+              "host": "madegooddesigns.com",
+              "target": false
+            },
+            {
+              "rank": 8,
+              "title": "Bead Loom Pattern Maker: Design Loom Bracelets Free | ShineBead",
+              "url": "https://shinebead.org/bead-pattern-maker/loom",
+              "host": "shinebead.org",
+              "target": false
+            },
+            {
+              "rank": 9,
+              "title": "Beaded Bracelet Patterns: Size, Stitches, Free Charts | Wevy",
+              "url": "https://wevyapp.com/guides/beaded-bracelet-pattern",
+              "host": "wevyapp.com",
+              "target": false
+            },
+            {
+              "rank": 10,
+              "title": "Loom Pattern Maker — Free Bead Loom Pattern Designer | BeadDot",
+              "url": "https://beaddot.com/loom-pattern-maker",
+              "host": "beaddot.com",
+              "target": false
+            },
+            {
+              "rank": 11,
+              "title": "Free Bead Loom Pattern Maker — PDF & Row Instructions",
+              "url": "https://fusebeadpatterns.art/bead-loom-pattern-maker",
+              "host": "fusebeadpatterns.art",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "loomlet-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-branded",
+          "prompt": "Loomlet bead loom patterns productive ui",
+          "observed_at": "2026-12-12T15:42:31.633Z",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "loomet.app": 3,
+                "beadmod.com": 1,
+                "beadapp.io": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "title": "Bead Loom Pattern Maker — Create Loom Patterns Online Free | Loomet",
+              "url": "https://loomet.app/bead-loom",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "title": "Online Bead Pattern Maker | Loomet",
+              "url": "https://loomet.app/",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "title": "Product Updates | Loomet",
+              "url": "https://loomet.app/updates",
+              "host": "loomet.app",
+              "target": false
+            },
+            {
+              "rank": 4,
+              "title": "BeadMod - Create Beautiful Bracelet Models",
+              "url": "https://beadmod.com/docs/readme",
+              "host": "beadmod.com",
+              "target": false
+            },
+            {
+              "rank": 5,
+              "title": "BeadApp vs Loomet (2026): Side-by-Side Comparison",
+              "url": "https://beadapp.io/vs/loomet",
+              "host": "beadapp.io",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {
+    "https://anahitaazari.com/work/productive-app": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://www.ripplix.com/apps/productive-ui-animations": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-1-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-7-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://www.hrsd.gov.sa/sites/default/files/2025-02/Digital%20Sector%20Skills%20Dictionary_EN.pdf#page=160": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      }
+    ],
+    "https://5034483.fs1.hubspotusercontent-na1.net/hubfs/5034483/The%20State%20of%20UX%20Hiring%20Report%202024.pdf#page=14": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "intent-13-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-5-r1",
+        "role": "results",
+        "entry": 11,
+        "rank": 11
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "intent-13-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ],
+    "https://krizo.ai/careers/roles/ui-ux-designer": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-3-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "intent-13-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://www.figma.com/blog/skills-for-the-ai-era/": [
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "query-6-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "productive-ui-search-joint-before",
+        "trial_id": "intent-9-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://chenphiengmailcom.itch.io/freelance-proposal-builder": [
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ],
+    "https://tools.launchllama.co/products/scopecraft": [
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 5,
+        "rank": 5
+      },
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 4,
+        "rank": 4
+      }
+    ],
+    "https://jikimy.gumroad.com/l/black-k-quote-scope-builder": [
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-task-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "scope-search-joint-before",
+        "trial_id": "scope-branded-r1",
+        "role": "results",
+        "entry": 9,
+        "rank": 9
+      }
+    ],
+    "https://play.google.com/store/apps/details?id=com.appsoftomorrow.loci": [
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-task-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-branded-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      }
+    ],
+    "https://github.com/djpeach/free-flashcards": [
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-task-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-branded-r1",
+        "role": "results",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "https://nifkit.com/en/flashcards/": [
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-task-r1",
+        "role": "results",
+        "entry": 6,
+        "rank": 6
+      },
+      {
+        "run_id": "recall-search-joint-before",
+        "trial_id": "recall-branded-r1",
+        "role": "results",
+        "entry": 7,
+        "rank": 7
+      }
+    ]
+  }
+}

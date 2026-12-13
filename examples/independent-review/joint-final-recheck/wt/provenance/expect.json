@@ -1,0 +1,146 @@
+{
+  "answer-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "md-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "tw-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "queries-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "inline-panel-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "answer-json-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "json-panel-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "only-target-r1": [
+    "confirmed",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "only-other-r1": [
+    "unresolved_url",
+    "other",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "only-target-guide-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "confirmed",
+    "unresolved_url"
+  ],
+  "only-other-manual-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "other"
+  ],
+  "none-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "notes-and-conversation-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "path-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "scheme-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "checked-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "inline-checked-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "panel-checked-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "assessment-json-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "verification-json-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "review-json-r1": [
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "panel-with-review-r1": [
+    "confirmed",
+    "other",
+    "unresolved_url",
+    "unresolved_url"
+  ],
+  "missing-eval-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ],
+  "cut-r1": [
+    "confirmed",
+    "other",
+    "confirmed",
+    "other"
+  ]
+}

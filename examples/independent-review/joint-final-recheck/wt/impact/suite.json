@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "new-brand-02",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "How much is a Canvas Pro subscription per month?",
+      "language": "en"
+    },
+    {
+      "id": "new-brand-07",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "Is there a student plan for Canvas?",
+      "language": "en"
+    },
+    {
+      "id": "new-brand-09",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "What is the monthly price of Canvas?",
+      "language": "en"
+    },
+    {
+      "id": "new-brand-10",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "Canvas 每位使用者的年費是多少？",
+      "language": "zh-TW"
+    },
+    {
+      "id": "new-brand-17",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "畫布有學生訂閱優惠嗎？",
+      "language": "zh-TW"
+    },
+    {
+      "id": "new-brand-19",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "團隊購買 Canvas 每人每月多少錢？",
+      "language": "zh-TW"
+    }
+  ]
+}

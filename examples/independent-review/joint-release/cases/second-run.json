@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "run_id": "second",
+  "created_at": "2026-12-13T03:19:57+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "canvas-classes",
+    "target": {
+      "name": "Canvas",
+      "aliases": [
+        "畫布"
+      ],
+      "ambiguous_names": [
+        "Canvas",
+        "畫布"
+      ],
+      "urls": [
+        "https://paint.example/apps/canvas/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "loose",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "What tools can I use to digitize my hand drawings?",
+        "language": "en"
+      },
+      {
+        "id": "lead",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Which painting apps work well with a pressure pen?",
+        "language": "en"
+      },
+      {
+        "id": "tail",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "How should I choose an app for vector portraits?",
+        "language": "en"
+      },
+      {
+        "id": "only-check",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "How can I transfer layered drawings to my phone?",
+        "language": "en"
+      },
+      {
+        "id": "wrong-path",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "哪一款繪圖工具能分層輸出？",
+        "language": "zh-TW"
+      },
+      {
+        "id": "review",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "我用觸控筆上色，工具怎麼選？",
+        "language": "zh-TW"
+      },
+      {
+        "id": "same-name",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "I need a grading system for classes.",
+        "language": "en"
+      },
+      {
+        "id": "no-url",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Where should I draw a diagram?",
+        "language": "en"
+      },
+      {
+        "id": "branded",
+        "kind": "ai",
+        "stratum": "branded",
+        "prompt": "Canvas 的筆刷能免費下載嗎？",
+        "language": "zh-TW"
+      },
+      {
+        "id": "unknown",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Which pen app can I try from a browser?",
+        "language": "en"
+      },
+      {
+        "id": "private",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "What should I use for a colored sketch?",
+        "language": "en"
+      },
+      {
+        "id": "empty",
+        "kind": "ai",
+        "stratum": "category",
+        "prompt": "Which app supports pigment mixing?",
+        "language": "en"
+      },
+      {
+        "id": "blocked",
+        "kind": "ai",
+        "stratum": "category",
+        "prompt": "Can I preserve a scan as a vector?",
+        "language": "en"
+      },
+      {
+        "id": "cut",
+        "kind": "ai",
+        "stratum": "category",
+        "prompt": "How do artists choose pigment sets?",
+        "language": "en"
+      },
+      {
+        "id": "miss3",
+        "kind": "search",
+        "stratum": "category",
+        "prompt": "無網路繪圖軟體",
+        "language": "zh-TW"
+      },
+      {
+        "id": "hit1",
+        "kind": "search",
+        "stratum": "category",
+        "prompt": "drawing with pen tools",
+        "language": "en"
+      },
+      {
+        "id": "miss2",
+        "kind": "search",
+        "stratum": "category",
+        "prompt": "watercolour sheets",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "not exposed",
+    "surface": "fixture",
+    "search_mode": "unknown",
+    "country": "unknown",
+    "device": "unknown"
+  },
+  "trials": [
+    {
+      "trial_id": "loose-r1",
+      "case_id": "loose",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "lead-r1",
+      "case_id": "lead",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "tail-r1",
+      "case_id": "tail",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "only-check-r1",
+      "case_id": "only-check",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "wrong-path-r1",
+      "case_id": "wrong-path",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "review-r1",
+      "case_id": "review",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "same-name-r1",
+      "case_id": "same-name",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "no-url-r1",
+      "case_id": "no-url",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "branded-r1",
+      "case_id": "branded",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "unknown-r1",
+      "case_id": "unknown",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "private-r1",
+      "case_id": "private",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "empty-r1",
+      "case_id": "empty",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "blocked-r1",
+      "case_id": "blocked",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "cut-r1",
+      "case_id": "cut",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "miss3-r1",
+      "case_id": "miss3",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "hit1-r1",
+      "case_id": "hit1",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "miss2-r1",
+      "case_id": "miss2",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

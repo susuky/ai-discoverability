@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "answer",
+      "prompt": "Which apps do you recommend for drawing project 1?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "md",
+      "prompt": "Which apps do you recommend for drawing project 2?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "tw",
+      "prompt": "Which apps do you recommend for drawing project 3?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "queries",
+      "prompt": "Which apps do you recommend for drawing project 4?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "inline-panel",
+      "prompt": "Which apps do you recommend for drawing project 5?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "answer-json",
+      "prompt": "Which apps do you recommend for drawing project 6?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "json-panel",
+      "prompt": "Which apps do you recommend for drawing project 7?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "only-target",
+      "prompt": "Which apps do you recommend for drawing project 8?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "only-other",
+      "prompt": "Which apps do you recommend for drawing project 9?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "only-target-guide",
+      "prompt": "Which apps do you recommend for drawing project 10?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "only-other-manual",
+      "prompt": "Which apps do you recommend for drawing project 11?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "none",
+      "prompt": "Which apps do you recommend for drawing project 12?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "notes-and-conversation",
+      "prompt": "Which apps do you recommend for drawing project 13?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "path",
+      "prompt": "Which apps do you recommend for drawing project 14?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "scheme",
+      "prompt": "Which apps do you recommend for drawing project 15?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "checked",
+      "prompt": "Which apps do you recommend for drawing project 16?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "inline-checked",
+      "prompt": "Which apps do you recommend for drawing project 17?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "panel-checked",
+      "prompt": "Which apps do you recommend for drawing project 18?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "assessment-json",
+      "prompt": "Which apps do you recommend for drawing project 19?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "verification-json",
+      "prompt": "Which apps do you recommend for drawing project 20?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "review-json",
+      "prompt": "Which apps do you recommend for drawing project 21?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "panel-with-review",
+      "prompt": "Which apps do you recommend for drawing project 22?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "missing-eval",
+      "prompt": "Which apps do you recommend for drawing project 23?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    },
+    {
+      "id": "cut",
+      "prompt": "Which apps do you recommend for drawing project 24?",
+      "language": "en",
+      "kind": "ai",
+      "stratum": "task"
+    }
+  ]
+}

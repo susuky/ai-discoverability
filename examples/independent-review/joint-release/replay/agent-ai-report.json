@@ -1,0 +1,2100 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "productive-ui-independent-agent-after",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 6,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 6,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 6
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "category",
+          "planned": 4,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 4,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 4
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 4,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 4,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 4,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "zh-TW",
+          "stratum": "category",
+          "planned": 2,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 2,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 2
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "planned": 4,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 4,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 4
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "planned": 2,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 2,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 2
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "recommend-1-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 6,
+          "recommendations_ordered": false,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "recommend-2-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 4,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "recommend-3-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 7,
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "recommend-4-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "recommend-5-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 5,
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "unresolved_citations": []
+        },
+        {
+          "trial_id": "recommend-6-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 4,
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "scope-independent-agent-after",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "recall-independent-agent-after",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "recall-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "loomlet-independent-agent-after",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "subtitle-studio-independent-agent-after",
+      "suite_id": "subtitle-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Subtitle Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "subtitle-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "fairshare-independent-agent-after",
+      "suite_id": "fairshare-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Fairshare",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "fairshare-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "area-studio-independent-agent-after",
+      "suite_id": "area-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Area Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/area-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "area-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "court-score-independent-agent-after",
+      "suite_id": "court-score-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Court Score",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/court-score/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 1,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 1,
+          "unobserved": 0
+        },
+        "eligibility_counts": {
+          "context_not_cold": 1
+        },
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [
+        {
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "language": "en",
+          "stratum": "task",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "groups": [
+        {
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "context_not_cold": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "court-score-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "rank": null,
+          "target_recommended": null,
+          "top3": null,
+          "top5": null,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": false,
+          "observed_target_recommended": false,
+          "observed_top3": false,
+          "observed_top5": false,
+          "observed_target_cited": false,
+          "observed_supported_citation": false,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "unresolved_entries": [],
+          "recommendations_inspected": 1,
+          "recommendations_ordered": true,
+          "unresolved_citations": []
+        }
+      ]
+    }
+  ]
+}

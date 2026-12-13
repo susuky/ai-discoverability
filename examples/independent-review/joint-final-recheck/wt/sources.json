@@ -1,0 +1,1364 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "baseline",
+      "suite_id": "canvas-classes",
+      "method": {
+        "provider": "fixture",
+        "model": "not exposed",
+        "surface": "offline",
+        "search_mode": "unknown",
+        "country": "unknown",
+        "device": "unknown"
+      },
+      "target": {
+        "name": "Canvas",
+        "aliases": [
+          "畫布"
+        ],
+        "ambiguous_names": [
+          "Canvas",
+          "畫布"
+        ],
+        "urls": [
+          "https://paint.example/apps/canvas/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "loose-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loose",
+          "prompt": "What tools can I use to digitize my hand drawings?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 3,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 3
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Sketch",
+              "url": null,
+              "quote": "Sketch",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "claim": "SVG export",
+              "quote": "SVG export",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "supported",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+              "checked_url": "https://paint.example/apps/canvas/proof.csv",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "No fee",
+              "quote": "No fee",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "unsupported",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "CMYK printing",
+              "quote": "CMYK printing",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "unreviewed",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "lead-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "lead",
+          "prompt": "Which painting apps work well with a pressure pen?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 3,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "name": "Ink",
+              "url": null,
+              "quote": "Ink",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pen",
+              "url": null,
+              "quote": "Pen",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "tail-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "tail",
+          "prompt": "How should I choose an app for vector portraits?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 3,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Pix",
+              "url": null,
+              "quote": "Pix",
+              "rank": 1,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Pen",
+              "url": null,
+              "quote": "Pen",
+              "rank": 2,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Ink",
+              "url": null,
+              "quote": "Ink",
+              "rank": 3,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Paper",
+              "url": null,
+              "quote": "Paper",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "only-check-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "only-check",
+          "prompt": "How can I transfer layered drawings to my phone?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "claim": "SVG export",
+              "quote": "SVG export",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "supported",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+              "checked_url": "https://paint.example/apps/canvas/data",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "wrong-path-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "wrong-path",
+          "prompt": "哪一款繪圖工具能分層輸出？",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "可分層輸出",
+              "quote": "可分層輸出",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "supported",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+              "verificationUrl": "https://paint.example/apps/canvas/proof.csv",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "review-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "review",
+          "prompt": "我用觸控筆上色，工具怎麼選？",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 2
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "畫布",
+              "url": "https://paint.example/apps/canvas/data",
+              "quote": "畫布",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "支援觸控筆",
+              "quote": "支援觸控筆",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "unreviewed",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "claim": "完全免費",
+              "quote": "完全免費",
+              "url": "https://paint.example/apps/canvas/data",
+              "support": "unsupported",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "same-name-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "same-name",
+          "prompt": "I need a grading system for classes.",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "class.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://class.example/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "class.example",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "no-url-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "no-url",
+          "prompt": "Where should I draw a diagram?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": null,
+              "quote": "Canvas",
+              "rank": 1,
+              "host": null,
+              "identity": "unresolved_name",
+              "target": false
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "branded-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "branded",
+          "prompt": "Canvas 的筆刷能免費下載嗎？",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "brand_prompt",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": [
+            {
+              "claim": "免費筆刷",
+              "quote": "免費筆刷",
+              "url": "https://paint.example/apps/canvas/",
+              "support": "unreviewed",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "unknown-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "unknown",
+          "prompt": "Which pen app can I try from a browser?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "context_unknown",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "private-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "private",
+          "prompt": "What should I use for a colored sketch?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "private_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "quote": "Canvas",
+              "rank": 1,
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            }
+          ],
+          "citations": []
+        },
+        {
+          "trial_id": "empty-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "empty",
+          "prompt": "Which app supports pigment mixing?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "blocked-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "blocked",
+          "eligibility": "blocked",
+          "case_id": "blocked",
+          "prompt": "Can I preserve a scan as a vector?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": "Synthetic block"
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "cut",
+          "prompt": "How do artists choose pigment sets?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "miss3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "miss3",
+          "prompt": "無網路繪圖軟體",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 3,
+              "unique_urls": 3,
+              "hosts": {
+                "class.example": 1,
+                "paint.example": 1,
+                "paints.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "url": "https://class.example/canvas/",
+              "title": "Page 1",
+              "host": "class.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "url": "https://paint.example/apps/canvass",
+              "title": "Page 2",
+              "host": "paint.example",
+              "target": false
+            },
+            {
+              "rank": 3,
+              "url": "https://paints.example/apps/canvas/",
+              "title": "Page 3",
+              "host": "paints.example",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "hit1-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "hit1",
+          "prompt": "drawing with pen tools",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "paint.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "url": "https://paint.example/apps/canvas/data?brush=1#green",
+              "title": "Page 1",
+              "host": "paint.example",
+              "target": true
+            }
+          ]
+        },
+        {
+          "trial_id": "miss2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "miss2",
+          "prompt": "watercolour sheets",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "class.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "url": "https://class.example/canvas/",
+              "title": "Page 1",
+              "host": "class.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "url": "https://other.example",
+              "title": "Page 2",
+              "host": "other.example",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "next",
+      "suite_id": "canvas-classes",
+      "method": {
+        "provider": "fixture",
+        "model": "not exposed",
+        "surface": "offline",
+        "search_mode": "unknown",
+        "country": "unknown",
+        "device": "unknown"
+      },
+      "target": {
+        "name": "Canvas",
+        "aliases": [
+          "畫布"
+        ],
+        "ambiguous_names": [
+          "Canvas",
+          "畫布"
+        ],
+        "urls": [
+          "https://paint.example/apps/canvas/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "loose-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loose",
+          "prompt": "What tools can I use to digitize my hand drawings?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "class.example": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "magazine.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "PaperClass",
+              "url": "https://class.example/canvas/",
+              "quote": "PaperClass",
+              "host": "class.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://magazine.example/pen-review",
+              "claim": "paper sketches",
+              "quote": "paper sketches",
+              "support": "unreviewed",
+              "host": "magazine.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "lead-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "lead",
+          "prompt": "Which painting apps work well with a pressure pen?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "tail-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "tail",
+          "prompt": "How should I choose an app for vector portraits?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "only-check-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "only-check",
+          "prompt": "How can I transfer layered drawings to my phone?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "wrong-path-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "wrong-path",
+          "prompt": "哪一款繪圖工具能分層輸出？",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "review-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "zh-TW",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "review",
+          "prompt": "我用觸控筆上色，工具怎麼選？",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "same-name-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "same-name",
+          "prompt": "I need a grading system for classes.",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "no-url-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "no-url",
+          "prompt": "Where should I draw a diagram?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "branded-r1",
+          "kind": "ai",
+          "stratum": "branded",
+          "language": "zh-TW",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "branded",
+          "prompt": "Canvas 的筆刷能免費下載嗎？",
+          "observed_at": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "reason": null
+        },
+        {
+          "trial_id": "unknown-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "unknown",
+          "prompt": "Which pen app can I try from a browser?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "private-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "private",
+          "prompt": "What should I use for a colored sketch?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "empty-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "empty",
+          "prompt": "Which app supports pigment mixing?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "blocked-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "blocked",
+          "prompt": "Can I preserve a scan as a vector?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "cut",
+          "prompt": "How do artists choose pigment sets?",
+          "observed_at": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "reason": null
+        },
+        {
+          "trial_id": "miss3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "miss3",
+          "prompt": "無網路繪圖軟體",
+          "observed_at": null,
+          "reason": null
+        },
+        {
+          "trial_id": "hit1-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "unobserved",
+          "eligibility": "unobserved",
+          "case_id": "hit1",
+          "prompt": "drawing with pen tools",
+          "observed_at": null,
+          "reason": null
+        },
+        {
+          "trial_id": "miss2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "miss2",
+          "prompt": "watercolour sheets",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "results_exhausted": false,
+          "summary": {
+            "results": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "class.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "results": [
+            {
+              "rank": 1,
+              "url": "https://class.example/canvas/",
+              "title": "Page 1",
+              "host": "class.example",
+              "target": false
+            },
+            {
+              "rank": 2,
+              "url": "https://other.example",
+              "title": "Page 2",
+              "host": "other.example",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Canvas": [
+      {
+        "run_id": "baseline",
+        "trial_id": "loose-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "lead-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "tail-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "only-check-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "wrong-path-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "same-name-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "no-url-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "branded-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "unknown-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "private-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Ink": [
+      {
+        "run_id": "baseline",
+        "trial_id": "lead-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "tail-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      }
+    ],
+    "Pen": [
+      {
+        "run_id": "baseline",
+        "trial_id": "lead-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "tail-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://paint.example/apps/canvas/": [
+      {
+        "run_id": "baseline",
+        "trial_id": "loose-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "lead-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "tail-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "wrong-path-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "branded-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "branded-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "unknown-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "private-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://paint.example/apps/canvas/data": [
+      {
+        "run_id": "baseline",
+        "trial_id": "loose-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "loose-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "loose-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "review-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "review-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "review-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ],
+    "https://class.example/canvas/": [
+      {
+        "run_id": "baseline",
+        "trial_id": "same-name-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "miss3-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "baseline",
+        "trial_id": "miss2-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "next",
+        "trial_id": "miss2-r1",
+        "role": "results",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "https://other.example": [
+      {
+        "run_id": "baseline",
+        "trial_id": "miss2-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "next",
+        "trial_id": "miss2-r1",
+        "role": "results",
+        "entry": 2,
+        "rank": 2
+      }
+    ]
+  }
+}

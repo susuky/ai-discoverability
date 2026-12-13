@@ -1,0 +1,503 @@
+2026-12-13 03:18:50.879038+00:00
+200
+desk-01 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+focus Skip to cards
+focus Backup
+focus English
+focus Create a deck
+focus Import CSV
+desk-02 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+Import CSV
+Deck name
+Choose CSV
+Example CSV
+CSV · question,answer
+First row is a header
+Cancel
+Preview
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+- dialog "Import CSV":
+  - heading "Import CSV" [level=1]
+  - button "Close"
+  - text: Deck name
+  - textbox "Deck name"
+  - text: Choose CSV
+  - button "Choose CSV"
+  - link "Example CSV":
+    - /url: french.csv
+  - text: CSV · question,answer
+  - textbox "CSV · question,answer":
+    - /placeholder: le ciel,the sky
+  - checkbox "First row is a header"
+  - text: First row is a header
+  - alert
+  - button "Cancel"
+  - button "Preview"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+download https://susuky.github.io/productive-ui/apps/recall/french.csv
+question,answer
+le sentier,小徑
+la clairière,林間空地
+
+header was checked True
+desk-03 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+Forest 甲
+2 new
+0 identical
+0 conflicts
+Add · 2 cards
+
+le sentier
+小徑
+
+la clairière
+林間空地
+
+Edit CSV
+Import
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+- dialog "Forest 甲":
+  - heading "Forest 甲" [level=1]
+  - button "Close"
+  - status: 2 new 0 identical 0 conflicts
+  - group:
+    - text: Add · 2 cards
+    - paragraph: le sentier 小徑
+    - paragraph: la clairière 林間空地
+  - button "Edit CSV"
+  - button "Import"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+desk-04 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+2
+due
+Backup
+English
+Forest 甲
+All cards
+Add card
+0 of 2 reviewed today
+Card
+01 / 02
+le sentier
+Show answer
+Show answer
+2 added, 0 updated, 0 identical skipped.
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 2 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 0 of 2 reviewed today
+  - progressbar
+  - article:
+    - text: Card 01 / 02
+    - button "Edit card"
+    - button "le sentier Show answer"
+  - button "Show answer"
+  - status: 2 added, 0 updated, 0 identical skipped.
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+Show answer - link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 2 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 0 of 2 reviewed today
+  - progressbar
+  - article:
+    - text: Card 01 / 02
+    - button "Edit card"
+    - text: le sentier 小徑
+  - button "Again This round"
+  - button "Got it Tomorrow"
+  - status: 2 added, 0 updated, 0 identical skipped.
+Got it Tomorrow - link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "la clairière Show answer"
+  - button "Show answer"
+  - status: 2 added, 0 updated, 0 identical skipped.
+Backup - link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status: 2 added, 0 updated, 0 identical skipped.
+- dialog "Backup":
+  - heading "Backup" [level=1]
+  - button "Close"
+  - paragraph: Your decks and review progress are stored in this browser.
+  - button "Export all decks as JSON"
+  - text: Import JSON backup
+  - button "Import JSON backup"
+  - alert
+  - status
+  - paragraph:
+    - link "Guide & source":
+      - /url: https://github.com/susuky/productive-ui/tree/main/docs/apps/recall
+    - text: ·
+    - link "MIT license":
+      - /url: https://github.com/susuky/productive-ui/blob/main/LICENSE
+desk-05 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+1
+due
+Backup
+English
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+Show answer
+Show answer
+2 added, 0 updated, 0 identical skipped.
+Backup
+
+Your decks and review progress are stored in this browser.
+
+Export all decks as JSON
+Import JSON backup
+
+Guide & source · MIT license
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status: 2 added, 0 updated, 0 identical skipped.
+- dialog "Backup":
+  - heading "Backup" [level=1]
+  - button "Close"
+  - paragraph: Your decks and review progress are stored in this browser.
+  - button "Export all decks as JSON"
+  - text: Import JSON backup
+  - button "Import JSON backup"
+  - alert
+  - status
+  - paragraph:
+    - link "Guide & source":
+      - /url: https://github.com/susuky/productive-ui/tree/main/docs/apps/recall
+    - text: ·
+    - link "MIT license":
+      - /url: https://github.com/susuky/productive-ui/blob/main/LICENSE
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+exported {"app":"Recall","version":1,"locale":"en","decks":[{"name":"Forest 甲","color":0,"cards":[{"front":"le sentier","back":"小徑","due":"2026-12-14","level":1,"reviewed":"2026-12-13"},{"front":"la clairière","back":"林間空地","due":"","level":0,"reviewed":""}],"queue":[1],"revealed":false,"undo":{"index":0,"due":"","level":0,"reviewed":""}}],"selected":0,"draft":null}
+mobile 200
+phone-01 https://susuky.github.io/productive-ui/apps/recall/ 跳到卡片
+Recall
+每日單字卡
+
+離線複習，記不住的卡片會在這回合再出現。
+
+建立牌組
+匯入 CSV
+試用範例牌組
+匯入備份
+- link "跳到卡片":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "備份"
+  - button "繁體中文 — 切換至 English"
+- main:
+  - heading "每日單字卡" [level=1]
+  - paragraph: 離線複習，記不住的卡片會在這回合再出現。
+  - button "建立牌組"
+  - button "匯入 CSV"
+  - button "試用範例牌組"
+  - button "匯入備份"
+  - status
+{'innerWidth': 320, 'innerHeight': 568, 'scrollWidth': 320, 'scrollHeight': 568}
+phone-02 https://susuky.github.io/productive-ui/apps/recall/ 跳到卡片
+Recall
+每日單字卡
+
+離線複習，記不住的卡片會在這回合再出現。
+
+建立牌組
+匯入 CSV
+試用範例牌組
+匯入備份
+備份
+
+牌組和複習進度儲存在這個瀏覽器。
+
+匯入 JSON 備份
+1 副牌組 · 2 張卡片
+
+取消
+匯入
+
+使用說明與原始碼 · MIT 授權
+- link "跳到卡片":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "備份"
+  - button "繁體中文 — 切換至 English"
+- main:
+  - heading "每日單字卡" [level=1]
+  - paragraph: 離線複習，記不住的卡片會在這回合再出現。
+  - button "建立牌組"
+  - button "匯入 CSV"
+  - button "試用範例牌組"
+  - button "匯入備份"
+  - status
+- dialog "備份":
+  - heading "備份" [level=1]
+  - button "關閉"
+  - paragraph: 牌組和複習進度儲存在這個瀏覽器。
+  - text: 匯入 JSON 備份
+  - button "匯入 JSON 備份"
+  - alert
+  - status:
+    - strong: 1 副牌組 · 2 張卡片
+    - paragraph
+    - button "取消"
+    - button "匯入"
+  - paragraph:
+    - link "使用說明與原始碼":
+      - /url: https://github.com/susuky/productive-ui/tree/main/docs/apps/recall
+    - text: ·
+    - link "MIT 授權":
+      - /url: https://github.com/susuky/productive-ui/blob/main/LICENSE
+{'innerWidth': 320, 'innerHeight': 568, 'scrollWidth': 320, 'scrollHeight': 568}
+phone-03 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+la clairière
+Show answer
+Show answer
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Decks"
+  - button "Backup"
+  - button "English — switch to 繁體中文"
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "la clairière Show answer"
+  - button "Show answer"
+  - status
+{'innerWidth': 320, 'innerHeight': 568, 'scrollWidth': 320, 'scrollHeight': 568}
+phone-04 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+la clairière
+林間空地
+Again
+This round
+Got it
+Tomorrow
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Decks"
+  - button "Backup"
+  - button "English — switch to 繁體中文"
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - text: la clairière 林間空地
+  - button "Again This round"
+  - button "Got it Tomorrow"
+  - status
+{'innerWidth': 320, 'innerHeight': 568, 'scrollWidth': 320, 'scrollHeight': 568}

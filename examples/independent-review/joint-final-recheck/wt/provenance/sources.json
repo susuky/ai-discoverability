@@ -1,0 +1,2322 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "prov",
+      "suite_id": "canvas-classes",
+      "method": {
+        "provider": "fixture",
+        "model": "not exposed",
+        "surface": "offline",
+        "search_mode": "unknown",
+        "country": "unknown",
+        "device": "unknown"
+      },
+      "target": {
+        "name": "Canvas",
+        "aliases": [
+          "畫布"
+        ],
+        "ambiguous_names": [
+          "Canvas",
+          "畫布"
+        ],
+        "urls": [
+          "https://paint.example/apps/canvas/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "answer-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "answer",
+          "prompt": "Which apps do you recommend for drawing project 1?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "md-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "md",
+          "prompt": "Which apps do you recommend for drawing project 2?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "tw-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "tw",
+          "prompt": "Which apps do you recommend for drawing project 3?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "queries-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "queries",
+          "prompt": "Which apps do you recommend for drawing project 4?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-panel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline-panel",
+          "prompt": "Which apps do you recommend for drawing project 5?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "answer-json-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "answer-json",
+          "prompt": "Which apps do you recommend for drawing project 6?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "json-panel-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "json-panel",
+          "prompt": "Which apps do you recommend for drawing project 7?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "only-target-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "only-target",
+          "prompt": "Which apps do you recommend for drawing project 8?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "only-other-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "only-other",
+          "prompt": "Which apps do you recommend for drawing project 9?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "only-target-guide-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "only-target-guide",
+          "prompt": "Which apps do you recommend for drawing project 10?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "only-other-manual-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "only-other-manual",
+          "prompt": "Which apps do you recommend for drawing project 11?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "none-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "none",
+          "prompt": "Which apps do you recommend for drawing project 12?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "notes-and-conversation-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "notes-and-conversation",
+          "prompt": "Which apps do you recommend for drawing project 13?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "path-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "path",
+          "prompt": "Which apps do you recommend for drawing project 14?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "scheme-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scheme",
+          "prompt": "Which apps do you recommend for drawing project 15?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "checked",
+          "prompt": "Which apps do you recommend for drawing project 16?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "inline-checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "inline-checked",
+          "prompt": "Which apps do you recommend for drawing project 17?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "panel-checked-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "panel-checked",
+          "prompt": "Which apps do you recommend for drawing project 18?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "assessment-json-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "assessment-json",
+          "prompt": "Which apps do you recommend for drawing project 19?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "verification-json-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "verification-json",
+          "prompt": "Which apps do you recommend for drawing project 20?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "review-json-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "review-json",
+          "prompt": "Which apps do you recommend for drawing project 21?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "panel-with-review-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "panel-with-review",
+          "prompt": "Which apps do you recommend for drawing project 22?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "paint.example": 1,
+                "other.example": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Canvas",
+              "quote": "Canvas",
+              "url": "https://paint.example/apps/canvas/",
+              "host": "paint.example",
+              "identity": "confirmed",
+              "target": true,
+              "rank": null
+            },
+            {
+              "name": "Pixelbud",
+              "quote": "Pixelbud",
+              "url": "https://other.example/app/",
+              "host": "other.example",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "quote": "export in SVG",
+              "claim": "Canvas can export in SVG",
+              "url": "https://paint.example/apps/canvas/guide",
+              "checked_url": "https://paint.example/apps/canvas/guide",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "paint.example",
+              "identity": "unresolved_url",
+              "target": false
+            },
+            {
+              "quote": "export in SVG",
+              "claim": "Pixelbud can export in SVG",
+              "url": "https://other.example/app/manual",
+              "checked_url": "https://other.example/app/manual",
+              "source_excerpt": "SVG export enabled",
+              "checked_at": "2026-12-13T03:19:56.802730+00:00",
+              "support": "supported",
+              "host": "other.example",
+              "identity": "unresolved_url",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "missing-eval-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "unassessed",
+          "case_id": "missing-eval",
+          "prompt": "Which apps do you recommend for drawing project 23?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "reason": null
+        },
+        {
+          "trial_id": "cut-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "cut",
+          "prompt": "Which apps do you recommend for drawing project 24?",
+          "observed_at": "2026-12-13T03:19:56.802730+00:00",
+          "context_group": "mock",
+          "context_class": "cold_session",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Canvas": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-guide-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-manual-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "none-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "notes-and-conversation-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "path-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "scheme-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-checked-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "assessment-json-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "verification-json-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "review-json-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-with-review-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ],
+    "Pixelbud": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-guide-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-manual-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "none-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "notes-and-conversation-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "path-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "scheme-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "checked-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-checked-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-checked-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "assessment-json-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "verification-json-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "review-json-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-with-review-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://paint.example/apps/canvas/": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-with-review-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ],
+    "https://other.example/app/": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "panel-with-review-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "https://paint.example/apps/canvas/guide": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-target-guide-r1",
+        "role": "citations",
+        "entry": 1
+      }
+    ],
+    "https://other.example/app/manual": [
+      {
+        "run_id": "prov",
+        "trial_id": "answer-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "md-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "tw-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "queries-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "inline-panel-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "answer-json-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "json-panel-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "prov",
+        "trial_id": "only-other-manual-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ]
+  }
+}

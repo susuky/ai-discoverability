@@ -1,0 +1,1290 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "github-api-before-productive-ui",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 2,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 2,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 2
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 2,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "planned": 12,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 12,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 12
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 12,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 12,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "query-1-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 20,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "productive ui",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-2-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "ui agent skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-3-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "uiux skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-4-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "llm ui",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-5-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "UI design skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-6-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "design skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "query-7-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": 14,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "productive-ui",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-8-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "frontend design skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-9-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "AI design skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-10-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "UI UX agent skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-11-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Codex UI skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-12-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "Claude Code design skill",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-13-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "best UI UX skills",
+          "inspected_count": 20
+        },
+        {
+          "trial_id": "intent-14-r1",
+          "kind": "search",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "AI frontend engineering skill",
+          "inspected_count": 20
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-before-scope",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "scope-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "offline freelance proposal builder PDF JSON export no account",
+          "inspected_count": 0
+        },
+        {
+          "trial_id": "scope-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Scope offline proposal builder freelancer productive ui",
+          "inspected_count": 0
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-before-recall",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "recall-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "offline flashcards CSV import spaced repetition phone no account",
+          "inspected_count": 0
+        },
+        {
+          "trial_id": "recall-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Recall offline flashcards CSV productive ui",
+          "inspected_count": 0
+        }
+      ]
+    },
+    {
+      "run_id": "github-api-before-loomlet",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "GitHub",
+        "model": "not applicable",
+        "surface": "GitHub REST repository search API",
+        "search_mode": "Literal query, best match, first page of 20",
+        "country": "not exposed",
+        "device": "gh CLI on Linux"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "spontaneous_recommendation": {
+        "planned": 0,
+        "unresolved_answers": 0,
+        "status_counts": {
+          "blocked": 0,
+          "observed": 0,
+          "unobserved": 0
+        },
+        "eligibility_counts": {},
+        "target_citation_counts": {
+          "supported": 0,
+          "unsupported": 0,
+          "unreviewed": 0
+        },
+        "metrics": {
+          "target_recommended": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top3": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "top5": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "target_cited": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "supported_citation": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_precision": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "citation_review_coverage": {
+            "hits": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      },
+      "observed_recommendation_by_context": [],
+      "groups": [
+        {
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        {
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "planned": 1,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 1,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 1
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "top3": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "top5": {
+              "hits": 0,
+              "denominator": 1,
+              "rate": 0.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "loomlet-task-r1",
+          "kind": "search",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "context_unknown",
+          "context_class": "context_unknown",
+          "query": "bead loom bracelet pattern maker repeat color count row tracker",
+          "inspected_count": 0
+        },
+        {
+          "trial_id": "loomlet-branded-r1",
+          "kind": "search",
+          "stratum": "branded",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "rank": null,
+          "target_recommended": null,
+          "top3": false,
+          "top5": false,
+          "target_cited": null,
+          "supported_citation": null,
+          "brand_mentioned": null,
+          "observed_target_recommended": null,
+          "observed_top3": null,
+          "observed_top5": null,
+          "observed_target_cited": null,
+          "observed_supported_citation": null,
+          "target_citation_counts": null,
+          "observed_target_citation_counts": null,
+          "context_group": "brand_prompt",
+          "context_class": "brand_prompt",
+          "query": "Loomlet bead loom patterns productive ui",
+          "inspected_count": 0
+        }
+      ]
+    }
+  ]
+}

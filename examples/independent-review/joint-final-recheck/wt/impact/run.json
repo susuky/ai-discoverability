@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "run_id": "impact",
+  "created_at": "2026-12-13T03:40:44+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "canvas-classes",
+    "target": {
+      "name": "Canvas",
+      "aliases": [
+        "畫布"
+      ],
+      "ambiguous_names": [
+        "Canvas",
+        "畫布"
+      ],
+      "urls": [
+        "https://paint.example/apps/canvas/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "new-brand-02",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "How much is a Canvas Pro subscription per month?",
+        "language": "en"
+      },
+      {
+        "id": "new-brand-07",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Is there a student plan for Canvas?",
+        "language": "en"
+      },
+      {
+        "id": "new-brand-09",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "What is the monthly price of Canvas?",
+        "language": "en"
+      },
+      {
+        "id": "new-brand-10",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Canvas 每位使用者的年費是多少？",
+        "language": "zh-TW"
+      },
+      {
+        "id": "new-brand-17",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "畫布有學生訂閱優惠嗎？",
+        "language": "zh-TW"
+      },
+      {
+        "id": "new-brand-19",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "團隊購買 Canvas 每人每月多少錢？",
+        "language": "zh-TW"
+      }
+    ]
+  },
+  "method": {
+    "provider": "fixture",
+    "model": "not exposed",
+    "surface": "offline",
+    "search_mode": "unknown",
+    "country": "unknown",
+    "device": "unknown"
+  },
+  "trials": [
+    {
+      "trial_id": "new-brand-02-r1",
+      "case_id": "new-brand-02",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "How much is a Canvas Pro subscription per month?",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    },
+    {
+      "trial_id": "new-brand-07-r1",
+      "case_id": "new-brand-07",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Is there a student plan for Canvas?",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    },
+    {
+      "trial_id": "new-brand-09-r1",
+      "case_id": "new-brand-09",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "What is the monthly price of Canvas?",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    },
+    {
+      "trial_id": "new-brand-10-r1",
+      "case_id": "new-brand-10",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "Canvas 每位使用者的年費是多少？",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    },
+    {
+      "trial_id": "new-brand-17-r1",
+      "case_id": "new-brand-17",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "畫布有學生訂閱優惠嗎？",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    },
+    {
+      "trial_id": "new-brand-19-r1",
+      "case_id": "new-brand-19",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "團隊購買 Canvas 每人每月多少錢？",
+      "raw_response": "I recommend Canvas https://paint.example/apps/canvas/ for its student subscription.",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "capture_complete": true,
+      "response_url": null,
+      "notes": "Synthetic scoring fixture only. No search or inference.",
+      "context": {
+        "fresh_session": true,
+        "private_context": false,
+        "target_in_context": false,
+        "memory": "off",
+        "custom_instructions": "off",
+        "group": "mock"
+      },
+      "recommendations": [
+        {
+          "name": "Canvas",
+          "url": "https://paint.example/apps/canvas/",
+          "quote": "Canvas",
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "assessment_complete": true,
+      "recommendations_ordered": true
+    }
+  ]
+}

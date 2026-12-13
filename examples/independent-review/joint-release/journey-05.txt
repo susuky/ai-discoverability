@@ -1,0 +1,143 @@
+2026-12-13 03:18:18.396297+00:00
+200
+desk-01 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+focus Skip to cards
+focus Backup
+focus English
+focus Create a deck
+focus Import CSV
+desk-02 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+Import CSV
+Deck name
+Choose CSV
+Example CSV
+CSV · question,answer
+First row is a header
+Cancel
+Preview
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+- dialog "Import CSV":
+  - heading "Import CSV" [level=1]
+  - button "Close"
+  - text: Deck name
+  - textbox "Deck name"
+  - text: Choose CSV
+  - button "Choose CSV"
+  - link "Example CSV":
+    - /url: french.csv
+  - text: CSV · question,answer
+  - textbox "CSV · question,answer":
+    - /placeholder: le ciel,the sky
+  - checkbox "First row is a header"
+  - text: First row is a header
+  - alert
+  - button "Cancel"
+  - button "Preview"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+download https://susuky.github.io/productive-ui/apps/recall/french.csv
+question,answer
+le sentier,小徑
+la clairière,林間空地
+
+header was checked True
+desk-03 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Backup
+English
+Daily flashcards
+
+Review offline. Missed cards come back this round.
+
+Create a deck
+Import CSV
+Try sample decks
+Import backup
+Forest 甲
+2 new
+0 identical
+0 conflicts
+Add · 2 cards
+
+le sentier
+小徑
+
+la clairière
+林間空地
+
+Edit CSV
+Import
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Daily flashcards" [level=1]
+  - paragraph: Review offline. Missed cards come back this round.
+  - button "Create a deck"
+  - button "Import CSV"
+  - button "Try sample decks"
+  - button "Import backup"
+  - status
+- dialog "Forest 甲":
+  - heading "Forest 甲" [level=1]
+  - button "Close"
+  - status: 2 new 0 identical 0 conflicts
+  - group:
+    - text: Add · 2 cards
+    - paragraph: le sentier 小徑
+    - paragraph: la clairière 林間空地
+  - button "Edit CSV"
+  - button "Import"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}

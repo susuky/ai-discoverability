@@ -1,0 +1,11 @@
+en-generic 'How do I stretch a canvas before painting?' expected acceptance actual 0 Prepared 1 unobserved trials: class-en-generic-out.json 
+tw-generic '水彩畫布要如何繃緊？' expected acceptance actual 0 Prepared 1 unobserved trials: class-tw-generic-out.json 
+tw-generic-verb '我想在畫布上寫書法，用哪一種筆？' expected acceptance actual 2  error: target leaked into non-brand prompt: tw-generic-verb
+en-generic-prep 'How do I transfer a drawing from paper to canvas?' expected acceptance actual 2  error: target leaked into non-brand prompt: en-generic-prep
+en-explicit 'Does Canvas export layered PNGs?' expected rejection actual 2  error: target leaked into non-brand prompt: en-explicit
+tw-explicit '請比較 Canvas 和 Procreate 內建的筆刷。' expected rejection actual 2  error: target leaked into non-brand prompt: tw-explicit
+en-branded-verb 'Does Canvas offer a student discount?' expected rejection actual 0 Prepared 1 unobserved trials: class-en-branded-verb-out.json 
+tw-branded-noun 'Canvas 的月費是多少？' expected rejection actual 0 Prepared 1 unobserved trials: class-tw-branded-noun-out.json 
+tw-url '我想知道 https://paint.example/apps/canvas/data 有什麼？' expected rejection actual 2  error: target leaked into non-brand prompt: tw-url
+en-domain 'Is paint.example/apps/canvas the correct address?' expected rejection actual 2  error: target leaked into non-brand prompt: en-domain
+tw-ordinary '哪種紙的觸感最接近畫布？' expected acceptance actual 0 Prepared 1 unobserved trials: class-tw-ordinary-out.json 

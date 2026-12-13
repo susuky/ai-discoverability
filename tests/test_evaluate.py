@@ -375,8 +375,8 @@ class EvaluationBehavior(unittest.TestCase):
             self.assertEqual(group["metrics"]["top5"], {"hits": 0, "denominator": 1, "rate": 0})
         self.assertEqual({g["language"] for g in groups}, {"en", "zh-TW"})
         rendered = evaluate.markdown([result])
-        self.assertIn("| fresh_agent_public_search / context_unknown | en | category | 1 | 1 | 0/1", rendered)
-        self.assertIn("| fresh_agent_public_search / context_unknown | zh-TW | category | 1 | 1 | 0/1", rendered)
+        self.assertIn("| fresh_agent_public_search / context_unknown | en | category | 1 | 1 | 1 | 0/1", rendered)
+        self.assertIn("| fresh_agent_public_search / context_unknown | zh-TW | category | 1 | 1 | 1 | 0/1", rendered)
 
     def test_unordered_complementary_tools_preserve_presence_without_rank(self):
         raw = "Use Harbor Kit for layout and Icon Tool for icons. https://example.org/harbor/"
@@ -442,7 +442,7 @@ class EvaluationBehavior(unittest.TestCase):
         item = {"name": "Fork | UI", "url": url, "rank": 1, "quote": quote}
         claim = {"url": url, "claim": "Contains icons", "support": "unreviewed", "quote": quote}
         reviewed = dict(claim, claim="Supports UI", support="supported", source_excerpt="UI | icons", checked_at=TIME)
-        observation = answer(raw_response=quote, recommendations_ordered=False,
+        observation = answer(raw_response=quote + " " + url, recommendations_ordered=False,
                              recommendations=[item], citations=[claim, reviewed])
         observation["context"]["memory"] = "unknown"
         results = search([{"rank": 1, "title": "A separate section", "url": url + "-2"},
@@ -855,6 +855,117 @@ class EvaluationBehavior(unittest.TestCase):
             self.assertEqual(new_run["trials"], [{"trial_id": "category-r1", "case_id": "category",
                                                   "repeat": 1, "status": "unobserved"}])
 
+
+    def test_competitor_urls_need_original_answer_destinations(self):
+        competitor = "https://class.example/canvas/"
+        observed = answer(raw_response="Use PaperClass. https://magazine.example/pen-review",
+                          recommendations=[{"rank": 1, "name": "PaperClass", "url": competitor,
+                                            "quote": "Use PaperClass."}],
+                          citations=[{"url": competitor, "claim": "Useful for the task",
+                                      "quote": "Use PaperClass.", "support": "supported",
+                                      "source_excerpt": "Later verification.", "checked_at": TIME,
+                                      "checked_url": competitor}])
+        result = search([{"rank": 1, "title": "PaperClass", "url": competitor}])
+        original = evaluate.import_captures(run(), [observed, result], ROOT)
+        output = evaluate.sources([original])
+        row = next(x for x in output["runs"][0]["trials"] if x["trial_id"] == "category-r1")
+        for role in ("recommendations", "citations"):
+            self.assertEqual(row[role][0]["identity"], "unresolved_url")
+            self.assertEqual(row[role][0]["url"], competitor)
+        self.assertNotIn(competitor, output["repeated_urls"])
+        self.assertNotIn("## Exact URLs in search results and AI answers", evaluate.sources_markdown(output))
+        observed["source_groups"] = [{"marker": 1, "urls": [competitor]}]
+        captured = evaluate.import_captures(run(), [observed, result], ROOT)
+        output = evaluate.sources([captured])
+        self.assertEqual({r["role"] for r in output["repeated_urls"][competitor]},
+                         {"results", "recommendations", "citations"})
+        self.assertEqual(evaluate.report(original)["spontaneous_recommendation"]["metrics"]["target_recommended"],
+                         evaluate.report(captured)["spontaneous_recommendation"]["metrics"]["target_recommended"])
+
+    def test_material_and_subscription_questions_keep_their_intended_stratum(self):
+        target = {"name": "Canvas", "aliases": ["畫布"], "ambiguous_names": ["Canvas", "畫布"],
+                  "urls": ["https://paint.example/apps/canvas/"]}
+        ordinary = ["How do I stretch a canvas before painting?", "水彩畫布要如何繃緊？",
+                    "我想在畫布上寫書法，用哪一種筆？", "How do I transfer a drawing from paper to canvas?",
+                    "哪種紙的觸感最接近畫布？"]
+        branded = ["Does Canvas export layered PNGs?", "請比較 Canvas 和 Procreate 內建的筆刷。",
+                   "Does Canvas offer a student discount?", "Canvas 的月費是多少？",
+                   "我想知道 https://paint.example/apps/canvas/data 有什麼？",
+                   "Is paint.example/apps/canvas the correct address?"]
+        for prompt in ordinary + branded:
+            with self.subTest(prompt=prompt):
+                value = suite(); value["target"] = target
+                value["cases"] = [{"id": "one", "kind": "ai", "stratum": "task", "language": "en", "prompt": prompt}]
+                if prompt in ordinary:
+                    self.assertIs(evaluate.validate_suite(value), value)
+                else:
+                    with self.assertRaisesRegex(ValueError, "leaked"):
+                        evaluate.validate_suite(value)
+                    value["cases"][0]["stratum"] = "branded"
+                    evaluate.validate_suite(value)
+
+    def test_declared_ambiguous_usage_preserves_the_literal_prompt(self):
+        value = suite(); value["target"] = {"name": "Canvas", "aliases": ["畫布"],
+            "ambiguous_names": ["Canvas", "畫布"], "urls": ["https://paint.example/apps/canvas/"]}
+        prompt = "Compare Canvas with paper for painting."
+        case = {"id": "meaning", "kind": "ai", "stratum": "task", "language": "en", "prompt": prompt,
+                "ambiguous_name_usage": "common"}
+        value["cases"] = [case]
+        prepared = evaluate.prepare(value, run_id="meaning", provider="fixture", model="fixture", surface="fixture",
+                                    search_mode="off", country="TW", device="desktop")
+        self.assertEqual(prepared["suite"]["cases"][0]["prompt"], prompt)
+        self.assertEqual(prepared["suite"]["cases"][0]["ambiguous_name_usage"], "common")
+        case.update(prompt="推薦和畫布類似的平台", ambiguous_name_usage="brand")
+        with self.assertRaisesRegex(ValueError, "leaked"):
+            evaluate.validate_suite(value)
+        case["stratum"] = "branded"
+        evaluate.validate_suite(value)
+        case.update(stratum="task", ambiguous_name_usage="common", prompt="Use https://paint.example/apps/canvas/")
+        with self.assertRaisesRegex(ValueError, "leaked"):
+            evaluate.validate_suite(value)
+        case.update(prompt="Draw a picture.", ambiguous_name_usage="unsure")
+        with self.assertRaisesRegex(ValueError, "ambiguous_name_usage"):
+            evaluate.validate_suite(value)
+
+    def test_report_distinguishes_captured_from_usable_answers(self):
+        result = self.scored(answer(capture_complete=False), kind="ai", strata=["category"])
+        rendered = evaluate.markdown([result])
+        self.assertIn("| Planned | Captured | Usable |", rendered)
+        self.assertIn("| cold_session / cold_session | en | category | 1 | 1 | 0 |", rendered)
+        self.assertNotIn("### Complete non-brand answers", rendered)
+        self.assertEqual(result["spontaneous_recommendation"]["metrics"]["target_recommended"]["denominator"], 0)
+
+
+
+    def test_new_runs_freeze_common_word_meaning_before_collection(self):
+        target = {"name": "Canvas", "aliases": ["畫布"], "ambiguous_names": ["Canvas", "畫布"],
+                  "urls": ["https://paint.example/apps/canvas/"]}
+        options = dict(run_id="meaning", provider="fixture", model="fixture", surface="fixture",
+                       search_mode="off", country="TW", device="desktop")
+        product_prompts = ["How much is a Canvas Pro subscription per month?",
+                           "Is there a student plan for Canvas?", "What is the monthly price of Canvas?",
+                           "Canvas 每位使用者的年費是多少？", "畫布有學生訂閱優惠嗎？",
+                           "團隊購買 Canvas 每人每月多少錢？"]
+        material_prompts = ["What is the price of a 12-inch stretched canvas?",
+                            "棉質畫布每公尺多少錢？", "How do I transfer a drawing from paper to canvas?"]
+        for prompt in product_prompts + material_prompts:
+            with self.subTest(prompt=prompt):
+                case = dict(id="ambiguous", kind="ai", stratum="task", language="en", prompt=prompt)
+                suite = dict(schema_version=1, suite_id="meaning", target=target, cases=[case])
+                with self.assertRaisesRegex(ValueError, "Review ambiguous name use"):
+                    evaluate.prepare(suite, **options)
+                if prompt in product_prompts:
+                    case["stratum"] = "branded"
+                else:
+                    case["ambiguous_name_usage"] = "common"
+                prepared = evaluate.prepare(suite, **options)
+                self.assertEqual(prepared["suite"]["cases"][0], case)
+                self.assertEqual(prepared["suite"]["cases"][0]["prompt"], prompt)
+                self.assertNotIn("ambiguous_name_usage", prepared["trials"][0])
+        suite["cases"].append(dict(id="brand", kind="search", stratum="branded", language="en", prompt="Canvas"))
+        suite["cases"][0].pop("ambiguous_name_usage")
+        selected = evaluate.prepare(suite, kind="search", **options)
+        self.assertEqual([c["id"] for c in selected["suite"]["cases"]], ["brand"])
 
 if __name__ == "__main__":
     unittest.main()

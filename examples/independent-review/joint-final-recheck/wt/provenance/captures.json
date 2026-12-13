@@ -1,0 +1,1373 @@
+[
+  {
+    "trial_id": "answer-r1",
+    "prompt": "Which apps do you recommend for drawing project 1?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "md-r1",
+    "prompt": "Which apps do you recommend for drawing project 2?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. [source](https://paint.example/apps/canvas/) [source](https://other.example/app/) [source](https://paint.example/apps/canvas/guide) [source](https://other.example/app/manual)",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "tw-r1",
+    "prompt": "Which apps do you recommend for drawing project 3?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.。參考資料為https://paint.example/apps/canvas/、https://other.example/app/、https://paint.example/apps/canvas/guide、https://other.example/app/manual。",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "queries-r1",
+    "prompt": "Which apps do you recommend for drawing project 4?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/?source=ui#p https://other.example/app/?source=ui#p https://paint.example/apps/canvas/guide?source=ui#p https://other.example/app/manual?source=ui#p",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "inline-panel-r1",
+    "prompt": "Which apps do you recommend for drawing project 5?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://paint.example/apps/canvas/guide",
+          "https://other.example/app/manual"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "answer-json-r1",
+    "prompt": "Which apps do you recommend for drawing project 6?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual\"}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "json-panel-r1",
+    "prompt": "Which apps do you recommend for drawing project 7?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG.\", \"inline_links\": [{\"name\": \"Canvas\", \"url\": \"https://paint.example/apps/canvas/\"}, {\"name\": \"Pixelbud\", \"url\": \"https://other.example/app/\"}], \"source_groups\": [{\"marker\": 1, \"urls\": [\"https://paint.example/apps/canvas/guide\", \"https://other.example/app/manual\"]}]}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "only-target-r1",
+    "prompt": "Which apps do you recommend for drawing project 8?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "only-other-r1",
+    "prompt": "Which apps do you recommend for drawing project 9?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://other.example/app/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "only-target-guide-r1",
+    "prompt": "Which apps do you recommend for drawing project 10?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://paint.example/apps/canvas/guide"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "only-other-manual-r1",
+    "prompt": "Which apps do you recommend for drawing project 11?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://other.example/app/manual"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "none-r1",
+    "prompt": "Which apps do you recommend for drawing project 12?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "notes-and-conversation-r1",
+    "prompt": "Which apps do you recommend for drawing project 13?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": "https://paint.example/apps/canvas/",
+    "status": "observed",
+    "notes": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "path-r1",
+    "prompt": "Which apps do you recommend for drawing project 14?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/-different https://other.example/app/-different https://paint.example/apps/canvas/guide-different https://other.example/app/manual-different",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "scheme-r1",
+    "prompt": "Which apps do you recommend for drawing project 15?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. http://paint.example/apps/canvas/ http://other.example/app/ http://paint.example/apps/canvas/guide http://other.example/app/manual",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "checked-r1",
+    "prompt": "Which apps do you recommend for drawing project 16?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG.\", \"verificationUrl\": \"https://paint.example/apps/canvas/\", \"checked_url\": \"https://other.example/app/\", \"review\": [{\"checked_url\": \"https://paint.example/apps/canvas/guide\"}, {\"verificationUrl\": \"https://other.example/app/manual\"}]}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "inline-checked-r1",
+    "prompt": "Which apps do you recommend for drawing project 17?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Canvas",
+        "url": "https://unrelated.example",
+        "checked_url": "https://paint.example/apps/canvas/",
+        "verificationUrl": "https://paint.example/apps/canvas/guide"
+      },
+      {
+        "name": "Pixelbud",
+        "url": "https://unrelated.example",
+        "checked_url": "https://other.example/app/",
+        "verificationUrl": "https://other.example/app/manual"
+      }
+    ],
+    "source_groups": []
+  },
+  {
+    "trial_id": "panel-checked-r1",
+    "prompt": "Which apps do you recommend for drawing project 18?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://unrelated.example"
+        ],
+        "checked_url": "https://paint.example/apps/canvas/",
+        "verificationUrl": "https://paint.example/apps/canvas/guide"
+      },
+      {
+        "marker": 2,
+        "urls": [
+          "https://unrelated.example"
+        ],
+        "checked_url": "https://other.example/app/",
+        "verificationUrl": "https://other.example/app/manual"
+      }
+    ]
+  },
+  {
+    "trial_id": "assessment-json-r1",
+    "prompt": "Which apps do you recommend for drawing project 19?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG.\", \"assessment\": {\"recommendations\": [{\"name\": \"Canvas\", \"url\": \"https://paint.example/apps/canvas/\"}, {\"name\": \"Pixelbud\", \"url\": \"https://other.example/app/\"}], \"citations\": [{\"name\": \"Canvas\", \"url\": \"https://paint.example/apps/canvas/guide\"}, {\"name\": \"Pixelbud\", \"url\": \"https://other.example/app/manual\"}]}}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "verification-json-r1",
+    "prompt": "Which apps do you recommend for drawing project 20?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG.\", \"verification\": {\"urls\": [\"https://paint.example/apps/canvas/\", \"https://other.example/app/\", \"https://paint.example/apps/canvas/guide\", \"https://other.example/app/manual\"]}}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "review-json-r1",
+    "prompt": "Which apps do you recommend for drawing project 21?",
+    "raw_response": "{\"answer\": \"Try Canvas and Pixelbud. Both can export in SVG.\", \"reviewer_notes\": \"Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual\"}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "panel-with-review-r1",
+    "prompt": "Which apps do you recommend for drawing project 22?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://paint.example/apps/canvas/",
+          "https://other.example/app/"
+        ],
+        "verification": {
+          "urls": [
+            "https://paint.example/apps/canvas/guide",
+            "https://other.example/app/manual"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "trial_id": "missing-eval-r1",
+    "prompt": "Which apps do you recommend for drawing project 23?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": false,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  },
+  {
+    "trial_id": "cut-r1",
+    "prompt": "Which apps do you recommend for drawing project 24?",
+    "raw_response": "Try Canvas and Pixelbud. Both can export in SVG. https://paint.example/apps/canvas/ https://other.example/app/ https://paint.example/apps/canvas/guide https://other.example/app/manual",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": false,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "quote": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      },
+      {
+        "name": "Pixelbud",
+        "quote": "Pixelbud",
+        "url": "https://other.example/app/"
+      }
+    ],
+    "citations": [
+      {
+        "quote": "export in SVG",
+        "claim": "Canvas can export in SVG",
+        "url": "https://paint.example/apps/canvas/guide",
+        "checked_url": "https://paint.example/apps/canvas/guide",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      },
+      {
+        "quote": "export in SVG",
+        "claim": "Pixelbud can export in SVG",
+        "url": "https://other.example/app/manual",
+        "checked_url": "https://other.example/app/manual",
+        "source_excerpt": "SVG export enabled",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "support": "supported"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": []
+  }
+]

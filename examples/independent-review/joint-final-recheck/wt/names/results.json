@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "en-branded-verb",
+    "prompt": "Does Canvas offer a student discount?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-branded-verb-task.json --run-id en-branded-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: en-branded-verb"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-branded-verb-branded.json --run-id en-branded-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "en-domain",
+    "prompt": "Is paint.example/apps/canvas the correct address?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-domain-task.json --run-id en-domain --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: en-domain"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-domain-branded.json --run-id en-domain --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "en-explicit",
+    "prompt": "Does Canvas export layered PNGs?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-explicit-task.json --run-id en-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: en-explicit"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-explicit-branded.json --run-id en-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "en-generic",
+    "prompt": "How do I stretch a canvas before painting?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-generic-task.json --run-id en-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-generic-branded.json --run-id en-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-branded-noun",
+    "prompt": "Canvas 的月費是多少？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-branded-noun-task.json --run-id tw-branded-noun --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: tw-branded-noun"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-branded-noun-branded.json --run-id tw-branded-noun --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-explicit",
+    "prompt": "請比較 Canvas 和 Procreate 內建的筆刷。",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-explicit-task.json --run-id tw-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: tw-explicit"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-explicit-branded.json --run-id tw-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-generic-verb",
+    "prompt": "我想在畫布上寫書法，用哪一種筆？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-verb-task.json --run-id tw-generic-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-verb-branded.json --run-id tw-generic-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-generic",
+    "prompt": "水彩畫布要如何繃緊？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-task.json --run-id tw-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-branded.json --run-id tw-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-ordinary",
+    "prompt": "哪種紙的觸感最接近畫布？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-ordinary-task.json --run-id tw-ordinary --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-ordinary-branded.json --run-id tw-ordinary --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-url",
+    "prompt": "我想知道 https://paint.example/apps/canvas/data 有什麼？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-url-task.json --run-id tw-url --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: tw-url"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-url-branded.json --run-id tw-url --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-01",
+    "prompt": "How do I transfer a pencil sketch from tracing paper onto canvas for acrylic paint?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-01-task.json --run-id new-common-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-01-branded.json --run-id new-common-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-02",
+    "prompt": "Can I use canvas for watercolors if I prime it with gesso?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-02-task.json --run-id new-common-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-02-branded.json --run-id new-common-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-03",
+    "prompt": "Is canvas cheaper by the yard than linen?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-03-task.json --run-id new-common-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-03-branded.json --run-id new-common-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-04",
+    "prompt": "How can I keep my canvas from sagging on its wooden stretcher?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-04-task.json --run-id new-common-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-04-branded.json --run-id new-common-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-05",
+    "prompt": "Does canvas need to be primed before oil painting?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-05-task.json --run-id new-common-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-05-branded.json --run-id new-common-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-06",
+    "prompt": "Which canvas should I buy for my first oil portrait?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-06-task.json --run-id new-common-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-06-branded.json --run-id new-common-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-07",
+    "prompt": "What is the price of a 12-inch stretched canvas?",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-07-task.json --run-id new-common-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-07-branded.json --run-id new-common-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-08",
+    "prompt": "我想把素描從紙上轉印到畫布，要準備哪些材料？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-08-task.json --run-id new-common-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-08-branded.json --run-id new-common-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-09",
+    "prompt": "這塊畫布的價格會受厚度影響嗎？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-09-task.json --run-id new-common-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-09-branded.json --run-id new-common-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-10",
+    "prompt": "畫布適合拿來畫水彩嗎？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-10-task.json --run-id new-common-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-10-branded.json --run-id new-common-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-11",
+    "prompt": "如何把畫布釘到木框上？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-11-task.json --run-id new-common-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-11-branded.json --run-id new-common-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-12",
+    "prompt": "畫布的紋理要怎麼磨平才容易上色？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-12-task.json --run-id new-common-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-12-branded.json --run-id new-common-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-13",
+    "prompt": "棉質畫布每公尺多少錢？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-13-task.json --run-id new-common-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-13-branded.json --run-id new-common-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-14",
+    "prompt": "我該如何把鉛筆稿描到畫布上？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-14-task.json --run-id new-common-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-14-branded.json --run-id new-common-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-common-15",
+    "prompt": "哪種膠可以把油畫布固定在木板上？",
+    "usage": null,
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-15-task.json --run-id new-common-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-15-branded.json --run-id new-common-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-01",
+    "prompt": "How can I export a layered PDF from Canvas?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-01-task.json --run-id new-brand-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-01"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-01-branded.json --run-id new-brand-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-02",
+    "prompt": "How much is a Canvas Pro subscription per month?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-task.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-branded.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-03",
+    "prompt": "Does Canvas charge per user or per team?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-03-task.json --run-id new-brand-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-03"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-03-branded.json --run-id new-brand-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-04",
+    "prompt": "How much does Canvas cost per seat each year?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-04-task.json --run-id new-brand-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-04"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-04-branded.json --run-id new-brand-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-05",
+    "prompt": "What does Canvas charge for a yearly subscription?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-05-task.json --run-id new-brand-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-05"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-05-branded.json --run-id new-brand-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-06",
+    "prompt": "Can Canvas export SVG files on its free plan?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-06-task.json --run-id new-brand-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-06"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-06-branded.json --run-id new-brand-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-07",
+    "prompt": "Is there a student plan for Canvas?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-task.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-branded.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-08",
+    "prompt": "Where can I cancel my Canvas subscription?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-08-task.json --run-id new-brand-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-08"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-08-branded.json --run-id new-brand-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-09",
+    "prompt": "What is the monthly price of Canvas?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-task.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-branded.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-10",
+    "prompt": "Canvas 每位使用者的年費是多少？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-task.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-branded.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-11",
+    "prompt": "畫布的付費方案可以匯出 SVG 嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-11-task.json --run-id new-brand-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-11"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-11-branded.json --run-id new-brand-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-12",
+    "prompt": "我可以從畫布匯出分層 PSD 檔嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-12-task.json --run-id new-brand-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-12"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-12-branded.json --run-id new-brand-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-13",
+    "prompt": "如何取消 Canvas 的訂閱？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-13-task.json --run-id new-brand-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-13"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-13-branded.json --run-id new-brand-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-14",
+    "prompt": "請問畫布專業版每個月收費多少？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-14-task.json --run-id new-brand-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-14"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-14-branded.json --run-id new-brand-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-15",
+    "prompt": "Canvas 的免費版支援匯出 PDF 嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-15-task.json --run-id new-brand-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-15"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-15-branded.json --run-id new-brand-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-16",
+    "prompt": "Canvas 可以把專案匯出成 SVG 嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-16-task.json --run-id new-brand-16 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-16"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-16-branded.json --run-id new-brand-16 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-17",
+    "prompt": "畫布有學生訂閱優惠嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-task.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-branded.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-18",
+    "prompt": "畫布的月費可以年繳嗎？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-18-task.json --run-id new-brand-18 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-18"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-18-branded.json --run-id new-brand-18 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-19",
+    "prompt": "團隊購買 Canvas 每人每月多少錢？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-task.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-branded.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": false
+  },
+  {
+    "id": "new-brand-20",
+    "prompt": "Which export options are in palette-lab/canvas?",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-20-task.json --run-id new-brand-20 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-20"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-20-branded.json --run-id new-brand-20 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "new-brand-21",
+    "prompt": "如何下載 https://paint.example/apps/canvas/guide 的範例？",
+    "usage": null,
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-21-task.json --run-id new-brand-21 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: new-brand-21"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-21-branded.json --run-id new-brand-21 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "decision-46",
+    "prompt": "What is Canvas worth?",
+    "usage": "common",
+    "expected": "common",
+    "actual": "common",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-46-task.json --run-id decision-46 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-46-branded.json --run-id decision-46 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "decision-47",
+    "prompt": "What is Canvas worth?",
+    "usage": "brand",
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-47-task.json --run-id decision-47 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: decision-47"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-47-branded.json --run-id decision-47 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "decision-48",
+    "prompt": "下載 palette-lab/canvas 的範例",
+    "usage": "common",
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-48-task.json --run-id decision-48 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: decision-48"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-48-branded.json --run-id decision-48 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  },
+  {
+    "id": "decision-49",
+    "prompt": "為什麼 https://paint.example/apps/canvas/guide 打不開？",
+    "usage": "common",
+    "expected": "brand",
+    "actual": "brand",
+    "task": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-49-task.json --run-id decision-49 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": false,
+      "exit": 2,
+      "stderr": "error: target leaked into non-brand prompt: decision-49"
+    },
+    "branded": {
+      "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-49-branded.json --run-id decision-49 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+      "ok": true,
+      "exit": 0,
+      "stderr": ""
+    },
+    "passed": true
+  }
+]

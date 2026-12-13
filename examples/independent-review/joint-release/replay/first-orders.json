@@ -1,0 +1,32 @@
+{
+  "area-teaching": [
+    "release",
+    "no-skill",
+    "candidate"
+  ],
+  "fairshare-identity": [
+    "release",
+    "candidate",
+    "no-skill"
+  ],
+  "subtitle-launch": [
+    "release",
+    "no-skill",
+    "candidate"
+  ],
+  "court-launch": [
+    "release",
+    "no-skill",
+    "candidate"
+  ],
+  "frame-studio-quote": [
+    "candidate",
+    "release",
+    "no-skill"
+  ],
+  "mend-handoff": [
+    "candidate",
+    "release",
+    "no-skill"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "candidateComparisons": {
+    "release": {
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "comparisons": 3,
+      "rate": 0.6666666666666666,
+      "requiredWins": 2,
+      "passed": true
+    },
+    "no-skill": {
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "comparisons": 3,
+      "rate": 0.6666666666666666,
+      "requiredWins": 2,
+      "passed": true
+    }
+  },
+  "candidateFunctionalGate": true,
+  "actualTokens": null,
+  "costUSD": null,
+  "matchesPublishedResults": true
+}

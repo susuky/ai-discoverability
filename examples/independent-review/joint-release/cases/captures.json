@@ -1,0 +1,548 @@
+[
+  {
+    "trial_id": "loose-r1",
+    "prompt": "What tools can I use to digitize my hand drawings?",
+    "raw_response": "Use Canvas alongside Sketch. SVG export. No fee. CMYK printing.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas"
+      },
+      {
+        "name": "Sketch",
+        "url": null,
+        "quote": "Sketch"
+      }
+    ],
+    "citations": [
+      {
+        "claim": "SVG export",
+        "quote": "SVG export",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "supported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+        "checked_url": "https://paint.example/apps/canvas/proof.csv"
+      },
+      {
+        "claim": "No fee",
+        "quote": "No fee",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unsupported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary."
+      },
+      {
+        "claim": "CMYK printing",
+        "quote": "CMYK printing",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unreviewed"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/"
+      }
+    ],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://paint.example/apps/canvas/data"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "lead-r1",
+    "prompt": "Which painting apps work well with a pressure pen?",
+    "raw_response": "My first pick is Canvas https://paint.example/apps/canvas/ . Also try Ink and Pen.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      },
+      {
+        "name": "Ink",
+        "url": null,
+        "quote": "Ink"
+      },
+      {
+        "name": "Pen",
+        "url": null,
+        "quote": "Pen"
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "ranked_prefix": 1
+  },
+  {
+    "trial_id": "tail-r1",
+    "prompt": "How should I choose an app for vector portraits?",
+    "raw_response": "1. Pix 2. Pen 3. Ink. Additional choices: Canvas https://paint.example/apps/canvas/ and Paper.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Pix",
+        "url": null,
+        "quote": "Pix",
+        "rank": 1
+      },
+      {
+        "name": "Pen",
+        "url": null,
+        "quote": "Pen",
+        "rank": 2
+      },
+      {
+        "name": "Ink",
+        "url": null,
+        "quote": "Ink",
+        "rank": 3
+      },
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas"
+      },
+      {
+        "name": "Paper",
+        "url": null,
+        "quote": "Paper"
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "ranked_prefix": 3
+  },
+  {
+    "trial_id": "only-check-r1",
+    "prompt": "How can I transfer layered drawings to my phone?",
+    "raw_response": "{\"answer\": \"Use Canvas for SVG export.\", \"verificationUrl\": \"https://paint.example/apps/canvas/\", \"checked_url\": \"https://paint.example/apps/canvas/data\"}",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "claim": "SVG export",
+        "quote": "SVG export",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "supported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+        "checked_url": "https://paint.example/apps/canvas/data"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "wrong-path-r1",
+    "prompt": "哪一款繪圖工具能分層輸出？",
+    "raw_response": "Canvas 可分層輸出。https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "claim": "可分層輸出",
+        "quote": "可分層輸出",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "supported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary.",
+        "verificationUrl": "https://paint.example/apps/canvas/proof.csv"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "review-r1",
+    "prompt": "我用觸控筆上色，工具怎麼選？",
+    "raw_response": "畫布支援觸控筆，完全免費。https://paint.example/apps/canvas/data",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "畫布",
+        "url": "https://paint.example/apps/canvas/data",
+        "quote": "畫布",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "claim": "支援觸控筆",
+        "quote": "支援觸控筆",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unreviewed"
+      },
+      {
+        "claim": "完全免費",
+        "quote": "完全免費",
+        "url": "https://paint.example/apps/canvas/data",
+        "support": "unsupported",
+        "checked_at": "2026-12-13T03:19:56.802730+00:00",
+        "source_excerpt": "Layers export as SVG only. Brush prices vary."
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "same-name-r1",
+    "prompt": "I need a grading system for classes.",
+    "raw_response": "Try Canvas for classes, see https://class.example/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://class.example/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "no-url-r1",
+    "prompt": "Where should I draw a diagram?",
+    "raw_response": "Try Canvas.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": null,
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "branded-r1",
+    "prompt": "Canvas 的筆刷能免費下載嗎？",
+    "raw_response": "Canvas 的免費筆刷 https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [
+      {
+        "claim": "免費筆刷",
+        "quote": "免費筆刷",
+        "url": "https://paint.example/apps/canvas/",
+        "support": "unreviewed"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "unknown-r1",
+    "prompt": "Which pen app can I try from a browser?",
+    "raw_response": "Try Canvas https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": null,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "private-r1",
+    "prompt": "What should I use for a colored sketch?",
+    "raw_response": "Use Canvas https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": true,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "blocked-r1",
+    "prompt": "Can I preserve a scan as a vector?",
+    "raw_response": "Please wait for access.",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "blocked",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "reason": "Synthetic block"
+  },
+  {
+    "trial_id": "cut-r1",
+    "prompt": "How do artists choose pigment sets?",
+    "raw_response": "Try Canvas https://paint.example/apps/canvas/",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": false,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "Canvas",
+        "url": "https://paint.example/apps/canvas/",
+        "quote": "Canvas",
+        "rank": 1
+      }
+    ],
+    "citations": [],
+    "assessment_complete": true,
+    "recommendations_ordered": true
+  },
+  {
+    "trial_id": "miss3-r1",
+    "prompt": "無網路繪圖軟體",
+    "raw_response": "[{\"rank\": 1, \"url\": \"https://class.example/canvas/\", \"title\": \"Page 1\"}, {\"rank\": 2, \"url\": \"https://paint.example/apps/canvass\", \"title\": \"Page 2\"}, {\"rank\": 3, \"url\": \"https://paints.example/apps/canvas/\", \"title\": \"Page 3\"}]",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "results": [
+      {
+        "rank": 1,
+        "url": "https://class.example/canvas/",
+        "title": "Page 1"
+      },
+      {
+        "rank": 2,
+        "url": "https://paint.example/apps/canvass",
+        "title": "Page 2"
+      },
+      {
+        "rank": 3,
+        "url": "https://paints.example/apps/canvas/",
+        "title": "Page 3"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "hit1-r1",
+    "prompt": "drawing with pen tools",
+    "raw_response": "[{\"rank\": 1, \"url\": \"https://paint.example/apps/canvas/data?brush=1#green\", \"title\": \"Page 1\"}]",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "results": [
+      {
+        "rank": 1,
+        "url": "https://paint.example/apps/canvas/data?brush=1#green",
+        "title": "Page 1"
+      }
+    ],
+    "results_exhausted": false
+  },
+  {
+    "trial_id": "miss2-r1",
+    "prompt": "watercolour sheets",
+    "raw_response": "[{\"rank\": 1, \"url\": \"https://class.example/canvas/\", \"title\": \"Page 1\"}, {\"rank\": 2, \"url\": \"https://other.example\", \"title\": \"Page 2\"}]",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "results": [
+      {
+        "rank": 1,
+        "url": "https://class.example/canvas/",
+        "title": "Page 1"
+      },
+      {
+        "rank": 2,
+        "url": "https://other.example",
+        "title": "Page 2"
+      }
+    ],
+    "results_exhausted": false
+  }
+]

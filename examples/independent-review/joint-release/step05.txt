@@ -1,0 +1,12 @@
+        with p.expect_download() as dl:
+            p.get_by_role('link',name='Example CSV').press('Enter')
+        print('download',dl.value.url)
+        dl.value.save_as('download.csv')
+        print(Path('download.csv').read_text())
+        p.get_by_role('textbox',name='Deck name').fill('Forest 甲')
+        button(p,'Choose CSV').set_input_files('download.csv')
+        p.wait_for_function("document.querySelector('textarea').value.includes('小徑')")
+        print('header was checked',p.get_by_role('checkbox').is_checked())
+        p.get_by_role('checkbox').check()
+        button(p,'Preview').press('Enter')
+        snap(p,'desk-03')

@@ -161,16 +161,16 @@ def answer_links(trial):
 def answer_identity(item, target, links):
     """Use the same captured destination for a recommendation or a cited claim."""
     if item.get("url"):
-        if not target_url(item["url"], target):
-            return "other"
-        return "confirmed" if url_parts(item["url"]) in links else "unresolved_url"
+        if url_parts(item["url"]) not in links:
+            return "unresolved_url"
+        return "confirmed" if target_url(item["url"], target) else "other"
     names = [target["name"]] + target.get("aliases", [])
     if normalized(item["name"]) in {normalized(name) for name in names}:
         return "unresolved_name"
     return "other"
 
 
-def leaked_prompt(prompt, target):
+def leaked_prompt(prompt, target, ambiguous_name_usage=None):
     # URLs and owner/repo references identify a project even if its name is an ordinary word.
     for url in target["urls"]:
         parsed = urlsplit(url)
@@ -191,7 +191,11 @@ def leaked_prompt(prompt, target):
         if not contains_name(prompt, name):
             continue
         token = normalized(name)
-        if token not in ambiguous or normalized(prompt) == token:
+        if token not in ambiguous:
+            return True
+        if ambiguous_name_usage == "common":
+            continue
+        if ambiguous_name_usage == "brand" or normalized(prompt) == token:
             return True
         pattern = r"(?<![^\W\u3400-\u9fff])" + re.escape(name) + r"(?![^\W\u3400-\u9fff])"
         for match in re.finditer(pattern, prompt, re.I):
@@ -205,18 +209,28 @@ def leaked_prompt(prompt, target):
                 continue
             if re.match(r"\s*(?:(?:app|software|plugin|skill|repository|repo)\b|這個|這款)", after, re.I):
                 return True
+            if re.match(r"\s*(?:['’]s\s+)?(?:pricing|subscriptions?|monthly\s+(?:fee|cost)|annual\s+(?:fee|cost)|student\s+discounts?)\b", after, re.I):
+                return True
+            if re.match(r"\s*(?:的\s*)?(?:月費|年費|訂閱|免費版|專業版|付費方案|學生(?:折扣|優惠)|帳號|帳戶|登入)", after):
+                return True
             # A name followed by another noun can be part of a longer ordinary phrase.
             # Look for an object boundary, action or comparison before testing the verb.
             if not re.match(r"\s*(?:$|[.,!?;:，。？！；：、'’）)]|[\u3400-\u9fff]|"
                             r"(?:and|or|vs|versus|with|without|as|for|from|into|to|in|on|by|at|using|"
-                            r"import|export|sync|read|save|open|support|work|run|handle|let|allow)s?\b)", after, re.I):
+                            r"import|export|sync|read|save|open|support|work|run|handle|let|allow|offer|cost|charge|provide|free)s?\b)", after, re.I):
                 continue
-            if re.search(r"(?:從|由|使用|透過|用|在|比較|切換到|傳到|移到|匯入|(?:匯入|轉|同步|搬|存)到)\s*$", before):
+            named_latin = bool(re.search(r"[A-Za-z]", name)) and match.group()[0].isupper()
+            if re.search(r"(?:匯入|匯出|同步|上傳|下載)(?:到|至|從)?\s*$", before):
+                return True
+            if named_latin and re.search(r"(?:從|由|使用|透過|用|在|比較|切換到|傳到|移到|(?:匯入|轉|同步|搬|存)到)\s*$", before):
                 return True
             if re.match(r"\s*(?:能|可以|有沒有|支援|是否|會|如何|怎麼|匯入|匯出|同步|vs\.?\b)", after, re.I):
                 return True
-            if re.search(r"\b(?:import|export|transfer|move|sync|migrate|upload|copy|send|save|load|convert)"
-                         r"\w*\b[^.!?;]*\b(?:from|to|into|in|with|using|via|on)\s+$", before, re.I):
+            software_action = r"\b(?:import|export|sync|migrate|upload|download)\w*\b"
+            transfer_action = r"\b(?:transfer|move|copy|send|save|load|convert)\w*\b"
+            destination = r"[^.!?;]*\b(?:from|to|into|in|with|using|via|on)\s+$"
+            if re.search(software_action + destination, before, re.I) or (
+                    named_latin and re.search(transfer_action + destination, before, re.I)):
                 return True
             if match.group()[0].isupper() and re.search(
                     r"\b(?:use|using|try|recommend|compare|can|does|will|has|is|in|into|with|from|"
@@ -247,8 +261,10 @@ def validate_suite(suite):
         require(case.get("kind") in KINDS, "case.kind must be ai or search")
         require(case.get("stratum") in STRATA, "invalid case.stratum")
         require(nonempty(case.get("language")) and nonempty(case.get("prompt")), "case language and prompt are required")
+        usage = case.get("ambiguous_name_usage")
+        require(usage in (None, "common", "brand"), "ambiguous_name_usage must be common or brand")
         if case["stratum"] != "branded":
-            require(not leaked_prompt(case["prompt"], target), "target leaked into non-brand prompt: " + case_id)
+            require(not leaked_prompt(case["prompt"], target, usage), "target leaked into non-brand prompt: " + case_id)
     return suite
 
 
@@ -264,6 +280,16 @@ def prepare(suite, *, run_id, provider, model, surface, search_mode, country, de
              and (not strata or c["stratum"] in strata)
              and (not languages or c["language"] in languages)]
     require(bool(cases), "no cases match these filters")
+    names = [suite["target"]["name"]] + suite["target"].get("aliases", [])
+    ambiguous = {normalized(n) for n in suite["target"].get(
+        "ambiguous_names", [n for n in names if re.fullmatch(r"[A-Za-z]+", n)])}
+    for case in cases:
+        overlap = [n for n in names if normalized(n) in ambiguous and contains_name(case["prompt"], n)]
+        if case["stratum"] != "branded" and overlap:
+            require(case.get("ambiguous_name_usage") == "common",
+                    "Review ambiguous name use in " + case["id"] + ": " + ", ".join(overlap) +
+                    ". Keep the original prompt. For ordinary-word use set ambiguous_name_usage to common; "
+                    "for the product use stratum branded. This decision stays with the evaluator.")
     selected = copy.deepcopy(suite)
     selected["cases"] = cases
     return {
@@ -622,7 +648,7 @@ def sources_markdown(output):
         return "<" + quote(url, safe=":/?#[]@!$&'()*+,;=%") + ">" if url else "—"
 
     lines = ["# Recommendations, citations and search results", "",
-             "Counts refer to entries in one trial. A confirmed recommendation or official citation needs the same project URL in the answer, inline links or source panel. A name or analyst-supplied URL alone remains unresolved. "
+             "Counts refer to entries in one trial. Every recommendation and citation URL needs a captured destination in the answer, inline links or source panel. A name or analyst-supplied URL alone remains unresolved. "
              "Unresolved URLs stay outside repeated links and official claims. In the index, results[2] identifies a row and #2 marks a recorded rank.", ""]
     matches, repeats = {}, {}
     for url, refs in output["repeated_urls"].items():
@@ -701,6 +727,7 @@ def citation_table(groups, keys):
 def markdown(reports):
     lines = ["# Discovery observations", "",
              "Each run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.",
+             "Captured counts include incomplete answers; usable counts require complete captures and assessments.",
              "Recommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recommendation order. Context classes come from session settings; collection labels stay separate.",
              "Citation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.", ""]
     for item in reports:
@@ -733,15 +760,16 @@ def markdown(reports):
             lines.append("")
         spontaneous = item["spontaneous_recommendation"]
         if item["observed_recommendation_by_context"]:
-            lines += ["### Complete non-brand answers by collection, context, language and stratum", "",
-                      "| Collection / context | Language | Stratum | Planned | Observed | Recommended answers | Top 3 | Top 5 |",
-                      "| --- | --- | --- | ---: | ---: | --- | --- | --- |"]
+            lines += ["### Non-brand answers by collection, context, language and stratum", "",
+                      "| Collection / context | Language | Stratum | Planned | Captured | Usable | Recommended answers | Top 3 | Top 5 |",
+                      "| --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |"]
             for group in item["observed_recommendation_by_context"]:
                 cells = [group["context_group"] + " / " + group["context_class"], group["language"], group["stratum"]]
-                cells += [str(group["planned"]), str(group["status_counts"]["observed"])]
+                cells += [str(group["planned"]), str(group["status_counts"]["observed"]),
+                          str(group["metrics"]["target_recommended"]["denominator"])]
                 cells += [rate_text(group["metrics"][key]) for key in ("target_recommended", "top3", "top5")]
                 lines.append("| " + " | ".join(cells) + " |")
-            lines += ["", "Citation outcomes for these complete answers:", ""]
+            lines += ["", "Citation outcomes for usable complete answers:", ""]
             lines += citation_table(item["observed_recommendation_by_context"], ("context_group", "context_class", "language", "stratum"))
             lines.append("")
         lines += ["### Search, branded and strict cold-session observations", "",

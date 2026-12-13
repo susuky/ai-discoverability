@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/",
+      "https://github.com/palette-lab/canvas"
+    ]
+  },
+  "cases": [
+    {
+      "id": "new-brand-21",
+      "kind": "ai",
+      "stratum": "branded",
+      "prompt": "如何下載 https://paint.example/apps/canvas/guide 的範例？",
+      "language": "zh-TW"
+    }
+  ]
+}

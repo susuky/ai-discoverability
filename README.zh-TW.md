@@ -109,6 +109,8 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
 
 [公開改版後觀察](examples/strategies/after/README.md)保存原四產品固定後測、新工具獨立上市基準、GitHub 儲存庫名次及 13 份獨立代理回答。原四產品搜尋命中 0／20、Gemini 推薦 0／9；實際公開操作、逐項來源判讀與匯出檔案一併保留。
 
+[發布審查](examples/independent-review/joint-release/review.md)與[陌生句型複驗](examples/independent-review/joint-final-recheck/review.md)保留原始失敗。[目前修正與重播](examples/independent-review/joint-final-recheck/fixes/README.md)涵蓋來源、網站地圖與收題前詞義判定，89 個測試通過。
+
 三位新審查代理另外提供了作者未見過的英文、繁中引用與 HTTP 案例。[重播原始失敗、修正結果及獨立證據檢查](examples/independent-review/urls-and-evidence/)。
 
 ## 案例與開發

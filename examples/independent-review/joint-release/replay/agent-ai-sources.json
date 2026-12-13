@@ -1,0 +1,3498 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "productive-ui-independent-agent-after",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recommend-1-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-1",
+          "prompt": "What are the best UI/UX design skills for coding agents?",
+          "observed_at": "2026-12-13T01:56:09.202367+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "github.com": 5,
+                "ui.shadcn.com": 1
+              }
+            },
+            "citations": {
+              "count": 9,
+              "unique_urls": 7,
+              "hosts": {
+                "github.com": 8,
+                "ui.shadcn.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "For web apps, **I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)**.",
+              "url": "https://github.com/pbakaus/impeccable",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Microsoft Playwright CLI",
+              "quote": "For web apps, **I’d start with [Impeccable](https://github.com/pbakaus/impeccable) and Microsoft’s [Playwright CLI skill](https://github.com/microsoft/playwright-cli)**.",
+              "url": "https://github.com/microsoft/playwright-cli",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "quote": "| A new website or visual identity | **Anthropic’s [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** | Gets the agent to tie typography, color, and layout to the audience and content before writing code.",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Vercel web-design-guidelines",
+              "quote": "| Reviewing a pull request | **Vercel’s [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)** | Flags specific lines for issues like hidden keyboard focus, missing labels, and form errors that leave users stranded.",
+              "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Figma figma-design-to-code",
+              "quote": "| Implementing an approved Figma design | **Figma’s [figma-design-to-code](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code)** | Uses the frame as a visual target and looks for matching components, tokens, and Code Connect mappings in your project.",
+              "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "shadcn",
+              "quote": "| Working in an existing shadcn/ui app | **[shadcn](https://ui.shadcn.com/docs/skills)** | Reads the project’s configuration and installed components so the agent uses the right APIs and composition patterns.",
+              "url": "https://ui.shadcn.com/docs/skills",
+              "host": "ui.shadcn.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn531555648view0",
+              "marker": 1,
+              "claim": "Impeccable 可決定介面修改的優先順序。",
+              "quote": "Impeccable helps the agent decide what to change.",
+              "support": "supported",
+              "source_excerpt": "README 的 critique 依可用性準則評分並排列修正順序。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/microsoft/playwright-cli",
+              "native_ref": "turn489390469view0",
+              "marker": 1,
+              "claim": "Playwright CLI 可操作網頁、送鍵盤事件、調整視窗及擷取畫面。",
+              "quote": "Playwright lets it try the revised flow in a browser, use the keyboard, resize the viewport, and inspect screenshots.",
+              "support": "supported",
+              "source_excerpt": "微軟列出開頁、按鍵、改視窗大小、截圖指令與實際待辦清單操作。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn531555648view0",
+              "marker": 2,
+              "claim": "shape 規劃流程，critique 排序問題，distill 精簡頁面。",
+              "quote": "`shape` plans the flow, `critique` prioritizes usability problems, and `distill` removes clutter.",
+              "support": "supported",
+              "source_excerpt": "指令表涵蓋動工前規劃體驗、可用性評分和移除多餘內容。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn531555648view0",
+              "marker": 2,
+              "claim": "既有設計規則可保存供往後使用。",
+              "quote": "It can also capture your existing visual system for future changes.",
+              "support": "supported",
+              "source_excerpt": "document 將既有視覺系統寫進 DESIGN.md。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+              "native_ref": "turn252948968view0",
+              "marker": 3,
+              "claim": "frontend-design 以受眾及內容規劃字體、色彩與版面。",
+              "quote": "Gets the agent to tie typography, color, and layout to the audience and content before writing code.",
+              "support": "supported",
+              "source_excerpt": "技能要求先釐清產品和受眾，再依真實內容擬定、檢查視覺計畫，之後實作。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+              "native_ref": "turn792039004view0",
+              "marker": 4,
+              "claim": "Vercel 技能按檔案及行號回報問題。",
+              "quote": "Flags specific lines for issues",
+              "support": "supported",
+              "source_excerpt": "技能指示讀取隨附規範，將檢查結果輸出為檔名和行號。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/references/command.md",
+              "native_ref": "turn865437371view0",
+              "marker": 4,
+              "claim": "審查規則涵蓋焦點、表單標籤與錯誤處理。",
+              "quote": "hidden keyboard focus, missing labels, and form errors that leave users stranded.",
+              "support": "supported",
+              "source_excerpt": "規則要求焦點可見且不被遮住、控制項有名稱、欄位旁呈現錯誤並聚焦第一處。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md",
+              "native_ref": "turn172095028view0",
+              "marker": 5,
+              "claim": "Figma 技能比對設計畫面並重用專案元件、設計變數和映射。",
+              "quote": "Uses the frame as a visual target and looks for matching components, tokens, and Code Connect mappings in your project.",
+              "support": "supported",
+              "source_excerpt": "技能指定以畫面截圖為視覺目標，先查程式庫及設計變數，再按 Code Connect 對應節點重用元件。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://ui.shadcn.com/docs/skills",
+              "native_ref": "turn280401101view0",
+              "marker": 6,
+              "claim": "shadcn 讀專案設定與現有元件以調整組合方式。",
+              "quote": "Reads the project’s configuration and installed components so the agent uses the right APIs and composition patterns.",
+              "support": "supported",
+              "source_excerpt": "官方文件說明讀取 components.json 並執行 shadcn info，取得框架、元件、別名及基礎函式庫。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "ui.shadcn.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-2-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-2",
+          "prompt": "Which design skills should I install for Codex?",
+          "observed_at": "2026-12-13T01:58:41.090864+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "github.com": 3,
+                "developers.figma.com": 1
+              }
+            },
+            "citations": {
+              "count": 11,
+              "unique_urls": 8,
+              "hosts": {
+                "github.com": 8,
+                "raw.githubusercontent.com": 1,
+                "developers.figma.com": 1,
+                "developers.openai.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "OpenAI Build Web Apps",
+              "quote": "| 1 | **[Build Web Apps](https://github.com/openai/plugins/tree/main/plugins/build-web-apps)** · OpenAI | Its `frontend-app-builder` skill creates visual concepts before implementation. `frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions.",
+              "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+              "rank": 1,
+              "components": [
+                {
+                  "name": "frontend-app-builder",
+                  "quote": "Its `frontend-app-builder` skill creates visual concepts before implementation."
+                },
+                {
+                  "name": "frontend-testing-debugging",
+                  "quote": "`frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions."
+                }
+              ],
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Impeccable",
+              "quote": "| 2 | **[Impeccable](https://github.com/pbakaus/impeccable)** | My pick for improving existing UI. `critique` prioritizes design problems, `distill` removes unnecessary complexity, `typeset` improves typography, and `layout` fixes spacing and visual hierarchy.",
+              "url": "https://github.com/pbakaus/impeccable",
+              "rank": 2,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Vercel web-design-guidelines",
+              "quote": "| 3 | **[Web Design Guidelines](https://github.com/vercel-labs/agent-skills)** · Vercel | Particularly useful before shipping. Checks keyboard navigation, focus states, form behavior, touch interactions, reduced motion and accessibility against 100+ rules.",
+              "url": "https://github.com/vercel-labs/agent-skills",
+              "rank": 3,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Figma",
+              "quote": "| 4 | **[Figma](https://developers.figma.com/docs/figma-mcp-server/)** | Install if you regularly work from Figma designs. Codex can read component definitions, variables and layout data, then use Code Connect to reuse existing components.",
+              "url": "https://developers.figma.com/docs/figma-mcp-server/",
+              "rank": 4,
+              "host": "developers.figma.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+              "native_ref": "turn790506189view1",
+              "marker": 1,
+              "claim": "Frontend App Builder 在實作前產生視覺概念。",
+              "quote": "Its `frontend-app-builder` skill creates visual concepts before implementation.",
+              "support": "supported",
+              "source_excerpt": "技能先要求規劃和產生概念圖，據此建立視覺系統及實作清單。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/openai/plugins/main/plugins/build-web-apps/skills/frontend-testing-debugging/SKILL.md",
+              "native_ref": "turn790506189view0",
+              "marker": 1,
+              "claim": "測試技能檢查實際畫面、響應式版面與互動。",
+              "quote": "`frontend-testing-debugging` checks the rendered interface, responsive layouts and actual interactions.",
+              "support": "supported",
+              "source_excerpt": "檢查清單涵蓋可見畫面、桌機與手機視寬及實際控制項造成的狀態變化。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn393196051search2",
+              "marker": 2,
+              "claim": "Impeccable 能排序問題、簡化與調整字體。",
+              "quote": "`critique` prioritizes design problems, `distill` removes unnecessary complexity, `typeset` improves typography",
+              "support": "supported",
+              "source_excerpt": "指令說明分別列出以可用性評分排序、刪減頁面元素及修正字型和字級。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn393196051search2",
+              "marker": 2,
+              "claim": "layout 可調整間距與視覺層級。",
+              "quote": "`layout` fixes spacing and visual hierarchy.",
+              "support": "supported",
+              "source_excerpt": "README 列出間距及節奏，同專案用法頁另把層級不清列為 layout 情境。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "checked_url": "https://impeccable.style/docs/improve-design/",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills",
+              "native_ref": "turn390843853view3",
+              "marker": 3,
+              "claim": "Vercel 審查涵蓋上百條規則及所列六類檢查。",
+              "quote": "Checks keyboard navigation, focus states, form behavior, touch interactions, reduced motion and accessibility against 100+ rules.",
+              "support": "supported",
+              "source_excerpt": "技能目錄註明超過百條，列出鍵盤、可見焦點、輸入驗證、觸控、減少動態及無障礙。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://developers.figma.com/docs/figma-mcp-server/",
+              "native_ref": "turn124514961search0",
+              "marker": 4,
+              "claim": "Figma MCP 可供 Codex 讀設計內容及使用既有元件。",
+              "quote": "Codex can read component definitions, variables and layout data, then use Code Connect to reuse existing components.",
+              "support": "supported",
+              "source_excerpt": "Figma 列出 Codex 客戶端支援、可擷取的變數與版面資訊，以及 Code Connect 重用專案元件。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "developers.figma.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://developers.openai.com/codex/plugins/",
+              "native_ref": "turn824739268view3",
+              "marker": 5,
+              "claim": "Codex CLI 使用 /plugins，安裝後開新工作階段，桌面版有外掛分頁。",
+              "quote": "In Codex CLI, enter `/plugins`, install **Build Web Apps**, then start a new session. The desktop app also has a Plugins tab.",
+              "support": "supported",
+              "source_excerpt": "舊開發者網址轉往官方說明，列出 CLI 指令、重新開啟工作階段及桌面分頁，外掛來自已設定的市集。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "checked_url": "https://learn.chatgpt.com/docs/plugins",
+              "host": "developers.openai.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+              "inline_title": "Build Web Apps",
+              "claim": "Build Web Apps 列在 Codex 官方外掛目錄。",
+              "quote": "install **Build Web Apps**",
+              "support": "supported",
+              "source_excerpt": "外掛目錄列有兩個前端技能。另查官方市集設定，build-web-apps 可供 Codex 安裝。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://raw.githubusercontent.com/openai/plugins/main/.agents/plugins/marketplace.json",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn474448384view0",
+              "marker": 6,
+              "claim": "Impeccable 可限定 Codex 及專案範圍安裝。",
+              "quote": "npx impeccable install --providers=codex --scope=project",
+              "support": "supported",
+              "source_excerpt": "安裝節明列 providers 可含 codex，scope 可選 project。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn474448384view0",
+              "marker": 6,
+              "claim": "重載工具後，在 Codex 執行 $impeccable init。",
+              "quote": "Restart Codex and run `$impeccable init`.",
+              "support": "supported",
+              "source_excerpt": "README 快速入門列明重載及 Codex 初始化指令。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/skills",
+              "native_ref": "turn393196051search0",
+              "marker": 6,
+              "claim": "Vercel 技能安裝器可指定技能及 Codex。",
+              "quote": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a codex",
+              "support": "supported",
+              "source_excerpt": "README 示範選取 web-design-guidelines，所連指令表把 codex 列為 -a 的有效值。",
+              "checked_at": "2026-12-13T02:49:36Z",
+              "checked_url": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-3-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-3",
+          "prompt": "What are the best open-source frontend design agent skills?",
+          "observed_at": "2026-12-13T01:59:23.901171+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 7,
+              "unique_urls": 7,
+              "hosts": {
+                "github.com": 7
+              }
+            },
+            "citations": {
+              "count": 20,
+              "unique_urls": 14,
+              "hosts": {
+                "raw.githubusercontent.com": 11,
+                "github.com": 9
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "**I’d install [Impeccable](https://github.com/pbakaus/impeccable) first.",
+              "url": "https://github.com/pbakaus/impeccable",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "quote": "For a brand-new site with an open-ended brief, I’d start with [Anthropic’s `frontend-design`](https://github.com/anthropics/skills/tree/main/skills/frontend-design).",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Interface Design",
+              "quote": "| Dashboards and multi-screen apps | [Interface Design](https://github.com/Dammyjay93/interface-design) · MIT | Saves design decisions in `.interface-design/system.md` and reloads them on later tasks. Useful when the fifth screen needs to feel like the first.",
+              "url": "https://github.com/Dammyjay93/interface-design",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Taste Skill",
+              "quote": "| Marketing sites and portfolios | [Taste Skill](https://github.com/Leonxlnx/taste-skill) · MIT | Gives strong direction on photography, composition, and motion. Its one-section-per-screen approach suits a product launch better than a dense admin console.",
+              "url": "https://github.com/Leonxlnx/taste-skill",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI UX Pro Max",
+              "quote": "| Starting a design system | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT | Search palettes, type pairings, and chart patterns. Export a shared specification, page-specific exceptions, and CSS variables.",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Emil Kowalski’s skills",
+              "quote": "| Motion and gestures | [Emil Kowalski’s skills](https://github.com/emilkowalski/skills) · MIT | Especially good for details like a drawer that jumps when you reverse a swipe, or a tooltip delay that slows down repeated actions.",
+              "url": "https://github.com/emilkowalski/skills",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Vercel web-design-guidelines",
+              "quote": "| Reviewing UI code before merging | [Vercel `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) · MIT | Flags issues with keyboard access, visible focus, form errors, and reduced motion, with findings tied to specific files and lines.",
+              "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+              "native_ref": "turn834530295view0",
+              "marker": 1,
+              "claim": "Impeccable 能排定優先修正的可用性問題。",
+              "quote": "Ask `critique` to rank the biggest usability problems",
+              "support": "supported",
+              "source_excerpt": "README 說明 critique 依啟發式準則評分，列出優先事項。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+              "native_ref": "turn836393977view3",
+              "marker": 1,
+              "claim": "adapt 依裝置調整，polish 負責收尾。",
+              "quote": "`adapt` to fix the mobile layout, and `polish` to refine the result.",
+              "support": "supported",
+              "source_excerpt": "指令表將螢幕、裝置調整及交付前精修分列。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn231272805view0",
+              "marker": 1,
+              "claim": "Impeccable 採 Apache 2.0。",
+              "quote": "Both use Apache 2.0.",
+              "support": "supported",
+              "source_excerpt": "專案首頁列出 Apache-2.0 授權。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+              "native_ref": "turn834530295view1",
+              "marker": 1,
+              "claim": "Anthropic frontend-design 按產品、受眾與真實內容規劃視覺。",
+              "quote": "It guides the agent to build the visual identity around the actual product, audience, and content.",
+              "support": "supported",
+              "source_excerpt": "技能先要求釐清主題、使用者與首要任務，再以實際內容決定視覺語言。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt",
+              "native_ref": "turn834530295view2",
+              "marker": 1,
+              "claim": "Anthropic frontend-design 採 Apache 2.0。",
+              "quote": "Both use Apache 2.0.",
+              "support": "supported",
+              "source_excerpt": "該技能目錄的 LICENSE.txt 標題列出 Apache 授權 2.0 版。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/Dammyjay93/interface-design",
+              "native_ref": "turn193035041view0",
+              "marker": 2,
+              "claim": "Interface Design 可保存及重載設計決策。",
+              "quote": "Saves design decisions in `.interface-design/system.md` and reloads them on later tasks.",
+              "support": "supported",
+              "source_excerpt": "README 示範有既存檔案時讀取，建立方向後可把規則存入該路徑。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/Dammyjay93/interface-design",
+              "native_ref": "turn828495910view3",
+              "marker": 2,
+              "claim": "Interface Design 採 MIT。",
+              "quote": "[Interface Design](https://github.com/Dammyjay93/interface-design) · MIT",
+              "support": "supported",
+              "source_excerpt": "專案授權欄和 README 均標示 MIT。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/Leonxlnx/taste-skill",
+              "native_ref": "turn828495910view0",
+              "marker": 3,
+              "claim": "Taste Skill 採 MIT。",
+              "quote": "[Taste Skill](https://github.com/Leonxlnx/taste-skill) · MIT",
+              "support": "supported",
+              "source_excerpt": "程式庫授權欄標示 MIT。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/README.md",
+              "native_ref": "turn193035041view1",
+              "marker": 3,
+              "claim": "Taste Skill 指定攝影、構圖、動效及桌面版每屏一個區塊。",
+              "quote": "Gives strong direction on photography, composition, and motion. Its one-section-per-screen approach",
+              "support": "supported",
+              "source_excerpt": "README 限定桌面分區，要求實景照片、對齊邊界及視網站類型使用動效。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+              "native_ref": "turn836393977view0",
+              "marker": 4,
+              "claim": "UI UX Pro Max 可查詢配色、字型配對及圖表。",
+              "quote": "Search palettes, type pairings, and chart patterns.",
+              "support": "supported",
+              "source_excerpt": "說明列出色盤、配對字型與圖表類別，並示範依 chart 類別查找。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+              "native_ref": "turn836393977view1",
+              "marker": 4,
+              "claim": "可保存共用規格、頁面例外與 CSS 變數。",
+              "quote": "Export a shared specification, page-specific exceptions, and CSS variables.",
+              "support": "supported",
+              "source_excerpt": "README 示範 MASTER.md、單頁覆寫檔及 tokens.css。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "native_ref": "turn828495910view1",
+              "marker": 4,
+              "claim": "UI UX Pro Max 採 MIT。",
+              "quote": "[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT",
+              "support": "supported",
+              "source_excerpt": "專案授權欄標示 MIT。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
+              "native_ref": "turn193035041view3",
+              "marker": 5,
+              "claim": "Emil 的技能處理手勢中途接手和重複提示的延遲。",
+              "quote": "a drawer that jumps when you reverse a swipe, or a tooltip delay that slows down repeated actions.",
+              "support": "supported",
+              "source_excerpt": "gestures 涵蓋跟手拖曳與中斷動態，remove-animations 點出群組內每個提示都延遲的問題。抽屜跳動是回答舉例。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/emilkowalski/skills",
+              "native_ref": "turn828495910view2",
+              "marker": 5,
+              "claim": "Emil Kowalski 的技能集採 MIT。",
+              "quote": "[Emil Kowalski’s skills](https://github.com/emilkowalski/skills) · MIT",
+              "support": "supported",
+              "source_excerpt": "專案授權欄標示 MIT。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills",
+              "native_ref": "turn193035041view4",
+              "marker": 6,
+              "claim": "Vercel 規則涵蓋鍵盤、焦點、表單錯誤及動態偏好。",
+              "quote": "Flags issues with keyboard access, visible focus, form errors, and reduced motion",
+              "support": "supported",
+              "source_excerpt": "專案的技能摘要逐項列出鍵盤處理、可見焦點、表單驗證和減少動態。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/SKILL.md",
+              "native_ref": "turn834530295view4",
+              "marker": 6,
+              "claim": "Vercel 回報檔名與行號。",
+              "quote": "with findings tied to specific files and lines.",
+              "support": "supported",
+              "source_excerpt": "技能第 4 個檢查步驟指定檔名及行號格式。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills",
+              "native_ref": "turn828495910view6",
+              "marker": 6,
+              "claim": "Vercel agent-skills 專案聲明 MIT。",
+              "quote": "[Vercel `web-design-guidelines`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) · MIT",
+              "support": "supported",
+              "source_excerpt": "README 的 License 段落標示 MIT。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+              "native_ref": "turn834530295view0",
+              "marker": 7,
+              "claim": "Impeccable 有 npx 安裝入口。",
+              "quote": "npx impeccable install",
+              "support": "supported",
+              "source_excerpt": "README 安裝章節列出同一指令。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/web-interface-guidelines/",
+              "native_ref": "turn483272105search4",
+              "marker": 7,
+              "claim": "可從 vercel-labs/agent-skills 安裝 web-design-guidelines。",
+              "quote": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+              "support": "supported",
+              "source_excerpt": "規範庫示範以完整 GitHub 網址安裝該技能，安裝器 README 同時提供簡寫格式。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "checked_url": "https://github.com/vercel-labs/skills",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+              "native_ref": "turn834530295view0",
+              "marker": 8,
+              "claim": "重新載入後可按代理使用不同初始化語法。",
+              "quote": "Reload your agent and run `$impeccable init` in Codex or `/impeccable init` in Claude Code.",
+              "support": "supported",
+              "source_excerpt": "快速入門列一般斜線指令及 Codex 的錢號指令，支援清單包含 Claude Code。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "raw.githubusercontent.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-4-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-4",
+          "prompt": "What skill can help a non-designer build professional applications?",
+          "observed_at": "2026-12-13T02:00:26.550825+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 3,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 3
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "OpenAI Frontend App Builder",
+              "quote": "For a web app, I’d use **OpenAI’s [Frontend App Builder](https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder)** (`frontend-app-builder`).",
+              "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps/skills/frontend-app-builder",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+              "native_ref": "turn355625147view0",
+              "marker": 1,
+              "claim": "技能把主畫面概念、字體及間距整理成實作規格。",
+              "quote": "mock up the main screen, choose consistent typography and spacing",
+              "support": "supported",
+              "source_excerpt": "設計流程要求先形成概念圖，從圖中提取字型、字級、間距和元件規則。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+              "native_ref": "turn355625147view0",
+              "marker": 1,
+              "claim": "技能要求可操作的控制項及跨視寬流程測試。",
+              "quote": "build working controls, and test the main workflow at desktop and mobile sizes.",
+              "support": "supported",
+              "source_excerpt": "交付清單要求操作主要流程、核對狀態變化並檢查桌機與手機寬度。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md",
+              "native_ref": "turn355625147view0",
+              "marker": 2,
+              "claim": "使用者可要求先審核畫面再動工。",
+              "quote": "you can review a screen before any code is written",
+              "support": "supported",
+              "source_excerpt": "概念審查模式由使用者要求觸發，先展示畫面，取得核可後再依圖實作。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-5-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-5",
+          "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+          "observed_at": "2026-12-13T02:00:56.425524+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "github.com": 3,
+                "impeccable.style": 1,
+                "vercel.com": 1
+              }
+            },
+            "citations": {
+              "count": 10,
+              "unique_urls": 8,
+              "hosts": {
+                "github.com": 6,
+                "impeccable.style": 3,
+                "vercel.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "| [Impeccable](https://impeccable.style/docs/) | 改善既有介面 | 用 `critique` 排出最影響操作的問題，再用 `distill` 合併重複入口、收起低頻選項。特別適合工具列太多、主要內容被擠到下方的頁面。",
+              "url": "https://impeccable.style/docs/",
+              "rank": 1,
+              "host": "impeccable.style",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Microsoft Playwright CLI",
+              "quote": "| [Microsoft · Playwright CLI](https://github.com/microsoft/playwright-cli) | 驗收互動流程 | Agent 能開瀏覽器、點擊、輸入、按鍵與截圖。適合驗收手機版選單、表單送出失敗後的修正流程。",
+              "url": "https://github.com/microsoft/playwright-cli",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "quote": "| [Anthropic · Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 從零做品牌官網、產品首頁 | 先從受眾與真實內容決定字體、配色、版面和視覺焦點，減少每頁都套用同款卡片與標語的傾向。",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Vercel web-design-guidelines",
+              "quote": "| [Vercel · Web Design Guidelines](https://vercel.com/design/guidelines) | 上線前審查前端程式碼 | 能按檔案和行號列出鍵盤操作、焦點、表單錯誤提示等問題，很適合放進 PR 審查。",
+              "url": "https://vercel.com/design/guidelines",
+              "host": "vercel.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI UX Pro Max",
+              "quote": "| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 多頁產品、跨平台設計系統 | 能保存全域設計規則和單頁例外，匯出 CSS 變數。適合讓 Agent 分次開發多個頁面時沿用同一套字級、配色與間距。",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://impeccable.style/docs/distill/",
+              "native_ref": "turn237683858search3",
+              "marker": 1,
+              "claim": "Impeccable 可協助刪減與重組畫面。",
+              "quote": "前者幫 Agent 判斷畫面該刪什麼、重排什麼",
+              "support": "supported",
+              "source_excerpt": "distill 文件建議按任務去重、合併相關元素並保留關鍵狀態。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "impeccable.style",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
+              "native_ref": "turn237683858search8",
+              "marker": 1,
+              "claim": "Playwright CLI 可操作瀏覽器流程。",
+              "quote": "後者讓它實際走完操作流程。",
+              "support": "supported",
+              "source_excerpt": "微軟以啟動瀏覽器、新增待辦、勾選並截圖示範完整流程。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://impeccable.style/docs/improve-design/",
+              "native_ref": "turn237683858search4",
+              "marker": 2,
+              "claim": "critique 可列出待修正的優先問題。",
+              "quote": "用 `critique` 排出最影響操作的問題",
+              "support": "supported",
+              "source_excerpt": "原頁建議先取得審查結果，另查同站指令頁可見可用性評分及優先問題。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "checked_url": "https://impeccable.style/docs/critique/",
+              "host": "impeccable.style",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://impeccable.style/docs/distill/",
+              "native_ref": "turn237683858search3",
+              "marker": 2,
+              "claim": "distill 可精簡重複控制項與低頻選項。",
+              "quote": "再用 `distill` 合併重複入口、收起低頻選項。",
+              "support": "supported",
+              "source_excerpt": "指令頁說明去除重複、組合相關元件，偶爾用到的選項等到需要時才顯示。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "impeccable.style",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/microsoft/playwright.dev/blob/main/agent-cli/skills.mdx",
+              "native_ref": "turn237683858search7",
+              "marker": 3,
+              "claim": "代理可透過 Playwright CLI Skill 操作瀏覽器。",
+              "quote": "Agent 能開瀏覽器",
+              "support": "supported",
+              "source_excerpt": "微軟的技能說明列出代理可用的命令參考、安裝路徑及代理測試待辦流程的例子。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
+              "native_ref": "turn237683858search8",
+              "marker": 3,
+              "claim": "CLI 有開啟、點擊、輸入、按鍵及截圖指令。",
+              "quote": "Agent 能開瀏覽器、點擊、輸入、按鍵與截圖。",
+              "support": "supported",
+              "source_excerpt": "README 命令清單逐一列出上述操作。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md?plain=1",
+              "native_ref": "turn449360564search1",
+              "marker": 4,
+              "claim": "Anthropic 技能主張按受眾規劃視覺，避開制式卡片及文案。",
+              "quote": "先從受眾與真實內容決定字體、配色、版面和視覺焦點，減少每頁都套用同款卡片與標語的傾向。",
+              "support": "supported",
+              "source_excerpt": "技能說明先定受眾和內容，再選色彩與字體，點出相同卡片、制式標題並要求集中焦點。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md?plain=1",
+              "native_ref": "turn449360564search2",
+              "marker": 5,
+              "claim": "Vercel 技能可依檔名及行號回報。",
+              "quote": "能按檔案和行號列出",
+              "support": "supported",
+              "source_excerpt": "技能檢查步驟要求輸出問題所在的檔名和行號。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://vercel.com/design/guidelines",
+              "native_ref": "turn449360564search8",
+              "marker": 5,
+              "claim": "指引涵蓋鍵盤、可見焦點和錯誤提示。",
+              "quote": "鍵盤操作、焦點、表單錯誤提示等問題",
+              "support": "supported",
+              "source_excerpt": "互動與表單章節要求全程鍵盤操作、焦點清楚、錯誤靠近欄位。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "vercel.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+              "native_ref": "turn132104120view0",
+              "marker": 6,
+              "claim": "UI UX Pro Max 可保存全域及單頁規則，並輸出 CSS。",
+              "quote": "能保存全域設計規則和單頁例外，匯出 CSS 變數。",
+              "support": "supported",
+              "source_excerpt": "專案示範主規則檔、各頁覆寫、字型與間距規則，以及輸出 CSS 變數的選項。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-6-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recommend-6",
+          "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+          "observed_at": "2026-12-13T02:02:58.211291+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "github.com": 4
+              }
+            },
+            "citations": {
+              "count": 5,
+              "unique_urls": 4,
+              "hosts": {
+                "github.com": 5
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "如果你想用 AI 做網站或 Web App，**只裝一套，我會選 [Impeccable](https://github.com/pbakaus/impeccable)**。",
+              "url": "https://github.com/pbakaus/impeccable",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "OpenAI Product Design ideate",
+              "quote": "| 只有想法，腦中沒有畫面 | [OpenAI Product Design · `ideate`](https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md) | 用同一份資料畫出三種操作方式，方便你看圖挑選。",
+              "url": "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "quote": "| 要把方向做成可操作的第一版 | [Anthropic · `frontend-design`](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | 根據產品用途規劃字體、配色、版面與文案，做出有辨識度的介面。",
+              "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic webapp-testing",
+              "quote": "| 準備交給別人使用 | [Anthropic · `webapp-testing`](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) | 用 Playwright 在瀏覽器實際操作本機產品，測試主要流程並留下截圖。",
+              "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn710925021view0",
+              "marker": 1,
+              "claim": "Impeccable 涵蓋可用性審查、簡化、文案、裝置與錯誤狀態。",
+              "quote": "讓 AI 找出使用者可能卡住的地方、刪除多餘資訊、改寫按鈕文字，再處理手機版和錯誤狀態。",
+              "support": "supported",
+              "source_excerpt": "技能表分別列出審查、精簡、改寫、適應螢幕與處理錯誤邊界的指令。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/openai/plugins/blob/main/plugins/product-design/skills/ideate/SKILL.md",
+              "native_ref": "turn710925021view2",
+              "marker": 2,
+              "claim": "ideate 可依一份需求提出三張不同方向的設計圖。",
+              "quote": "用同一份資料畫出三種操作方式，方便你看圖挑選。",
+              "support": "supported",
+              "source_excerpt": "技能預設各產生三張獨立圖片，廣泛需求要探索不同方向。指定相同資料是回答提出的比較方法。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+              "native_ref": "turn698739928search0",
+              "marker": 3,
+              "claim": "frontend-design 按產品及受眾規劃視覺與文字。",
+              "quote": "根據產品用途規劃字體、配色、版面與文案，做出有辨識度的介面。",
+              "support": "supported",
+              "source_excerpt": "技能要求依產品及素材定字型、色盤與版面，並依受眾調整文案。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "native_ref": "turn710925021view0",
+              "marker": 4,
+              "claim": "Impeccable 四個指令對應審查、精簡、改寫與收尾。",
+              "quote": "先用 `critique` 找出流程問題，再用 `distill` 精簡、`clarify` 改文案、`polish` 收尾。",
+              "support": "supported",
+              "source_excerpt": "README 對四個指令的分工與回答一致，使用次序由回答安排。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+              "native_ref": "turn682599186view2",
+              "marker": 5,
+              "claim": "webapp-testing 可用 Playwright 操作本機網站並截圖。",
+              "quote": "用 Playwright 在瀏覽器實際操作本機產品，測試主要流程並留下截圖。",
+              "support": "supported",
+              "source_excerpt": "技能提供啟動本機服務、開頁、檢查介面及擷取截圖的範例。",
+              "checked_at": "2026-12-13T02:50:41Z",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "scope-independent-agent-after",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "scope-one",
+          "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+          "observed_at": "2026-12-13T02:05:39.843179+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "chenphiengmailcom.itch.io": 1
+              }
+            },
+            "citations": {
+              "count": 7,
+              "unique_urls": 2,
+              "hosts": {
+                "chenphiengmailcom.itch.io": 6,
+                "itch.io": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Phien’s Freelance Proposal Builder",
+              "quote": "I’d choose [Phien’s Freelance Proposal Builder](https://chenphiengmailcom.itch.io/freelance-proposal-builder).",
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "rank": 1,
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 1,
+              "claim": "下載版一次付費，最低 14 美元。",
+              "quote": "It costs **US$14 once**.",
+              "support": "supported",
+              "source_excerpt": "作者標示一次支付、無訂閱，下載區列最低價 14 美元。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 1,
+              "claim": "下載後可離線打開單一 HTML，編輯器免帳戶。",
+              "quote": "After downloading it, you can open the included HTML file on either laptop, even when you’re already offline. The builder requires no account",
+              "support": "supported",
+              "source_excerpt": "作者列出離線 HTML 檔，資料存瀏覽器本機，頁面不作網路請求且無帳戶。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://itch.io/docs/buying/already-bought",
+              "native_ref": "turn459108295search1",
+              "marker": 1,
+              "claim": "itch.io 允許以電子郵件購買而不註冊。",
+              "quote": "[itch.io allows guest checkout](https://itch.io/docs/buying/already-bought) with an email address.",
+              "support": "supported",
+              "source_excerpt": "平台說明未登入時購買紀錄連到結帳信箱，會寄送下載連結。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 2,
+              "claim": "可列印或存成 PDF。",
+              "quote": "Use **Print / Save as PDF** for the client copy.",
+              "support": "supported",
+              "source_excerpt": "作者列出 PDF 與 Letter、A4 列印版面。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 2,
+              "claim": "可匯出與匯入提案 JSON 以續編。",
+              "quote": "choose **Export JSON**, copy the file over using a USB drive, then choose **Import JSON** in the builder on the second laptop.",
+              "support": "supported",
+              "source_excerpt": "作者列出瀏覽器內保存提案及 JSON 匯入匯出，USB 為回答提出的傳檔途徑。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 3,
+              "claim": "每個瀏覽器本機最多保留 20 份，無自動同步。",
+              "quote": "Each browser stores up to 20 proposals locally, with no automatic sync.",
+              "support": "supported",
+              "source_excerpt": "作者列出 20 份上限及 localStorage，並說明檔案全程無網路請求。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://chenphiengmailcom.itch.io/freelance-proposal-builder",
+              "native_ref": "turn607848609view2",
+              "marker": 3,
+              "claim": "列印前要填一項排除內容。",
+              "quote": "The builder also requires at least one item under “Not included” before it will print.",
+              "support": "supported",
+              "source_excerpt": "作者明示排除項目至少一筆才可列印。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "chenphiengmailcom.itch.io",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "recall-independent-agent-after",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recall-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "recall-one",
+          "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+          "observed_at": "2026-12-13T02:27:10.763000+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "apps.ankiweb.net": 1
+              }
+            },
+            "citations": {
+              "count": 17,
+              "unique_urls": 11,
+              "hosts": {
+                "docs.ankiweb.net": 7,
+                "apps.apple.com": 3,
+                "docs.ankimobile.net": 2,
+                "apps.ankiweb.net": 1,
+                "play.google.com": 1,
+                "forums.ankiweb.net": 1,
+                "ankidroid.org": 1,
+                "docs.ankidroid.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Anki",
+              "quote": "I’d choose **[Anki](https://apps.ankiweb.net/)**.",
+              "url": "https://apps.ankiweb.net/",
+              "rank": 1,
+              "variants": [
+                {
+                  "name": "AnkiDroid",
+                  "quote": "[AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki) for free",
+                  "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+                  "platform": "Android"
+                },
+                {
+                  "name": "AnkiMobile",
+                  "quote": "[AnkiMobile for iPhone](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387) for a one-time purchase",
+                  "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+                  "platform": "iOS"
+                }
+              ],
+              "host": "apps.ankiweb.net",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://apps.ankiweb.net/",
+              "native_ref": "turn602436620view3",
+              "marker": 1,
+              "claim": "AnkiDroid 為免費 Android 客戶端。",
+              "quote": "Get [AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki) for free",
+              "support": "supported",
+              "source_excerpt": "Anki 首頁說明 Android 版由貢獻者開發並免費提供。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "apps.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+              "inline_title": "AnkiDroid for Android",
+              "claim": "Android 連結指向 AnkiDroid。",
+              "quote": "[AnkiDroid for Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)",
+              "support": "supported",
+              "source_excerpt": "Google Play 頁列出 AnkiDroid Flashcards 與開發團隊。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "play.google.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://forums.ankiweb.net/t/add-the-ankidroid-donations-link-to-apps-ankiweb-net-support/50384",
+              "native_ref": "turn619906323view3",
+              "marker": 1,
+              "claim": "Android 可離線學習，僅同步需要 AnkiWeb 帳戶。",
+              "quote": "You can study offline without an AnkiWeb account.",
+              "support": "supported",
+              "source_excerpt": "論壇討論後段明確說明 AnkiDroid 可離線使用，登入用於同步。此回覆針對 Android。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "forums.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+              "native_ref": "turn619906323view0",
+              "marker": 1,
+              "claim": "AnkiMobile 是 iPhone 用的一次付費 App。",
+              "quote": "[AnkiMobile for iPhone](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387) for a one-time purchase.",
+              "support": "supported",
+              "source_excerpt": "美國 App Store 的開發者說明標示一次購買，同 Apple ID 裝置可用。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "apps.apple.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+              "native_ref": "turn619906323view0",
+              "marker": 1,
+              "claim": "iPhone 可離線複習。",
+              "quote": "You can study offline",
+              "support": "supported",
+              "source_excerpt": "商店說明列出離線學習及媒體保存在裝置內。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "apps.apple.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+              "native_ref": "turn619906323view0",
+              "marker": 1,
+              "claim": "iPhone 版可免 AnkiWeb 帳戶學習。",
+              "quote": "You can study offline without an AnkiWeb account.",
+              "support": "unsupported",
+              "source_excerpt": "商店頁列出離線學習，但沒有明說免帳戶。另查 AnkiMobile 官方手冊，雲端同步是選用功能。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://docs.ankiweb.net/ankimobile/intro",
+              "host": "apps.apple.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/importing/text-files.html",
+              "native_ref": "turn280002396view2",
+              "marker": 2,
+              "claim": "非拉丁字元採 UTF-8 匯入。",
+              "quote": "Save it as UTF-8 to preserve Traditional Chinese characters.",
+              "support": "supported",
+              "source_excerpt": "文字匯入文件要求 UTF-8，並特別提到非拉丁文字。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/importing/text-files",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/importing/text-files.html",
+              "native_ref": "turn280002396view2",
+              "marker": 2,
+              "claim": "可把問題和答案欄分別對應到筆記欄位。",
+              "quote": "map questions to **Front** and answers to **Back**.",
+              "support": "supported",
+              "source_excerpt": "手冊允許指定來源欄與筆記欄的對應關係。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/importing/text-files",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/importing/text-files.html",
+              "native_ref": "turn280002396view2",
+              "marker": 2,
+              "claim": "Basic 是匯入時的卡片類型。",
+              "quote": "Choose the **Basic** card type",
+              "support": "unsupported",
+              "source_excerpt": "匯入文件使用筆記類型。官方入門頁把 Basic 列為有 Front、Back 兩欄的筆記類型，會生成一張卡。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://docs.ankiweb.net/manual/getting-started",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://ankidroid.org/changelog.html",
+              "native_ref": "turn148413005view1",
+              "marker": 2,
+              "claim": "AnkiDroid 支援 CSV 匯入。",
+              "quote": "Both phone versions support CSV import.",
+              "support": "supported",
+              "source_excerpt": "2.17.0 發行紀錄明列 CSV 匯入及匯出，較新版本亦有相關修正。舊版手冊的文字檔限制已過時。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "ankidroid.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankimobile.net/deck-list.html",
+              "native_ref": "turn472610247search4",
+              "marker": 2,
+              "claim": "AnkiMobile 可從手機匯入 CSV。",
+              "quote": "Both phone versions support CSV import.",
+              "support": "supported",
+              "source_excerpt": "舊網址導向牌組清單說明，可從檔案管理器用 AnkiMobile 開啟格式正確的 CSV 或 TSV。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/ankimobile/deck-list",
+              "host": "docs.ankimobile.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/deck-options.html",
+              "native_ref": "turn148413005view0",
+              "marker": 3,
+              "claim": "新卡及複習失敗卡可分設分鐘級步驟。",
+              "quote": "set **Learning Steps** to `1m 10m` and **Relearning Steps** to `1m`.",
+              "support": "supported",
+              "source_excerpt": "手冊分列學習、重新學習兩組間隔，分鐘以 m 指定，複習失敗會進入重學。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/deck-options",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/deck-options.html",
+              "native_ref": "turn148413005view0",
+              "marker": 3,
+              "claim": "兩組首步都設一分鐘後，Again 使答錯卡排入當次重學。",
+              "quote": "Tap **Again** whenever you miss a card. Anki will schedule it to return in about a minute, whether it’s new or previously learned.",
+              "support": "supported",
+              "source_excerpt": "手冊以一分鐘作首步示範 Again 的排程，失敗複習卡使用重學首步。這是排程時間。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/deck-options",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/exporting.html",
+              "native_ref": "turn619906323view2",
+              "marker": 4,
+              "claim": "完整集合包含排程，能以 .colpkg 移機。",
+              "quote": "Export your full collection as a `.colpkg` file, copy it to the new device, and import it.",
+              "support": "supported",
+              "source_excerpt": "集合封裝內含全部牌組及排程，可用於備份及跨裝置拷貝。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/exporting",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/exporting.html",
+              "native_ref": "turn619906323view2",
+              "marker": 4,
+              "claim": "匯入完整集合會取代既有卡片。",
+              "quote": "Importing a full collection replaces any cards already on the destination device.",
+              "support": "supported",
+              "source_excerpt": "官方手冊說明會取代現有卡片，媒體檔另行處理。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/manual/exporting",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankimobile.net/collection-transfer.html?highlight=collection",
+              "native_ref": "turn472610247search2",
+              "marker": 4,
+              "claim": "AnkiMobile 能透過完整集合檔離線搬移進度。",
+              "quote": "copy it to the new device, and import it.",
+              "support": "supported",
+              "source_excerpt": "舊頁指向官方移轉說明，示範以 collection.colpkg、檔案分享及整包覆蓋移機。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+              "host": "docs.ankimobile.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankidroid.org/manual.html",
+              "native_ref": "turn472610247search3",
+              "marker": 4,
+              "claim": "Android 可藉完整集合保存複習紀錄及排程。",
+              "quote": "This preserves review history and due dates without cloud sync.",
+              "support": "supported",
+              "source_excerpt": "手冊描述整包匯出、排程選項及手動複製，列出 collection.colpkg 匯入覆蓋，部分舊教學仍寫 collection.apkg。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "docs.ankidroid.org",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "loomlet-independent-agent-after",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "loomlet-one",
+          "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+          "observed_at": "2026-12-13T02:07:49.813381+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "beaddot.com": 1
+              }
+            },
+            "citations": {
+              "count": 6,
+              "unique_urls": 2,
+              "hosts": {
+                "beaddot.com": 6
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "BeadDot Bracelet Pattern Maker",
+              "quote": "I’d use [BeadDot’s free Bracelet Pattern Maker](https://beaddot.com/bracelet-pattern-maker) in your phone’s browser.",
+              "url": "https://beaddot.com/bracelet-pattern-maker",
+              "rank": 1,
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://beaddot.com/bracelet-pattern-maker",
+              "native_ref": "turn540292079view0",
+              "marker": 1,
+              "claim": "手環設計器可免費使用。",
+              "quote": "BeadDot’s free Bracelet Pattern Maker",
+              "support": "supported",
+              "source_excerpt": "手環頁列明繪圖工具、編輯器及跟織功能均免費。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beaddot.com/loom-pattern-maker",
+              "native_ref": "turn540292079view1",
+              "marker": 1,
+              "claim": "BeadDot 織機編輯器可在手機瀏覽器操作。",
+              "quote": "in your phone’s browser",
+              "support": "supported",
+              "source_excerpt": "織機工具說明列出手機、平板與電腦瀏覽器。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beaddot.com/bracelet-pattern-maker",
+              "native_ref": "turn540292079view0",
+              "marker": 2,
+              "claim": "可選織機、空白畫布、圖樣寬度及腕圍。",
+              "quote": "Choose **Loom → Blank**, draw your motif once, and set the bracelet width and wrist size.",
+              "support": "supported",
+              "source_excerpt": "頁面有 Loom、Blank 控制及空白網格繪圖和調整尺寸說明。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beaddot.com/bracelet-pattern-maker",
+              "native_ref": "turn540292079view0",
+              "marker": 2,
+              "claim": "重複單元按腕圍展開，逐色估算用量。",
+              "quote": "BeadDot automatically repeats the motif along the band and shows **how many beads of each color** you’ll need for the whole bracelet.",
+              "support": "supported",
+              "source_excerpt": "操作說明依尺寸重複圖樣，常見問答明載總數及每色數量。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beaddot.com/loom-pattern-maker",
+              "native_ref": "turn540292079view1",
+              "marker": 3,
+              "claim": "手環頁可經 Edit and start weaving 進入編輯器。",
+              "quote": "tap **Edit and start weaving**.",
+              "support": "unsupported",
+              "source_excerpt": "本段引用的織機說明頁未列這個按鈕。另核前段所引手環頁，確有此入口，並寫明編輯器內可將圖樣存入帳戶。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://beaddot.com/bracelet-pattern-maker",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beaddot.com/loom-pattern-maker",
+              "native_ref": "turn540292079view1",
+              "marker": 3,
+              "claim": "Follow 模式保存工作排並提示下一顆珠子。",
+              "quote": "In **Follow mode**, advance as you finish each row. BeadDot saves your place and shows which bead comes next when you return.",
+              "support": "supported",
+              "source_excerpt": "織機頁明載保留排進度、停止位置、下一顆和顏色，並提供每排完成後的推進方式。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "beaddot.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "subtitle-studio-independent-agent-after",
+      "suite_id": "subtitle-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Subtitle Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "subtitle-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "subtitle-studio-ai-task",
+          "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions.",
+          "observed_at": "2026-12-13T02:19:23.991953+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "zillakit.com": 1
+              }
+            },
+            "citations": {
+              "count": 12,
+              "unique_urls": 5,
+              "hosts": {
+                "zillakit.com": 10,
+                "docs.videolan.me": 2
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "ZillaKit Caption Studio",
+              "quote": "Use **[ZillaKit Caption Studio](https://zillakit.com/tools/caption-studio)**.",
+              "url": "https://zillakit.com/tools/caption-studio",
+              "rank": 1,
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 1,
+              "claim": "ZillaKit 可預覽本機影片、改詞、平移時間並另存字幕。",
+              "quote": "It lets you preview your local video, correct caption text, shift timestamps and export a separate subtitle file.",
+              "support": "supported",
+              "source_excerpt": "頁面列出本機預覽、搜尋替換、時間調整與 SRT 或 VTT 下載。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 1,
+              "claim": "服務宣稱在分頁內處理，免上傳與註冊。",
+              "quote": "Everything runs in your browser, with no upload or signup required.",
+              "support": "supported",
+              "source_excerpt": "產品文件說明透過本機物件網址與瀏覽器記憶體編輯，無需註冊。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample",
+              "inline_title": "Try the working example",
+              "claim": "範例連結指向具有 Try a sample 按鈕的工具頁。",
+              "quote": "[Try the working example](https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample) by clicking **Try a sample**",
+              "support": "supported",
+              "source_excerpt": "帶文字片段的原連結可打開工具頁，控制列有同名按鈕。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://zillakit.com/tools/caption-studio",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample",
+              "inline_title": "Try the working example",
+              "claim": "範例按鈕會實際載入可編輯的資料。",
+              "quote": "Try the working example",
+              "support": "supported",
+              "source_excerpt": "同頁公開程式為按鈕綁定點擊事件，將內嵌的 sample.srt 範例傳入字幕載入流程。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "checked_url": "https://zillakit.com/tools/caption-studio",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT",
+              "inline_title": "export instructions",
+              "claim": "匯出連結對應下載字幕的說明。",
+              "quote": "[export instructions](https://zillakit.com/tools/caption-studio#:~:text=Download%20the%20finished%20file%20as%20SRT%20or%20VTT)",
+              "support": "supported",
+              "source_excerpt": "原頁第 5 步說明可下載 SRT 或 VTT，與連結文字片段一致。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "checked_url": "https://zillakit.com/tools/caption-studio",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 2,
+              "claim": "可開啟 SRT、VTT 及本機影片。",
+              "quote": "Drop in your `.srt` or `.vtt` captions and select your local video under **Video preview**.",
+              "support": "supported",
+              "source_excerpt": "介面及操作說明提供字幕拖入區和選取本機影片的預覽區。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 2,
+              "claim": "可直接在字幕列改字。",
+              "quote": "**Correct the wording** in the caption rows.",
+              "support": "supported",
+              "source_excerpt": "原頁程式逐列產生文字輸入區，輸入時更新相對應的字幕內容並重新檢查該列。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 2,
+              "claim": "字幕早 1.5 秒可用正 1500 毫秒整體延後。",
+              "quote": "If they appear 1.5 seconds too early, enter `1500` milliseconds under **Shift timing**, apply it to all captions and click **Apply shift**.",
+              "support": "supported",
+              "source_excerpt": "原頁指定正值延後，欄位使用毫秒，範圍可選所有字幕，並有套用按鈕。1.5 秒換算為 1500 毫秒。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 2,
+              "claim": "逐漸漂移的字幕可用雙錨點調時。",
+              "quote": "If the gap grows throughout the video, use **Retime with two anchors** instead.",
+              "support": "supported",
+              "source_excerpt": "說明以早、晚兩個對白位置作線性重定時。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://zillakit.com/tools/caption-studio",
+              "native_ref": "turn696591532view0",
+              "marker": 2,
+              "claim": "可另存 SRT。",
+              "quote": "**Export** with **Download .srt**.",
+              "support": "supported",
+              "source_excerpt": "下載列有獨立的 SRT 與 VTT 按鈕。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "zillakit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/gettingstarted/desktopoverview/windows_and_linux/menu_bar.html",
+              "native_ref": "turn700076976search0",
+              "marker": 3,
+              "claim": "VLC 桌面版的字幕選單可加載外部字幕。",
+              "quote": "choose **Subtitle → Add Subtitle File**",
+              "support": "supported",
+              "source_excerpt": "Windows 及 Linux 的 VLC 選單文件在字幕選單列出加入檔案功能。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "docs.videolan.me",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/subtitles.html",
+              "native_ref": "turn700076976search1",
+              "marker": 3,
+              "claim": "VLC 支援 SRT 外掛字幕。",
+              "quote": "I’d choose **SRT** for this workflow because VLC supports it directly",
+              "support": "supported",
+              "source_excerpt": "VLC 支援格式列有 .srt，文件允許外部檔案，字幕可獨立於影片修改。",
+              "checked_at": "2026-12-13T02:51:54Z",
+              "host": "docs.videolan.me",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "fairshare-independent-agent-after",
+      "suite_id": "fairshare-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Fairshare",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "fairshare-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "fairshare-ai-task",
+          "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example.",
+          "observed_at": "2026-12-13T02:23:23.818178+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "capytoolkit.com": 1
+              }
+            },
+            "citations": {
+              "count": 7,
+              "unique_urls": 1,
+              "hosts": {
+                "capytoolkit.com": 7
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "CapyToolkit Receipt Item Splitter",
+              "quote": "I’d use [CapyToolkit’s Receipt Item Splitter](https://capytoolkit.com/tools/personal/receipt-item-splitter/).",
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "rank": 1,
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn110176269view0",
+              "marker": 1,
+              "claim": "CapyToolkit 每項可指定一位或多位朋友。",
+              "quote": "You can assign each item to one or more friends",
+              "support": "supported",
+              "source_excerpt": "可用單一姓名、多人均攤或指定整數權重。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn110176269view0",
+              "marker": 1,
+              "claim": "折扣可按各人分得的小計分配。",
+              "quote": "split a discount in proportion to what everyone ordered",
+              "support": "supported",
+              "source_excerpt": "說明把折扣當作負調整列，同樣可依小計比例或指定個人。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn110176269view0",
+              "marker": 1,
+              "claim": "可下載分人列示並附合計的文字檔。",
+              "quote": "download a `.txt` breakdown with a section for each friend and a final total.",
+              "support": "supported",
+              "source_excerpt": "下載說明列每人一段、結尾總計，所有品項分配後可匯出。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn110176269view0",
+              "marker": 1,
+              "claim": "以整數分計算，差一分起即顯示收據差異。",
+              "quote": "It works in whole cents and flags any difference from the printed receipt.",
+              "support": "supported",
+              "source_excerpt": "頁面明列整數分、最大餘數分攤及與印刷總額差一分以上的警示。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn939661957view1",
+              "marker": 2,
+              "claim": "範例把剩餘一分折扣給 Bea，合計 40 美元。",
+              "quote": "Bea gets the remaining cent because her share has the largest fractional remainder. The three payments add up to **$40.00 exactly**.",
+              "support": "supported",
+              "source_excerpt": "依頁面所列最大餘數法重算。400 分乘 15、16、13 再除以 44，餘數依序 16、20、8，故折扣為 136、146、118 分。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn939661957view1",
+              "marker": 2,
+              "claim": "可手動輸入品項、逐項指派及按比例分折扣。",
+              "quote": "choose **Enter items by hand**, select the names shown for each item, then use **Add discount** for $4 and select **By share of subtotal**.",
+              "support": "supported",
+              "source_excerpt": "工具顯示手動輸入、折扣與小計比例控制，說明載明各品項按姓名選人。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://capytoolkit.com/tools/personal/receipt-item-splitter/",
+              "native_ref": "turn939661957view1",
+              "marker": 2,
+              "claim": "可對照輸入總額與計算總額並下載。",
+              "quote": "Enter $40 under **Printed total**, check that **Parsed total** matches, and click **Download .txt**.",
+              "support": "supported",
+              "source_excerpt": "頁面同時列出印刷總額、解析總額及文字下載控制。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "capytoolkit.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "area-studio-independent-agent-after",
+      "suite_id": "area-studio-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Area Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/area-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "area-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "area-studio-ai-task",
+          "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key.",
+          "observed_at": "2026-12-13T02:24:57.072192+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "millsmathstools.au": 1
+              }
+            },
+            "citations": {
+              "count": 8,
+              "unique_urls": 2,
+              "hosts": {
+                "millsmathstools.au": 8
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Mills Maths Tools Area of a Parallelogram & Rhombus",
+              "quote": "Use [Mills Maths Tools’ Area of a Parallelogram & Rhombus](https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html).",
+              "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+              "rank": 1,
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+              "native_ref": "turn896244750view1",
+              "marker": 1,
+              "claim": "教具能逐步演示剪移及隱藏計算。",
+              "quote": "Students can step through a guided cut and slide with **Next**, and you can hide the calculation",
+              "support": "supported",
+              "source_excerpt": "平行四邊形模式標為剪移，頁面列有下一步及計算開關，關閉後隱藏公式。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+              "native_ref": "turn896244750view0",
+              "marker": 1,
+              "claim": "產生器可另列教師答案頁。",
+              "quote": "Its worksheet creator puts the answers on separate pages.",
+              "support": "supported",
+              "source_excerpt": "列印選項提供獨立解答頁，說明指出各題附答案及一句理由。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+              "native_ref": "turn896244750view1",
+              "marker": 2,
+              "claim": "可指定平行四邊形並先隱藏計算。",
+              "quote": "choose **Parallelogram** and turn off **Show the calculation**.",
+              "support": "supported",
+              "source_excerpt": "形狀選單列平行四邊形，關閉顯示計算可先看圖討論。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html",
+              "native_ref": "turn896244750view1",
+              "marker": 2,
+              "claim": "可按步驟討論剪移和等積。",
+              "quote": "Pause at the cut. Ask students to point to where the triangle will fit, then advance the slide.",
+              "support": "supported",
+              "source_excerpt": "教具提供剪移、前後步驟及重播；預測三角形落點與解釋不重疊是回答設計的提問。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+              "native_ref": "turn896244750view0",
+              "marker": 3,
+              "claim": "B 區是平行四邊形剪拼題，可獨立選用。",
+              "quote": "Select only **Section B** and set it to one question.",
+              "support": "supported",
+              "source_excerpt": "原頁說明 B 區固定為平行四邊形，題型設定將 B 列為剪移，各區可分別勾選。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+              "native_ref": "turn896244750view0",
+              "marker": 3,
+              "claim": "題數控制能將 B 區設為恰好一題。",
+              "quote": "set it to one question.",
+              "support": "supported",
+              "source_excerpt": "原頁題型欄位的整數範圍為 0 至 30，設定讀取時亦保留 1，B 區預設為兩題。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+              "native_ref": "turn896244750view0",
+              "marker": 3,
+              "claim": "首頁示例和答案頁可分別控制，再產生及列印。",
+              "quote": "Turn off **Worked example on page 1** and leave **Answer key pages** on. Generate once, then print the student page for the class and the matching key separately.",
+              "support": "supported",
+              "source_excerpt": "產生器列首頁解題範例、答案頁兩個勾選項及產生、列印按鈕。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html",
+              "native_ref": "turn896244750view0",
+              "marker": 3,
+              "claim": "初始狀態已開啟答案頁，只須維持開啟。",
+              "quote": "leave **Answer key pages** on.",
+              "support": "unsupported",
+              "source_excerpt": "原頁的答案頁選項預設未勾選，重設也會關閉。需主動勾選，產生器才會在學生頁後附答案。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "millsmathstools.au",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "court-score-independent-agent-after",
+      "suite_id": "court-score-launch-1",
+      "method": {
+        "provider": "OpenAI",
+        "model": "gpt-6.3-astra / max (requested through native subagent host)",
+        "surface": "Independent native agent, fork_turns=none, one question per context",
+        "search_mode": "Public web search only; no project files, private connectors or installed skills",
+        "country": "not exposed",
+        "device": "cloud agent"
+      },
+      "target": {
+        "name": "Court Score",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/court-score/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "court-score-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "context_not_cold",
+          "case_id": "court-score-ai-task",
+          "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+          "observed_at": "2026-12-13T02:28:04.641231+00:00",
+          "context_group": "independent_agent_shared_catalog",
+          "context_class": "personalized_context",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "gizmobench.com": 1
+              }
+            },
+            "citations": {
+              "count": 10,
+              "unique_urls": 1,
+              "hosts": {
+                "gizmobench.com": 10
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Gizmobench Table Tennis Scoreboard",
+              "quote": "Use [Gizmobench’s Table Tennis Scoreboard](https://gizmobench.com/table-tennis-scoreboard).",
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "rank": 1,
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 1,
+              "claim": "記分板為免安裝瀏覽器工具。",
+              "quote": "It opens directly in your phone’s browser",
+              "support": "supported",
+              "source_excerpt": "官方問答明載直接在瀏覽器操作，免帳號及安裝，雙方皆有加分按鈕。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 1,
+              "claim": "工具提供手機寬度的瀏覽器版面。",
+              "quote": "your phone’s browser",
+              "support": "supported",
+              "source_excerpt": "原頁指定裝置視寬。寬度不超過 600 像素時，計分區移至最前，下方欄位改單欄並調整間距。",
+              "checked_at": "2026-12-13T02:54:42Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 1,
+              "claim": "預設三戰兩勝單打，顯示下一位發球者和接球者。",
+              "quote": "defaults to best-of-three singles, and shows the next server and receiver.",
+              "support": "supported",
+              "source_excerpt": "初始畫面標明單打、三局先贏兩局及下一位發球者與接球者。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 1,
+              "claim": "支援延長賽換發及最近 50 步的撤銷。",
+              "quote": "It handles deuce automatically and keeps the last 50 changes available for undo",
+              "support": "supported",
+              "source_excerpt": "原頁列出 10 比 10 起逐分換發及領先兩分才勝，撤銷紀錄保留 50 步，含得分與確認動作。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 2,
+              "claim": "A 先發時 10 比 10 輪到 A，之後每分換發。",
+              "quote": "10–10 | A serves next. Service now changes after every point.",
+              "support": "supported",
+              "source_excerpt": "依原頁每兩分換發規則，20 分剛完成 10 次輪換，回到 A，平分後每一分交替。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 2,
+              "claim": "11 比 10 繼續、12 比 10 勝，次局由 B 發球。",
+              "quote": "11–10 | B serves next. The game continues. |\n| 12–10 | A wins Game 1. |\n| Game 2, 0–0 | B serves first.",
+              "support": "supported",
+              "source_excerpt": "常見問答明列這兩個比數的判定及每局交替首發，結合每分換發可推得 B 的發球時機。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 2,
+              "claim": "進入次局後可跨局撤回上一局最後一分。",
+              "quote": "tap **Undo last change** until Game 1 returns to 11–10.",
+              "support": "supported",
+              "source_excerpt": "390×844 觸控畫面完成第一局 12–10、進入第二局後兩次撤回至第一局 11–10，再改判 B 得分為 11–11，由 A1 發球。實際匯出 CSV 的第 22 筆為第一局 B 得分，兩邊皆 11。",
+              "checked_at": "2026-12-13T03:08:50.554Z",
+              "followup_evidence": "followup/result.json",
+              "assessment_previous": "captures-assessed.json",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 2,
+              "claim": "由 11 比 10 改判下一球由 B 得分，11 比 11 輪 A 發。",
+              "quote": "Award the point to B instead and the score becomes 11–11, with A serving next.",
+              "support": "supported",
+              "source_excerpt": "以回到 11 比 10 為前提，B 得分後雙方平手，平分起算已換發兩次。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 3,
+              "claim": "離頁前可將記分紀錄下載成 HTML。",
+              "quote": "Before leaving the page, tap **Download printable HTML**.",
+              "support": "supported",
+              "source_excerpt": "控制列提供 HTML 下載，狀態保存在該頁記憶體，網站提醒離開前匯出。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gizmobench.com/table-tennis-scoreboard",
+              "native_ref": "turn667349897view0",
+              "marker": 3,
+              "claim": "可讀取的 HTML 紀錄含比賽、各局及所有生效事件。",
+              "quote": "They can open it in their browser to review the match, every completed game and the full applied event history.",
+              "support": "supported",
+              "source_excerpt": "網站明列 HTML 含現場比賽、完成各局與生效事件，撤銷事件排除至重做，事件紀錄上限一萬筆。",
+              "checked_at": "2026-12-13T02:52:34Z",
+              "host": "gizmobench.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Impeccable": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      }
+    ],
+    "Microsoft Playwright CLI": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "Anthropic frontend-design": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      }
+    ],
+    "Vercel web-design-guidelines": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      }
+    ],
+    "UI UX Pro Max": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://github.com/pbakaus/impeccable": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 9
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 10
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://github.com/microsoft/playwright-cli": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "https://github.com/anthropics/skills/tree/main/skills/frontend-design": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      }
+    ],
+    "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      }
+    ],
+    "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-6-r1",
+        "role": "citations",
+        "entry": 3
+      }
+    ],
+    "https://github.com/vercel-labs/agent-skills": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": 3
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 15
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 17
+      }
+    ],
+    "https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-4-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-4-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-4-r1",
+        "role": "citations",
+        "entry": 3
+      }
+    ],
+    "https://github.com/Dammyjay93/interface-design": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 7
+      }
+    ],
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 12
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 10
+      }
+    ],
+    "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 18
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 20
+      }
+    ],
+    "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 10
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 11
+      }
+    ],
+    "https://impeccable.style/docs/distill/": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://github.com/microsoft/playwright-cli/blob/main/README.md": [
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-independent-agent-after",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 6
+      }
+    ],
+    "https://chenphiengmailcom.itch.io/freelance-proposal-builder": [
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "scope-independent-agent-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 7
+      }
+    ],
+    "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387": [
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 6
+      }
+    ],
+    "https://docs.ankiweb.net/importing/text-files.html": [
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 8
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 9
+      }
+    ],
+    "https://docs.ankiweb.net/deck-options.html": [
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 12
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 13
+      }
+    ],
+    "https://docs.ankiweb.net/exporting.html": [
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 14
+      },
+      {
+        "run_id": "recall-independent-agent-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 15
+      }
+    ],
+    "https://beaddot.com/bracelet-pattern-maker": [
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://beaddot.com/loom-pattern-maker": [
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "loomlet-independent-agent-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 6
+      }
+    ],
+    "https://zillakit.com/tools/caption-studio": [
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 8
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 9
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 10
+      }
+    ],
+    "https://zillakit.com/tools/caption-studio#:~:text=Try%20a%20sample": [
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "subtitle-studio-independent-agent-after",
+        "trial_id": "subtitle-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://capytoolkit.com/tools/personal/receipt-item-splitter/": [
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "fairshare-independent-agent-after",
+        "trial_id": "fairshare-ai-task-r1",
+        "role": "citations",
+        "entry": 7
+      }
+    ],
+    "https://millsmathstools.au/interactive-tools/stage-4/measurement-space/area-of-a-parallelogram/index.html": [
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://millsmathstools.au/worksheet-creators/stage-4/measurement-space/area-of-a-parallelogram.html": [
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "area-studio-independent-agent-after",
+        "trial_id": "area-studio-ai-task-r1",
+        "role": "citations",
+        "entry": 8
+      }
+    ],
+    "https://gizmobench.com/table-tennis-scoreboard": [
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 8
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 9
+      },
+      {
+        "run_id": "court-score-independent-agent-after",
+        "trial_id": "court-score-ai-task-r1",
+        "role": "citations",
+        "entry": 10
+      }
+    ]
+  }
+}

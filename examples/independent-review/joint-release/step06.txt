@@ -1,0 +1,6 @@
+        button(p,'Import').press('Enter')
+        snap(p,'desk-04')
+        for option in ['Start','Study now','Start review','Reveal answer','Show answer','Got it','Backup']:
+            if button(p,option).count():
+                button(p,option).press('Enter')
+                print(option,p.locator('body').aria_snapshot())

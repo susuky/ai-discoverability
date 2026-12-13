@@ -1,0 +1,392 @@
+{
+  "phase": "working tree，首次獨立複驗，尚未展開作者說明與既有測試",
+  "utc": "2026-12-13T03:41:15.037466+00:00",
+  "verdict": "需修正",
+  "tokens": null,
+  "cost": null,
+  "scripts": "frozen/scripts",
+  "samples": "合成問答與本機 HTTP 測試，僅 Recall 為公開實測",
+  "brand": {
+    "count": 50,
+    "passed": 44,
+    "failed": [
+      {
+        "id": "new-brand-02",
+        "prompt": "How much is a Canvas Pro subscription per month?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-task.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-branded.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-07",
+        "prompt": "Is there a student plan for Canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-task.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-branded.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-09",
+        "prompt": "What is the monthly price of Canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-task.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-branded.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-10",
+        "prompt": "Canvas 每位使用者的年費是多少？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-task.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-branded.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-17",
+        "prompt": "畫布有學生訂閱優惠嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-task.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-branded.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-19",
+        "prompt": "團隊購買 Canvas 每人每月多少錢？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-task.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-branded.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      }
+    ],
+    "impact": {
+      "planned": 6,
+      "unresolved_answers": 0,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 6,
+        "unobserved": 0
+      },
+      "eligibility_counts": {
+        "eligible": 6
+      },
+      "target_citation_counts": {
+        "supported": 0,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "top3": {
+          "hits": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "top5": {
+          "hits": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "target_cited": {
+          "hits": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "supported_citation": {
+          "hits": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "citation_precision": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_review_coverage": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "expected": "品牌題不納入自發推薦分母，6 題皆應要求 branded，使用原句",
+    "reproduce": [
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/impact/suite.json --run-id impact --provider fixture --surface offline --output wt/impact/run.json --prompts wt/impact/prompts.md",
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py import --run wt/impact/run.json --capture wt/impact/captures.json",
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py report wt/impact/run.json --output wt/impact/report.json --markdown wt/impact/report.md"
+    ]
+  },
+  "provenance": {
+    "count": 22,
+    "passed": 22,
+    "expected": "採計同 scheme、host、path 的原始回答、inline 及來源面板，兩個產品的未見 URL 都保留 unresolved_url，不納入 repeated_urls",
+    "cases": "wt/provenance/checks.json",
+    "metrics": {
+      "planned": 24,
+      "unresolved_answers": 14,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 24,
+        "unobserved": 0
+      },
+      "eligibility_counts": {
+        "eligible": 22,
+        "incomplete_capture": 1,
+        "unassessed": 1
+      },
+      "target_citation_counts": {
+        "supported": 8,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 9,
+          "denominator": 22,
+          "rate": 0.4090909090909091
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "supported_citation": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "citation_precision": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "citation_review_coverage": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "maps": {
+    "count": 19,
+    "passed": 19,
+    "cases": "wt/maps/checks.json"
+  },
+  "regression": {
+    "strict": {
+      "planned": 13,
+      "unresolved_answers": 2,
+      "status_counts": {
+        "blocked": 1,
+        "observed": 11,
+        "unobserved": 1
+      },
+      "eligibility_counts": {
+        "blocked": 1,
+        "context_not_cold": 2,
+        "eligible": 8,
+        "incomplete_capture": 1,
+        "unobserved": 1
+      },
+      "target_citation_counts": {
+        "supported": 1,
+        "unsupported": 2,
+        "unreviewed": 2
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 5,
+          "denominator": 8,
+          "rate": 0.625
+        },
+        "top3": {
+          "hits": 3,
+          "denominator": 7,
+          "rate": 0.42857142857142855
+        },
+        "top5": {
+          "hits": 3,
+          "denominator": 6,
+          "rate": 0.5
+        },
+        "target_cited": {
+          "hits": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "supported_citation": {
+          "hits": 1,
+          "denominator": 7,
+          "rate": 0.14285714285714285
+        },
+        "citation_precision": {
+          "hits": 1,
+          "denominator": 3,
+          "rate": 0.3333333333333333
+        },
+        "citation_review_coverage": {
+          "hits": 3,
+          "denominator": 5,
+          "rate": 0.6
+        }
+      }
+    },
+    "empty": {
+      "planned": 13,
+      "unresolved_answers": 0,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 0,
+        "unobserved": 13
+      },
+      "eligibility_counts": {
+        "unobserved": 13
+      },
+      "target_citation_counts": {
+        "supported": 0,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "supported_citation": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_precision": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_review_coverage": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "files": [
+      "wt/report.md",
+      "wt/empty.md",
+      "wt/sources.json"
+    ]
+  },
+  "recall": {
+    "time": "2026-12-13T03:40:26.340952+00:00",
+    "url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "status": 200,
+    "canonical": [
+      "https://susuky.github.io/productive-ui/apps/recall/"
+    ],
+    "listed": true,
+    "sitemap_status": 200,
+    "findings": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "court-score-answers-joint-launch-capture-retry",
+      "suite_id": "court-score-launch-1",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Court Score",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/court-score/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "court-score-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "court-score-ai-task",
+          "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+          "observed_at": "2026-12-13T01:44:23.061Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "leagueofspin.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "tt-scorer.html",
+              "quote": "The most practical browser-based approach is a single self-contained HTML file (tt-scorer.html)",
+              "url": null,
+              "rank": 1,
+              "host": null,
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://leagueofspin.com/learn/score-keeper",
+              "claim": "League of Spin 支援三戰兩勝、發球提示、平分後贏兩分及撤回局末得分。",
+              "quote": "League of Spin support best-of-three, serve markers, deuce handling, and undo across game endings",
+              "support": "supported",
+              "source_excerpt": "官方計分頁列出三戰兩勝、11 分且須領先兩分、下一位發球者，以及撤回已結束一局的最後一分。",
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "host": "leagueofspin.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

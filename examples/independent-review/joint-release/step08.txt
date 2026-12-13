@@ -1,0 +1,9 @@
+        button(m,'匯入').tap()
+        m.wait_for_timeout(250)
+        snap(m,'phone-03')
+        m.reload()
+        for name in ['顯示答案','翻開答案','看答案','Show answer','Reveal answer']:
+            if button(m,name).count():
+                button(m,name).tap()
+        snap(m,'phone-04')
+        phone.close()

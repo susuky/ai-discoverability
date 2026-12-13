@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1b36">
+  <title>Recall by Productive UI — Offline flashcards with spaced repetition</title>
+  <meta name="description" content="Import CSV flashcards in English or Traditional Chinese. Repeat missed cards this round, schedule the rest and take your progress to another device with JSON.">
+  <link rel="canonical" href="https://susuky.github.io/productive-ui/apps/recall/">
+  <meta property="og:title" content="Recall by Productive UI — Offline flashcards with spaced repetition">
+  <meta property="og:description" content="Import CSV flashcards in English or Traditional Chinese. Repeat missed cards this round, schedule the rest and take your progress to another device with JSON.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://susuky.github.io/productive-ui/apps/recall/">
+  <meta property="og:image" content="https://susuky.github.io/productive-ui/apps/recall/preview.jpg">
+  <meta property="og:image:alt" content="A French flashcard in Recall with the answer revealed and two choices for the next review.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+  <noscript><style>
+    body { display: flex; }
+    #rail { display: none; }
+    #desk { max-inline-size: 36rem; inline-size: 100%; margin: auto; }
+    details { inline-size: 100%; }
+    details span { display: block; }
+    summary { padding-block: .75rem; cursor: pointer; font-size: 1.2rem; font-weight: 700; }
+  </style></noscript>
+</head>
+<body>
+  <a id="skip" href="#study">Skip to cards</a>
+  <header id="rail"></header>
+  <main id="study" tabindex="-1">
+    <div id="notice" role="alert" hidden></div>
+    <div id="toolbar"></div>
+    <div id="desk"><noscript>
+      <article class="sheet welcome">
+        <h1>Recall</h1>
+        <p>Study offline with spaced repetition in English or Traditional Chinese. Reveal a card to try it.</p>
+        <strong>French outdoors</strong>
+        <details><summary lang="fr">le sentier</summary>the trail<span lang="zh-Hant">小徑</span></details>
+        <details><summary lang="fr">le ruisseau</summary>the stream<span lang="zh-Hant">小溪</span></details>
+        <details><summary lang="fr">la clairière</summary>a clearing in the woods<span lang="zh-Hant">林間空地</span></details>
+        <a href="french.csv" download>Download two French flashcards with Traditional Chinese answers (CSV)</a>
+        <p>Enable JavaScript to import the CSV. Choose <strong>Again</strong> to repeat a card this round or <strong>Got it</strong> to review it tomorrow. Export JSON to transfer decks and review progress.</p>
+        <p><a href="https://github.com/susuky/productive-ui/tree/main/docs/apps/recall">Guide &amp; source</a> · <a href="https://github.com/susuky/productive-ui/blob/main/LICENSE">MIT license</a></p>
+      </article>
+    </noscript></div>
+    <div class="sr" id="announce" role="status"></div>
+  </main>
+  <dialog id="library" aria-labelledby="library-title"></dialog>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+</body>
+</html>

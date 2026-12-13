@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/",
+      "https://github.com/palette-lab/canvas"
+    ]
+  },
+  "cases": [
+    {
+      "id": "new-common-12",
+      "kind": "ai",
+      "stratum": "branded",
+      "prompt": "畫布的紋理要怎麼磨平才容易上色？",
+      "language": "zh-TW"
+    }
+  ]
+}

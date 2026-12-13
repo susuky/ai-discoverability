@@ -1,0 +1,89 @@
+test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) ... 
+  test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset>') ... FAIL
+  test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<html/>') ... FAIL
+  test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset><url/></urlset>') ... FAIL
+  test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset><url><loc>relative</loc></url></urlset>') ... FAIL
+  test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset/>                                                   ') ... FAIL
+test_missing_scoped_sitemap_and_explicit_project_sitemap (test_audit.AuditFailures.test_missing_scoped_sitemap_and_explicit_project_sitemap) ... FAIL
+test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) ... 
+  test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:44357/missing.xml']) ... FAIL
+  test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:39199/map.xml']) ... FAIL
+  test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:44357/two.xml', 'http://127.0.0.1:44357/after/sitemap.xml']) ... FAIL
+test_sitemap_index_namespace_and_nested_budget (test_audit.AuditFailures.test_sitemap_index_namespace_and_nested_budget) ... ok
+
+======================================================================
+FAIL: test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 154, in test_incomplete_sitemap_is_unknown
+    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<html/>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 154, in test_incomplete_sitemap_is_unknown
+    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset><url/></urlset>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 154, in test_incomplete_sitemap_is_unknown
+    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset><url><loc>relative</loc></url></urlset>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 154, in test_incomplete_sitemap_is_unknown
+    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_incomplete_sitemap_is_unknown (test_audit.AuditFailures.test_incomplete_sitemap_is_unknown) (body='<urlset/>                                                   ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 154, in test_incomplete_sitemap_is_unknown
+    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_missing_scoped_sitemap_and_explicit_project_sitemap (test_audit.AuditFailures.test_missing_scoped_sitemap_and_explicit_project_sitemap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 131, in test_missing_scoped_sitemap_and_explicit_project_sitemap
+    self.assertIsNone(missing["pages"][0]["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:44357/missing.xml'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 173, in test_partial_sitemap_index_keeps_confirmed_listings
+    self.assertIsNone(guide["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:39199/map.xml'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 173, in test_partial_sitemap_index_keeps_confirmed_listings
+    self.assertIsNone(guide["sitemap_listed"])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_partial_sitemap_index_keeps_confirmed_listings (test_audit.AuditFailures.test_partial_sitemap_index_keeps_confirmed_listings) (children=['http://127.0.0.1:44357/two.xml', 'http://127.0.0.1:44357/after/sitemap.xml'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nvidia/ping/ai-discoverability/tests/test_audit.py", line 173, in test_partial_sitemap_index_keeps_confirmed_listings
+    self.assertIsNone(guide["sitemap_listed"])
+AssertionError: False is not None
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.720s
+
+FAILED (failures=9)

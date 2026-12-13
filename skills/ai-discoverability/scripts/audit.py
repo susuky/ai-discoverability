@@ -335,6 +335,26 @@ def html_report(response, groups, robots_response):
             "local_preview_links": sorted(set(preview_links)), "invalid_urls": invalid_urls}
 
 
+def sitemap_locations(xml, entry):
+    """Read direct sitemap records, excluding nested extension data such as image:loc."""
+    kind = entry["kind"] = xml.tag.split("}")[-1]
+    record = {"urlset": "url", "sitemapindex": "sitemap"}.get(kind)
+    if not record:
+        entry["parse_error"] = "Root element is neither urlset nor sitemapindex."
+        return []
+    namespace = xml.tag.removesuffix(kind)
+    locs = []
+    for child in xml:
+        nodes = child.findall(namespace + "loc")
+        if child.tag != namespace + record or len(nodes) != 1 or len(nodes[0]):
+            entry["parse_error"] = f"Expected a {record} record with one loc."
+            continue
+        locs.append((nodes[0].text or "").strip())
+    if not locs:
+        entry.setdefault("parse_error", f"No {record} records found.")
+    return locs
+
+
 def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
     start = clean_url(url)
     if not start:
@@ -352,40 +372,49 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
         return origin(candidate) == site_origin and (p.path.startswith(scope_path) or p.path == scope_path.rstrip("/"))
     robots = fetch(site_origin + "/robots.txt", timeout, site_origin)
     groups, declarations = robots_groups(robots["body"] if robots["status"] == 200 else "")
-    requested_maps = [sitemap] if sitemap else [m for m in declarations if clean_url(m) and origin(m) == site_origin]
-    if not requested_maps:
-        requested_maps = [urljoin(site_origin + scope_path, "sitemap.xml")]
-    map_queue = deque(dict.fromkeys(requested_maps))
+    map_queue = deque([sitemap] if sitemap else [])
+    pending_maps = []
+    if not sitemap:
+        for declared in dict.fromkeys(declarations):
+            if clean_url(declared) and origin(declared) == site_origin:
+                map_queue.append(declared)
+            else:
+                pending_maps.append(declared)
+        if not map_queue:
+            map_queue.append(urljoin(site_origin + scope_path, "sitemap.xml"))
     maps, map_urls, map_seen = [], [], set()
-    while map_queue and len(maps) < 3:
+    while map_queue:
         current = clean_url(map_queue.popleft(), site_origin + "/")
-        if not current or current in map_seen or origin(current) != site_origin:
+        if not current or current in map_seen:
             continue
         map_seen.add(current)
+        if origin(current) != site_origin or len(maps) >= 3:
+            pending_maps.append(current)
+            continue
         response = fetch(current, timeout, site_origin)
         entry = {k: v for k, v in response.items() if k not in ("body", "headers")}
         entry["urls_in_scope"] = []
         if response["status"] == 200 and not response["truncated"]:
             try:
                 xml = ET.fromstring(response["body"])
-                locs = [(n.text or "").strip() for n in xml.iter() if n.tag.split("}")[-1] == "loc"]
-                kind = xml.tag.split("}")[-1]
-                entry["kind"] = kind
+                locs = sitemap_locations(xml, entry)
                 entry["loc_count"] = len(locs)
                 entry["invalid_urls"] = [loc for loc in locs if not clean_url(loc)]
-                if kind == "sitemapindex":
+                if entry["kind"] == "sitemapindex":
                     map_queue.extend(loc for loc in locs if clean_url(loc))
-                elif kind == "urlset":
+                elif entry["kind"] == "urlset":
                     for loc in locs:
                         item = clean_url(loc)
                         if item and inside(item):
                             map_urls.append(item)
                             entry["urls_in_scope"].append(item)
-                else:
-                    entry["parse_error"] = "Root element is neither urlset nor sitemapindex."
             except ET.ParseError as exc:
                 entry["parse_error"] = str(exc)
         maps.append(entry)
+    # One observed listing is conclusive. Absence requires complete coverage.
+    maps_complete = (not pending_maps and any(m.get("kind") == "urlset" for m in maps)
+                     and all(m["status"] == 200 and not m["truncated"]
+                             and not m.get("parse_error") and not m.get("invalid_urls") for m in maps))
     queue = deque([start] + list(dict.fromkeys(map_urls)))
     discovered = set(queue)
     pages, visited = [], set()
@@ -399,7 +428,8 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
         content_type = " ".join(response["headers"].get("content-type", [])).lower()
         is_html = "text/html" in content_type or "application/xhtml+xml" in content_type
         page["is_html"] = is_html
-        page["sitemap_listed"] = current in map_urls or response["final_url"] in map_urls
+        listed = current in map_urls or response["final_url"] in map_urls
+        page["sitemap_listed"] = listed if listed or maps_complete else None
         if is_html and response["status"] == 200:
             page.update(html_report(response, groups, robots))
             for link in page["links"]:
@@ -486,7 +516,7 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
                        "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"},
             "robots": public_robots, "sitemaps": maps, "pages": pages, "findings": findings,
             "coverage": {"fetched_pages": len(pages), "discovered_document_urls": len(discovered),
-                         "unvisited_urls": sorted(discovered - visited), "pending_sitemaps": list(map_queue),
+                         "unvisited_urls": sorted(discovered - visited), "pending_sitemaps": pending_maps,
                          "external_links_fetched": False},
             "search_outcomes": {"google_organic_rank": {"status": "unobserved"},
                                 "provider_indexing": {"status": "unobserved"},
@@ -504,14 +534,32 @@ def markdown(report):
         rows.append("No findings in the inspected fields and crawl coverage.")
     for item in report["findings"]:
         rows.append(f"- **{item['level']} · {item['code']}** — {item['url']}: {item['detail']}")
-    rows.extend(["", "## Page observations", "", "| URL | HTTP | In sitemap | Title | Canonical | Server text characters |",
-                 "| --- | --- | --- | --- | --- | --- |"])
+
     def cell(value):
         return str(value).replace("|", r"\|").replace("\n", " ")
+
+    rows.extend(["", "## Sitemaps", ""])
+    if report["sitemaps"]:
+        rows.extend(["| URL | HTTP | Result |", "| --- | --- | --- |"])
+        for item in report["sitemaps"]:
+            result = item.get("error") or item.get("parse_error") or item.get("kind", "unavailable")
+            if item["truncated"]:
+                result = "truncated"
+            elif item.get("invalid_urls"):
+                result = "invalid loc"
+            rows.append(f"| {cell(item['url'])} | {item['status'] or 'unknown'} | {cell(result)} |")
+    else:
+        rows.append("No same-origin sitemap fetched.")
+    pending = report["coverage"]["pending_sitemaps"]
+    if pending:
+        rows.extend(["", f"See `coverage.pending_sitemaps` for unchecked sitemap URLs ({len(pending)})."])
+    rows.extend(["", "## Page observations", "", "| URL | HTTP | In sitemap | Title | Canonical | Server text characters |",
+                 "| --- | --- | --- | --- | --- | --- |"])
+    labels = {True: "yes", False: "no", None: "unknown"}
     for page in report["pages"]:
         rows.append("| " + " | ".join(cell(value) for value in (
-            page["url"], page["status"], "yes" if page.get("sitemap_listed") else "no", page.get("title", ""), ", ".join(c or "" for c in page.get("canonical", [])),
-            page.get("server_html_text_characters", ""))) + " |")
+            page["url"], page["status"], labels[page.get("sitemap_listed")], page.get("title", ""),
+            ", ".join(c or "" for c in page.get("canonical", [])), page.get("server_html_text_characters", ""))) + " |")
     return "\n".join(rows) + "\n"
 
 

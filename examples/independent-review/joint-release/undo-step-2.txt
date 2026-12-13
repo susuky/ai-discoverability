@@ -1,0 +1,11 @@
+        act('Close')
+        act('Forest 甲 · Deck settings')
+        print(p.locator('body').aria_snapshot())
+        if p.get_by_role('button',name='Import CSV',exact=True).count():
+            act('Import CSV')
+            print(p.locator('body').aria_snapshot())
+            Path('revised.csv').write_text('question,answer\nle sentier,小路\nla clairière,林間空地\n')
+            p.get_by_role('button',name='Choose CSV',exact=True).set_input_files('revised.csv')
+            p.wait_for_function("document.querySelector('textarea').value.includes('小路')")
+            act('Preview')
+            snap(p,'edit-03')

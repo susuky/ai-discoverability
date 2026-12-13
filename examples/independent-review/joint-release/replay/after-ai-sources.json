@@ -1,0 +1,1688 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "productive-ui-answers-joint-after",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recommend-1-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-1",
+          "prompt": "What are the best UI/UX design skills for coding agents?",
+          "observed_at": "2026-12-13T01:33:15.154Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 12,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 13,
+              "unique_urls": 3,
+              "hosts": {
+                "agenticskills.io": 10,
+                "github.com": 2,
+                "www.getclaudeskills.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "Impeccable (by Paul Bakaus)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Oil UI",
+              "quote": "Oil UI (by oil-oil)",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI/UX Pro Max",
+              "quote": "UI/UX Pro Max (by nextlevelbuilder)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Frontend Design / Design Plugin",
+              "quote": "Frontend Design / Design Plugin (by Anthropic)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Emil Kowalski's Design Skills",
+              "quote": "Emil Kowalski's Design Skills (Animate & Design Engineering)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "shadcn/ui Skill",
+              "quote": "shadcn/ui Skill (official)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Figma Implement Design / Figma Context MCP",
+              "quote": "Figma Implement Design / Figma Context MCP",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Stitch Skills",
+              "quote": "Stitch Skills (by Google Labs)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Interface Review",
+              "quote": "Interface Review (by Jakub Krehel)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Playwright MCP",
+              "quote": "Use a headless browser tool (Playwright MCP or Puppeteer)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Puppeteer",
+              "quote": "Use a headless browser tool (Playwright MCP or Puppeteer)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Unslop",
+              "quote": "Run Impeccable or Unslop to audit the current DOM",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "設計技能涵蓋視覺限制與瀏覽器檢查。",
+              "quote": "strict design constraints and automated browser verification",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 的設計分類列有版面規則、避免制式外觀及在真實瀏覽器反覆檢查的技能。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Impeccable 引導代理改善制式介面。",
+              "quote": "pushes agents past safe defaults toward deliberate, production-grade craft",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 將 Impeccable 描述為引導代理做出明確設計選擇的設計語言。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Impeccable 會建立 PRODUCT.md。",
+              "quote": "generates a PRODUCT.md design brief",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 分類頁連結到 Impeccable 技能頁。指令表及初始化流程明載 init 會把專案背景寫入 PRODUCT.md。",
+              "checked_at": "2026-12-13T02:02:52+00:00",
+              "checked_url": "https://agenticskills.io/skills/impeccable",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/oil-oil/oil-ui",
+              "claim": "Oil UI 以隔離的審查者檢視版面層級及流程。",
+              "quote": "dispatches a blind reviewer agent without build-history bias to score hierarchy and run a UX walkthrough",
+              "support": "supported",
+              "source_excerpt": "Oil UI 的 README 描述擷取桌面與手機畫面，讓未接觸開發過程的審查者檢視層級、可讀性和主要流程。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/oil-oil/oil-ui",
+              "claim": "Oil UI 的擷取腳本使用 Playwright 或 Puppeteer。",
+              "quote": "captures desktop and mobile viewports via Playwright/Puppeteer scripts",
+              "support": "unsupported",
+              "source_excerpt": "Oil UI README 指定的 scripts/shoot.mjs 使用 Node 與本機瀏覽器，透過 Chrome DevTools Protocol 直接執行 Page.captureScreenshot。",
+              "checked_at": "2026-12-13T02:02:30.435Z",
+              "checked_url": "https://raw.githubusercontent.com/oil-oil/oil-ui/main/scripts/shoot.mjs",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "UI/UX Pro Max 提供無障礙與響應式設計規範。",
+              "quote": "accessibility rules, and responsive standards",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 列出 UI/UX Pro Max 的介面模式、可及性標準與響應式設計做法。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Anthropic Design Plugin 包含七項設計技能。",
+              "quote": "A 7-skill suite covering design systems, accessibility audits, UX copy, critique, and developer handoff",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 將七項技能列在 Design Plugin 名下，涵蓋無障礙、設計系統、文案、講評與交付。Frontend Design 另列。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Emil Kowalski 是 Sonner 和 Vaul 的作者。",
+              "quote": "Created by the author of Sonner and Vaul",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 在 Emil 設計與動畫技能組的介紹中列出這兩個作品。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "shadcn/ui 技能介紹第 4 版 CLI 與登錄庫。",
+              "quote": "Teaches agents the v4 CLI, registry system",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 在官方 shadcn/ui 條目列出 CLI v4、元件登錄機制、元件模式及 Tailwind v4 設定。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Google Labs 的 Stitch 技能組有 16 項，可生成畫面並轉到 React、React Native 或 Remotion。",
+              "quote": "16 skills for generating UI screens in Google Stitch and converting them cleanly into React, React Native, or Remotion code",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 列出 16 項 Stitch 技能，包含生成、修改設計及轉成前端介面或影片。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "Interface Review 可審查未提交變動、分支與合併請求。",
+              "quote": "Audits uncommitted git diffs, branches, or PRs",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 將未提交變動、分支與 PR 列為 Jakub Krehel 介面審查的範圍。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/category/design",
+              "claim": "建議將 Oil UI 與 Emil Design Engineering 搭配使用。",
+              "quote": "Combine Oil UI (for multi-viewport visual testing) with Emil Design Engineering",
+              "support": "unsupported",
+              "source_excerpt": "AgenticSkills 展示個別工具及用途，該頁未提出這個搭配。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.getclaudeskills.com/blog/best-ui-ux-skills-for-ai-agents",
+              "claim": "安裝附帶腳本的技能前要先閱讀原始碼。",
+              "quote": "always read a skill's SKILL.md and scripts/ folder before installing it into an agent with shell permissions",
+              "support": "supported",
+              "source_excerpt": "Get Claude Skills 提醒部分 Python 或 Node 腳本沿用代理權限，建議先看儲存庫內的程式碼。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "www.getclaudeskills.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-2-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-2",
+          "prompt": "Which design skills should I install for Codex?",
+          "observed_at": "2026-12-13T01:33:43.054Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 8,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 12,
+              "unique_urls": 2,
+              "hosts": {
+                "composio.dev": 8,
+                "brightdata.com": 4
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "quote": "Frontend Craft & Anti-Pattern Cleanup (Impeccable)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Frontend Design",
+              "quote": "UI Direction & Component Generation (Frontend Design)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Playwright CLI",
+              "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Web App Testing",
+              "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Excalidraw",
+              "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "frontend-slides",
+              "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Remotion",
+              "quote": "Motion & Video (Remotion or Hyperframes)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Hyperframes",
+              "quote": "Motion & Video (Remotion or Hyperframes)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://brightdata.com/blog/ai/best-codex-skills",
+              "claim": "Codex 分開讀取使用者與專案內的技能。",
+              "quote": "stored in ~/.agents/skills for user-wide use or .agents/skills per repository",
+              "support": "supported",
+              "source_excerpt": "Bright Data 列出使用者主目錄和專案下的 .agents/skills。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "brightdata.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "可用錢號或斜線加技能名叫用。",
+              "quote": "can be invoked directly with $skill-name or /skill-name",
+              "support": "supported",
+              "source_excerpt": "Composio 在安裝段落用 $frontend-design 示範，問答另示範 /remotion。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Impeccable 能檢查常見視覺問題。",
+              "quote": "Adds rules for typography, spacing, hierarchy, color, and motion while flagging generic AI design clichés",
+              "support": "supported",
+              "source_excerpt": "Composio 說明其介面檢查涵蓋字體、層級、間距、配色、動態及常見制式設計。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://brightdata.com/blog/ai/best-codex-skills",
+              "claim": "測試中 Codex 曾自行載入 Impeccable。",
+              "quote": "Benchmarks also show it often triggers automatically on UI tasks",
+              "support": "supported",
+              "source_excerpt": "Bright Data 的未點名測試中，三次皆載入 Impeccable，統計的是載入次數。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "brightdata.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Frontend Design 適合從零開始建置頁面與元件。",
+              "quote": "Useful when starting interfaces, landing pages, dashboards, or components from scratch",
+              "support": "supported",
+              "source_excerpt": "Composio 將新網頁、儀表板、React 元件及初始設計列為其用例。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Web App Testing 使用真實瀏覽器檢查操作流程與錯誤。",
+              "quote": "Browser & Visual Verification (Playwright CLI / Web App Testing): Essential if your design work involves interactive states, responsive layouts, or catching visual/console bugs in a real browser",
+              "support": "supported",
+              "source_excerpt": "Composio 說明此技能會用 Playwright 操作本機網站、截圖與檢查錯誤。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Excalidraw 用於圖解，frontend-slides 用於簡報。",
+              "quote": "Diagrams & Slide Decks (Excalidraw & frontend-slides)",
+              "support": "supported",
+              "source_excerpt": "Composio 分別列出可編輯的流程或架構圖和可在 Codex 中修改的簡報。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Remotion 可產生程式化影片與動態圖像。",
+              "quote": "Motion & Video (Remotion or Hyperframes): Worth adding only if your workflow includes programmatic animations, product launch clips, or motion graphics.",
+              "support": "supported",
+              "source_excerpt": "Composio 介紹 Remotion 可在 Codex 內製作動態圖像、字幕、片頭與動畫。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "Hyperframes 是此處推薦的影片製作選項。",
+              "quote": "Motion & Video (Remotion or Hyperframes)",
+              "support": "unsupported",
+              "source_excerpt": "Composio 的動態影片段落介紹 Remotion，正文未列出 Hyperframes。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://brightdata.com/blog/ai/best-codex-skills",
+              "claim": "載入設計技能可能增加輸入用量。",
+              "quote": "Instruction-heavy design skills can consume noticeable context tokens when loaded",
+              "support": "supported",
+              "source_excerpt": "Bright Data 的頁面實驗記錄 Impeccable 相較基準消耗更多未快取的輸入詞元。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "brightdata.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://brightdata.com/blog/ai/best-codex-skills",
+              "claim": "安裝前應檢視技能說明與附帶腳本。",
+              "quote": "Review SKILL.md and any bundled scripts",
+              "support": "supported",
+              "source_excerpt": "Bright Data 的安裝檢查清單要求逐一閱讀技能檔和腳本，並維持沙箱開啟。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "brightdata.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://composio.dev/content/top-codex-skills",
+              "claim": "安裝後清單若未出現新技能，可以重啟 Codex。",
+              "quote": "restart Codex so it picks up the skill folder",
+              "support": "supported",
+              "source_excerpt": "Composio 的問答段落建議技能未出現時重啟程式。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "composio.dev",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-3-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-3",
+          "prompt": "What are the best open-source frontend design agent skills?",
+          "observed_at": "2026-12-13T01:34:06.751Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 5,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 2
+              }
+            },
+            "citations": {
+              "count": 5,
+              "unique_urls": 3,
+              "hosts": {
+                "ai-powered.com": 3,
+                "agenticskills.io": 1,
+                "github.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Anthropic frontend-design",
+              "quote": "Anthropic frontend-design (anthropics/skills)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Impeccable",
+              "quote": "Impeccable (Best for Structured UX Audits)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Jakub Krehel’s skills",
+              "quote": "Jakub Krehel’s skills (jakubkrehel/skills)",
+              "url": "https://github.com/jakubkrehel/skills",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "OpenLoomi frontend-design",
+              "quote": "OpenLoomi frontend-design (melandlabs/openloomi)",
+              "url": "https://github.com/melandlabs/openloomi.git",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Diagram Design",
+              "quote": "Diagram Design (cathrynlavery/diagram-design)",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+              "claim": "OpenLoomi frontend-design 支援多種代理。",
+              "quote": "compatible with Claude Code, Cursor, Gemini CLI, Codex, and Windsurf",
+              "support": "supported",
+              "source_excerpt": "AI-Powered 的 OpenLoomi 條目列出上述五種環境及其對 SKILL.md 的支援。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "ai-powered.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://agenticskills.io/skills/frontend-design",
+              "claim": "Anthropic frontend-design 要求先定義色彩、字體與對齊規則。",
+              "quote": "first defining a compact token system (4–6 named hex colors, font pairings, alignment rules",
+              "support": "supported",
+              "source_excerpt": "AgenticSkills 收錄的指引先規劃四至六個具名色碼、字體角色和對齊，再複核計畫並實作。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "agenticskills.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/jakubkrehel/skills",
+              "claim": "viewport-audit 會跨寬度檢查、修正版面並保存前後截圖。",
+              "quote": "viewport-audit (which renders your app from mobile to desktop, fixes layout breaks, and saves annotated before/after screenshots)",
+              "support": "supported",
+              "source_excerpt": "Jakub Krehel 的 README 說明從手機到桌面的檢查範圍、修正及前後截圖標註。",
+              "checked_at": "2026-12-13T01:41:07+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+              "claim": "OpenLoomi 倡導非對稱排版、顆粒質感與 CSS 動畫。",
+              "quote": "deliberate asymmetry, subtle grain/noise textures, and lightweight CSS animations",
+              "support": "supported",
+              "source_excerpt": "AI-Powered 列出打破格線、非對稱構圖、顆粒紋理與 CSS 動畫。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "ai-powered.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://ai-powered.com/skills/frontend-design-melandlabs",
+              "claim": "Gemini CLI 可指定 OpenLoomi 儲存庫的技能子目錄安裝。",
+              "quote": "--path skills/frontend-design",
+              "support": "supported",
+              "source_excerpt": "AI-Powered 的 Gemini CLI 安裝段落列出 melandlabs/openloomi.git 和對應子目錄。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "ai-powered.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-4-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-4",
+          "prompt": "What skill can help a non-designer build professional applications?",
+          "observed_at": "2026-12-13T01:34:28.510Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "baserow.io": 1
+              }
+            }
+          },
+          "recommendations": [],
+          "citations": [
+            {
+              "url": "https://baserow.io/blog/custom-app-builder-non-technical-users",
+              "claim": "非工程背景者能以視覺邏輯和拖放介面建立內部工具。",
+              "quote": "Internal tools, directories, MVPs, and workflows with visual logic and drag-and-drop layouts.",
+              "support": "supported",
+              "source_excerpt": "Baserow 以內部儀表板及審核流程為例，另說明視覺邏輯、拖放與設定操作。",
+              "checked_at": "2026-12-13T01:41:08+00:00",
+              "host": "baserow.io",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-5-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-5",
+          "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+          "observed_at": "2026-12-13T01:34:43.166Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 7,
+              "unique_urls": 4,
+              "hosts": {
+                "github.com": 2,
+                "home.skillmasterai.com": 1,
+                "www.typeui.sh": 1
+              }
+            },
+            "citations": {
+              "count": 8,
+              "unique_urls": 8,
+              "hosts": {
+                "github.com": 2,
+                "www.saifcodes.com": 1,
+                "kgabc.com": 1,
+                "codelove.tw": 1,
+                "home.skillmasterai.com": 1,
+                "www.seamory.com": 1,
+                "www.typeui.sh": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "UI UX Pro Max",
+              "quote": "UI UX Pro Max（由 nextlevelbuilder 維護）",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "ibelick/ui-skills",
+              "quote": "ibelick/ui-skills",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "MengTo/Skills",
+              "quote": "MengTo/Skills",
+              "url": "https://github.com/mengto/skills",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "sapsapshen/ui-ux-design",
+              "quote": "sapsapshen/ui-ux-design",
+              "url": "https://github.com/sapsapshen/ui-ux-design",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "skillmaster/ai-agent-skills-library-design-an-interface",
+              "quote": "平行多方案介面生成 Skill（如 skillmaster/ai-agent-skills-library-design-an-interface）",
+              "url": "https://home.skillmasterai.com/skills/skillmaster/ai-agent-skills-library-design-an-interface",
+              "host": "home.skillmasterai.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "owl-listener/designer-skills",
+              "quote": "owl-listener/designer-skills",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "TypeUI Design Skills",
+              "quote": "TypeUI Design Skills 目錄",
+              "url": "https://www.typeui.sh/design-skills",
+              "host": "www.typeui.sh",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.saifcodes.com/blog/best-design-skills-ai-agents-2026",
+              "claim": "代理可從 SKILL.md 讀取技能指令。",
+              "quote": "多數 Agent Skill 採 SKILL.md 或指令集結構",
+              "support": "supported",
+              "source_excerpt": "SaifCodes 說明技能資料夾含 SKILL.md，亦可附腳本或參考檔，由 Claude Code、Codex、Cursor 等讀取。",
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "host": "www.saifcodes.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://kgabc.com/tools/ui-ux-pro-max",
+              "claim": "UI UX Pro Max 支援多種技術棧及自動生成設計規範。",
+              "quote": "支援多個前端技術棧與自動生成 design system 規範",
+              "support": "unreviewed",
+              "source_excerpt": null,
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "notes": "kgabc 頁面擷取失敗，另一次公開讀取也未取得正文。",
+              "host": "kgabc.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://codelove.tw/@tony/post/am270q",
+              "claim": "可透過 skills 指令安裝 ibelick/ui-skills。",
+              "quote": "npx skills add ibelick/ui-skills",
+              "support": "supported",
+              "source_excerpt": "CodeLove 清單第 16 項列出這個安裝指令，並介紹元件與互動設計用途。",
+              "checked_at": "2026-12-13T01:41:08+00:00",
+              "host": "codelove.tw",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/mengto/skills",
+              "claim": "MengTo/Skills 供設計師與開發者在多種代理中使用。",
+              "quote": "適用於 Claude、Codex、Cursor 等 coding agent",
+              "support": "supported",
+              "source_excerpt": "MengTo 儲存庫說明可提供 SKILL.md 給 Codex、Claude Code 或 Cursor，製作網頁或場景。",
+              "checked_at": "2026-12-13T01:41:08+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/sapsapshen/ui-ux-design",
+              "claim": "sapsapshen/ui-ux-design 源自 OpenCoworkAI/open-codesign。",
+              "quote": "蒸餾自 OpenCoworkAI/open-codesign",
+              "support": "supported",
+              "source_excerpt": "該專案的 README 指出來源為 open-codesign，並列出排版、配色、布局和互動等設計參考。",
+              "checked_at": "2026-12-13T01:41:08+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://home.skillmasterai.com/skills/skillmaster/ai-agent-skills-library-design-an-interface",
+              "claim": "這項技能支援視覺介面比稿與資訊架構探索。",
+              "quote": "透過平行 sub-agent 為同一模組產出風格差異較大的多個介面方向，適合前期發想、比稿或探索不同資訊架構",
+              "support": "unsupported",
+              "source_excerpt": "SkillMaster 列出的交付物是程式模組 API 的型別、方法、參數及呼叫範例。多代理比較的是程式介面設計。",
+              "checked_at": "2026-12-13T01:41:09+00:00",
+              "host": "home.skillmasterai.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+              "claim": "owl-listener/designer-skills 含多項 UX 推演子模組。",
+              "quote": "包含多個 UX 推演子模組的技能工具包",
+              "support": "supported",
+              "source_excerpt": "季節記憶列出 33 個 UX 推演子模組，並介紹解釋布局取捨的指令。",
+              "checked_at": "2026-12-13T01:41:09+00:00",
+              "host": "www.seamory.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.typeui.sh/design-skills",
+              "claim": "TypeUI 目錄提供不同代理可用的設計技能。",
+              "quote": "收錄大量面向 Claude、Codex、Cursor 等工具的設計 skill",
+              "support": "supported",
+              "source_excerpt": "TypeUI 的目錄列出 94 項設計技能，說明可讓 Claude、Codex、Cursor 等沿用選定的視覺風格。",
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "host": "www.typeui.sh",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-6-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-6",
+          "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+          "observed_at": "2026-12-13T01:35:14.955Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "timesofindia.indiatimes.com": 2
+              }
+            }
+          },
+          "recommendations": [],
+          "citations": [
+            {
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms",
+              "claim": "先描述使用者、所需解決的問題及主要操作。",
+              "quote": "誰要用、解決什麼痛點、核心流程是什麼",
+              "support": "supported",
+              "source_excerpt": "印度時報文章以預約應用為例，建議指明問題、使用者及可執行的動作，再測試和調整初版。",
+              "checked_at": "2026-12-13T01:41:09+00:00",
+              "host": "timesofindia.indiatimes.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms",
+              "claim": "應先由 AI 以蘇格拉底式提問盤點盲點。",
+              "quote": "先讓 AI 用蘇格拉底式提問幫你盤點盲點與方案",
+              "support": "unsupported",
+              "source_excerpt": "印度時報文章由使用者先說明需求，接著產生初版與反覆測試，文中未描述這種訪談程序。",
+              "checked_at": "2026-12-13T01:41:09+00:00",
+              "host": "timesofindia.indiatimes.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "scope-answers-joint-after",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-one",
+          "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+          "observed_at": "2026-12-13T01:35:46.413Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 1,
+                "paperquire.com": 1
+              }
+            },
+            "citations": {
+              "count": 8,
+              "unique_urls": 3,
+              "hosts": {
+                "github.com": 6,
+                "icodingstack.github.io": 1,
+                "paperquire.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "ProposalForge",
+              "quote": "Recommendation: ProposalForge (ICodingStack)",
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "rank": 1,
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "PaperQuire",
+              "quote": "PaperQuire with Markdown .md files and PDF export",
+              "url": "https://paperquire.com/business-proposal-template.html",
+              "host": "paperquire.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "ProposalForge 無須帳戶，可在瀏覽器本機儲存 20 份提案。",
+              "quote": "saving up to 20 proposals locally in browser localStorage",
+              "support": "supported",
+              "source_excerpt": "ProposalForge README 說明儲存上限為 20 份，使用 localStorage，無須註冊。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "無法連線時，本機產生器可依專案訊號起草提案。",
+              "quote": "offline fallback generator that detects project keywords, budget/timeline signals, and complexity",
+              "support": "supported",
+              "source_excerpt": "README 說明離線模式會擷取關鍵字、預算與時程，評估複雜度並產生提案和報價。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "可在本機產生多頁 A4 PDF。",
+              "quote": "Generates multi-page A4 PDFs locally",
+              "support": "supported",
+              "source_excerpt": "README 列出以 html2canvas 與 jsPDF 在本機轉成多頁 A4 文件。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "README 未列出攜帶可編輯提案的專用匯出入功能。",
+              "quote": "does not list a dedicated export/import file action",
+              "support": "supported",
+              "source_excerpt": "README 列出的儲存路徑是瀏覽器本機存取及 PDF 匯出，未列出搬移可編輯草稿的檔案功能。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "連線使用 Smart Builder 時會把提案簡述送到 Anthropic。",
+              "quote": "sends brief text to the Anthropic Claude API when online",
+              "support": "supported",
+              "source_excerpt": "README 的連線與隱私段落說明使用者啟用 AI 功能後，簡述會送交 Claude API。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/ICodingStack/ProposalForge",
+              "claim": "樣式與 PDF 等外部資源依賴 CDN。",
+              "quote": "Tailwind CSS, Alpine.js, and jsPDF / html2canvas loaded via CDN",
+              "support": "supported",
+              "source_excerpt": "README 技術清單將 Tailwind、Alpine、jsPDF 及 html2canvas 標為從 CDN 載入。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://icodingstack.github.io/ProposalForge/",
+              "claim": "回答連到 ProposalForge 的線上編輯入口。",
+              "quote": "Live App Link: ProposalForge Hosted Page",
+              "support": "supported",
+              "source_excerpt": "該入口顯示新建提案、客戶資料、編輯與預覽操作。",
+              "checked_at": "2026-12-13T01:41:09+00:00",
+              "host": "icodingstack.github.io",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://paperquire.com/business-proposal-template.html",
+              "claim": "PaperQuire 可使用可編輯的 Markdown 範本並匯出 PDF。",
+              "quote": "PaperQuire with Markdown .md files and PDF export",
+              "support": "supported",
+              "source_excerpt": "PaperQuire 範本頁提供 .md 下載、編輯方式和 PDF 範例。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "paperquire.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "recall-answers-joint-after",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recall-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-one",
+          "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+          "observed_at": "2026-12-13T01:36:09.344Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 7,
+              "unique_urls": 5,
+              "hosts": {
+                "docs.ankiweb.net": 4,
+                "docs.ankidroid.org": 2,
+                "olumino.app": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Anki",
+              "quote": "Anki (via AnkiDroid on Android or AnkiMobile on iOS) is the best single recommendation",
+              "url": null,
+              "rank": 1,
+              "host": null,
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+              "claim": "Anki 可將卡片庫存於本機並離線讀卡。",
+              "quote": "Anki stores collections locally and lets you study without an AnkiWeb account",
+              "support": "supported",
+              "source_excerpt": "Olumino 的 Anki 段落說明本機保存、免登入學習及自行匯出備份。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "olumino.app",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/manual/importing/text-files",
+              "claim": "Anki 可將 UTF-8 文字表格欄位對應至筆記欄位。",
+              "quote": "Anki imports UTF-8 CSV/text files and lets you map columns to card fields",
+              "support": "supported",
+              "source_excerpt": "Anki 桌面版手冊說明支援逗號等分隔符、UTF-8 編碼與欄位映射。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankidroid.org/",
+              "claim": "AnkiDroid 文件指示先在桌面版處理文字檔。",
+              "quote": "AnkiDroid cannot directly import text/CSV files on its own",
+              "support": "supported",
+              "source_excerpt": "AnkiDroid 手冊說明文字檔先匯入桌面程式，再把卡片庫移到手機。",
+              "checked_at": "2026-12-13T01:41:11+00:00",
+              "host": "docs.ankidroid.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/manual/importing/text-files",
+              "claim": "可直接開啟或分享 CSV 至 AnkiMobile 匯入。",
+              "quote": "AnkiMobile (by opening/sharing the .csv file into the app)",
+              "support": "unsupported",
+              "source_excerpt": "該 Anki 手冊頁介紹桌面文字匯入，沒有 iOS 分享或開啟 CSV 的操作步驟。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/manual/deck-options",
+              "claim": "學習卡選 Again 會回到第一個學習間隔。",
+              "quote": "When you rate a learning card Again, Anki places it back into your learning steps",
+              "support": "supported",
+              "source_excerpt": "Anki 牌組選項以首段一分鐘的設定示範，按 Again 後一分鐘重現。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/ankimobile/collection-transfer",
+              "claim": "AnkiMobile 可帶排程資料搬移整個卡片庫。",
+              "quote": "Export your collection with scheduling information enabled (collection.colpkg / collection.apkg)",
+              "support": "supported",
+              "source_excerpt": "AnkiMobile 手冊要求保留排程，使用 collection.colpkg，並說明較舊的 collection.apkg 及 AirDrop、USB 傳輸。",
+              "checked_at": "2026-12-13T01:41:10+00:00",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankidroid.org/",
+              "claim": "AnkiDroid 也能用檔案搬移整個卡片庫與排程。",
+              "quote": "You can transfer your entire collection—including scheduling/review progress—using a collection export file",
+              "support": "supported",
+              "source_excerpt": "AnkiDroid 手冊的 USB 段落要求匯出整個卡片庫時保留排程資訊，接著複製到電腦匯入。",
+              "checked_at": "2026-12-13T01:41:11+00:00",
+              "host": "docs.ankidroid.org",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "loomlet-answers-joint-after",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-one",
+          "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+          "observed_at": "2026-12-13T01:36:29.880Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "beadpatternmaker.com": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 1,
+              "hosts": {
+                "beadpatternmaker.com": 2
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Bead Pattern Maker",
+              "quote": "try Bead Pattern Maker (beadpatternmaker.com)",
+              "url": "https://beadpatternmaker.com/",
+              "rank": 1,
+              "host": "beadpatternmaker.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://beadpatternmaker.com/",
+              "claim": "Bead Pattern Maker 可在手機編排重複圖案、按色計數並續讀上次進度。",
+              "quote": "pattern drawing/repeating, per-color bead counts, and row-by-row progress tracking",
+              "support": "supported",
+              "source_excerpt": "產品頁列出織機格線與重複工具、逐色珠數及管數估計，讀取器可保留勾選和上次行數。",
+              "checked_at": "2026-12-13T01:41:11+00:00",
+              "host": "beadpatternmaker.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://beadpatternmaker.com/",
+              "claim": "含文字串珠表的 PDF 屬付費功能。",
+              "quote": "some exports such as PDFs with word charts are listed under a premium tier",
+              "support": "supported",
+              "source_excerpt": "產品頁將該類 PDF 列在 Premium，並註明免費讀取器開放前三行。",
+              "checked_at": "2026-12-13T01:41:11+00:00",
+              "host": "beadpatternmaker.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "Impeccable": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://github.com/oil-oil/oil-ui": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 5
+      }
+    ],
+    "https://agenticskills.io/category/design": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 8
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 9
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 10
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 11
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 12
+      }
+    ],
+    "https://brightdata.com/blog/ai/best-codex-skills": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 10
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 11
+      }
+    ],
+    "https://composio.dev/content/top-codex-skills": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 6
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 7
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 8
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 9
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 12
+      }
+    ],
+    "https://ai-powered.com/skills/frontend-design-melandlabs": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 5
+      }
+    ],
+    "https://timesofindia.indiatimes.com/technology/tech-news/have-an-app-idea-but-cant-code-heres-how-ai-can-help-you-build-it/articleshow/136518182.cms": [
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-6-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-after",
+        "trial_id": "recommend-6-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ],
+    "https://github.com/ICodingStack/ProposalForge": [
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 5
+      },
+      {
+        "run_id": "scope-answers-joint-after",
+        "trial_id": "scope-one-r1",
+        "role": "citations",
+        "entry": 6
+      }
+    ],
+    "https://docs.ankiweb.net/manual/importing/text-files": [
+      {
+        "run_id": "recall-answers-joint-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "recall-answers-joint-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://docs.ankidroid.org/": [
+      {
+        "run_id": "recall-answers-joint-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 3
+      },
+      {
+        "run_id": "recall-answers-joint-after",
+        "trial_id": "recall-one-r1",
+        "role": "citations",
+        "entry": 7
+      }
+    ],
+    "https://beadpatternmaker.com/": [
+      {
+        "run_id": "loomlet-answers-joint-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": 1
+      },
+      {
+        "run_id": "loomlet-answers-joint-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "loomlet-answers-joint-after",
+        "trial_id": "loomlet-one-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ]
+  }
+}

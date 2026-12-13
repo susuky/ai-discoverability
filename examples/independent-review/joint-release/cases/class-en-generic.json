@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "en-generic",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "How do I stretch a canvas before painting?",
+      "language": "en"
+    }
+  ]
+}

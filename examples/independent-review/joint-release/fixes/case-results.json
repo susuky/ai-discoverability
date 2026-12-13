@@ -1,0 +1,195 @@
+{
+  "observedAt": "2026-12-13T03:44:55.740369+00:00",
+  "commands": [
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-release/cases/followup.json",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--run-id",
+        "followup",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/run.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 2 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/run.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "import",
+        "--run",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/run.json",
+        "--capture",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-release/cases/followup-capture.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Imported 2 capture(s): /home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/run.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "sources",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/run.json",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/sources.json",
+        "--markdown",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/sources.md"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/tw-generic-verb-reviewed-suite.json",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--run-id",
+        "tw-generic-verb",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/tw-generic-verb.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/tw-generic-verb.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/en-generic-prep-reviewed-suite.json",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--run-id",
+        "en-generic-prep",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/en-generic-prep.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "Prepared 1 unobserved trials: /home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/en-generic-prep.json\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-release/cases/class-tw-branded-noun.json",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--run-id",
+        "tw-branded-noun",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/tw-branded-noun.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: tw-branded-noun\n"
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "prepare",
+        "--suite",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-release/cases/class-en-branded-verb.json",
+        "--provider",
+        "synthetic",
+        "--surface",
+        "fixture",
+        "--run-id",
+        "en-branded-verb",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/en-branded-verb.json"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "stdout": "",
+      "stderr": "error: target leaked into non-brand prompt: en-branded-verb\n"
+    },
+    {
+      "argv": [
+        "/home/nvidia/ping/webcodex/.venv/bin/python3",
+        "/home/nvidia/ping/ai-discoverability/skills/ai-discoverability/scripts/evaluate.py",
+        "report",
+        "/home/nvidia/ping/ai-discoverability/examples/independent-review/joint-release/cases/run.json",
+        "--output",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/report.json",
+        "--markdown",
+        "/home/nvidia/ping/ai-discoverability/.work/joint-release-fixes/cli-9vcauur_/report.md"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "stdout": "# Discovery observations\n\nEach run keeps its provider, surface and fixed prompt mix. Rates use valid observations; blocked and unobserved trials remain visible.\nCaptured counts include incomplete answers; usable counts require complete captures and assessments.\nRecommended-answer incidence includes unordered toolkits. Top-3/top-5 uses recorded recommendation order. Context classes come from session settings; collection labels stay separate.\nCitation precision counts supported target citation/claim judgments among reviewed judgments. Review coverage counts reviewed judgments among all target citations.\n\n## mock · Canvas\n\nsynthetic · mock · fixture · off · TW · desktop\n\nAn explicit rank establishes every cutoff it meets. A miss requires ranking through the cutoff or a fully ordered answer.\n\nUnresolved recommendations (name only or URL absent from answer links) in only-check-r1, no-url-r1. These remain in the assessed sample and contribute no confirmed hit.\n\nUnresolved citations (trial and entry numbers) in only-check-r1 [1], wrong-path-r1 [1]. Missing answer links exclude these entries from official hits, precision and coverage.\n\nBranded answers with an official destination 1/1 (100.0%).\n\n| Search query | Group | Inspected | First target rank |\n| --- | --- | ---: | --- |\n| 無網路繪圖軟體 | category | 3 | Absent from captured results |\n| drawing with pen tools | category | 1 | 1 |\n| watercolour sheets | category | 2 | Absent from captured results |\n\n### Non-brand answers by collection, context, language and stratum\n\n| Collection / context | Language | Stratum | Planned | Captured | Usable | Recommended answers | Top 3 | Top 5 |\n| --- | --- | --- | ---: | ---: | ---: | --- | --- | --- |\n| context_unknown / context_unknown | en | category | 2 | 0 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |\n| mock / cold_session | en | category | 1 | 1 | 0 | — (0 valid) | — (0 valid) | — (0 valid) |\n| mock / cold_session | en | task | 6 | 6 | 6 | 3/6 (50.0%) | 1/5 (20.0%) | 1/4 (25.0%) |\n| mock / cold_session | zh-TW | task | 2 | 2 | 2 | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |\n| mock / context_unknown | en | task | 1 | 1 | 1 | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) |\n| mock / private_context | en | task | 1 | 1 | 1 | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) |\n\nCitation outcomes for usable complete answers:\n\n| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |\n| --- | --- | --- | --- | --- | --- |\n| context_unknown / context_unknown / en / category | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |\n| mock / cold_session / en / category | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |\n| mock / cold_session / en / task | 1/6 (16.7%) | 1/6 (16.7%) | 1/2 (50.0%) | 2/3 (66.7%) | 1 / 1 / 1 |\n| mock / cold_session / zh-TW / task | 1/2 (50.0%) | 0/1 (0.0%) | 0/1 (0.0%) | 1/2 (50.0%) | 0 / 1 / 1 |\n| mock / context_unknown / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |\n| mock / private_context / en / task | 0/1 (0.0%) | 0/1 (0.0%) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |\n\n### Search, branded and strict cold-session observations\n\nStrict cold-session recommendations: presence 5/8 (62.5%); top 3 3/7 (42.9%); top 5 3/6 (50.0%).\n\n| Kind / stratum / language | Planned | Observed | Blocked | Unobserved | Recommended answers | Valid top 3 | Valid top 5 |\n| --- | ---: | ---: | ---: | ---: | --- | --- | --- |\n| ai/branded/zh-TW | 1 | 1 | 0 | 0 | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) |\n| ai/category/en | 3 | 1 | 1 | 1 | — (0 valid) | — (0 valid) | — (0 valid) |\n| ai/task/en | 8 | 8 | 0 | 0 | 3/6 (50.0%) | 1/5 (20.0%) | 1/4 (25.0%) |\n| ai/task/zh-TW | 2 | 2 | 0 | 0 | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |\n| search/category/en | 2 | 2 | 0 | 0 | — (0 valid) | 1/1 (100.0%) | 1/1 (100.0%) |\n| search/category/zh-TW | 1 | 1 | 0 | 0 | — (0 valid) | 0/1 (0.0%) | — (0 valid) |\n\nCitation outcomes for the branded and strict cold-session groups:\n\n| Group | Target-citing answers | Answers with supported citation | Citation precision | Review coverage | Supported / unsupported / unreviewed |\n| --- | --- | --- | --- | --- | --- |\n| ai / branded / zh-TW | 1/1 (100.0%) | — (0 valid) | — (0 valid) | 0/1 (0.0%) | 0 / 0 / 1 |\n| ai / category / en | — (0 valid) | — (0 valid) | — (0 valid) | — (0 valid) | 0 / 0 / 0 |\n| ai / task / en | 1/6 (16.7%) | 1/6 (16.7%) | 1/2 (50.0%) | 2/3 (66.7%) | 1 / 1 / 1 |\n| ai / task / zh-TW | 1/2 (50.0%) | 0/1 (0.0%) | 0/1 (0.0%) | 1/2 (50.0%) | 0 / 1 / 1 |\n\nEligibility: ai/branded/zh-TW {\"eligible\": 1}; ai/category/en {\"blocked\": 1, \"incomplete_capture\": 1, \"unobserved\": 1}; ai/task/en {\"context_not_cold\": 2, \"eligible\": 6}; ai/task/zh-TW {\"eligible\": 2}; search/category/en {\"eligible\": 2}; search/category/zh-TW {\"eligible\": 1}.\n\n",
+      "stderr": ""
+    }
+  ],
+  "historical_unresolved": [
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 2,
+      "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md"
+    },
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 3,
+      "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/main/command.md"
+    },
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 4,
+      "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md"
+    },
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 6,
+      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
+    },
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 9,
+      "url": "https://github.com/figma/mcp-server-guide"
+    },
+    {
+      "trial_id": "recommend-1-r1",
+      "role": "citations",
+      "entry": 10,
+      "url": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md"
+    }
+  ]
+}

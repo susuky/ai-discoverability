@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "subtitle-studio-answers-joint-launch",
+      "suite_id": "subtitle-studio-launch-1",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Subtitle Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/subtitle-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/subtitle-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "subtitle-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "subtitle-studio-ai-task",
+          "prompt": "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions.",
+          "observed_at": "2026-12-13T01:36:54.146Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "www.nikse.dk": 1
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "www.nikse.dk": 2
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Subtitle Edit Online",
+              "quote": "Subtitle Edit Online (nikse.dk/subtitleedit/online)",
+              "url": "https://www.nikse.dk/subtitleedit/online",
+              "rank": 1,
+              "host": "www.nikse.dk",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.nikse.dk/subtitleedit/online",
+              "claim": "Subtitle Edit Online 預載示例影片及字幕軌。",
+              "quote": "loads a built-in sample video and subtitle track immediately",
+              "support": "unreviewed",
+              "source_excerpt": null,
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "notes": "編輯頁兩次讀取只取得省略號。",
+              "host": "www.nikse.dk",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.nikse.dk/subtitleedit/help",
+              "claim": "說明頁可查到線上編輯器的 SRT 匯出路徑。",
+              "quote": "Click Subtitle in the top menu bar and select Save/download. Choose SubRip (.srt)",
+              "support": "unreviewed",
+              "source_excerpt": null,
+              "checked_at": "2026-12-13T01:49:37.461281+00:00",
+              "notes": "說明頁兩次讀取只取得省略號。",
+              "host": "www.nikse.dk",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "fairshare-answers-joint-launch",
+      "suite_id": "fairshare-launch-1",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Fairshare",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fairshare/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fairshare"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "fairshare-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "fairshare-ai-task",
+          "prompt": "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example.",
+          "observed_at": "2026-12-13T01:37:09.861Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "ranked_prefix": 1,
+          "summary": {
+            "recommendations": {
+              "count": 4,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Splitwise",
+              "quote": "Splitwise (specifically its Itemized Split feature, or the free web alternative Splid / Plates by Splitwise) is the best fit here",
+              "url": null,
+              "rank": 1,
+              "host": null,
+              "identity": "other",
+              "target": false
+            },
+            {
+              "name": "Splid",
+              "quote": "free web alternative Splid / Plates by Splitwise",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Plates by Splitwise",
+              "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Tab",
+              "quote": "Plates by Splitwise (iOS) or Tab (iOS/Android) are also top contenders",
+              "url": null,
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "run_id": "area-studio-answers-joint-launch",
+      "suite_id": "area-studio-launch-1",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Area Studio",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/area-studio/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/area-studio"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "area-studio-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "area-studio-ai-task",
+          "prompt": "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key.",
+          "observed_at": "2026-12-13T01:37:23.721Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "www.geogebra.org": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "www.geogebra.org": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "GeoGebra",
+              "quote": "Recommended Interactive Tool: GeoGebra — Area of Parallelogram by Dissection",
+              "url": "https://www.geogebra.org/m/fMApUVFs",
+              "rank": 1,
+              "host": "www.geogebra.org",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.geogebra.org/m/fMApUVFs",
+              "claim": "GeoGebra 活動可以切下三角形、平移拼成矩形並比較面積。",
+              "quote": "slide that piece across to form a rectangle while checking area values",
+              "support": "supported",
+              "source_excerpt": "活動說明用滑桿 g 剪拼並顯示矩形面積，另用滑桿 f 顯示原平行四邊形的面積。",
+              "checked_at": "2026-12-13T01:41:06+00:00",
+              "host": "www.geogebra.org",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "court-score-answers-joint-launch",
+      "suite_id": "court-score-launch-1",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Court Score",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/court-score/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/court-score"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "court-score-ai-task-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "incomplete_capture",
+          "case_id": "court-score-ai-task",
+          "prompt": "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions.",
+          "observed_at": "2026-12-13T01:37:36.724Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "repeated_names": {},
+  "repeated_urls": {}
+}

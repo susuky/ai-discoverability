@@ -122,6 +122,74 @@ Allow: /after/guide.html
         self.assertEqual([s["kind"] for s in result["sitemaps"]], ["sitemapindex", "urlset"])
         self.assertIn(site.origin + "/after/guide.html", result["coverage"]["unvisited_urls"])
 
+    def test_missing_scoped_sitemap_and_explicit_project_sitemap(self):
+        with FixtureServer() as site:
+            home = site.origin + "/after/"
+            site.extra["/after/sitemap.xml"] = (404, {}, "Not found")
+            missing = audit.audit(home, max_pages=1)
+            self.assertEqual(site.requests, ["/after/", "/robots.txt", "/after/sitemap.xml"])
+            self.assertIsNone(missing["pages"][0]["sitemap_listed"])
+            self.assertIn(f"| {home} | 200 | unknown |", audit.markdown(missing))
+            self.assertIn(f"| {home}sitemap.xml | 404 |", audit.markdown(missing))
+
+            site.extra["/project.xml"] = (200, {"Content-Type": "application/xml"},
+                '<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'
+                f"<url><loc>{home}guide.html</loc><image:image><image:loc>{home}</image:loc>"
+                "</image:image></url></urlset>")
+            result = audit.audit(home, sitemap=site.origin + "/project.xml")
+            entry, guide = result["pages"]
+            self.assertIs(entry["sitemap_listed"], False)
+            self.assertIs(guide["sitemap_listed"], True)
+            report = audit.markdown(result)
+            self.assertIn(f"| {site.origin}/project.xml | 200 |", report)
+            self.assertIn(f"| {home} | 200 | no |", report)
+            self.assertIn(f"| {home}guide.html | 200 | yes |", report)
+
+    def test_incomplete_sitemap_is_unknown(self):
+        with FixtureServer() as site:
+            for body in ("<urlset>", "<html/>", "<urlset><url/></urlset>",
+                         "<urlset><url><loc>relative</loc></url></urlset>",
+                         "<urlset/>" + " " * audit.MAX_BYTES):
+                with self.subTest(body=body[:60]):
+                    site.extra["/after/sitemap.xml"] = (200, {"Content-Type": "application/xml"}, body)
+                    result = audit.audit(site.origin + "/after/", max_pages=1)
+                    self.assertIsNone(result["pages"][0]["sitemap_listed"])
+                    self.assertIn("| 200 | unknown |", audit.markdown(result))
+            self.assertTrue(result["sitemaps"][0]["truncated"])
+
+    def test_partial_sitemap_index_keeps_confirmed_listings(self):
+        with FixtureServer() as external, FixtureServer() as site:
+            home = site.origin + "/after/"
+            xml = {"Content-Type": "application/xml"}
+            site.extra["/one.xml"] = (200, xml, f"<urlset><url><loc>{home}</loc></url></urlset>")
+            site.extra["/two.xml"] = site.extra["/one.xml"]
+            for children in ([site.origin + "/missing.xml"], [external.origin + "/map.xml"],
+                             [site.origin + "/two.xml", home + "sitemap.xml"]):
+                with self.subTest(children=children):
+                    urls = [site.origin + "/one.xml", *children]
+                    site.extra["/index.xml"] = (200, xml, "<sitemapindex>" +
+                        "".join(f"<sitemap><loc>{url}</loc></sitemap>" for url in urls) + "</sitemapindex>")
+                    result = audit.audit(home, sitemap=site.origin + "/index.xml")
+                    entry, guide = result["pages"]
+                    self.assertIs(entry["sitemap_listed"], True)
+                    self.assertIsNone(guide["sitemap_listed"])
+            self.assertEqual(external.requests, [])
+            self.assertEqual(len(result["sitemaps"]), 3)
+            self.assertEqual(result["coverage"]["pending_sitemaps"], [home + "sitemap.xml"])
+            self.assertNotIn("/after/sitemap.xml", site.requests)
+            self.assertIn("coverage.pending_sitemaps", audit.markdown(result))
+
+    def test_cross_origin_declaration_leaves_coverage_incomplete(self):
+        with FixtureServer() as external, FixtureServer() as site:
+            remote = external.origin + "/map.xml"
+            site.extra["/robots.txt"] = (200, {"Content-Type": "text/plain"},
+                f"Sitemap: {site.origin}/after/sitemap.xml\nSitemap: {remote}")
+            site.extra["/after/new"] = (200, {"Content-Type": "text/html"}, "<title>New</title>")
+            result = audit.audit(site.origin + "/after/new", max_pages=1)
+            self.assertEqual(external.requests, [])
+            self.assertEqual(result["coverage"]["pending_sitemaps"], [remote])
+            self.assertIsNone(result["pages"][0]["sitemap_listed"])
+
     def test_empty_canonical_and_unusual_jsonld_shape_do_not_hide_the_page(self):
         with FixtureServer() as site:
             site.extra["/unusual"] = (200, {"Content-Type": "text/html"},

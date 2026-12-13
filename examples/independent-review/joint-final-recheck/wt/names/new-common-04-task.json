@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/",
+      "https://github.com/palette-lab/canvas"
+    ]
+  },
+  "cases": [
+    {
+      "id": "new-common-04",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "How can I keep my canvas from sagging on its wooden stretcher?",
+      "language": "en"
+    }
+  ]
+}

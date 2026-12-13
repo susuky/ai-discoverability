@@ -1,0 +1,6 @@
+[
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/provenance/inputs.json --provider fixture --surface offline --run-id prov --output wt/provenance/run.json",
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py import --run wt/provenance/run.json --capture wt/provenance/captures.json",
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py report wt/provenance/run.json --output wt/provenance/report.json --markdown wt/provenance/report.md",
+  "python3 ../../skills/ai-discoverability/scripts/evaluate.py sources wt/provenance/run.json --output wt/provenance/sources.json --markdown wt/provenance/sources.md"
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "trial_id": "loose-r1",
+    "prompt": "What tools can I use to digitize my hand drawings?",
+    "raw_response": "Use PaperClass for paper sketches. [1]",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "context": {
+      "fresh_session": true,
+      "private_context": false,
+      "target_in_context": false,
+      "memory": "off",
+      "custom_instructions": "off",
+      "group": "mock"
+    },
+    "recommendations": [
+      {
+        "name": "PaperClass",
+        "url": "https://class.example/canvas/",
+        "quote": "PaperClass"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://magazine.example/pen-review",
+        "claim": "paper sketches",
+        "quote": "paper sketches",
+        "support": "unreviewed"
+      }
+    ],
+    "assessment_complete": true,
+    "recommendations_ordered": false,
+    "inline_links": [],
+    "source_groups": [
+      {
+        "marker": 1,
+        "urls": [
+          "https://magazine.example/pen-review"
+        ]
+      }
+    ]
+  },
+  {
+    "trial_id": "miss2-r1",
+    "prompt": "watercolour sheets",
+    "raw_response": "[{\"rank\": 1, \"url\": \"https://class.example/canvas/\", \"title\": \"Page 1\"}, {\"rank\": 2, \"url\": \"https://other.example\", \"title\": \"Page 2\"}]",
+    "observed_at": "2026-12-13T03:19:56.802730+00:00",
+    "capture_complete": true,
+    "response_url": null,
+    "status": "observed",
+    "notes": "Synthetic scoring fixture only. No search or inference.",
+    "results": [
+      {
+        "rank": 1,
+        "url": "https://class.example/canvas/",
+        "title": "Page 1"
+      },
+      {
+        "rank": 2,
+        "url": "https://other.example",
+        "title": "Page 2"
+      }
+    ],
+    "results_exhausted": false
+  }
+]

@@ -1,0 +1,10 @@
+        def button(pg, name):
+            return pg.get_by_role('button',name=name,exact=True)
+        for _ in range(8):
+            p.keyboard.press('Tab')
+            current=p.locator(':focus').inner_text()
+            print('focus',current)
+            if current=='Import CSV': break
+        assert current=='Import CSV'
+        p.keyboard.press('Enter')
+        snap(p,'desk-02')

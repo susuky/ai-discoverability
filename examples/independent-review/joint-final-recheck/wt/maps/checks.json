@@ -1,0 +1,328 @@
+[
+  {
+    "id": "missing",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/missing.json --markdown wt/maps/missing.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {},
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "bad-xml",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-xml.json --markdown wt/maps/bad-xml.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></ur"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "wrong-root",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/wrong-root.json --markdown wt/maps/wrong-root.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<html><body>file missing</body></html>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "truncated",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/truncated.json --markdown wt/maps/truncated.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "2 MiB of XML padding, see map_probe.py"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "present",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/present.json --markdown wt/maps/present.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+    },
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "id": "complete",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/complete.json --markdown wt/maps/complete.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+    },
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "id": "bad-child",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-child.json --markdown wt/maps/bad-child.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+      "/b.xml": "<urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "miss-child",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/miss-child.json --markdown wt/maps/miss-child.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "foreign-child",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/foreign-child.json --markdown wt/maps/foreign-child.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://localhost:46451/foreign.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "foreign-declared",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/foreign-declared.json --markdown wt/maps/foreign-declared.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\nSitemap: http://localhost:46451/foreign.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "cap",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/cap.json --markdown wt/maps/cap.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/c.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+      "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+      "/c.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "cap-hit",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/cap-hit.json --markdown wt/maps/cap-hit.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/c.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+      "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>",
+      "/c.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+    },
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "id": "child-hit-plus-failure",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/child-hit-plus-failure.json --markdown wt/maps/child-hit-plus-failure.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+      "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+    },
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "id": "read-all",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/read-all.json --markdown wt/maps/read-all.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/a.xml",
+      "/b.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+      "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+      "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+    },
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "id": "missing-loc",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/missing-loc.json --markdown wt/maps/missing-loc.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset><url><lastmod>2026-01-01</lastmod></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "bad-loc",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-loc.json --markdown wt/maps/bad-loc.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>not a URL</loc></url></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "bad-index",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-index.json --markdown wt/maps/bad-index.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<sitemapindex><sitemap><lastmod>2026-01-01</lastmod></sitemap></sitemapindex>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "wrong-entry",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/wrong-entry.json --markdown wt/maps/wrong-entry.md",
+    "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/sitemap.xml"
+    ],
+    "xml": {
+      "/sitemap.xml": "<urlset><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap></urlset>"
+    },
+    "expected": null,
+    "actual": null,
+    "passed": true
+  },
+  {
+    "id": "unannounced",
+    "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/unannounced.json --markdown wt/maps/unannounced.md",
+    "robots": "User-agent: *\nAllow: /\n",
+    "requests": [
+      "/app/",
+      "/robots.txt",
+      "/app/sitemap.xml"
+    ],
+    "xml": {},
+    "expected": null,
+    "actual": null,
+    "passed": true
+  }
+]

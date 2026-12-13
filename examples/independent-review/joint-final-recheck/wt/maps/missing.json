@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-13T03:40:07.500164+00:00",
+  "request": {
+    "url": "http://127.0.0.1:46451/app/",
+    "scope": "/app/",
+    "max_pages": 1,
+    "timeout_seconds": 3.0
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:46451/robots.txt",
+    "final_url": "http://127.0.0.1:46451/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [
+      "http://127.0.0.1:46451/sitemap.xml"
+    ],
+    "body_excerpt": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:46451/sitemap.xml",
+      "final_url": "http://127.0.0.1:46451/sitemap.xml",
+      "status": 404,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:46451/app/",
+      "final_url": "http://127.0.0.1:46451/app/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.12"
+        ],
+        "date": [
+          "Sun, 13 Dec 2026 03:40:07 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "72"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": null,
+      "title": "Paint",
+      "description": [],
+      "canonical": [],
+      "lang": "",
+      "h1_text": "Demo",
+      "server_html_text_characters": 4,
+      "server_html_text_excerpt": "Demo",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [],
+      "links": [],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "http://127.0.0.1:46451/app/",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "fix",
+      "code": "canonical_missing_or_ambiguous",
+      "url": "http://127.0.0.1:46451/app/",
+      "detail": "Choose one absolute preferred URL; resolve duplicate variants."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:46451/app/",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 1,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

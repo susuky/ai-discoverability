@@ -1,0 +1,36 @@
+{
+  "trial_id": "tw-branded-noun-r1",
+  "prompt": "Canvas 的月費是多少？",
+  "raw_response": "Canvas 每月新台幣 100 元。https://paint.example/apps/canvas/",
+  "observed_at": "2026-12-13T03:19:56.802730+00:00",
+  "capture_complete": true,
+  "response_url": null,
+  "status": "observed",
+  "notes": "Synthetic scoring fixture only. No search or inference.",
+  "context": {
+    "fresh_session": true,
+    "private_context": false,
+    "target_in_context": false,
+    "memory": "off",
+    "custom_instructions": "off",
+    "group": "mock"
+  },
+  "recommendations": [],
+  "citations": [],
+  "assessment_complete": true,
+  "recommendations_ordered": false,
+  "inline_links": [
+    {
+      "name": "Canvas",
+      "url": "https://paint.example/apps/canvas/"
+    }
+  ],
+  "source_groups": [
+    {
+      "marker": 1,
+      "urls": [
+        "https://paint.example/apps/canvas/data"
+      ]
+    }
+  ]
+}

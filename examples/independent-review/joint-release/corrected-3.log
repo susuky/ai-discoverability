@@ -1,0 +1,280 @@
+2026-12-13 03:25:42.641830+00:00
+200
+edit-01 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+1
+due
+Backup
+English
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+Show answer
+Show answer
+All cards
+Search questions and answers
+
+le sentier
+小徑
+Dec 14, 2026
+Edit
+la clairière
+林間空地
+Due now
+Edit
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status
+- dialog "All cards":
+  - heading "All cards" [level=1]
+  - button "Close"
+  - search:
+    - text: Search questions and answers
+    - searchbox "Search questions and answers"
+  - status
+  - list:
+    - listitem:
+      - button "le sentier 小徑 Dec 14, 2026 Edit"
+    - listitem:
+      - button "la clairière 林間空地 Due now Edit"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status
+- dialog "Forest 甲":
+  - heading "Forest 甲" [level=1]
+  - button "Close"
+  - button "Rename deck"
+  - button "Import CSV"
+  - button "Delete deck"
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status
+- dialog "Import CSV":
+  - heading "Import CSV" [level=1]
+  - button "Close"
+  - text: Choose CSV
+  - button "Choose CSV"
+  - link "Example CSV":
+    - /url: french.csv
+  - text: CSV · question,answer
+  - textbox "CSV · question,answer":
+    - /placeholder: le ciel,the sky
+  - checkbox "First row is a header"
+  - text: First row is a header
+  - alert
+  - button "Cancel"
+  - button "Preview"
+edit-03 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+1
+due
+Backup
+English
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+Show answer
+Show answer
+Forest 甲
+0 new
+1 identical
+1 conflict
+le sentier
+Keep current
+小徑
+Use CSV
+小路
+Skip identical · 1 card
+Edit CSV
+Apply
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status
+- dialog "Forest 甲":
+  - heading "Forest 甲" [level=1]
+  - button "Close"
+  - status: 0 new 1 identical 1 conflict
+  - group "le sentier":
+    - text: le sentier
+    - radio "Keep current 小徑" [checked]
+    - text: Keep current 小徑
+    - radio "Use CSV 小路"
+    - text: Use CSV 小路
+  - group: Skip identical · 1 card
+  - button "Edit CSV"
+  - button "Apply"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+edit-04 https://susuky.github.io/productive-ui/apps/recall/ Skip to cards
+Recall
+Decks
+Forest 甲
+1
+due
+Backup
+English
+Forest 甲
+All cards
+Add card
+1 of 2 reviewed today
+Undo
+Card
+02 / 02
+Show answer
+Show answer
+All cards
+Search questions and answers
+
+le sentier
+小路
+Dec 14, 2026
+Edit
+la clairière
+林間空地
+Due now
+Edit
+- link "Skip to cards":
+  - /url: "#study"
+- banner:
+  - text: Recall
+  - navigation "Decks":
+    - strong: Decks
+    - button "New deck"
+    - list:
+      - listitem:
+        - button "Forest 甲 1 due"
+  - button "Backup"
+  - button "English — switch to 繁體中文": English
+- main:
+  - heading "Forest 甲 · Deck settings" [level=1]:
+    - button "Forest 甲 · Deck settings": Forest 甲
+  - button "All cards"
+  - button "Add card"
+  - text: 1 of 2 reviewed today
+  - progressbar
+  - button "Undo"
+  - article:
+    - text: Card 02 / 02
+    - button "Edit card"
+    - button "Show answer"
+  - button "Show answer"
+  - status
+- dialog "All cards":
+  - heading "All cards" [level=1]
+  - button "Close"
+  - search:
+    - text: Search questions and answers
+    - searchbox "Search questions and answers"
+  - status
+  - list:
+    - listitem:
+      - button "le sentier 小路 Dec 14, 2026 Edit"
+    - listitem:
+      - button "la clairière 林間空地 Due now Edit"
+{'innerWidth': 1280, 'innerHeight': 800, 'scrollWidth': 1280, 'scrollHeight': 800}
+original {'name': 'Forest 甲', 'color': 0, 'cards': [{'front': 'le sentier', 'back': '小徑', 'due': '2026-12-14', 'level': 1, 'reviewed': '2026-12-13'}, {'front': 'la clairière', 'back': '林間空地', 'due': '', 'level': 0, 'reviewed': ''}], 'queue': [1], 'revealed': False, 'undo': {'index': 0, 'due': '', 'level': 0, 'reviewed': ''}} result {'name': 'Forest 甲', 'color': 0, 'cards': [{'front': 'le sentier', 'back': '小路', 'due': '2026-12-14', 'level': 1, 'reviewed': '2026-12-13'}, {'front': 'la clairière', 'back': '林間空地', 'due': '', 'level': 0, 'reviewed': ''}], 'queue': [1], 'revealed': False, 'undo': {'index': 0, 'due': '', 'level': 0, 'reviewed': ''}}
+Corrected answer, due dates, level, review day, remaining queue and untouched card confirmed.

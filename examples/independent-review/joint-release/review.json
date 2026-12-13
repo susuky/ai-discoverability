@@ -1,0 +1,308 @@
+{
+  "project": "ai-discoverability",
+  "task_id": "b0896cfff42d4e0883060511a000f47f",
+  "revision": "df548767c4b7c734769512f53b2a628378b95bcc",
+  "verdict": "需修正三項影響判斷的問題，另有一項表格用字。已發布後測的數字可重現。",
+  "actualTokens": null,
+  "cost": null,
+  "costUSD": null,
+  "firstFindingsAtUTC": "2026-12-13T03:21:04Z",
+  "firstFindings": "first-findings.md",
+  "priorScope": "任務識別與執行狀態、專案指引、公開操作文件、安裝後 Skill、計分程式、自製題組、Recall 公開頁。初查保存後才讀作者研究與原始判決。",
+  "observations": [
+    {
+      "facet": "實際價值",
+      "status": "通過",
+      "observation": "從公開範例下載卡片、排程、跨裝置接手，再修正一筆資料，重開後可核對實際結果。",
+      "evidence": [
+        "journey-09.txt",
+        "corrected-3.log"
+      ]
+    },
+    {
+      "facet": "原功能與原資料",
+      "status": "通過",
+      "observation": "匯入 16 筆模擬資料後每個原始欄位皆保留。後測的搜尋排序、AI 原文、連結、失敗與重試均可回查。",
+      "evidence": [
+        "cases/run.json",
+        "replay/supplement.txt"
+      ]
+    },
+    {
+      "facet": "介面與輸出",
+      "status": "需修正",
+      "observation": "來源索引把未出現的競品連結列為共同來源。缺少 sitemap 證據時寫成 no。完整回答區的 Observed 包含截斷紀錄。",
+      "evidence": [
+        "cases/followup-sources.md",
+        "recall-audit.md",
+        "cases/report.md"
+      ]
+    },
+    {
+      "facet": "首次使用",
+      "status": "需修正",
+      "observation": "照 README 可安裝、準備與匯入。使用 Canvas 和畫布時，兩個普通句型被擋，兩個品牌題則能混入未具名組。",
+      "evidence": [
+        "cases/classify.txt",
+        "cases/class-tw-score.md"
+      ]
+    },
+    {
+      "facet": "大小畫面",
+      "status": "通過",
+      "observation": "1280×800 的桌機預覽可直接核對兩張卡。320×568 的觸控視窗重開第二張、翻面及復原，文件寬度均為 320。",
+      "evidence": [
+        "desk-03.png",
+        "phone-04.png",
+        "phone-06.png"
+      ]
+    },
+    {
+      "facet": "鍵盤與觸控",
+      "status": "通過",
+      "observation": "Tab 五次到 Import CSV，以 Enter 開啟，預覽、匯入、翻面、確認及匯出可用鍵盤。手機以觸控匯入、翻面與復原。檔案交給瀏覽器的選檔介面。",
+      "evidence": [
+        "journey.py",
+        "journey-09.txt"
+      ]
+    },
+    {
+      "facet": "修訂、撤回與恢復",
+      "status": "通過",
+      "observation": "改題與覆寫匯入各回傳 2，允許另開 17 筆空白重測。卡片的 Undo 重整後維持 0/2。另一輪只改小徑為小路，隔日到期、等級、待複習順序與第二張不變。",
+      "evidence": [
+        "cases/log.txt",
+        "progress.json",
+        "progress-revised.json"
+      ]
+    },
+    {
+      "facet": "公開安裝與入口",
+      "status": "通過",
+      "observation": "空白 public 目錄由公開 GitHub 安裝唯一 Skill。Recall 入口與下載檔均為 HTTP 200，頁內 Example CSV 可實際下載。",
+      "evidence": [
+        "install.log",
+        "recall-evidence.txt",
+        "download.csv"
+      ]
+    },
+    {
+      "facet": "證據可重現性",
+      "status": "已發表後測通過，評測器需修正",
+      "observation": "七組後測的 Markdown 及 JSON 重新計算相符。已發布題組與網址未出現本次兩種誤判，評測器對新案例仍會錯。",
+      "evidence": [
+        "replay/summary.txt",
+        "replay/audit.json",
+        "cases/expectations.json"
+      ]
+    },
+    {
+      "facet": "程式、文件與交付",
+      "status": "通過既有測試，需加回歸案例",
+      "observation": "公開安裝版通過 80 項單元測試，受控 HTTP 站的七類缺陷都可重播修正。最小輸入、實際輸出與期望已保存。",
+      "evidence": [
+        "test.log",
+        "fixture.log",
+        "cases/expectations.json"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "severity": "P2",
+      "id": "third-party-url",
+      "finding": "分析時補上的競品網址被列為搜尋與 AI 原回答的共同網址。",
+      "replay": {
+        "issue": "third-party-url",
+        "input": [
+          "followup.json",
+          "followup-capture.json"
+        ],
+        "actual_output": [
+          "followup-sources.json",
+          "followup-sources.md"
+        ],
+        "actual": {
+          "identity": "other",
+          "mentioned_in_search_and_answer": true
+        },
+        "expected": {
+          "identity": "unresolved_url",
+          "mentioned_in_search_and_answer": false,
+          "retain_annotation_url": true,
+          "retain_original_citation": "https://magazine.example/pen-review"
+        }
+      }
+    },
+    {
+      "severity": "P2",
+      "id": "ambiguous-name",
+      "finding": "兩道具名問題能進入未具名分母，兩道普通詞任務被拒。",
+      "replay": {
+        "issue": "ambiguous-name",
+        "actual_output": [
+          "classify.txt",
+          "class-tw-score.md"
+        ],
+        "cases": [
+          {
+            "input": "class-tw-generic-verb.json",
+            "prompt": "我想在畫布上寫書法，用哪一種筆？",
+            "expected": "unbranded",
+            "actual_exit": 2,
+            "actual": "blocked as named product"
+          },
+          {
+            "input": "class-en-generic-prep.json",
+            "prompt": "How do I transfer a drawing from paper to canvas?",
+            "expected": "unbranded",
+            "actual_exit": 2,
+            "actual": "blocked as named product"
+          },
+          {
+            "input": "class-tw-branded-noun.json",
+            "prompt": "Canvas 的月費是多少？",
+            "expected": "branded",
+            "actual_exit": 0,
+            "actual": "accepted as unbranded"
+          },
+          {
+            "input": "class-en-branded-verb.json",
+            "prompt": "Does Canvas offer a student discount?",
+            "expected": "branded",
+            "actual_exit": 0,
+            "actual": "accepted as unbranded"
+          }
+        ],
+        "expected": "User can preserve verbatim generic wording and explicitly classify genuine ambiguities. Named questions must stay outside the unassisted denominator."
+      }
+    },
+    {
+      "severity": "P2",
+      "id": "missing-sitemap",
+      "finding": "預設網站地圖回傳 404 時顯示 no，實際專案地圖列有該頁。",
+      "replay": {
+        "issue": "missing-sitemap",
+        "entry": "https://susuky.github.io/productive-ui/apps/recall/",
+        "control": "https://susuky.github.io/productive-ui/sitemap.xml",
+        "actual_output": [
+          "../recall-audit.json",
+          "../recall-audit.md",
+          "../recall-sitemap.json",
+          "../recall-sitemap.md"
+        ],
+        "actual": "404 on the guessed /apps/recall/sitemap.xml yields no; specifying the working project sitemap yields yes.",
+        "expected": "Unknown or not checked if no sitemap was read. Report the inspected URL. A verified listing is yes."
+      }
+    },
+    {
+      "severity": "P3",
+      "id": "complete-vs-observed",
+      "finding": "完整回答表的 Observed 含截斷回答。",
+      "replay": {
+        "issue": "complete-vs-observed",
+        "input": [
+          "suite.json",
+          "captures.json"
+        ],
+        "actual_output": [
+          "report.md"
+        ],
+        "actual": "cut-r1 is incomplete. Complete non-brand answers heading shows Observed 1.",
+        "expected": "Show observed and assessed counts separately or clarify that Observed includes incomplete responses. No denominator change."
+      }
+    }
+  ],
+  "publicStudy": {
+    "affectedByNewURLOrBrandCases": false,
+    "search": {
+      "hits": 0,
+      "n": 20,
+      "rows": 186
+    },
+    "gemini": {
+      "recommended": 0,
+      "cited": 0,
+      "n": 9,
+      "top3": [
+        0,
+        2
+      ],
+      "top5": [
+        0,
+        2
+      ],
+      "citationPrecision": null,
+      "citationCoverage": null
+    },
+    "signedOutLaunch": {
+      "initial": [
+        0,
+        3
+      ],
+      "incomplete": 1,
+      "retry": [
+        0,
+        1
+      ]
+    },
+    "independent": {
+      "context": "personalized_context",
+      "presence": [
+        0,
+        13
+      ],
+      "top3": [
+        0,
+        9
+      ],
+      "top5": [
+        0,
+        9
+      ],
+      "strictN": 0,
+      "judgmentsBefore": [
+        120,
+        4,
+        1
+      ],
+      "judgmentsAfter": [
+        121,
+        4,
+        0
+      ]
+    },
+    "github": {
+      "brandedRanks": [
+        20,
+        14
+      ],
+      "primary": [
+        2,
+        14
+      ],
+      "other": [
+        0,
+        6
+      ]
+    },
+    "googleRank": null,
+    "consumerChatGPT": {
+      "http": 403,
+      "submitted": 0
+    },
+    "details": [
+      "replay/summary.txt",
+      "replay/audit.json",
+      "replay/supplement.txt",
+      "replay/first-orders.json"
+    ]
+  },
+  "publicInstallation": "npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex --yes --copy",
+  "installedUnitTests": {
+    "passed": 80,
+    "log": "test.log"
+  },
+  "caseEvidence": "cases/expectations.json",
+  "completedAtUTC": "2026-12-13T03:29:04.751803+00:00"
+}

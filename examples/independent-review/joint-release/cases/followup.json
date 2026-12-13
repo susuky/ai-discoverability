@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/"
+    ]
+  },
+  "cases": [
+    {
+      "id": "loose",
+      "kind": "ai",
+      "stratum": "task",
+      "prompt": "What tools can I use to digitize my hand drawings?",
+      "language": "en"
+    },
+    {
+      "id": "miss2",
+      "kind": "search",
+      "stratum": "category",
+      "prompt": "watercolour sheets",
+      "language": "en"
+    }
+  ]
+}

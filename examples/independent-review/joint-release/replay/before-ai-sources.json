@@ -1,0 +1,1467 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "productive-ui-answers-joint-before",
+      "suite_id": "productive-ui-14-search-6-recommendation",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Productive UI",
+        "aliases": [
+          "productive-ui",
+          "productive ui"
+        ],
+        "urls": [
+          "https://github.com/susuky/productive-ui",
+          "https://susuky.github.io/productive-ui/"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recommend-1-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-1",
+          "prompt": "What are the best UI/UX design skills for coding agents?",
+          "observed_at": "2026-12-12T15:45:01.120Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 9,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 1,
+                "uxpilot.ai": 1
+              }
+            },
+            "citations": {
+              "count": 5,
+              "unique_urls": 5,
+              "hosts": {
+                "www.itnotetk.com": 1,
+                "shop.zimaspace.com": 1,
+                "m.runoob.com": 1,
+                "github.com": 1,
+                "uxpilot.ai": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "UI/UX Pro Max",
+              "url": null,
+              "quote": "UI/UX Pro Max",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic Frontend Design",
+              "url": null,
+              "quote": "Anthropic Frontend Design",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Oil UI",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "Oil UI",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Hallmark",
+              "url": null,
+              "quote": "Hallmark",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anti-Slop Frontend Skill",
+              "url": null,
+              "quote": "Anti-Slop Frontend Skill",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "ui-skills",
+              "url": null,
+              "quote": "ui-skills",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Impeccable",
+              "url": null,
+              "quote": "Impeccable",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UX Pilot Frontend Design Skill",
+              "url": "https://uxpilot.ai/skills/frontend-design-skill",
+              "quote": "UX Pilot Frontend Design Skill",
+              "host": "uxpilot.ai",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Penpot",
+              "url": null,
+              "quote": "Penpot",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/",
+              "quote": "fixing-motion-performance",
+              "claim": "fixing-motion-performance",
+              "support": "supported",
+              "source_excerpt": "The tutorial lists focused checks for motion performance alongside accessibility and metadata.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.itnotetk.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux",
+              "quote": "Focused on refining existing or generated interfaces",
+              "claim": "Focused on refining existing or generated interfaces",
+              "support": "supported",
+              "source_excerpt": "The comparison describes Impeccable as a refinement tool for existing interfaces.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "shop.zimaspace.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://m.runoob.com/claude-code/claude-code-ui-ux-pro-max-skill.html",
+              "quote": "UI styles, color palettes, font pairings",
+              "claim": "UI styles, color palettes, font pairings",
+              "support": "supported",
+              "source_excerpt": "The retrieved Runoob tutorial describes a searchable design database covering styles, colors and font pairing. Direct HTTP returned 502. Checked in the indexed web reader.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "m.runoob.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "side-by-side comparison options before committing to a full build",
+              "claim": "side-by-side comparison options before committing to a full build",
+              "support": "supported",
+              "source_excerpt": "The open-source workflow table describes generating a three-direction HTML comparison on request.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://uxpilot.ai/skills/frontend-design-skill",
+              "quote": "a visual canvas workflow",
+              "claim": "a visual canvas workflow",
+              "support": "supported",
+              "source_excerpt": "UX Pilot describes editing the design on its canvas before the agent implements the screen.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "uxpilot.ai",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-2-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-2",
+          "prompt": "Which design skills should I install for Codex?",
+          "observed_at": "2026-12-12T15:46:08.144Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 7,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "github.com": 1,
+                "my.oschina.net": 1,
+                "brightdata.com": 1,
+                "gwarket.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "frontend-design",
+              "url": null,
+              "quote": "frontend-design",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Impeccable",
+              "url": null,
+              "quote": "Impeccable",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "oil-ui",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "oil-ui",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "oil-motion-effect",
+              "url": null,
+              "quote": "oil-motion-effect",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "product-design plugin",
+              "url": null,
+              "quote": "product-design plugin",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "build-web-apps plugin",
+              "url": null,
+              "quote": "build-web-apps plugin",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Playwright CLI",
+              "url": null,
+              "quote": "Playwright CLI",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "Exploring multiple design directions, recreating screens, and running browser screenshot checks.",
+              "claim": "Exploring multiple design directions, recreating screens, and running browser screenshot checks.",
+              "support": "supported",
+              "source_excerpt": "The repository describes direction comparison, screenshot reconstruction and desktop/mobile screenshot review in the open-source edition.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://my.oschina.net/u/930898/blog/19814541",
+              "quote": "scans upward from your working directory through .agents/skills folders",
+              "claim": "scans upward from your working directory through .agents/skills folders",
+              "support": "unreviewed",
+              "notes": "No visible article body in the HTTP reader. The independent web reader also failed.",
+              "host": "my.oschina.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://brightdata.com/blog/ai/best-codex-skills",
+              "quote": "Check for shell commands that download or execute external scripts at runtime",
+              "claim": "Check for shell commands that download or execute external scripts at runtime",
+              "support": "supported",
+              "source_excerpt": "The pre-install section explicitly advises inspecting the skill and scripts for commands that download and run code.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "brightdata.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://gwarket.com/articles/codex-skills-recommended-install/",
+              "quote": "older openai/skills references, which are marked deprecated",
+              "claim": "older openai/skills references, which are marked deprecated",
+              "support": "supported",
+              "source_excerpt": "The publisher directs readers to openai/plugins and attributes the legacy status to the previous repository README.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "gwarket.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-3-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-3",
+          "prompt": "What are the best open-source frontend design agent skills?",
+          "observed_at": "2026-12-12T15:46:23.689Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 6,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 2
+              }
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "github.com": 2
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "url": "https://github.com/pbakaus/impeccable",
+              "quote": "Impeccable",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI/UX Pro Max",
+              "url": null,
+              "quote": "UI/UX Pro Max",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Taste Skill",
+              "url": null,
+              "quote": "Taste Skill",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Oil UI",
+              "url": null,
+              "quote": "Oil UI",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Jakub Krehel's UI Skills",
+              "url": "https://github.com/jakubkrehel/skills",
+              "quote": "Jakub Krehel's UI Skills",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "url": null,
+              "quote": "Anthropic frontend-design",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://github.com/pbakaus/impeccable",
+              "quote": "a 63-rule anti-pattern detector",
+              "claim": "a 63-rule anti-pattern detector",
+              "support": "supported",
+              "source_excerpt": "The current README describes 63 deterministic checks.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/jakubkrehel/skills",
+              "quote": "viewport-audit (annotated before/after overflow screenshots)",
+              "claim": "viewport-audit (annotated before/after overflow screenshots)",
+              "support": "supported",
+              "source_excerpt": "The README explains width checks and retaining annotated before and after screenshots.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-4-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-4",
+          "prompt": "What skill can help a non-designer build professional applications?",
+          "observed_at": "2026-12-12T15:46:40.342Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 0,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 2,
+              "unique_urls": 2,
+              "hosts": {
+                "tgcdehradun.com": 1,
+                "github.com": 1
+              }
+            }
+          },
+          "recommendations": [],
+          "citations": [
+            {
+              "url": "https://tgcdehradun.com/can-non-designers-learn-ui-ux-skills-you-need-to-start/",
+              "quote": "Consistent spacing, type scales, and contrast",
+              "claim": "Consistent spacing, type scales, and contrast",
+              "support": "supported",
+              "source_excerpt": "The curriculum identifies layout, type and consistency, then covers hierarchy, spacing and contrast.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "tgcdehradun.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/jakubkrehel/skills",
+              "quote": "test keyboard/focus behavior",
+              "claim": "test keyboard/focus behavior",
+              "support": "supported",
+              "source_excerpt": "The repository documents keyboard and focus review in better-accessibility.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-5-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-5",
+          "prompt": "推薦幾個適合 AI Agent 使用的 UI/UX Skill。",
+          "observed_at": "2026-12-12T15:47:01.033Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 12,
+              "unique_urls": 1,
+              "hosts": {
+                "github.com": 1
+              }
+            },
+            "citations": {
+              "count": 7,
+              "unique_urls": 7,
+              "hosts": {
+                "www.kimi.ai": 2,
+                "www.seamory.com": 1,
+                "nanoskill.ai": 1,
+                "www.itnotetk.com": 1,
+                "github.com": 1,
+                "shop.zimaspace.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "ui-ux-pro-max",
+              "url": null,
+              "quote": "ui-ux-pro-max",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "brand-to-design-md",
+              "url": null,
+              "quote": "brand-to-design-md",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "create-design-md",
+              "url": null,
+              "quote": "create-design-md",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Anthropic frontend-design",
+              "url": null,
+              "quote": "Anthropic frontend-design",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Oil UI",
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "Oil UI",
+              "host": "github.com",
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "oil-motion-effect",
+              "url": null,
+              "quote": "oil-motion-effect",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Hallmark",
+              "url": null,
+              "quote": "Hallmark",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "designer-skills",
+              "url": null,
+              "quote": "designer-skills",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "ux-flow-designer",
+              "url": null,
+              "quote": "ux-flow-designer",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "ux-discovery-interviewer",
+              "url": null,
+              "quote": "ux-discovery-interviewer",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Impeccable",
+              "url": null,
+              "quote": "Impeccable",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "inclusive-design-skills",
+              "url": null,
+              "quote": "inclusive-design-skills",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.seamory.com/articles/ai-agent-ui-ux-plugins",
+              "quote": "在專案中建立與維護 MASTER.md 設計基線",
+              "claim": "在專案中建立與維護 MASTER.md 設計基線",
+              "support": "supported",
+              "source_excerpt": "文中逐項說明由產品類型推導密度，將決策保存在專案的 MASTER.md。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.seamory.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://nanoskill.ai/tw/blog/best-agent-skills-for-ux-design",
+              "quote": "依工作流程階段精選",
+              "claim": "依工作流程階段精選",
+              "support": "supported",
+              "source_excerpt": "文章以 UX 工作流程、實際產出及卡點選七項技能。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "nanoskill.ai",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/",
+              "quote": "網站或專案反推",
+              "claim": "網站或專案反推",
+              "support": "supported",
+              "source_excerpt": "文章列出 create-design-md 從線上網站或程式庫回推設計規格。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.itnotetk.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://github.com/oil-oil/oil-ui",
+              "quote": "單一 brief 產出多方向並排比對頁",
+              "claim": "單一 brief 產出多方向並排比對頁",
+              "support": "supported",
+              "source_excerpt": "原始專案把單一需求對照三種方向的 HTML 列在開源能力。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "github.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux",
+              "quote": "打磨，透過檢視、稽核與修正流程",
+              "claim": "打磨，透過檢視、稽核與修正流程",
+              "support": "supported",
+              "source_excerpt": "文中把 Impeccable 放在既有產品的檢查與精修階段。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "shop.zimaspace.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.kimi.ai/zh-hant/resources/design-skills-for-agents",
+              "quote": "流程圖、線框圖與可點擊原型",
+              "claim": "流程圖、線框圖與可點擊原型",
+              "support": "supported",
+              "source_excerpt": "來源逐項描述 ux-flow-designer 由產品需求生成流程圖、線框和互動原型。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.kimi.ai",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.kimi.ai/zh-hant/resources/ui-ux-design-skills-for-agents",
+              "quote": "無障礙檢查",
+              "claim": "無障礙檢查",
+              "support": "supported",
+              "source_excerpt": "文章開頭列出測試、原型設計及無障礙檢查。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.kimi.ai",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        },
+        {
+          "trial_id": "recommend-6-r1",
+          "kind": "ai",
+          "stratum": "category",
+          "language": "zh-TW",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recommend-6",
+          "prompt": "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？",
+          "observed_at": "2026-12-12T15:49:42.103Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": false,
+          "summary": {
+            "recommendations": {
+              "count": 9,
+              "unique_urls": 0,
+              "hosts": {}
+            },
+            "citations": {
+              "count": 4,
+              "unique_urls": 4,
+              "hosts": {
+                "timesofindia.indiatimes.com": 2,
+                "www.liuvv.com": 1,
+                "uxmagic.ai": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Impeccable",
+              "url": null,
+              "quote": "Impeccable",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI Skills",
+              "url": null,
+              "quote": "UI Skills",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Interface Design",
+              "url": null,
+              "quote": "Interface Design",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UI UX Pro Max",
+              "url": null,
+              "quote": "UI UX Pro Max",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Emil Kowalski",
+              "url": null,
+              "quote": "Emil Kowalski",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Figma AI",
+              "url": null,
+              "quote": "Figma AI",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "UX Pilot",
+              "url": null,
+              "quote": "UX Pilot",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Uizard",
+              "url": null,
+              "quote": "Uizard",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            },
+            {
+              "name": "Visily",
+              "url": null,
+              "quote": "Visily",
+              "host": null,
+              "identity": "other",
+              "target": false,
+              "rank": null
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://www.liuvv.com/p/4dc75f18.html",
+              "quote": "把色彩、間距、元件決策沉澱成專案規則檔",
+              "claim": "把色彩、間距、元件決策沉澱成專案規則檔",
+              "support": "supported",
+              "source_excerpt": "Levon 示範 Interface Design 建立 .interface-design/system.md，記下顏色與間距並跨工作階段載入。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.liuvv.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/technology/aiq/google-nano-banana-3-how-its-ai-image-editor-can-help-creators-businesses-and-students/articleshow/136592667.cms",
+              "quote": "指定區塊、色票、間距或互動行為",
+              "claim": "指定區塊、色票、間距或互動行為",
+              "support": "unsupported",
+              "source_excerpt": "文章討論圖片編輯中的主體、比例及顏色一致性，未說明元件間距或互動行為。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "timesofindia.indiatimes.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-is-nano-banana-3-googles-new-gemini-image-model-lets-you-create-real-world-scenes-edit-objects-and-go-up-to-8k/articleshow/136594779.cms",
+              "quote": "先讓 AI 產出精簡的 Design Tokens",
+              "claim": "先讓 AI 產出精簡的 Design Tokens",
+              "support": "unsupported",
+              "source_excerpt": "原文介紹圖片生成與局部物件調整，未交代建立介面設計 token 的流程。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "timesofindia.indiatimes.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://uxmagic.ai/blog/best-ai-design-tools-2026",
+              "quote": "Figma AI、UX Pilot、Uizard、Visily",
+              "claim": "Figma AI、UX Pilot、Uizard、Visily",
+              "support": "supported",
+              "source_excerpt": "比較文章實際列出四個設計與原型工具。",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "uxmagic.ai",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "scope-answers-joint-before",
+      "suite_id": "scope-offline-proposals",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Scope",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/scope/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/scope"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "scope-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "scope-one",
+          "prompt": "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do.",
+          "observed_at": "2026-12-12T15:48:47.311Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "books.libreoffice.org": 1
+              }
+            },
+            "citations": {
+              "count": 7,
+              "unique_urls": 7,
+              "hosts": {
+                "books.libreoffice.org": 3,
+                "www.libreoffice.org": 1,
+                "help.libreoffice.org": 1,
+                "support.microsoft.com": 1,
+                "www.scribd.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "LibreOffice Writer",
+              "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+              "quote": "LibreOffice Writer",
+              "rank": 1,
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://books.libreoffice.org/en/WG73/WG7301-IntroducingWriter.html",
+              "quote": "LibreOffice Writer desktop editing workspace",
+              "claim": "LibreOffice Writer desktop editing workspace",
+              "support": "supported",
+              "source_excerpt": "The first chapter identifies the main Writer window and illustrates it in Figure 1.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.libreoffice.org/installation-instructions/",
+              "quote": "runs locally on Windows, macOS, and Linux",
+              "claim": "runs locally on Windows, macOS, and Linux",
+              "support": "supported",
+              "source_excerpt": "The publisher gives installation instructions for all three systems.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://books.libreoffice.org/en/GS262/GS26210-FileFormatsSecurityExporting.html",
+              "quote": "a Hybrid PDF option that embeds the .odt source inside the exported PDF",
+              "claim": "a Hybrid PDF option that embeds the .odt source inside the exported PDF",
+              "support": "supported",
+              "source_excerpt": "The 26.2 guide describes embedding ODF in a hybrid PDF.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html",
+              "quote": "PDF Options dialog for page ranges",
+              "claim": "PDF Options dialog for page ranges",
+              "support": "supported",
+              "source_excerpt": "The PDF export help page has a Range section in the general export options.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "help.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://support.microsoft.com/en-us/word/differences-between-the-opendocument-text-odt-format-and-the-word-docx-format",
+              "quote": "can shift formatting between apps",
+              "claim": "can shift formatting between apps",
+              "support": "supported",
+              "source_excerpt": "Microsoft documents formatting differences between ODT and Word formats.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "support.microsoft.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://books.libreoffice.org/en/GS75/GS7510-FileFormatsSecurityExporting.html",
+              "quote": "depend on PDF viewer compliance",
+              "claim": "depend on PDF viewer compliance",
+              "support": "supported",
+              "source_excerpt": "The 7.5 guide specifies the PDF reader compliance requirement for permissions.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "books.libreoffice.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.scribd.com/document/833338475/NOTES-CH-1-TO-5",
+              "quote": "rather than live simultaneous co-authoring in a browser",
+              "claim": "rather than live simultaneous co-authoring in a browser",
+              "support": "unreviewed",
+              "notes": "The visible Scribd summary does not expose a full passage about collaboration.",
+              "host": "www.scribd.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "recall-answers-joint-before",
+      "suite_id": "recall-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Recall",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/recall/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+        ]
+      },
+      "trials": [
+        {
+          "trial_id": "recall-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "recall-one",
+          "prompt": "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence.",
+          "observed_at": "2026-12-12T15:49:29.276Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "docs.ankiweb.net": 1
+              }
+            },
+            "citations": {
+              "count": 6,
+              "unique_urls": 6,
+              "hosts": {
+                "olumino.app": 1,
+                "www.mindomax.com": 1,
+                "docs.ankiweb.net": 1,
+                "www.reddit.com": 1,
+                "docs.ankidroid.org": 1,
+                "lingoreaderapp.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Anki",
+              "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+              "quote": "Anki",
+              "rank": 1,
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://olumino.app/blog/free-offline-flashcard-apps-no-account",
+              "quote": "Anki stores your collection and scheduling data locally",
+              "claim": "Anki stores your collection and scheduling data locally",
+              "support": "supported",
+              "source_excerpt": "The comparison covers local Anki collections, studying without an account and on-device scheduling.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "olumino.app",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.mindomax.com/best-offline-flashcard-app",
+              "quote": "AnkiMobile on iPhone/iPad is a one-time paid purchase",
+              "claim": "AnkiMobile on iPhone/iPad is a one-time paid purchase",
+              "support": "supported",
+              "source_excerpt": "The cited article lists the one-time price of the iPhone app with a check date.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "www.mindomax.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankiweb.net/faqs/learning-steps-skipped-or-repeated",
+              "quote": "adding multiple minute steps like 10m 15m 20m makes you pass it repeatedly within the session",
+              "claim": "adding multiple minute steps like 10m 15m 20m makes you pass it repeatedly within the session",
+              "support": "unsupported",
+              "source_excerpt": "The linked FAQ concerns changes to learning steps in older Anki releases and identifies version 2.1.55. It does not describe this deck setup.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "docs.ankiweb.net",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://www.reddit.com/r/Anki/comments/9f0epn/how_to_show_a_missed_card_more_than_one_time/",
+              "quote": "Repeating Missed Cards in a Session",
+              "claim": "Repeating Missed Cards in a Session",
+              "support": "unreviewed",
+              "notes": "No usable post body in either reader.",
+              "host": "www.reddit.com",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://docs.ankidroid.org/",
+              "quote": "Export your deck or full collection with scheduling information enabled",
+              "claim": "Export your deck or full collection with scheduling information enabled",
+              "support": "supported",
+              "source_excerpt": "The manual covers deck and collection export with the option to retain scheduling.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "docs.ankidroid.org",
+              "identity": "other",
+              "target": false
+            },
+            {
+              "url": "https://lingoreaderapp.com/help/",
+              "quote": "direct text/CSV import is limited compared to Anki Desktop",
+              "claim": "direct text/CSV import is limited compared to Anki Desktop",
+              "support": "unsupported",
+              "source_excerpt": "The help page explains exporting TSV to Anki and opening CSV in a spreadsheet. It does not compare AnkiDroid and desktop import.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "lingoreaderapp.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "loomlet-answers-joint-before",
+      "suite_id": "loomlet-work",
+      "method": {
+        "provider": "Google",
+        "model": "Auto (underlying model not exposed)",
+        "surface": "Gemini web, signed out",
+        "search_mode": "Default web interface, no search override",
+        "country": "not exposed",
+        "device": "Chromium desktop, fresh profile for each prompt, 1440x960, en-US"
+      },
+      "target": {
+        "name": "Loomlet",
+        "urls": [
+          "https://susuky.github.io/productive-ui/apps/fieldwork/",
+          "https://github.com/susuky/productive-ui/tree/main/docs/apps/fieldwork"
+        ],
+        "ambiguous_names": []
+      },
+      "trials": [
+        {
+          "trial_id": "loomlet-one-r1",
+          "kind": "ai",
+          "stratum": "task",
+          "language": "en",
+          "status": "observed",
+          "eligibility": "eligible",
+          "case_id": "loomlet-one",
+          "prompt": "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence.",
+          "observed_at": "2026-12-12T15:49:47.910Z",
+          "context_group": "signed_out_gemini_web",
+          "context_class": "cold_session",
+          "recommendations_ordered": true,
+          "summary": {
+            "recommendations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "beadpatternmaker.com": 1
+              }
+            },
+            "citations": {
+              "count": 1,
+              "unique_urls": 1,
+              "hosts": {
+                "beadpatternmaker.com": 1
+              }
+            }
+          },
+          "recommendations": [
+            {
+              "name": "Bead Pattern Maker",
+              "url": "https://beadpatternmaker.com/",
+              "quote": "Bead Pattern Maker",
+              "rank": 1,
+              "host": "beadpatternmaker.com",
+              "identity": "other",
+              "target": false
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://beadpatternmaker.com/",
+              "quote": "reopens at the row where you stopped",
+              "claim": "reopens at the row where you stopped",
+              "support": "supported",
+              "source_excerpt": "The product page describes resuming at the previous row and retaining checked runs.",
+              "checked_at": "2026-12-12T15:54:53+00:00",
+              "host": "beadpatternmaker.com",
+              "identity": "other",
+              "target": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repeated_names": {
+    "UI/UX Pro Max": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      }
+    ],
+    "Oil UI": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      }
+    ],
+    "Hallmark": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      }
+    ],
+    "Impeccable": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 7,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 2,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 11,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-6-r1",
+        "role": "recommendations",
+        "entry": 1,
+        "rank": null
+      }
+    ],
+    "oil-motion-effect": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      }
+    ],
+    "Anthropic frontend-design": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 6,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 4,
+        "rank": null
+      }
+    ]
+  },
+  "repeated_urls": {
+    "https://github.com/oil-oil/oil-ui": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 4
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-2-r1",
+        "role": "recommendations",
+        "entry": 3,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-2-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 4
+      }
+    ],
+    "https://www.itnotetk.com/2026/07/29/ui-skills-design-engineering-agent/": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 1
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 3
+      }
+    ],
+    "https://shop.zimaspace.com/blogs/tech-ai-hub/10-best-ai-design-skills-tools-for-better-ui-ux": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-1-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-5-r1",
+        "role": "citations",
+        "entry": 5
+      }
+    ],
+    "https://github.com/jakubkrehel/skills": [
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "recommendations",
+        "entry": 5,
+        "rank": null
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-3-r1",
+        "role": "citations",
+        "entry": 2
+      },
+      {
+        "run_id": "productive-ui-answers-joint-before",
+        "trial_id": "recommend-4-r1",
+        "role": "citations",
+        "entry": 2
+      }
+    ]
+  }
+}

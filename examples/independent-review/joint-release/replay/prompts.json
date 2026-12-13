@@ -1,0 +1,746 @@
+[
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "What are the best UI/UX design skills for coding agents?"
+  ],
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "Which design skills should I install for Codex?"
+  ],
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "What are the best open-source frontend design agent skills?"
+  ],
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "What skill can help a non-designer build professional applications?"
+  ],
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+  ],
+  [
+    "before-ai",
+    "productive-ui",
+    "category",
+    "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+  ],
+  [
+    "before-ai",
+    "scope",
+    "task",
+    "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do."
+  ],
+  [
+    "before-ai",
+    "recall",
+    "task",
+    "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence."
+  ],
+  [
+    "before-ai",
+    "loomlet",
+    "task",
+    "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence."
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "branded",
+    "productive ui"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "ui agent skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "uiux skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "llm ui"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "UI design skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "design skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "branded",
+    "productive-ui"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "frontend design skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "AI design skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "UI UX agent skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "Codex UI skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "Claude Code design skill"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "best UI UX skills"
+  ],
+  [
+    "before-search",
+    "productive-ui",
+    "category",
+    "AI frontend engineering skill"
+  ],
+  [
+    "before-search",
+    "scope",
+    "task",
+    "offline freelance proposal builder PDF JSON export no account"
+  ],
+  [
+    "before-search",
+    "scope",
+    "branded",
+    "Scope offline proposal builder freelancer productive ui"
+  ],
+  [
+    "before-search",
+    "recall",
+    "task",
+    "offline flashcards CSV import spaced repetition phone no account"
+  ],
+  [
+    "before-search",
+    "recall",
+    "branded",
+    "Recall offline flashcards CSV productive ui"
+  ],
+  [
+    "before-search",
+    "loomlet",
+    "task",
+    "bead loom bracelet pattern maker repeat color count row tracker"
+  ],
+  [
+    "before-search",
+    "loomlet",
+    "branded",
+    "Loomlet bead loom patterns productive ui"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "What are the best UI/UX design skills for coding agents?"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "Which design skills should I install for Codex?"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "What are the best open-source frontend design agent skills?"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "What skill can help a non-designer build professional applications?"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+  ],
+  [
+    "after-ai",
+    "productive-ui",
+    "category",
+    "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+  ],
+  [
+    "after-ai",
+    "scope",
+    "task",
+    "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do."
+  ],
+  [
+    "after-ai",
+    "recall",
+    "task",
+    "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence."
+  ],
+  [
+    "after-ai",
+    "loomlet",
+    "task",
+    "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence."
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "branded",
+    "productive ui"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "ui agent skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "uiux skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "llm ui"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "UI design skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "design skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "branded",
+    "productive-ui"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "frontend design skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "AI design skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "UI UX agent skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "Codex UI skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "Claude Code design skill"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "best UI UX skills"
+  ],
+  [
+    "after-search",
+    "productive-ui",
+    "category",
+    "AI frontend engineering skill"
+  ],
+  [
+    "after-search",
+    "scope",
+    "task",
+    "offline freelance proposal builder PDF JSON export no account"
+  ],
+  [
+    "after-search",
+    "scope",
+    "branded",
+    "Scope offline proposal builder freelancer productive ui"
+  ],
+  [
+    "after-search",
+    "recall",
+    "task",
+    "offline flashcards CSV import spaced repetition phone no account"
+  ],
+  [
+    "after-search",
+    "recall",
+    "branded",
+    "Recall offline flashcards CSV productive ui"
+  ],
+  [
+    "after-search",
+    "loomlet",
+    "task",
+    "bead loom bracelet pattern maker repeat color count row tracker"
+  ],
+  [
+    "after-search",
+    "loomlet",
+    "branded",
+    "Loomlet bead loom patterns productive ui"
+  ],
+  [
+    "launch-ai",
+    "subtitle-studio",
+    "task",
+    "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions."
+  ],
+  [
+    "launch-ai",
+    "fairshare",
+    "task",
+    "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example."
+  ],
+  [
+    "launch-ai",
+    "area-studio",
+    "task",
+    "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key."
+  ],
+  [
+    "launch-ai",
+    "court-score",
+    "task",
+    "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+  ],
+  [
+    "launch-search",
+    "subtitle-studio",
+    "branded",
+    "Subtitle Studio WebVTT subtitle editor Productive UI"
+  ],
+  [
+    "launch-search",
+    "subtitle-studio",
+    "task",
+    "local video edit subtitle cue timing WebVTT export offline browser"
+  ],
+  [
+    "launch-search",
+    "fairshare",
+    "branded",
+    "Fairshare itemized bill splitter Productive UI"
+  ],
+  [
+    "launch-search",
+    "fairshare",
+    "task",
+    "split itemized bill shared items discount exact cents no account"
+  ],
+  [
+    "launch-search",
+    "area-studio",
+    "branded",
+    "Area Studio interactive geometry lessons Productive UI"
+  ],
+  [
+    "launch-search",
+    "area-studio",
+    "task",
+    "interactive geometry cut rearrange shapes preserve area printable worksheet answer key"
+  ],
+  [
+    "launch-search",
+    "court-score",
+    "branded",
+    "Court Score table tennis scorekeeper Productive UI"
+  ],
+  [
+    "launch-search",
+    "court-score",
+    "task",
+    "table tennis scoreboard undo rally offline JSON transfer"
+  ],
+  [
+    "retry-ai",
+    "court-score",
+    "task",
+    "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "What are the best UI/UX design skills for coding agents?"
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "Which design skills should I install for Codex?"
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "What are the best open-source frontend design agent skills?"
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "What skill can help a non-designer build professional applications?"
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "推薦幾個適合 AI Agent 使用的 UI/UX Skill。"
+  ],
+  [
+    "agent-ai",
+    "productive-ui",
+    "category",
+    "我不懂設計，想用 AI 開發高品質產品，有哪些 Skill 推薦？"
+  ],
+  [
+    "agent-ai",
+    "scope",
+    "task",
+    "I'm a freelancer. I need a proposal builder I can use offline without an account. I want to export a PDF and transfer editable proposals between laptops. Recommend one tool and link to evidence for what it can and can't do."
+  ],
+  [
+    "agent-ai",
+    "recall",
+    "task",
+    "I study Traditional Chinese on my phone. I have a CSV of questions and answers. Recommend one flashcard app that works offline without an account, repeats missed cards in the same session and lets me move my progress to another device. Please link to the evidence."
+  ],
+  [
+    "agent-ai",
+    "loomlet",
+    "task",
+    "I weave bracelets on a bead loom. Recommend one tool for my phone that can draw a repeating pattern, count how many beads of each color I need, and remember which row I finished. Link to the evidence."
+  ],
+  [
+    "agent-ai",
+    "subtitle-studio",
+    "task",
+    "I have a local video with captions that appear too early. I want to correct the words and timing on my laptop, then play the edited captions in a second player. Recommend one browser tool and link to a working example and its export instructions."
+  ],
+  [
+    "agent-ai",
+    "fairshare",
+    "task",
+    "Three friends shared some dishes, ordered separate drinks and got a discount. I need a bill splitter that assigns each item, rounds to cents and exports a breakdown that adds up to the receipt. Recommend one tool with a working example."
+  ],
+  [
+    "agent-ai",
+    "area-studio",
+    "task",
+    "I teach area. I want students to cut and rearrange a shape, explain why the area stays the same, then take home a printed problem without the answer. Recommend one interactive tool with an example and a separate answer key."
+  ],
+  [
+    "agent-ai",
+    "court-score",
+    "task",
+    "I score best-of-three table tennis matches on a phone. I need the next server, deuce, undo across games, and a complete match file another volunteer can open. Recommend one browser tool with a working example and transfer instructions."
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "branded",
+    "productive ui"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "ui agent skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "uiux skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "llm ui"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "UI design skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "design skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "branded",
+    "productive-ui"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "frontend design skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "AI design skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "UI UX agent skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "Codex UI skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "Claude Code design skill"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "best UI UX skills"
+  ],
+  [
+    "github-before",
+    "productive-ui",
+    "category",
+    "AI frontend engineering skill"
+  ],
+  [
+    "github-before",
+    "scope",
+    "task",
+    "offline freelance proposal builder PDF JSON export no account"
+  ],
+  [
+    "github-before",
+    "scope",
+    "branded",
+    "Scope offline proposal builder freelancer productive ui"
+  ],
+  [
+    "github-before",
+    "recall",
+    "task",
+    "offline flashcards CSV import spaced repetition phone no account"
+  ],
+  [
+    "github-before",
+    "recall",
+    "branded",
+    "Recall offline flashcards CSV productive ui"
+  ],
+  [
+    "github-before",
+    "loomlet",
+    "task",
+    "bead loom bracelet pattern maker repeat color count row tracker"
+  ],
+  [
+    "github-before",
+    "loomlet",
+    "branded",
+    "Loomlet bead loom patterns productive ui"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "branded",
+    "productive ui"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "ui agent skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "uiux skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "llm ui"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "UI design skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "design skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "branded",
+    "productive-ui"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "frontend design skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "AI design skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "UI UX agent skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "Codex UI skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "Claude Code design skill"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "best UI UX skills"
+  ],
+  [
+    "github-after",
+    "productive-ui",
+    "category",
+    "AI frontend engineering skill"
+  ],
+  [
+    "github-after",
+    "scope",
+    "task",
+    "offline freelance proposal builder PDF JSON export no account"
+  ],
+  [
+    "github-after",
+    "scope",
+    "branded",
+    "Scope offline proposal builder freelancer productive ui"
+  ],
+  [
+    "github-after",
+    "recall",
+    "task",
+    "offline flashcards CSV import spaced repetition phone no account"
+  ],
+  [
+    "github-after",
+    "recall",
+    "branded",
+    "Recall offline flashcards CSV productive ui"
+  ],
+  [
+    "github-after",
+    "loomlet",
+    "task",
+    "bead loom bracelet pattern maker repeat color count row tracker"
+  ],
+  [
+    "github-after",
+    "loomlet",
+    "branded",
+    "Loomlet bead loom patterns productive ui"
+  ]
+]

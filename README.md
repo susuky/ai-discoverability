@@ -109,6 +109,8 @@ The [four-product strategy study](examples/strategies/README.md) follows real se
 
 The [post-publication observations](examples/strategies/after/README.md) preserve the fixed four-product search and Gemini results, separate launch baselines, GitHub repository ranks and 13 independent-agent answers. The original targets received 0/20 search hits and 0/9 Gemini recommendations. Public product journeys, source judgments and actual exported files remain available alongside those observations.
 
+The [release review](examples/independent-review/joint-release/review.md) and [unfamiliar wording recheck](examples/independent-review/joint-final-recheck/review.md) retain the original failures. [Current fixes and replay](examples/independent-review/joint-final-recheck/fixes/README.md) cover source provenance, sitemap coverage and frozen common-word intent; 89 tests pass.
+
 Three fresh reviewers also supplied unseen English and Traditional Chinese citation cases. [Replay the original failures, repaired outputs and independent HTTP checks](examples/independent-review/urls-and-evidence/).
 
 ## Examples and development

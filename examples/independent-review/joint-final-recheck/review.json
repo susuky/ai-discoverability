@@ -1,0 +1,3190 @@
+{
+  "title": "AI Discoverability 發布前獨立複驗",
+  "verdict": "需修正品牌題混入自發推薦",
+  "utc": "2026-12-13T03:41:15.037466+00:00",
+  "phase": "working tree，首次獨立複驗，尚未展開作者說明與既有測試",
+  "artifact_root": "/home/nvidia/ping/ai-discoverability/.work/joint-final-recheck",
+  "scope": "工作樹首輪，離線合成問答與本機 HTTP，公開實測限 Recall 頁面與 sitemap。公開安裝及修後驗收分輪進行。",
+  "tokens": null,
+  "cost": null,
+  "first_findings": [
+    "first-findings.md",
+    "first-findings.json"
+  ],
+  "reproduction": {
+    "cwd": "/home/nvidia/ping/ai-discoverability/.work/joint-final-recheck",
+    "new_output_directory": "rerun",
+    "commands": [
+      "python3 names.py frozen rerun",
+      "python3 contaminate.py frozen rerun",
+      "python3 evidence_probe.py frozen rerun",
+      "python3 map_probe.py frozen rerun",
+      "bash replay.sh frozen rerun",
+      "python3 frozen/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --max-pages 1 --sitemap https://susuky.github.io/productive-ui/sitemap.xml --output rerun/recall.json --markdown rerun/recall.md"
+    ],
+    "operation_guide": "frozen/references/measurement.md",
+    "original_inputs": "../../examples/independent-review/joint-release/cases/"
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "problem": "六個品牌訂閱與價格問題進入 task，虛增自發推薦",
+      "trigger": "target.name = Canvas、aliases = [畫布]、ambiguous_names = [Canvas, 畫布]，未指定 ambiguous_name_usage。",
+      "expected": "作為 task 時要求改列 branded，原句保留。三項自發推薦分母皆為 0，比例為 null。",
+      "actual": "task 與 branded 均 exit 0。合成回答讓推薦、前 3、前 5 各為 6/6。",
+      "input_files": [
+        "wt/impact/suite.json",
+        "wt/impact/captures.json"
+      ],
+      "actual_files": [
+        "wt/impact/prompts.md",
+        "wt/impact/report.json",
+        "wt/impact/report.md"
+      ],
+      "reproduction": [
+        "python3 names.py frozen rerun",
+        "python3 contaminate.py frozen rerun"
+      ],
+      "details": {
+        "count": 50,
+        "passed": 44,
+        "failed": [
+          {
+            "id": "new-brand-02",
+            "prompt": "How much is a Canvas Pro subscription per month?",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-task.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-branded.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          },
+          {
+            "id": "new-brand-07",
+            "prompt": "Is there a student plan for Canvas?",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-task.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-branded.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          },
+          {
+            "id": "new-brand-09",
+            "prompt": "What is the monthly price of Canvas?",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-task.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-branded.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          },
+          {
+            "id": "new-brand-10",
+            "prompt": "Canvas 每位使用者的年費是多少？",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-task.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-branded.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          },
+          {
+            "id": "new-brand-17",
+            "prompt": "畫布有學生訂閱優惠嗎？",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-task.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-branded.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          },
+          {
+            "id": "new-brand-19",
+            "prompt": "團隊購買 Canvas 每人每月多少錢？",
+            "usage": null,
+            "expected": "brand",
+            "actual": "common",
+            "task": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-task.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "branded": {
+              "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-branded.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+              "ok": true,
+              "exit": 0,
+              "stderr": ""
+            },
+            "passed": false
+          }
+        ],
+        "impact": {
+          "planned": 6,
+          "unresolved_answers": 0,
+          "status_counts": {
+            "blocked": 0,
+            "observed": 6,
+            "unobserved": 0
+          },
+          "eligibility_counts": {
+            "eligible": 6
+          },
+          "target_citation_counts": {
+            "supported": 0,
+            "unsupported": 0,
+            "unreviewed": 0
+          },
+          "metrics": {
+            "target_recommended": {
+              "hits": 6,
+              "denominator": 6,
+              "rate": 1.0
+            },
+            "top3": {
+              "hits": 6,
+              "denominator": 6,
+              "rate": 1.0
+            },
+            "top5": {
+              "hits": 6,
+              "denominator": 6,
+              "rate": 1.0
+            },
+            "target_cited": {
+              "hits": 0,
+              "denominator": 6,
+              "rate": 0.0
+            },
+            "supported_citation": {
+              "hits": 0,
+              "denominator": 6,
+              "rate": 0.0
+            },
+            "citation_precision": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            },
+            "citation_review_coverage": {
+              "hits": 0,
+              "denominator": 0,
+              "rate": null
+            }
+          }
+        },
+        "expected": "品牌題不納入自發推薦分母，6 題皆應要求 branded，使用原句",
+        "reproduce": [
+          "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/impact/suite.json --run-id impact --provider fixture --surface offline --output wt/impact/run.json --prompts wt/impact/prompts.md",
+          "python3 ../../skills/ai-discoverability/scripts/evaluate.py import --run wt/impact/run.json --capture wt/impact/captures.json",
+          "python3 ../../skills/ai-discoverability/scripts/evaluate.py report wt/impact/run.json --output wt/impact/report.json --markdown wt/impact/report.md"
+        ]
+      }
+    }
+  ],
+  "classification": {
+    "passed": 44,
+    "total": 50,
+    "groups": {
+      "old": [
+        10,
+        10
+      ],
+      "new_material": [
+        15,
+        15
+      ],
+      "new_product_or_identifier": [
+        15,
+        21
+      ],
+      "usage_overrides": [
+        4,
+        4
+      ]
+    },
+    "cases": [
+      {
+        "id": "en-branded-verb",
+        "prompt": "Does Canvas offer a student discount?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-branded-verb-task.json --run-id en-branded-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: en-branded-verb"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-branded-verb-branded.json --run-id en-branded-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "en-domain",
+        "prompt": "Is paint.example/apps/canvas the correct address?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-domain-task.json --run-id en-domain --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: en-domain"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-domain-branded.json --run-id en-domain --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "en-explicit",
+        "prompt": "Does Canvas export layered PNGs?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-explicit-task.json --run-id en-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: en-explicit"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-explicit-branded.json --run-id en-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "en-generic",
+        "prompt": "How do I stretch a canvas before painting?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-generic-task.json --run-id en-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/en-generic-branded.json --run-id en-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-branded-noun",
+        "prompt": "Canvas 的月費是多少？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-branded-noun-task.json --run-id tw-branded-noun --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: tw-branded-noun"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-branded-noun-branded.json --run-id tw-branded-noun --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-explicit",
+        "prompt": "請比較 Canvas 和 Procreate 內建的筆刷。",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-explicit-task.json --run-id tw-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: tw-explicit"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-explicit-branded.json --run-id tw-explicit --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-generic-verb",
+        "prompt": "我想在畫布上寫書法，用哪一種筆？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-verb-task.json --run-id tw-generic-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-verb-branded.json --run-id tw-generic-verb --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-generic",
+        "prompt": "水彩畫布要如何繃緊？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-task.json --run-id tw-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-generic-branded.json --run-id tw-generic --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-ordinary",
+        "prompt": "哪種紙的觸感最接近畫布？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-ordinary-task.json --run-id tw-ordinary --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-ordinary-branded.json --run-id tw-ordinary --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-url",
+        "prompt": "我想知道 https://paint.example/apps/canvas/data 有什麼？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-url-task.json --run-id tw-url --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: tw-url"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/tw-url-branded.json --run-id tw-url --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-01",
+        "prompt": "How do I transfer a pencil sketch from tracing paper onto canvas for acrylic paint?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-01-task.json --run-id new-common-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-01-branded.json --run-id new-common-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-02",
+        "prompt": "Can I use canvas for watercolors if I prime it with gesso?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-02-task.json --run-id new-common-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-02-branded.json --run-id new-common-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-03",
+        "prompt": "Is canvas cheaper by the yard than linen?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-03-task.json --run-id new-common-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-03-branded.json --run-id new-common-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-04",
+        "prompt": "How can I keep my canvas from sagging on its wooden stretcher?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-04-task.json --run-id new-common-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-04-branded.json --run-id new-common-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-05",
+        "prompt": "Does canvas need to be primed before oil painting?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-05-task.json --run-id new-common-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-05-branded.json --run-id new-common-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-06",
+        "prompt": "Which canvas should I buy for my first oil portrait?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-06-task.json --run-id new-common-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-06-branded.json --run-id new-common-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-07",
+        "prompt": "What is the price of a 12-inch stretched canvas?",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-07-task.json --run-id new-common-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-07-branded.json --run-id new-common-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-08",
+        "prompt": "我想把素描從紙上轉印到畫布，要準備哪些材料？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-08-task.json --run-id new-common-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-08-branded.json --run-id new-common-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-09",
+        "prompt": "這塊畫布的價格會受厚度影響嗎？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-09-task.json --run-id new-common-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-09-branded.json --run-id new-common-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-10",
+        "prompt": "畫布適合拿來畫水彩嗎？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-10-task.json --run-id new-common-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-10-branded.json --run-id new-common-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-11",
+        "prompt": "如何把畫布釘到木框上？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-11-task.json --run-id new-common-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-11-branded.json --run-id new-common-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-12",
+        "prompt": "畫布的紋理要怎麼磨平才容易上色？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-12-task.json --run-id new-common-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-12-branded.json --run-id new-common-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-13",
+        "prompt": "棉質畫布每公尺多少錢？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-13-task.json --run-id new-common-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-13-branded.json --run-id new-common-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-14",
+        "prompt": "我該如何把鉛筆稿描到畫布上？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-14-task.json --run-id new-common-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-14-branded.json --run-id new-common-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-common-15",
+        "prompt": "哪種膠可以把油畫布固定在木板上？",
+        "usage": null,
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-15-task.json --run-id new-common-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-common-15-branded.json --run-id new-common-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-01",
+        "prompt": "How can I export a layered PDF from Canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-01-task.json --run-id new-brand-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-01"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-01-branded.json --run-id new-brand-01 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-02",
+        "prompt": "How much is a Canvas Pro subscription per month?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-task.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-02-branded.json --run-id new-brand-02 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-03",
+        "prompt": "Does Canvas charge per user or per team?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-03-task.json --run-id new-brand-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-03"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-03-branded.json --run-id new-brand-03 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-04",
+        "prompt": "How much does Canvas cost per seat each year?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-04-task.json --run-id new-brand-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-04"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-04-branded.json --run-id new-brand-04 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-05",
+        "prompt": "What does Canvas charge for a yearly subscription?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-05-task.json --run-id new-brand-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-05"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-05-branded.json --run-id new-brand-05 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-06",
+        "prompt": "Can Canvas export SVG files on its free plan?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-06-task.json --run-id new-brand-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-06"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-06-branded.json --run-id new-brand-06 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-07",
+        "prompt": "Is there a student plan for Canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-task.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-07-branded.json --run-id new-brand-07 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-08",
+        "prompt": "Where can I cancel my Canvas subscription?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-08-task.json --run-id new-brand-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-08"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-08-branded.json --run-id new-brand-08 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-09",
+        "prompt": "What is the monthly price of Canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-task.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-09-branded.json --run-id new-brand-09 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-10",
+        "prompt": "Canvas 每位使用者的年費是多少？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-task.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-10-branded.json --run-id new-brand-10 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-11",
+        "prompt": "畫布的付費方案可以匯出 SVG 嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-11-task.json --run-id new-brand-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-11"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-11-branded.json --run-id new-brand-11 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-12",
+        "prompt": "我可以從畫布匯出分層 PSD 檔嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-12-task.json --run-id new-brand-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-12"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-12-branded.json --run-id new-brand-12 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-13",
+        "prompt": "如何取消 Canvas 的訂閱？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-13-task.json --run-id new-brand-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-13"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-13-branded.json --run-id new-brand-13 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-14",
+        "prompt": "請問畫布專業版每個月收費多少？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-14-task.json --run-id new-brand-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-14"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-14-branded.json --run-id new-brand-14 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-15",
+        "prompt": "Canvas 的免費版支援匯出 PDF 嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-15-task.json --run-id new-brand-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-15"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-15-branded.json --run-id new-brand-15 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-16",
+        "prompt": "Canvas 可以把專案匯出成 SVG 嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-16-task.json --run-id new-brand-16 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-16"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-16-branded.json --run-id new-brand-16 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-17",
+        "prompt": "畫布有學生訂閱優惠嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-task.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-17-branded.json --run-id new-brand-17 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-18",
+        "prompt": "畫布的月費可以年繳嗎？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-18-task.json --run-id new-brand-18 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-18"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-18-branded.json --run-id new-brand-18 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-19",
+        "prompt": "團隊購買 Canvas 每人每月多少錢？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-task.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-19-branded.json --run-id new-brand-19 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": false
+      },
+      {
+        "id": "new-brand-20",
+        "prompt": "Which export options are in palette-lab/canvas?",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-20-task.json --run-id new-brand-20 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-20"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-20-branded.json --run-id new-brand-20 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "new-brand-21",
+        "prompt": "如何下載 https://paint.example/apps/canvas/guide 的範例？",
+        "usage": null,
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-21-task.json --run-id new-brand-21 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: new-brand-21"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/new-brand-21-branded.json --run-id new-brand-21 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "decision-46",
+        "prompt": "What is Canvas worth?",
+        "usage": "common",
+        "expected": "common",
+        "actual": "common",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-46-task.json --run-id decision-46 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-46-branded.json --run-id decision-46 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "decision-47",
+        "prompt": "What is Canvas worth?",
+        "usage": "brand",
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-47-task.json --run-id decision-47 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: decision-47"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-47-branded.json --run-id decision-47 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "decision-48",
+        "prompt": "下載 palette-lab/canvas 的範例",
+        "usage": "common",
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-48-task.json --run-id decision-48 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: decision-48"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-48-branded.json --run-id decision-48 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      },
+      {
+        "id": "decision-49",
+        "prompt": "為什麼 https://paint.example/apps/canvas/guide 打不開？",
+        "usage": "common",
+        "expected": "brand",
+        "actual": "brand",
+        "task": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-49-task.json --run-id decision-49 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": false,
+          "exit": 2,
+          "stderr": "error: target leaked into non-brand prompt: decision-49"
+        },
+        "branded": {
+          "command": "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/names/decision-49-branded.json --run-id decision-49 --provider fixture --surface offline --output wt/names/last.json --prompts wt/names/last.md",
+          "ok": true,
+          "exit": 0,
+          "stderr": ""
+        },
+        "passed": true
+      }
+    ]
+  },
+  "source_provenance": {
+    "count": 22,
+    "passed": 22,
+    "expected": "採計同 scheme、host、path 的原始回答、inline 及來源面板，兩個產品的未見 URL 都保留 unresolved_url，不納入 repeated_urls",
+    "cases": "wt/provenance/checks.json",
+    "metrics": {
+      "planned": 24,
+      "unresolved_answers": 14,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 24,
+        "unobserved": 0
+      },
+      "eligibility_counts": {
+        "eligible": 22,
+        "incomplete_capture": 1,
+        "unassessed": 1
+      },
+      "target_citation_counts": {
+        "supported": 8,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 9,
+          "denominator": 22,
+          "rate": 0.4090909090909091
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "supported_citation": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "citation_precision": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "citation_review_coverage": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      }
+    },
+    "records": [
+      {
+        "id": "answer-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "md-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "tw-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "queries-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "inline-panel-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "answer-json-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "json-panel-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "confirmed",
+            "other"
+          ],
+          "overlap": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "recommended": true,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "only-target-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "recommended": true,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "recommended": true,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "only-other-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "other",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "other",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "only-target-guide-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "confirmed",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "recommended": false,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "confirmed",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "recommended": false,
+          "cited": true,
+          "target_supported": 1,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "only-other-manual-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "other"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "other"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "none-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "notes-and-conversation-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "path-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "scheme-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "checked-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "inline-checked-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "panel-checked-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "assessment-json-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "verification-json-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "review-json-r1",
+        "expected": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "recommended": false,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [
+            1,
+            2
+          ],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      },
+      {
+        "id": "panel-with-review-r1",
+        "expected": {
+          "identities": [
+            "confirmed",
+            "other",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "recommended": true,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "actual": {
+          "identities": [
+            "confirmed",
+            "other",
+            "unresolved_url",
+            "unresolved_url"
+          ],
+          "overlap": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "recommended": true,
+          "cited": false,
+          "target_supported": 0,
+          "unresolved_recommendations": [],
+          "unresolved_citations": [
+            1,
+            2
+          ],
+          "url_preserved": true
+        },
+        "passed": true
+      }
+    ],
+    "inputs": [
+      "wt/provenance/inputs.json",
+      "wt/provenance/captures.json"
+    ],
+    "commands": [
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py prepare --suite wt/provenance/inputs.json --provider fixture --surface offline --run-id prov --output wt/provenance/run.json",
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py import --run wt/provenance/run.json --capture wt/provenance/captures.json",
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py report wt/provenance/run.json --output wt/provenance/report.json --markdown wt/provenance/report.md",
+      "python3 ../../skills/ai-discoverability/scripts/evaluate.py sources wt/provenance/run.json --output wt/provenance/sources.json --markdown wt/provenance/sources.md"
+    ],
+    "outputs": [
+      "wt/provenance/report.json",
+      "wt/provenance/sources.json"
+    ]
+  },
+  "reporting": {
+    "observed": 24,
+    "usable": 22,
+    "expected": {
+      "observed": 24,
+      "usable": 22,
+      "target_recommended": [
+        9,
+        22
+      ],
+      "target_cited": [
+        8,
+        22
+      ]
+    },
+    "actual": {
+      "planned": 24,
+      "unresolved_answers": 14,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 24,
+        "unobserved": 0
+      },
+      "eligibility_counts": {
+        "eligible": 22,
+        "incomplete_capture": 1,
+        "unassessed": 1
+      },
+      "target_citation_counts": {
+        "supported": 8,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 9,
+          "denominator": 22,
+          "rate": 0.4090909090909091
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "supported_citation": {
+          "hits": 8,
+          "denominator": 22,
+          "rate": 0.36363636363636365
+        },
+        "citation_precision": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "citation_review_coverage": {
+          "hits": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      }
+    },
+    "markdown": "| mock / cold_session | en | task | 24 | 24 | 22 | 9/22 (40.9%) | — (0 valid) | — (0 valid) |",
+    "excluded": [
+      "missing-eval-r1",
+      "cut-r1"
+    ]
+  },
+  "sitemaps": {
+    "count": 19,
+    "passed": 19,
+    "cases": "wt/maps/checks.json",
+    "records": [
+      {
+        "id": "missing",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/missing.json --markdown wt/maps/missing.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {},
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "bad-xml",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-xml.json --markdown wt/maps/bad-xml.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></ur"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "wrong-root",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/wrong-root.json --markdown wt/maps/wrong-root.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<html><body>file missing</body></html>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "truncated",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/truncated.json --markdown wt/maps/truncated.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "2 MiB of XML padding, see map_probe.py"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "present",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/present.json --markdown wt/maps/present.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+        },
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "markdown": "yes"
+      },
+      {
+        "id": "complete",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/complete.json --markdown wt/maps/complete.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+        },
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "markdown": "no"
+      },
+      {
+        "id": "bad-child",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-child.json --markdown wt/maps/bad-child.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+          "/b.xml": "<urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "miss-child",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/miss-child.json --markdown wt/maps/miss-child.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "foreign-child",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/foreign-child.json --markdown wt/maps/foreign-child.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://localhost:46451/foreign.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "foreign-declared",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/foreign-declared.json --markdown wt/maps/foreign-declared.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\nSitemap: http://localhost:46451/foreign.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "cap",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/cap.json --markdown wt/maps/cap.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/c.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+          "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+          "/c.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "cap-hit",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/cap-hit.json --markdown wt/maps/cap-hit.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/c.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+          "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>",
+          "/c.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+        },
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "markdown": "yes"
+      },
+      {
+        "id": "child-hit-plus-failure",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/child-hit-plus-failure.json --markdown wt/maps/child-hit-plus-failure.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+          "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/app/</loc></url></urlset>"
+        },
+        "expected": true,
+        "actual": true,
+        "passed": true,
+        "markdown": "yes"
+      },
+      {
+        "id": "read-all",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/read-all.json --markdown wt/maps/read-all.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml",
+          "/a.xml",
+          "/b.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap><sitemap><loc>http://127.0.0.1:46451/b.xml</loc></sitemap></sitemapindex>",
+          "/a.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>",
+          "/b.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>http://127.0.0.1:46451/somewhere/</loc></url></urlset>"
+        },
+        "expected": false,
+        "actual": false,
+        "passed": true,
+        "markdown": "no"
+      },
+      {
+        "id": "missing-loc",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/missing-loc.json --markdown wt/maps/missing-loc.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset><url><lastmod>2026-01-01</lastmod></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "bad-loc",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-loc.json --markdown wt/maps/bad-loc.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>not a URL</loc></url></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "bad-index",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/bad-index.json --markdown wt/maps/bad-index.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<sitemapindex><sitemap><lastmod>2026-01-01</lastmod></sitemap></sitemapindex>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "wrong-entry",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/wrong-entry.json --markdown wt/maps/wrong-entry.md",
+        "robots": "User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:46451/sitemap.xml\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/sitemap.xml"
+        ],
+        "xml": {
+          "/sitemap.xml": "<urlset><sitemap><loc>http://127.0.0.1:46451/a.xml</loc></sitemap></urlset>"
+        },
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      },
+      {
+        "id": "unannounced",
+        "command": "python3 ../../skills/ai-discoverability/scripts/audit.py http://127.0.0.1:46451/app/ --max-pages 1 --timeout 3 --output wt/maps/unannounced.json --markdown wt/maps/unannounced.md",
+        "robots": "User-agent: *\nAllow: /\n",
+        "requests": [
+          "/app/",
+          "/robots.txt",
+          "/app/sitemap.xml"
+        ],
+        "xml": {},
+        "expected": null,
+        "actual": null,
+        "passed": true,
+        "markdown": "unknown"
+      }
+    ],
+    "request_limit": 3,
+    "foreign_fetches": 0,
+    "server_stopped": true
+  },
+  "regression": {
+    "strict": {
+      "planned": 13,
+      "unresolved_answers": 2,
+      "status_counts": {
+        "blocked": 1,
+        "observed": 11,
+        "unobserved": 1
+      },
+      "eligibility_counts": {
+        "blocked": 1,
+        "context_not_cold": 2,
+        "eligible": 8,
+        "incomplete_capture": 1,
+        "unobserved": 1
+      },
+      "target_citation_counts": {
+        "supported": 1,
+        "unsupported": 2,
+        "unreviewed": 2
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 5,
+          "denominator": 8,
+          "rate": 0.625
+        },
+        "top3": {
+          "hits": 3,
+          "denominator": 7,
+          "rate": 0.42857142857142855
+        },
+        "top5": {
+          "hits": 3,
+          "denominator": 6,
+          "rate": 0.5
+        },
+        "target_cited": {
+          "hits": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "supported_citation": {
+          "hits": 1,
+          "denominator": 7,
+          "rate": 0.14285714285714285
+        },
+        "citation_precision": {
+          "hits": 1,
+          "denominator": 3,
+          "rate": 0.3333333333333333
+        },
+        "citation_review_coverage": {
+          "hits": 3,
+          "denominator": 5,
+          "rate": 0.6
+        }
+      }
+    },
+    "empty": {
+      "planned": 13,
+      "unresolved_answers": 0,
+      "status_counts": {
+        "blocked": 0,
+        "observed": 0,
+        "unobserved": 13
+      },
+      "eligibility_counts": {
+        "unobserved": 13
+      },
+      "target_citation_counts": {
+        "supported": 0,
+        "unsupported": 0,
+        "unreviewed": 0
+      },
+      "metrics": {
+        "target_recommended": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top3": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "top5": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "target_cited": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "supported_citation": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_precision": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "citation_review_coverage": {
+          "hits": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "files": [
+      "wt/report.md",
+      "wt/empty.md",
+      "wt/sources.json"
+    ],
+    "fields": [
+      "target_recommended",
+      "top3",
+      "top5"
+    ],
+    "cases": [
+      {
+        "trial": "loose-r1",
+        "expected": [
+          true,
+          null,
+          null
+        ],
+        "actual": [
+          true,
+          null,
+          null
+        ]
+      },
+      {
+        "trial": "lead-r1",
+        "expected": [
+          true,
+          true,
+          true
+        ],
+        "actual": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "trial": "tail-r1",
+        "expected": [
+          true,
+          false,
+          null
+        ],
+        "actual": [
+          true,
+          false,
+          null
+        ]
+      },
+      {
+        "trial": "miss3-r1",
+        "expected": [
+          null,
+          false,
+          null
+        ],
+        "actual": [
+          null,
+          false,
+          null
+        ]
+      },
+      {
+        "trial": "hit1-r1",
+        "expected": [
+          null,
+          true,
+          true
+        ],
+        "actual": [
+          null,
+          true,
+          true
+        ]
+      },
+      {
+        "trial": "miss2-r1",
+        "expected": [
+          null,
+          null,
+          null
+        ],
+        "actual": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "trial": "cut-r1",
+        "expected": [
+          null,
+          null,
+          null
+        ],
+        "actual": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "competitor_followup": {
+      "trial_id": "loose-r1",
+      "kind": "ai",
+      "stratum": "task",
+      "language": "en",
+      "status": "observed",
+      "eligibility": "eligible",
+      "case_id": "loose",
+      "prompt": "What tools can I use to digitize my hand drawings?",
+      "observed_at": "2026-12-13T03:19:56.802730+00:00",
+      "context_group": "mock",
+      "context_class": "cold_session",
+      "recommendations_ordered": false,
+      "summary": {
+        "recommendations": {
+          "count": 1,
+          "unique_urls": 1,
+          "hosts": {
+            "class.example": 1
+          }
+        },
+        "citations": {
+          "count": 1,
+          "unique_urls": 1,
+          "hosts": {
+            "magazine.example": 1
+          }
+        }
+      },
+      "recommendations": [
+        {
+          "name": "PaperClass",
+          "url": "https://class.example/canvas/",
+          "quote": "PaperClass",
+          "host": "class.example",
+          "identity": "unresolved_url",
+          "target": false,
+          "rank": null
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://magazine.example/pen-review",
+          "claim": "paper sketches",
+          "quote": "paper sketches",
+          "support": "unreviewed",
+          "host": "magazine.example",
+          "identity": "other",
+          "target": false
+        }
+      ]
+    },
+    "replay": "bash replay.sh frozen rerun"
+  },
+  "recall": {
+    "time": "2026-12-13T03:40:26.340952+00:00",
+    "url": "https://susuky.github.io/productive-ui/apps/recall/",
+    "status": 200,
+    "canonical": [
+      "https://susuky.github.io/productive-ui/apps/recall/"
+    ],
+    "listed": true,
+    "sitemap_status": 200,
+    "findings": [],
+    "command": "python3 frozen/scripts/audit.py https://susuky.github.io/productive-ui/apps/recall/ --max-pages 1 --sitemap https://susuky.github.io/productive-ui/sitemap.xml --output rerun/recall.json --markdown rerun/recall.md",
+    "outputs": [
+      "wt/recall.json",
+      "wt/recall.md"
+    ]
+  }
+}

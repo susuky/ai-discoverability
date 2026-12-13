@@ -1,0 +1,30 @@
+Sitemap: http://127.0.0.1:37961/one.xml
+Sitemap: http://127.0.0.1:34689/map.xml
+# AI Discoverability audit
+
+Observed: 2026-12-13T03:34:35.572656+00:00
+
+URL: http://127.0.0.1:37961/after/
+
+Coverage: 2 pages fetched; 0 discovered document URLs unvisited.
+
+Method: initial server HTML. Search ranking, provider indexing, and AI citations are unobserved.
+
+## Findings
+
+No findings in the inspected fields and crawl coverage.
+
+## Sitemaps
+
+| URL | HTTP | Result |
+| --- | --- | --- |
+| http://127.0.0.1:37961/one.xml | 200 | urlset |
+
+## Page observations
+
+| URL | HTTP | In sitemap | Title | Canonical | Server text characters |
+| --- | --- | --- | --- | --- | --- |
+| http://127.0.0.1:37961/after/ | 200 | yes | Lumen — Example interface review skill | http://127.0.0.1:37961/after/ | 470 |
+| http://127.0.0.1:37961/after/guide.html | 200 | no | Use the Lumen example workflow | http://127.0.0.1:37961/after/guide.html | 480 |
+
+external.requests []

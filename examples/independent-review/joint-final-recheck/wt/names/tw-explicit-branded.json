@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "suite_id": "canvas-classes",
+  "target": {
+    "name": "Canvas",
+    "aliases": [
+      "畫布"
+    ],
+    "ambiguous_names": [
+      "Canvas",
+      "畫布"
+    ],
+    "urls": [
+      "https://paint.example/apps/canvas/",
+      "https://github.com/palette-lab/canvas"
+    ]
+  },
+  "cases": [
+    {
+      "id": "tw-explicit",
+      "kind": "ai",
+      "stratum": "branded",
+      "prompt": "請比較 Canvas 和 Procreate 內建的筆刷。",
+      "language": "zh-TW"
+    }
+  ]
+}

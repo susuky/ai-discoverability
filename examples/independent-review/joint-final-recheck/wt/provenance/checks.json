@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "answer-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "md-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "tw-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "queries-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "inline-panel-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "answer-json-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "json-panel-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "confirmed",
+        "other"
+      ],
+      "overlap": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recommended": true,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "only-target-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "recommended": true,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "recommended": true,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "only-other-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "other",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "other",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "only-target-guide-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "confirmed",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "recommended": false,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "confirmed",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "recommended": false,
+      "cited": true,
+      "target_supported": 1,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "only-other-manual-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "other"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "other"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "none-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "notes-and-conversation-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "path-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "scheme-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "checked-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "inline-checked-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "panel-checked-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "assessment-json-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "verification-json-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "review-json-r1",
+    "expected": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "recommended": false,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [
+        1,
+        2
+      ],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  },
+  {
+    "id": "panel-with-review-r1",
+    "expected": {
+      "identities": [
+        "confirmed",
+        "other",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "recommended": true,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "actual": {
+      "identities": [
+        "confirmed",
+        "other",
+        "unresolved_url",
+        "unresolved_url"
+      ],
+      "overlap": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "recommended": true,
+      "cited": false,
+      "target_supported": 0,
+      "unresolved_recommendations": [],
+      "unresolved_citations": [
+        1,
+        2
+      ],
+      "url_preserved": true
+    },
+    "passed": true
+  }
+]

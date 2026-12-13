@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "en-branded-verb",
+  "created_at": "2026-12-13T03:19:56+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "canvas-classes",
+    "target": {
+      "name": "Canvas",
+      "aliases": [
+        "畫布"
+      ],
+      "ambiguous_names": [
+        "Canvas",
+        "畫布"
+      ],
+      "urls": [
+        "https://paint.example/apps/canvas/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "en-branded-verb",
+        "kind": "ai",
+        "stratum": "task",
+        "prompt": "Does Canvas offer a student discount?",
+        "language": "en"
+      }
+    ]
+  },
+  "method": {
+    "provider": "synthetic",
+    "model": "not exposed",
+    "surface": "fixture",
+    "search_mode": "unknown",
+    "country": "unknown",
+    "device": "unknown"
+  },
+  "trials": [
+    {
+      "trial_id": "en-branded-verb-r1",
+      "case_id": "en-branded-verb",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

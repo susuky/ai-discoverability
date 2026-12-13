@@ -1,0 +1,15 @@
+        p.get_by_role('radio',name='Use CSV 小路').check()
+        act('Apply')
+        p.reload()
+        act('All cards')
+        snap(p,'edit-04')
+        act('Close')
+        act('Backup')
+        with p.expect_download() as dl:
+            act('Export all decks as JSON')
+        dl.value.save_as('progress-revised.json')
+        a,b=[json.loads(Path(f).read_text())['decks'][0] for f in ['progress.json','progress-revised.json']]
+        print('original',a,'result',b)
+        assert a['cards'][1]==b['cards'][1] and dict(a['cards'][0],back='小路')==b['cards'][0] and b['queue']==a['queue']
+        print('Corrected answer, due dates, level, review day, remaining queue and untouched card confirmed.')
+        c.close()
