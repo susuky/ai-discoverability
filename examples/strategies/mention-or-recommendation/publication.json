@@ -1,0 +1,60 @@
+{
+  "observedAt": "2026-12-15T18:58:15.196274+00:00",
+  "revision": "f831dbb",
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 12299,
+      "example_note": true
+    },
+    {
+      "path": "README.zh-TW.md",
+      "status": 200,
+      "bytes": 11264,
+      "example_note": true
+    },
+    {
+      "path": "skills/ai-discoverability/references/measurement.md",
+      "status": 200,
+      "bytes": 24528,
+      "example_note": true
+    },
+    {
+      "path": "skills/ai-discoverability/references/strategy.md",
+      "status": 200,
+      "bytes": 8040,
+      "example_note": false
+    },
+    {
+      "path": "examples/strategies/mention-or-recommendation/README.md",
+      "status": 200,
+      "bytes": 5243,
+      "example_note": true
+    },
+    {
+      "path": "examples/strategies/mention-or-recommendation/study.md",
+      "status": 200,
+      "bytes": 7558,
+      "example_note": true
+    },
+    {
+      "path": "examples/strategies/mention-or-recommendation/search.json",
+      "status": 200,
+      "bytes": 12159,
+      "example_note": false
+    },
+    {
+      "path": "examples/strategies/mention-or-recommendation/recall-backup.json",
+      "status": 200,
+      "bytes": 375,
+      "example_note": false
+    },
+    {
+      "path": "research/reviews/mention-or-recommendation/final-review/README.md",
+      "status": 200,
+      "bytes": 2757,
+      "example_note": true
+    }
+  ]
+}

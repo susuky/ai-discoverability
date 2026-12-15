@@ -1,0 +1,223 @@
+{
+  "purpose": "Repeat the same three exploratory searches after publishing f831dbb; keep this observation separate from the original sample and the fixed Productive UI/launch suites.",
+  "official_target": "https://github.com/susuky/ai-discoverability",
+  "match": "The repository or a descendant under this exact owner and repository path on github.com.",
+  "provider": "OpenAI",
+  "surface": "ChatGPT public search aggregation",
+  "tool": "system1_search_query",
+  "parameters": {
+    "recency": 365,
+    "response_length": "long",
+    "queries_per_call": 1,
+    "concurrent_calls": 3
+  },
+  "query_language": "en",
+  "country": null,
+  "device": null,
+  "locale": null,
+  "model": null,
+  "order": "The supplied title and destination in display order. All returned positions are retained. The provider did not declare an exhaustive result set.",
+  "interpretation": "An immediate post-publication search-list observation, not an AI answer, a Google rank or evidence that the new text was already indexed.",
+  "published_revision": "f831dbb",
+  "sample": {
+    "queries": 3,
+    "rows": 31,
+    "official_hits": 0,
+    "known_exact_ranks": 0,
+    "top_3": {
+      "hits": 0,
+      "denominator": 3
+    },
+    "top_5": {
+      "hits": 0,
+      "denominator": 3
+    }
+  },
+  "observations": [
+    {
+      "query": "ai discoverability",
+      "requested_utc": "2026-12-15T18:59:47.044Z",
+      "inspected": 11,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "The State of AI Discoverability | Nyman Media",
+          "url": "https://www.nyman.media/state-of-ai-discoverability"
+        },
+        {
+          "position": 2,
+          "title": "WFA releases new report on AI visibility and discoverability - World Federation of Advertisers",
+          "url": "https://wfanet.org/knowledge/item/2026/06/08/wfa-releases-new-report-on-ai-visibility-and-discoverability?bot_detected=1"
+        },
+        {
+          "position": 3,
+          "title": "The AI Search Handbook",
+          "url": "https://www.aisearchhandbook.com/downloads/the-ai-search-handbook-luke-mclaughlin.pdf#page=176"
+        },
+        {
+          "position": 4,
+          "title": "AI discoverability: definition — eCommerceInsights.AI",
+          "url": "https://ecommerceinsights.ai/resources/glossary/ai-discoverability/"
+        },
+        {
+          "position": 5,
+          "title": "AI Discoverability Readiness: Five Foundations",
+          "url": "https://umbraco.com/blog/from-page-audit-to-organizational-readiness-five-foundations-for-ai-discoverability/"
+        },
+        {
+          "position": 6,
+          "title": "LLM Discoverability | Minnesota AI",
+          "url": "https://minnesota.ai/llm-discoverability"
+        },
+        {
+          "position": 7,
+          "title": "AI Discoverability Checklist: 7 Steps to Improve GEO",
+          "url": "https://www.griddynamics.com/blog/ai-discoverability-checklist"
+        },
+        {
+          "position": 8,
+          "title": "Generative AI: Challenges for the Future of the Open Internet (January 2026)",
+          "url": "https://www.arcep.fr/uploads/tx_gspublication/report-generative-AI-challenges-open-internet-january2026.pdf#page=40"
+        },
+        {
+          "position": 9,
+          "title": "CHAPTER 3. THE CMO PLAYBOOK",
+          "url": "https://cdn.businessmag.al/wp-content/uploads/2026/08/Semrush-AI-Visibility-Index-2026.pdf#page=13"
+        },
+        {
+          "position": 10,
+          "title": "Search in the AI Era: A Practical Discoverability Playbook for 2026 | Cubiq Solutions Insights",
+          "url": "https://www.cubiq-solutions.com/insights/ai-search-discoverability-2026"
+        },
+        {
+          "position": 11,
+          "title": "How AI Has Exposed the Limits of Search Analytics",
+          "url": "https://www.kiplinger.com/business/small-business/how-ai-has-exposed-limits-of-search-analytics"
+        }
+      ]
+    },
+    {
+      "query": "SEO AEO GEO skill AI search visibility audit GitHub agent skills",
+      "requested_utc": "2026-12-15T18:59:47.044Z",
+      "inspected": 9,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "GitHub - asale-ai/seo-geo-skill: Agent skills that audit a website for classic search and for AI answer engines — ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews. 48 skills, 23 subagents, one static binary. No Python, no pip install. · GitHub",
+          "url": "https://github.com/asale-ai/seo-geo-skill"
+        },
+        {
+          "position": 2,
+          "title": "GitHub - rankxai/seo-geo-skills: SEO and AI-search skills for coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot). Audit pages for Google and AI search, check which AI crawlers robots.txt and your CDN let in, crawl a site, read Search Console and server logs. Every rule graded by its evidence. No dependencies. · GitHub",
+          "url": "https://github.com/rankxai/seo-geo-skills"
+        },
+        {
+          "position": 3,
+          "title": "GitHub - seo-skills/geo-audit-skill: Deterministic GEO audits for AI search: a Python CLI and Claude Code skills that score how well AI engines can read, quote and cite a site. · GitHub",
+          "url": "https://github.com/seo-skills/geo-audit-skill"
+        },
+        {
+          "position": 4,
+          "title": "skills/skills/agentic-seo/SKILL.md at main · B12Labs/skills · GitHub",
+          "url": "https://github.com/B12Labs/skills/blob/main/skills/agentic-seo/SKILL.md"
+        },
+        {
+          "position": 5,
+          "title": "GitHub - akimovpro/seo-for-ai: Claude Code plugin: audit & optimize websites for AI-agent visibility (AEO/GEO) alongside classic SEO. · GitHub",
+          "url": "https://github.com/akimovpro/seo-for-ai"
+        },
+        {
+          "position": 6,
+          "title": "Agent Skills for SEO, AEO and GEO | A/GEO Research",
+          "url": "https://ageoresearch.com/agent-skills/"
+        },
+        {
+          "position": 7,
+          "title": "The AI visibility map",
+          "url": "https://www.newsprint.com/research/ai-visibility/"
+        },
+        {
+          "position": 8,
+          "title": "GitHub - Advance-Labs/aeo-toolkit: Open-source suite of ten AEO / technical-SEO / AI-visibility tools — a TypeScript monorepo (crawl→parse→score engine + MCP servers + content agents). · GitHub",
+          "url": "https://github.com/Advance-Labs/aeo-toolkit"
+        },
+        {
+          "position": 9,
+          "title": "GitHub - SNLabat/SEO-GEO-AEO-Skill: SEO/GEO/AEO Audit Skill for Claude · GitHub",
+          "url": "https://github.com/SNLabat/SEO-GEO-AEO-Skill"
+        }
+      ]
+    },
+    {
+      "query": "How can I check whether AI answers recommend my product or just mention its name?",
+      "requested_utc": "2026-12-15T18:59:47.044Z",
+      "inspected": 11,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "How to Check If AI Recommends Your Brand",
+          "url": "https://www.promptscout.app/guides/how-to-check-if-ai-recommends-your-brand"
+        },
+        {
+          "position": 2,
+          "title": "How to Check Whether AI Assistants Recommend Your Product | Thicket",
+          "url": "https://thicket.sh/blog/check-if-ai-recommends-your-product"
+        },
+        {
+          "position": 3,
+          "title": "Is ChatGPT Recommending Your Product? How to Check",
+          "url": "https://talkgen.ai/blog/is-ai-recommending-your-product"
+        },
+        {
+          "position": 4,
+          "title": "How to track brand mentions across ChatGPT, Gemini and Claude · Citino",
+          "url": "https://www.citino.ai/resources/how-to-track-brand-mentions-in-ai-answers"
+        },
+        {
+          "position": 5,
+          "title": "How to track brand mentions in AI answers",
+          "url": "https://tryprefer.com/playbook/how-to-track-brand-mentions-in-ai/"
+        },
+        {
+          "position": 6,
+          "title": "Named vs Recommended: 113,556 AI Answers Studied",
+          "url": "https://gracker.ai/data-and-research-reports/ai-brand-mentions-vs-recommendations-study"
+        },
+        {
+          "position": 7,
+          "title": "Tools to Track Brand Mentions in ChatGPT and Perplexity | Cituna",
+          "url": "https://cituna.com/learn/how-to-track-brand-mentions-in-chatgpt-and-perplexity"
+        },
+        {
+          "position": 8,
+          "title": "Mentioned vs recommended in AI answers · Delphi Monitor",
+          "url": "https://delphimonitor.com/answers/mentioned-versus-recommended"
+        },
+        {
+          "position": 9,
+          "title": "What's the difference between being mentioned by an LLM, and recommended?",
+          "url": "https://www.ercule.com/blog/mentioned-vs-recommended"
+        },
+        {
+          "position": 10,
+          "title": "AI Recommendation Monitoring: Mentioned vs Chosen | Linkeddit",
+          "url": "https://linkeddit.com/blog/ai-recommendation-monitoring"
+        },
+        {
+          "position": 11,
+          "title": "How to Monitor Your Brand in AI Answers | Digraph",
+          "url": "https://www.digraph.dev/blog/ai-brand-monitoring"
+        }
+      ]
+    }
+  ]
+}
