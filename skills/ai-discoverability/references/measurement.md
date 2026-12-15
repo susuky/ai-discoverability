@@ -237,7 +237,7 @@ Retain the audit JSON and compare specific fields: a repaired URL, intended inde
 
 For an entry-point repair, capture each changed stable URL before editing and after publication, alongside an existing maintained entry. Keep discovery and unvisited counts in the raw audit. The relevant page intent determines whether noindex or a missing sitemap entry needs a change.
 
-Export owner reports with property, date range, filters and timezone. Record URL Inspection and Bing indexing states as returned; keep submission receipt, indexing, organic rank and AI citations in distinct fields. See [provider controls](providers.md) and the official [Google Search generative AI report](https://support.google.com/webmasters/answer/16984139).
+Export owner reports with property, date range, filters, timezone and aggregation. For Google, use [owner metrics](google-owner-metrics.md) to select the dedicated generative AI report or API scope and retain the actual impression-share interval. Keep provider link exposure, sampled answer recommendations and reviewed claim support separate. Record URL Inspection and Bing indexing states as returned; keep submission receipt, indexing, organic rank and AI citations in distinct fields. See [provider controls](providers.md).
 
 ## Compare and act
 
