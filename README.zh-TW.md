@@ -1,12 +1,14 @@
 # AI Discoverability
 
-讓新訪客找到正確產品、查證用途並完成實際工作。從曝光問題出發，追查競品推薦的來源，修改網站或專案，再驗證改善結果。
+**AI Discoverability 是給程式代理使用的開源 SEO、AEO 與 GEO 技能。** 追查搜尋結果或 AI 回答為何選了其他產品，改善讓訪客卡住的頁面或操作，再實測結果。
+
+[AI 是推薦你的產品，還是只提到名字？](examples/strategies/mention-or-recommendation/) 用兩個實際案例核對原始回答與引用，找出哪個操作缺少來源支持。
 
 [English](README.md) · [Skill](skills/ai-discoverability/SKILL.md) · [策略方法](skills/ai-discoverability/references/strategy.md) · [評測方法](skills/ai-discoverability/references/measurement.md) · [官方來源](skills/ai-discoverability/references/sources.md)
 
 ## 使用 Skill
 
-在專案目錄用 Node.js 22.20 以上版本執行下列指令。使用其他 agent 時，移除 `-a codex`，再從安裝程式選擇。
+在專案目錄用 Node.js 22.20 以上版本安裝[目前維護的版本](skills/ai-discoverability/)。若[第三方目錄連到的版本](examples/strategies/mention-or-recommendation/study.md#which-skill-does-the-directory-link-to)缺少 [evaluate.py](skills/ai-discoverability/scripts/evaluate.py)，也可用下列指令安裝。使用其他 agent 時，移除 `-a codex`，再從安裝程式選擇。
 
 ```bash
 npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
@@ -35,6 +37,19 @@ python3 .agents/skills/ai-discoverability/scripts/evidence.py https://susuky.git
 接著開啟原始來源並操作範例，保留實際輸入、輸出與使用路徑。
 
 ## 量測 AI 是否推薦
+
+### 重播一份真實回答
+
+在這份原始碼的根目錄用 Python 3.10+ 執行下列指令，也能直接[查看推薦項目和七筆引用判讀](examples/strategies/after/answers-sources.md#recall-one-r1)。
+
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py sources \
+  examples/strategies/after/recall-answers.json --markdown .work/recall.md
+```
+
+打開 `.work/recall.md`。Gemini 選了 **Anki**。`Target=no` 表示這項推薦不是本次追蹤的 **Recall**。即使原句明確推薦，沒有擷取到官方目的地時，身分仍可能是 `unresolved`；確認命中為零不代表只有提及。引用第 2 與第 4 筆指向同一頁手冊，該頁說明 CSV 欄位對應，卻沒提到 iPhone 的匯入步驟。[核對兩項說法，並在 Recall 實際操作](examples/strategies/mention-or-recommendation/)。
+
+### 收集新回答
 
 離線 CLI 使用 Python 3.10+ 標準庫，準備固定題目、匯入完整真實回答與搜尋結果，統計推薦出現率、有排序依據的前 3／前 5 名出現率及有效分母。回答透過你已有的服務取得；CLI 不呼叫付費 API。
 

@@ -188,6 +188,20 @@ Start with the exact prompt and surface. For each complete trial, compare the re
 2. **Trace the evidence.** Follow the author's page, directory entry, comparison, ranking or discussion. Check who supplied each claim. Compare a published test's task, revision, tools, baseline and failures with the user's need. A copied README has one underlying source across listings. Keep the original citation judgments intact.
 3. **Fix the gap.** Pair the strongest relevant alternative's evidence with a specific reader action on the target. If readers can install both products but can verify only one outcome, link the missing input, working result and reproduction steps. Test that path and repeat the original observation when comparing exposure.
 
+### Replay a saved answer with the installed skill
+
+To try the [flashcard example](https://github.com/susuky/ai-discoverability/tree/main/examples/strategies/mention-or-recommendation) without collecting an answer, set `SKILL_DIR` as above and download the recorded run. The analysis runs offline.
+
+```bash
+mkdir -p .work/discovery
+curl -fsSL https://raw.githubusercontent.com/susuky/ai-discoverability/main/examples/strategies/after/recall-answers.json \
+  -o .work/discovery/recall.json
+python3 "$SKILL_DIR/scripts/evaluate.py" sources .work/discovery/recall.json \
+  --markdown .work/discovery/recall.md
+```
+
+In `.work/discovery/recall.md`, Anki's recommendation has `Target=no` because the tracked product is Recall. An explicit recommendation without a captured official destination can have unresolved identity; zero confirmed matches does not establish a mere mention. Compare the wording, captured destination and claim support separately. Then compare citation rows 2 and 4. The same page supports field mapping and omits the iPhone import step. A [separate mobile guide](https://docs.ankiweb.net/ankimobile/deck-list) documents opening a CSV on the device. Keep that later check separate from the answer's original links.
+
 ### When two readers disagree
 
 Give the same public URL to a browser, an HTTP client and the answering tool. Record each result and the wording that identifies the release. If the answering tool shows an older introduction or cannot open the site, try a public, revision-specific source link for the claim. Retain both readings. Report the accessible version and the affected reader separately. A supplied link tests direct retrieval only and stays out of spontaneous recommendation counts.
@@ -200,7 +214,7 @@ The report provides complete-answer rates separately for each collection label, 
 
 | Metric | Numerator | Valid denominator |
 | --- | --- | --- |
-| Recommendation presence (`target_recommended`) | Answers recommending the target, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
+| Recommendation presence (`target_recommended`) | Answers recommending a target confirmed by a captured project URL, including unordered toolkits | Complete, assessed non-brand answers in the reported group |
 | Observed recommendation top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Complete, assessed non-brand answers establishing a hit, fully ordered or ranked through the cutoff, grouped by collection, context class, language and stratum |
 | Strict cold-session top 3 / top 5 | Target among first 3 / 5 ordered recommendations | Same ordering rule for category/task answers with a fresh session, no supplied target, explicit `private_context: false`, and memory/custom instructions off or not applicable |
 | Target-citing answer incidence (`target_cited`) | Answers containing at least one confirmed target URL citation | Complete, assessed answers in the reported group |

@@ -1,0 +1,115 @@
+[
+  {
+    "run_id": "original-replay",
+    "target": {
+      "name": "Recall",
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/recall/",
+        "https://github.com/susuky/productive-ui/tree/main/docs/apps/recall"
+      ]
+    },
+    "trial_id": "recall-one-r1",
+    "sources": {
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "Anki (via AnkiDroid on Android or AnkiMobile on iOS) is the best single recommendation",
+          "url": null,
+          "rank": 1,
+          "host": null,
+          "identity": "other",
+          "target": false
+        }
+      ],
+      "summary": {
+        "count": 1,
+        "unique_urls": 0,
+        "hosts": {}
+      },
+      "citations": {
+        "count": 7,
+        "unique_urls": 5,
+        "hosts": {
+          "docs.ankiweb.net": 4,
+          "docs.ankidroid.org": 2,
+          "olumino.app": 1
+        }
+      }
+    },
+    "report": {
+      "trial": {
+        "target_recommended": false,
+        "target_cited": false,
+        "unresolved_entries": []
+      },
+      "unresolved_answers": 0,
+      "target_recommended": {
+        "hits": 0,
+        "denominator": 1,
+        "rate": 0.0
+      },
+      "citation_precision": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    }
+  },
+  {
+    "run_id": "named-control-replay",
+    "target": {
+      "name": "Anki",
+      "urls": [
+        "https://apps.ankiweb.net/"
+      ]
+    },
+    "trial_id": "recall-one-r1",
+    "sources": {
+      "recommendations": [
+        {
+          "name": "Anki",
+          "quote": "Anki (via AnkiDroid on Android or AnkiMobile on iOS) is the best single recommendation",
+          "url": null,
+          "rank": 1,
+          "host": null,
+          "identity": "unresolved_name",
+          "target": false
+        }
+      ],
+      "summary": {
+        "count": 1,
+        "unique_urls": 0,
+        "hosts": {}
+      },
+      "citations": {
+        "count": 7,
+        "unique_urls": 5,
+        "hosts": {
+          "docs.ankiweb.net": 4,
+          "docs.ankidroid.org": 2,
+          "olumino.app": 1
+        }
+      }
+    },
+    "report": {
+      "trial": {
+        "target_recommended": false,
+        "target_cited": false,
+        "unresolved_entries": [
+          1
+        ]
+      },
+      "unresolved_answers": 1,
+      "target_recommended": {
+        "hits": 0,
+        "denominator": 1,
+        "rate": 0.0
+      },
+      "citation_precision": {
+        "hits": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    }
+  }
+]

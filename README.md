@@ -1,12 +1,14 @@
 # AI Discoverability
 
-Help a new visitor find the right product, check its claims and finish a useful task. Diagnose a discovery gap, trace competing recommendations, make the supported website or repository change, and verify the result.
+**AI Discoverability is an open-source SEO, AEO and GEO skill for coding agents.** Trace why search results or AI answers favor another product, fix the page or workflow that loses visitors, and test the result.
+
+[Did the AI recommend your product or just mention it?](examples/strategies/mention-or-recommendation/) Check which app Gemini picked and which step its source missed.
 
 [繁體中文](README.zh-TW.md) · [Skill](skills/ai-discoverability/SKILL.md) · [Strategy guide](skills/ai-discoverability/references/strategy.md) · [Measurement guide](skills/ai-discoverability/references/measurement.md) · [Primary sources](skills/ai-discoverability/references/sources.md)
 
 ## Use the skill
 
-Run this in your project with Node.js 22.20 or later. For another agent, omit `-a codex` and choose it in the installer.
+Install the [maintained package](skills/ai-discoverability/) from your project folder with Node.js 22.20 or later. If your [directory copy](examples/strategies/mention-or-recommendation/study.md#which-skill-does-the-directory-link-to) lacks [evaluate.py](skills/ai-discoverability/scripts/evaluate.py), use this same command. For another agent, omit `-a codex` and choose it in the installer.
 
 ```bash
 npx skills add susuky/ai-discoverability --skill ai-discoverability -a codex
@@ -35,6 +37,19 @@ python3 .agents/skills/ai-discoverability/scripts/evidence.py https://susuky.git
 Open the returned source and run the example to complete the review. Keep the actual input, output and reader journey alongside the claim.
 
 ## Measure recommendations
+
+### Replay one saved answer
+
+From a checkout of this repository, run the following command with Python 3.10+. The [recommendation and seven citation judgments](examples/strategies/after/answers-sources.md#recall-one-r1) are also readable online.
+
+```bash
+python3 skills/ai-discoverability/scripts/evaluate.py sources \
+  examples/strategies/after/recall-answers.json --markdown .work/recall.md
+```
+
+Open `.work/recall.md`. Gemini picked **Anki**. `Target=no` means that this recommendation is not the measured product, **Recall**. A named recommendation without a captured official destination can remain `unresolved` for identity; a zero confirmed-target count does not turn it into a mere mention. Citation rows 2 and 4 point to the same manual, which explains CSV field mapping but omits the iPhone import step. [Check both claims and try the task in Recall](examples/strategies/mention-or-recommendation/).
+
+### Collect new answers
 
 The offline CLI uses Python 3.10+ and the standard library. It prepares fixed prompts, imports complete real answers and search results, and reports recommendation presence and ordered top-3/top-5 inclusion with the actual denominators. Collection uses your existing provider session; the CLI makes no API calls.
 

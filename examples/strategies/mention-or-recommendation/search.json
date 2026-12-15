@@ -1,0 +1,298 @@
+{
+  "purpose": "Exploratory queries for the AI Discoverability repository, separate from the fixed Productive UI and launch suites.",
+  "official_target": "https://github.com/susuky/ai-discoverability",
+  "match": "The repository or a descendant under this exact owner and repository path on github.com. A different skill by the same author does not match.",
+  "provider": "OpenAI",
+  "surface": "ChatGPT public search aggregation",
+  "tool": "system1_search_query",
+  "parameters": {
+    "recency": 365,
+    "response_length": "long",
+    "queries_per_call": 1
+  },
+  "query_language": "en",
+  "country": null,
+  "device": null,
+  "locale": null,
+  "model": null,
+  "order": "Positions reflect the supplied title and destination in display order. All returned positions are included. No result set was declared exhaustive.",
+  "interpretation": "These results measure only the returned list. They do not supply a Google position, an AI answer or a citation.",
+  "diagnostic_sample": {
+    "queries": 3,
+    "rows": 34,
+    "official_hits": 0,
+    "known_exact_ranks": 0,
+    "top_3": {
+      "hits": 0,
+      "denominator": 3
+    },
+    "top_5": {
+      "hits": 0,
+      "denominator": 3
+    }
+  },
+  "owner_hint_follow_up": {
+    "queries": 1,
+    "rows": 6,
+    "official_hits": 0,
+    "known_exact_ranks": 0,
+    "top_3": {
+      "hits": 0,
+      "denominator": 1
+    },
+    "top_5": {
+      "hits": 0,
+      "denominator": 1
+    }
+  },
+  "observations": [
+    {
+      "intent": "category",
+      "query": "SEO AEO GEO skill AI search visibility audit GitHub agent skills",
+      "started_utc": "2026-12-15 18:12:44 UTC",
+      "finished_utc": "2026-12-15 18:12:46 UTC",
+      "inspected": 12,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "GitHub - rankxai/seo-geo-skills: SEO and AI-search skills for coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot). Audit pages for Google and AI search, check which AI crawlers robots.txt and your CDN let in, crawl a site, read Search Console and server logs. Every rule graded by its evidence. No dependencies. · GitHub",
+          "url": "https://github.com/rankxai/seo-geo-skills"
+        },
+        {
+          "position": 2,
+          "title": "skills/skills/agentic-seo/SKILL.md at main · B12Labs/skills · GitHub",
+          "url": "https://github.com/B12Labs/skills/blob/main/skills/agentic-seo/SKILL.md"
+        },
+        {
+          "position": 3,
+          "title": "GitHub - Advance-Labs/aeo-toolkit: Open-source suite of ten AEO / technical-SEO / AI-visibility tools — a TypeScript monorepo (crawl→parse→score engine + MCP servers + content agents). · GitHub",
+          "url": "https://github.com/Advance-Labs/aeo-toolkit"
+        },
+        {
+          "position": 4,
+          "title": "GitHub - context-dot-dev/ai-seo-audit: Free AI SEO / GEO auditor · GitHub",
+          "url": "https://github.com/context-dot-dev/ai-seo-audit"
+        },
+        {
+          "position": 5,
+          "title": "GitHub - agencyenterprise/aiseo-audit: aiseo-audit analyzes a URL and reports how effectively its content can be ingested, understood, and reused by generative AI engines like ChatGPT, Claude, Gemini, and Perplexity. · GitHub",
+          "url": "https://github.com/agencyenterprise/aiseo-audit"
+        },
+        {
+          "position": 6,
+          "title": "GitHub - yanivgoldenberg/seo-geo-skill: The most complete SEO + GEO + AEO skill for Claude Code. 20 phases, 0 to 100 of 100. Benchmarked against 61 top SaaS and AI sites. 67% fail AI Search Readiness. Fixes it in one session. Any CMS. Free. · GitHub",
+          "url": "https://github.com/yanivgoldenberg/seo-geo-skill"
+        },
+        {
+          "position": 7,
+          "title": "seo/README.md at main · marketingskills/seo · GitHub",
+          "url": "https://github.com/marketingskills/seo/blob/main/README.md"
+        },
+        {
+          "position": 8,
+          "title": "The AI visibility map",
+          "url": "https://www.newsprint.com/research/ai-visibility/"
+        },
+        {
+          "position": 9,
+          "title": "GitHub - sasateguh/awesome-ai-search-visibility: Ranked, weekly-updated list of open-source tools and research for generative engine optimization (GEO) and AI search visibility. · GitHub",
+          "url": "https://github.com/sasateguh/awesome-ai-search-visibility"
+        },
+        {
+          "position": 10,
+          "title": "ai-search-optimization · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/ai-search-optimization?o=asc&s=stars"
+        },
+        {
+          "position": 11,
+          "title": "AI SEO audit: 10 top tools for AEO scores and fixes",
+          "url": "https://searchenginewatch.com/ai-seo-audit-tools/"
+        },
+        {
+          "position": 12,
+          "title": "GitHub - Steve-Ho/geo-audit: Open-source Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO) toolkit — audit, optimize & track whether ChatGPT, Perplexity, Gemini & Google AI Overviews cite your site. AI SEO / LLM SEO. CLI, Python, MCP, Astro. · GitHub",
+          "url": "https://github.com/Steve-Ho/geo-audit"
+        }
+      ]
+    },
+    {
+      "intent": "brand",
+      "query": "ai discoverability",
+      "started_utc": "2026-12-15 18:13:44 UTC",
+      "finished_utc": "2026-12-15 18:13:46 UTC",
+      "inspected": 10,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "The State of AI Discoverability | Nyman Media",
+          "url": "https://www.nyman.media/state-of-ai-discoverability"
+        },
+        {
+          "position": 2,
+          "title": "AI Discoverability Readiness: Five Foundations",
+          "url": "https://umbraco.com/blog/from-page-audit-to-organizational-readiness-five-foundations-for-ai-discoverability/"
+        },
+        {
+          "position": 3,
+          "title": "AI Discoverability: How Brands Get Found in AI Answers",
+          "url": "https://terradium.io/ai-discoverability"
+        },
+        {
+          "position": 4,
+          "title": "WFA releases new report on AI visibility and discoverability - World Federation of Advertisers",
+          "url": "https://wfanet.org/knowledge/item/2026/06/08/wfa-releases-new-report-on-ai-visibility-and-discoverability?bot_detected=1"
+        },
+        {
+          "position": 5,
+          "title": "AI discoverability: definition — eCommerceInsights.AI",
+          "url": "https://ecommerceinsights.ai/resources/glossary/ai-discoverability/"
+        },
+        {
+          "position": 6,
+          "title": "We define these signals as five core elements that power AI discoverability:",
+          "url": "https://145692682.fs1.hubspotusercontent-eu1.net/hubfs/145692682/Assets%202025/EN/Mastering_Ai_Discoverability.pdf#page=7"
+        },
+        {
+          "position": 7,
+          "title": "The AI Search Handbook",
+          "url": "https://www.aisearchhandbook.com/downloads/the-ai-search-handbook-luke-mclaughlin.pdf#page=176"
+        },
+        {
+          "position": 8,
+          "title": "LLM Discoverability | Minnesota AI",
+          "url": "https://minnesota.ai/llm-discoverability"
+        },
+        {
+          "position": 9,
+          "title": "CHAPTER 3. THE CMO PLAYBOOK",
+          "url": "https://cdn.businessmag.al/wp-content/uploads/2026/08/Semrush-AI-Visibility-Index-2026.pdf#page=13"
+        },
+        {
+          "position": 10,
+          "title": "AI Discoverability Checklist: 7 Steps to Improve GEO",
+          "url": "https://www.griddynamics.com/blog/ai-discoverability-checklist"
+        }
+      ]
+    },
+    {
+      "intent": "task",
+      "query": "How can I check whether AI answers recommend my product or just mention its name?",
+      "started_utc": "2026-12-15 18:13:44 UTC",
+      "finished_utc": "2026-12-15 18:13:46 UTC",
+      "inspected": 12,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "How to Check If AI Recommends Your Brand",
+          "url": "https://www.promptscout.app/guides/how-to-check-if-ai-recommends-your-brand"
+        },
+        {
+          "position": 2,
+          "title": "Check if ChatGPT and Claude recommend your products",
+          "url": "https://ralator.io/guides/check-if-ai-recommends-your-products"
+        },
+        {
+          "position": 3,
+          "title": "AI visibility: who names and recommends you | TrustInsider",
+          "url": "https://www.trustinsider.com/en/features/ai-visibility"
+        },
+        {
+          "position": 4,
+          "title": "How to Check What ChatGPT, Claude and Gemini Say About Your Brand",
+          "url": "https://visibilityos.io/notes/how-to-check-what-ai-says-about-your-brand"
+        },
+        {
+          "position": 5,
+          "title": "How to Check Whether AI Assistants Recommend Your Product | Thicket",
+          "url": "https://thicket.sh/blog/check-if-ai-recommends-your-product"
+        },
+        {
+          "position": 6,
+          "title": "Is ChatGPT Recommending Your Product? How to Check",
+          "url": "https://talkgen.ai/blog/is-ai-recommending-your-product"
+        },
+        {
+          "position": 7,
+          "title": "How to Check if AI Is Recommending Your Brand | Perspectism",
+          "url": "https://www.perspectism.com/resources/how-to-check-if-ai-recommends-your-brand"
+        },
+        {
+          "position": 8,
+          "title": "LLM consistency and recommendation share: The new SEO KPI",
+          "url": "https://searchengineland.com/llm-consistency-recommendation-share-seo-kpi-469512"
+        },
+        {
+          "position": 9,
+          "title": "How to Check If ChatGPT Mentions Your Brand - A 6-Step Method - Toni Serdarušić",
+          "url": "https://www.toniserdarusic.com/en/articles/check-if-ai-mentions-your-brand"
+        },
+        {
+          "position": 10,
+          "title": "How to check whether ChatGPT recommends your company | Kite",
+          "url": "https://kite.ai/how-to/how-to-check-whether-chatgpt-recommends-your-company"
+        },
+        {
+          "position": 11,
+          "title": "How to check if ChatGPT recommends you · Heard of You",
+          "url": "https://heardofyou.io/guides/check-if-chatgpt-recommends-you"
+        },
+        {
+          "position": 12,
+          "title": "How Often Does AI Recommend You?",
+          "url": "https://manicule.com/research/manicule-prompt-tracking-methodology.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "intent": "owner hint, follow-up only",
+      "query": "susuky ai-discoverability GitHub",
+      "started_utc": "2026-12-15 18:16:39 UTC",
+      "finished_utc": "2026-12-15 18:16:40 UTC",
+      "inspected": 6,
+      "exact_rank": null,
+      "top_3": false,
+      "top_5": false,
+      "results": [
+        {
+          "position": 1,
+          "title": "susuky (@susuky): Agent Skills · SkillMD",
+          "url": "https://skillmd.com/u/susuky"
+        },
+        {
+          "position": 2,
+          "title": "Ecosyste.ms: Timeline",
+          "url": "https://timeline.ecosyste.ms/users/susuky"
+        },
+        {
+          "position": 3,
+          "title": "repo-audit · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/repo-audit?o=desc&s=updated"
+        },
+        {
+          "position": 4,
+          "title": "ai-discovery · GitHub Topics · GitHub",
+          "url": "https://github.com/topics/ai-discovery"
+        },
+        {
+          "position": 5,
+          "title": "GitHub repository discoverability: help the right users find your project",
+          "url": "https://rankedrepos.com/github-repository-discoverability/"
+        },
+        {
+          "position": 6,
+          "title": "skills/release-github/github-repo-discoverability/SKILL.md at main · marcomc/skills · GitHub",
+          "url": "https://github.com/marcomc/skills/blob/main/release-github/github-repo-discoverability/SKILL.md"
+        }
+      ]
+    }
+  ]
+}
