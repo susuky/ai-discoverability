@@ -109,3 +109,7 @@ python3 "$E" sources examples/strategies/independent-agent-after/productive-ui-a
 ```
 
 要取得下一個時點，以保存的 run 作為 `prepare --suite` 輸入建立新的空白 run，再匯入新的實際觀察。原始回答、失敗、零命中與未知值都留在原版本。
+
+## 第九輪發布後的兩題品牌追蹤
+
+[後續小樣本](../brand-after-ninth/)沿用固定的兩個品牌詞，在第九輪公開資料部署後各搜尋一次，18列結果中官方入口命中0／2。原14題與其他平台的既有觀察維持原值，這兩筆另列時點、公開版本和完整CLI讀回。

@@ -1,0 +1,124 @@
+{
+  "verdict": "pass",
+  "reviewed_at": "2026-12-15T00:16:08+00:00",
+  "scope": "僅審查第九輪公開後新增的兩題品牌搜尋紀錄",
+  "first_judgment": "initial.json",
+  "conclusion": "兩題官方命中 0/2，Top 3、Top 5 均為 0/2。看過的 18 個位置完整保留，兩題目標確切排名均未知。",
+  "issues": [],
+  "source_directory": "examples/strategies/brand-after-ninth",
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "official_url_roots": [
+    "https://github.com/susuky/productive-ui",
+    "https://susuky.github.io/productive-ui/"
+  ],
+  "observations": [
+    {
+      "id": "query-1",
+      "query": "productive ui",
+      "observed_at": "2026-12-15T00:07:59+00:00",
+      "stratum": "branded",
+      "returned": 8,
+      "all_returned_positions_preserved": true,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "rank": null,
+      "top3": false,
+      "top5": false
+    },
+    {
+      "id": "query-7",
+      "query": "productive-ui",
+      "observed_at": "2026-12-15T00:07:58+00:00",
+      "stratum": "branded",
+      "returned": 10,
+      "all_returned_positions_preserved": true,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "rank": null,
+      "top3": false,
+      "top5": false
+    }
+  ],
+  "counts": {
+    "queries": 2,
+    "returned": 18,
+    "official_hit_queries": 0,
+    "known_exact_ranks": 0,
+    "top3": {
+      "hits": 0,
+      "denominator": 2,
+      "rate": 0.0
+    },
+    "top5": {
+      "hits": 0,
+      "denominator": 2,
+      "rate": 0.0
+    }
+  },
+  "unobserved": {
+    "other_search_prompts": 12,
+    "ai_recommendation_prompts": 6,
+    "google_serp": null,
+    "github_search": null,
+    "ai_recommendation": null,
+    "ai_citation": null
+  },
+  "history": [
+    {
+      "timepoint": "改版前",
+      "source": "examples/strategies/before/productive-ui-search.json",
+      "query1_rows": 10,
+      "query7_rows": 9,
+      "returned": 19,
+      "observed": 2,
+      "official_hit_queries": 0,
+      "known_ranks": 0
+    },
+    {
+      "timepoint": "原四產品後測",
+      "source": "examples/strategies/after/productive-ui-search.json",
+      "query1_rows": 10,
+      "query7_rows": 9,
+      "returned": 19,
+      "observed": 2,
+      "official_hit_queries": 0,
+      "known_ranks": 0
+    },
+    {
+      "timepoint": "第九輪發布後",
+      "source": "examples/strategies/brand-after-ninth/productive-ui-search.json",
+      "query1_rows": 8,
+      "query7_rows": 10,
+      "returned": 18,
+      "observed": 2,
+      "official_hit_queries": 0,
+      "known_ranks": 0
+    }
+  ],
+  "history_check": "逐題對照原始 run，三期方法、目標、輸入、時間、回傳筆數、官方命中與擷取狀態均符合 comparison.json。與評測器基線比較，歷史資料和題庫未變，after/README.md 追加四行導覽。",
+  "replay": {
+    "command": "python3 -B skills/ai-discoverability/scripts/evaluate.py report examples/strategies/brand-after-ninth/productive-ui-search.json --output .work/brand-ninth-review/replay.json --markdown .work/brand-ninth-review/replay.md",
+    "exit_code": 0,
+    "json_matches": true,
+    "markdown_matches": true
+  },
+  "public_version": {
+    "productive_ui_receipt": "arena/transfer-ninth/publication/release-a0c3/deployment.json",
+    "deploy_job": "https://github.com/susuky/productive-ui/actions/runs/49406858760/job/152075113021",
+    "deployment_id": 8550627445,
+    "site_revision": "a0c3a94bc68653648a543d02d6f2328c47797728",
+    "deploy_job_completed_utc": "2026-12-14T22:23:45Z",
+    "deployment_success_recorded_utc": "2026-12-14T22:23:46Z",
+    "repository_main_at_review": "1b39d4bd29a4ef37ca1935b6475add057b302dcc",
+    "evaluator_main_and_v0_1_0_at_review": "5b4a174f0ee3de57d30053d7aef49884f4f7c6da",
+    "assessment": "發版收據、公開部署紀錄與兩個遠端 main 相符。兩題都在該版部署後執行。"
+  },
+  "interpretation": "三個時點的兩題都未見官方入口。這是 ChatGPT system1 回傳順序的觀測，Google、GitHub 搜尋及 AI 回答未測，三次紀錄不作單項網站修改的因果判定。"
+}

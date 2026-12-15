@@ -1,0 +1,107 @@
+[
+  {
+    "label": "改版前",
+    "source": "examples/strategies/before/productive-ui-search.json",
+    "method": {
+      "provider": "OpenAI",
+      "model": "not applicable",
+      "surface": "ChatGPT public search aggregation system1",
+      "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+      "country": "not exposed",
+      "device": "cloud tool"
+    },
+    "selectedCases": [
+      {
+        "case_id": "query-1",
+        "prompt": "productive ui",
+        "observed_at": "2026-12-12T15:42:20.074Z",
+        "rows": 10,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      },
+      {
+        "case_id": "query-7",
+        "prompt": "productive-ui",
+        "observed_at": "2026-12-12T15:42:25.014Z",
+        "rows": 9,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      }
+    ],
+    "observed": 2,
+    "officialHitQueries": 0,
+    "returnedRows": 19
+  },
+  {
+    "label": "原四產品後測",
+    "source": "examples/strategies/after/productive-ui-search.json",
+    "method": {
+      "provider": "OpenAI",
+      "model": "not applicable",
+      "surface": "ChatGPT public search aggregation system1",
+      "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+      "country": "not exposed",
+      "device": "cloud tool"
+    },
+    "selectedCases": [
+      {
+        "case_id": "query-1",
+        "prompt": "productive ui",
+        "observed_at": "2026-12-13T01:31:24.638Z",
+        "rows": 10,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      },
+      {
+        "case_id": "query-7",
+        "prompt": "productive-ui",
+        "observed_at": "2026-12-13T01:32:21.156Z",
+        "rows": 9,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      }
+    ],
+    "observed": 2,
+    "officialHitQueries": 0,
+    "returnedRows": 19
+  },
+  {
+    "label": "第九輪發布後",
+    "source": "examples/strategies/brand-after-ninth/productive-ui-search.json",
+    "method": {
+      "provider": "OpenAI",
+      "model": "not applicable",
+      "surface": "ChatGPT public search aggregation system1",
+      "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+      "country": "not exposed",
+      "device": "cloud tool"
+    },
+    "selectedCases": [
+      {
+        "case_id": "query-1",
+        "prompt": "productive ui",
+        "observed_at": "2026-12-15T00:07:59+00:00",
+        "rows": 8,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      },
+      {
+        "case_id": "query-7",
+        "prompt": "productive-ui",
+        "observed_at": "2026-12-15T00:07:58+00:00",
+        "rows": 10,
+        "officialMatches": [],
+        "captureComplete": true,
+        "resultsExhausted": false
+      }
+    ],
+    "observed": 2,
+    "officialHitQueries": 0,
+    "returnedRows": 18
+  }
+]

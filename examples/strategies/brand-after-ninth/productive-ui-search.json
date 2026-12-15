@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "run_id": "productive-ui-brand-after-ninth",
+  "created_at": "2026-12-15T00:07:02+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-14-search-6-recommendation",
+    "target": {
+      "name": "Productive UI",
+      "aliases": [
+        "productive-ui",
+        "productive ui"
+      ],
+      "urls": [
+        "https://github.com/susuky/productive-ui",
+        "https://susuky.github.io/productive-ui/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "query-1",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive ui"
+      },
+      {
+        "id": "query-7",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive-ui"
+      }
+    ]
+  },
+  "method": {
+    "provider": "OpenAI",
+    "model": "not applicable",
+    "surface": "ChatGPT public search aggregation system1",
+    "search_mode": "system1_search_query, one literal query at a time, recency=365, long response",
+    "country": "not exposed",
+    "device": "cloud tool"
+  },
+  "trials": [
+    {
+      "trial_id": "query-1-r1",
+      "case_id": "query-1",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "productive ui",
+      "observed_at": "2026-12-15T00:07:59+00:00",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://www.uilane.com/categories/productivity/\n\n2. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://uilane.com/categories/productivity/\n\n3. Productive UI Animations | Ripplix\nhttps://www.ripplix.com/apps/productive-ui-animations\n\n4. Productive — Design reference | Swipefile\nhttps://swipefile.design/ref/mobile-productive/\n\n5. ‎Productive - Habit Tracker - Ratings & Reviews - App Store\nhttps://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews\n\n6. Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase\nhttps://screensdesign.com/showcase/productive-habit-tracker\n\n7. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n8. Design at Productive - Productive\nhttps://productive.io/career-stories/design-at-productive/",
+      "notes": "All titles and URLs returned by one exact system1 query in displayed order. Two independent single-query calls ran concurrently. Source webpage excerpts omitted; collection timing and source metadata in query-1.provider.json. Target identity known to the operator; branded query only.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+          "url": "https://www.uilane.com/categories/productivity/"
+        },
+        {
+          "rank": 2,
+          "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+          "url": "https://uilane.com/categories/productivity/"
+        },
+        {
+          "rank": 3,
+          "title": "Productive UI Animations | Ripplix",
+          "url": "https://www.ripplix.com/apps/productive-ui-animations"
+        },
+        {
+          "rank": 4,
+          "title": "Productive — Design reference | Swipefile",
+          "url": "https://swipefile.design/ref/mobile-productive/"
+        },
+        {
+          "rank": 5,
+          "title": "‎Productive - Habit Tracker - Ratings & Reviews - App Store",
+          "url": "https://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews"
+        },
+        {
+          "rank": 6,
+          "title": "Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase",
+          "url": "https://screensdesign.com/showcase/productive-habit-tracker"
+        },
+        {
+          "rank": 7,
+          "title": "Productive Profile — BYO-UI",
+          "url": "https://byo-ui.com/platforms/productive/"
+        },
+        {
+          "rank": 8,
+          "title": "Design at Productive - Productive",
+          "url": "https://productive.io/career-stories/design-at-productive/"
+        }
+      ]
+    },
+    {
+      "trial_id": "query-7-r1",
+      "case_id": "query-7",
+      "repeat": 1,
+      "status": "observed",
+      "prompt": "productive-ui",
+      "observed_at": "2026-12-15T00:07:58+00:00",
+      "response_url": null,
+      "capture_complete": true,
+      "results_exhausted": false,
+      "raw_response": "1. GitHub - cmzf/android-inspector: A productive UI layout inspector app for Android and Appium, with embed HTTP server, is an alternative to uiautomatorviewer (monitor.bat). · GitHub\nhttps://github.com/cmzf/android-inspector\n\n2. Productive UI Animations | Ripplix\nhttps://www.ripplix.com/apps/productive-ui-animations\n\n3. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n4. GitHub - nestrilabs/gpui-rs: A fast, productive UI framework for Rust from the creators of Zed. · GitHub\nhttps://github.com/nestrilabs/gpui-rs\n\n5. GitHub - codewriter3000/todo_eisenhower_matrix · GitHub\nhttps://github.com/codewriter3000/todo_eisenhower_matrix\n\n6. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n7. Desktop and Mobile Apps | Productive Help Center\nhttps://help.productive.io/en/articles/2179640-desktop-and-mobile-apps\n\n8. AI: General Information | Productive Help Center\nhttps://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information\n\n9. Agency Management & Professional Services Automation Software\nhttps://productive.io/\n\n10. Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive\nhttps://productive.io/blog/productive-updates-august-2024/",
+      "notes": "All titles and URLs returned by one exact system1 query in displayed order. Two independent single-query calls ran concurrently. Source webpage excerpts omitted; collection timing and source metadata in query-7.provider.json. Target identity known to the operator; branded query only.",
+      "results": [
+        {
+          "rank": 1,
+          "title": "GitHub - cmzf/android-inspector: A productive UI layout inspector app for Android and Appium, with embed HTTP server, is an alternative to uiautomatorviewer (monitor.bat). · GitHub",
+          "url": "https://github.com/cmzf/android-inspector"
+        },
+        {
+          "rank": 2,
+          "title": "Productive UI Animations | Ripplix",
+          "url": "https://www.ripplix.com/apps/productive-ui-animations"
+        },
+        {
+          "rank": 3,
+          "title": "Productive App UI by Tushar Imran on Dribbble",
+          "url": "https://dribbble.com/shots/19382567-Productive-App-UI"
+        },
+        {
+          "rank": 4,
+          "title": "GitHub - nestrilabs/gpui-rs: A fast, productive UI framework for Rust from the creators of Zed. · GitHub",
+          "url": "https://github.com/nestrilabs/gpui-rs"
+        },
+        {
+          "rank": 5,
+          "title": "GitHub - codewriter3000/todo_eisenhower_matrix · GitHub",
+          "url": "https://github.com/codewriter3000/todo_eisenhower_matrix"
+        },
+        {
+          "rank": 6,
+          "title": "Productive Profile — BYO-UI",
+          "url": "https://byo-ui.com/platforms/productive/"
+        },
+        {
+          "rank": 7,
+          "title": "Desktop and Mobile Apps | Productive Help Center",
+          "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps"
+        },
+        {
+          "rank": 8,
+          "title": "AI: General Information | Productive Help Center",
+          "url": "https://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information"
+        },
+        {
+          "rank": 9,
+          "title": "Agency Management & Professional Services Automation Software",
+          "url": "https://productive.io/"
+        },
+        {
+          "rank": 10,
+          "title": "Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive",
+          "url": "https://productive.io/blog/productive-updates-august-2024/"
+        }
+      ]
+    }
+  ]
+}

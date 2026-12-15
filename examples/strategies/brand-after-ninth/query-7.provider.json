@@ -1,0 +1,84 @@
+{
+  "id": "query-7",
+  "prompt": "productive-ui",
+  "started": {
+    "current_time": "2026-12-15 00:07:47 UTC"
+  },
+  "finished": {
+    "current_time": "2026-12-15 00:07:58 UTC"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "GitHub - cmzf/android-inspector: A productive UI layout inspector app for Android and Appium, with embed HTTP server, is an alternative to uiautomatorviewer (monitor.bat). · GitHub",
+      "url": "https://github.com/cmzf/android-inspector",
+      "sourceReference": "turn659359959search0",
+      "sourceMetadata": "Crawled: last month;"
+    },
+    {
+      "rank": 2,
+      "title": "Productive UI Animations | Ripplix",
+      "url": "https://www.ripplix.com/apps/productive-ui-animations",
+      "sourceReference": "turn659359959search1",
+      "sourceMetadata": "Crawled: 2 months ago;"
+    },
+    {
+      "rank": 3,
+      "title": "Productive App UI by Tushar Imran on Dribbble",
+      "url": "https://dribbble.com/shots/19382567-Productive-App-UI",
+      "sourceReference": "turn659359959search2",
+      "sourceMetadata": "Crawled: 3 months ago;"
+    },
+    {
+      "rank": 4,
+      "title": "GitHub - nestrilabs/gpui-rs: A fast, productive UI framework for Rust from the creators of Zed. · GitHub",
+      "url": "https://github.com/nestrilabs/gpui-rs",
+      "sourceReference": "turn659359959search3",
+      "sourceMetadata": "Crawled: last month;"
+    },
+    {
+      "rank": 5,
+      "title": "GitHub - codewriter3000/todo_eisenhower_matrix · GitHub",
+      "url": "https://github.com/codewriter3000/todo_eisenhower_matrix",
+      "sourceReference": "turn659359959search4",
+      "sourceMetadata": "Crawled: 2 months ago;"
+    },
+    {
+      "rank": 6,
+      "title": "Productive Profile — BYO-UI",
+      "url": "https://byo-ui.com/platforms/productive/",
+      "sourceReference": "turn659359959search5",
+      "sourceMetadata": "Crawled: 3 weeks ago;"
+    },
+    {
+      "rank": 7,
+      "title": "Desktop and Mobile Apps | Productive Help Center",
+      "url": "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps",
+      "sourceReference": "turn659359959search6",
+      "sourceMetadata": "Published: 10 months ago; Crawled: 3 weeks ago;"
+    },
+    {
+      "rank": 8,
+      "title": "AI: General Information | Productive Help Center",
+      "url": "https://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information",
+      "sourceReference": "turn659359959search7",
+      "sourceMetadata": "Published: last month; Crawled: last week;"
+    },
+    {
+      "rank": 9,
+      "title": "Agency Management & Professional Services Automation Software",
+      "url": "https://productive.io/",
+      "sourceReference": "turn659359959search8",
+      "sourceMetadata": "Crawled: last month;"
+    },
+    {
+      "rank": 10,
+      "title": "Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive",
+      "url": "https://productive.io/blog/productive-updates-august-2024/",
+      "sourceReference": "turn659359959search9",
+      "sourceMetadata": "Published: 2.3 years ago; Crawled: 2 months ago;"
+    }
+  ],
+  "rawResponse": "1. GitHub - cmzf/android-inspector: A productive UI layout inspector app for Android and Appium, with embed HTTP server, is an alternative to uiautomatorviewer (monitor.bat). · GitHub\nhttps://github.com/cmzf/android-inspector\n\n2. Productive UI Animations | Ripplix\nhttps://www.ripplix.com/apps/productive-ui-animations\n\n3. Productive App UI by Tushar Imran on Dribbble\nhttps://dribbble.com/shots/19382567-Productive-App-UI\n\n4. GitHub - nestrilabs/gpui-rs: A fast, productive UI framework for Rust from the creators of Zed. · GitHub\nhttps://github.com/nestrilabs/gpui-rs\n\n5. GitHub - codewriter3000/todo_eisenhower_matrix · GitHub\nhttps://github.com/codewriter3000/todo_eisenhower_matrix\n\n6. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n7. Desktop and Mobile Apps | Productive Help Center\nhttps://help.productive.io/en/articles/2179640-desktop-and-mobile-apps\n\n8. AI: General Information | Productive Help Center\nhttps://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information\n\n9. Agency Management & Professional Services Automation Software\nhttps://productive.io/\n\n10. Productive Updates August: Sandbox, Improved Reports, UI improvements - Productive\nhttps://productive.io/blog/productive-updates-august-2024/",
+  "pageExcerptsOmitted": true
+}

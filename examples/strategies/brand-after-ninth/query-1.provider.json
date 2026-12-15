@@ -1,0 +1,70 @@
+{
+  "id": "query-1",
+  "prompt": "productive ui",
+  "started": {
+    "current_time": "2026-12-15 00:07:47 UTC"
+  },
+  "finished": {
+    "current_time": "2026-12-15 00:07:59 UTC"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+      "url": "https://www.uilane.com/categories/productivity/",
+      "sourceReference": "turn295431086search0",
+      "sourceMetadata": "Crawled: today;"
+    },
+    {
+      "rank": 2,
+      "title": "Productivity app UI design — 1894 real Android screens · UI Lane",
+      "url": "https://uilane.com/categories/productivity/",
+      "sourceReference": "turn295431086search1",
+      "sourceMetadata": "Crawled: today;"
+    },
+    {
+      "rank": 3,
+      "title": "Productive UI Animations | Ripplix",
+      "url": "https://www.ripplix.com/apps/productive-ui-animations",
+      "sourceReference": "turn295431086search2",
+      "sourceMetadata": "Crawled: 2 months ago;"
+    },
+    {
+      "rank": 4,
+      "title": "Productive — Design reference | Swipefile",
+      "url": "https://swipefile.design/ref/mobile-productive/",
+      "sourceReference": "turn295431086search3",
+      "sourceMetadata": "Published: 3 months ago; Crawled: 3 months ago;"
+    },
+    {
+      "rank": 5,
+      "title": "‎Productive - Habit Tracker - Ratings & Reviews - App Store",
+      "url": "https://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews",
+      "sourceReference": "turn295431086search4",
+      "sourceMetadata": "Crawled: 2 days ago;"
+    },
+    {
+      "rank": 6,
+      "title": "Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase",
+      "url": "https://screensdesign.com/showcase/productive-habit-tracker",
+      "sourceReference": "turn295431086search5",
+      "sourceMetadata": "Crawled: last month;"
+    },
+    {
+      "rank": 7,
+      "title": "Productive Profile — BYO-UI",
+      "url": "https://byo-ui.com/platforms/productive/",
+      "sourceReference": "turn295431086search6",
+      "sourceMetadata": "Crawled: 3 weeks ago;"
+    },
+    {
+      "rank": 8,
+      "title": "Design at Productive - Productive",
+      "url": "https://productive.io/career-stories/design-at-productive/",
+      "sourceReference": "turn295431086search7",
+      "sourceMetadata": "Crawled: 2 months ago;"
+    }
+  ],
+  "rawResponse": "1. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://www.uilane.com/categories/productivity/\n\n2. Productivity app UI design — 1894 real Android screens · UI Lane\nhttps://uilane.com/categories/productivity/\n\n3. Productive UI Animations | Ripplix\nhttps://www.ripplix.com/apps/productive-ui-animations\n\n4. Productive — Design reference | Swipefile\nhttps://swipefile.design/ref/mobile-productive/\n\n5. ‎Productive - Habit Tracker - Ratings & Reviews - App Store\nhttps://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews\n\n6. Productive - Habit Tracker UI Breakdown | ScreensDesign Showcase\nhttps://screensdesign.com/showcase/productive-habit-tracker\n\n7. Productive Profile — BYO-UI\nhttps://byo-ui.com/platforms/productive/\n\n8. Design at Productive - Productive\nhttps://productive.io/career-stories/design-at-productive/",
+  "pageExcerptsOmitted": true
+}

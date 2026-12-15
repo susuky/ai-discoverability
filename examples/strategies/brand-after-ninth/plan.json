@@ -1,0 +1,23 @@
+{
+  "preparedAt": "2026-12-15T00:07:02.556221+00:00",
+  "scope": "Development observation of the two fixed branded search questions only",
+  "caseIds": [
+    "query-1",
+    "query-7"
+  ],
+  "queries": [
+    "productive ui",
+    "productive-ui"
+  ],
+  "method": "ChatGPT public search aggregation system1, one exact literal query per call, recency 365, response_length long; no domains filter",
+  "comparison": "Same two fixed questions from examples/strategies/before and after. New timepoint after ninth public evidence release. Other 12 search questions and AI recommendation questions are not observed in this sample.",
+  "context": "Root already knows target identity; only branded search, no nonbrand recommendation. Tool country and model usage unavailable.",
+  "publicSiteRevision": "a0c3a94bc68653648a543d02d6f2328c47797728",
+  "pagesRun": "https://github.com/susuky/productive-ui/actions/runs/49406858760",
+  "siteDeployedAt": "2026-12-14T22:23:45Z",
+  "repositoryRevision": "1b39d4bd29a4ef37ca1935b6475add057b302dcc",
+  "evaluatorRevision": "5b4a174f0ee3de57d30053d7aef49884f4f7c6da",
+  "rankScope": "Returned aggregation order; Google SERP rank remains unobserved",
+  "resultsExhausted": false,
+  "result": null
+}

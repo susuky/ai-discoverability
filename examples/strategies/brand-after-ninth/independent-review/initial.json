@@ -1,0 +1,88 @@
+{
+  "judged_utc": "2026-12-15 00:12:37 UTC",
+  "stage": "只讀原始資料及固定題庫後的獨立判斷",
+  "sources": [
+    "examples/strategies/brand-after-ninth/plan.json",
+    "examples/strategies/brand-after-ninth/query-1.provider.json",
+    "examples/strategies/brand-after-ninth/query-7.provider.json",
+    "examples/strategies/brand-after-ninth/captures.json",
+    "skills/ai-discoverability/evals/productive-ui-study.json"
+  ],
+  "target": [
+    "https://github.com/susuky/productive-ui",
+    "https://susuky.github.io/productive-ui/"
+  ],
+  "observations": [
+    {
+      "case": {
+        "id": "query-1",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive ui"
+      },
+      "observed_at": "2026-12-15T00:07:59+00:00",
+      "returned": 8,
+      "all_ranks_titles_urls_in_order": true,
+      "ordered_urls": [
+        "https://www.uilane.com/categories/productivity/",
+        "https://uilane.com/categories/productivity/",
+        "https://www.ripplix.com/apps/productive-ui-animations",
+        "https://swipefile.design/ref/mobile-productive/",
+        "https://apps.apple.com/us/app/productive-habit-tracker/id983826477?platform=ipad&see-all=reviews",
+        "https://screensdesign.com/showcase/productive-habit-tracker",
+        "https://byo-ui.com/platforms/productive/",
+        "https://productive.io/career-stories/design-at-productive/"
+      ],
+      "capture_complete": true,
+      "results_exhausted": false,
+      "official_positions": [],
+      "rank": null,
+      "top3": false,
+      "top5": false
+    },
+    {
+      "case": {
+        "id": "query-7",
+        "kind": "search",
+        "stratum": "branded",
+        "language": "en",
+        "prompt": "productive-ui"
+      },
+      "observed_at": "2026-12-15T00:07:58+00:00",
+      "returned": 10,
+      "all_ranks_titles_urls_in_order": true,
+      "ordered_urls": [
+        "https://github.com/cmzf/android-inspector",
+        "https://www.ripplix.com/apps/productive-ui-animations",
+        "https://dribbble.com/shots/19382567-Productive-App-UI",
+        "https://github.com/nestrilabs/gpui-rs",
+        "https://github.com/codewriter3000/todo_eisenhower_matrix",
+        "https://byo-ui.com/platforms/productive/",
+        "https://help.productive.io/en/articles/2179640-desktop-and-mobile-apps",
+        "https://fandai.donguapan.workers.dev/https/help.productive.io/en/articles/8975516-ai-general-information",
+        "https://productive.io/",
+        "https://productive.io/blog/productive-updates-august-2024/"
+      ],
+      "capture_complete": true,
+      "results_exhausted": false,
+      "official_positions": [],
+      "rank": null,
+      "top3": false,
+      "top5": false
+    }
+  ],
+  "summary": {
+    "measured_questions": 2,
+    "returned_positions": 18,
+    "official_positions": 0,
+    "top3_hits": 0,
+    "top5_hits": 0,
+    "unknown_ranks": 2,
+    "other_search_cases_unobserved": 12,
+    "recommendations_unobserved": 6,
+    "google_rank": null,
+    "other_platforms": "未測"
+  },
+  "judgment": "兩題都是固定品牌搜尋。按 ChatGPT system1 保存的顯示順序，兩題前 3 名與前 5 名均未出現官方連結，各為 0/2。附空格題回傳 8 筆，連字號題 10 筆，兩份結果都未耗盡，官方確切名次均未知。UI Lane 的 www 和裸網域保留為兩個位置。Ripplix 名稱相似、productive.io 與其他作者的 GitHub 專案均未指向官方專案或網站。"
+}
