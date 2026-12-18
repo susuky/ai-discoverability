@@ -16,6 +16,10 @@ import xml.etree.ElementTree as ET
 
 USER_AGENT = "AI-Discoverability-Audit/0.2"
 MAX_BYTES = 2 * 1024 * 1024
+ASSET_EXTENSION_RE = re.compile(
+    r"\.(?:png|jpe?g|gif|svg|webp|avif|ico|zip|tar|gz|mp[34]|m4[av]|webm|mov|ogg|ogv|wav|flac|woff2?|ttf|otf|css|js|pdf|srt|vtt|csv|json)$",
+    re.I,
+)
 BOTS = ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "GPTBot", "ClaudeBot")
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 HEAD_TAGS = {"html", "head", "base", "basefont", "bgsound", "link", "meta", "title",
@@ -478,8 +482,7 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None, check_llms_tx
             for link in page["links"]:
                 target = link["url"]
                 # Assets are reported as links; this crawl follows document-like URLs.
-                if inside(target) and not re.search(r"\.(?:png|jpe?g|gif|svg|webp|ico|zip|mp[34]|woff2?|css|js|pdf)$",
-                                                    urlsplit(target).path, re.I):
+                if inside(target) and not ASSET_EXTENSION_RE.search(urlsplit(target).path):
                     if target not in discovered:
                         queue.append(target)
                         discovered.add(target)

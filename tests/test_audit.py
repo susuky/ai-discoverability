@@ -361,5 +361,49 @@ Allow: /after/guide.html
             self.assertNotIn("## Optional llms.txt", md)
 
 
+
+    def test_crawl_skips_media_and_data_download_assets(self):
+        with FixtureServer() as site:
+            site.extra["/subapp/"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                '<!doctype html><html lang="en"><head>'
+                '<title>Subtitle App</title>'
+                '<meta name="description" content="Demo">'
+                f'<link rel="canonical" href="{site.origin}/subapp/">'
+                '</head><body>'
+                '<p>Edit captions in the browser with a sample clip and downloadable tracks.</p>'
+                '<a href="/subapp/clip.webm">Video</a>'
+                '<a href="/subapp/sample.srt">SRT</a>'
+                '<a href="/subapp/sample.vtt">VTT</a>'
+                '<a href="/subapp/data.csv">CSV</a>'
+                '<a href="/subapp/state.json">JSON</a>'
+                '<a href="/subapp/playback.html">Playback</a>'
+                '</body></html>',
+            )
+            site.extra["/subapp/playback.html"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                '<!doctype html><html lang="en"><head>'
+                '<title>Playback</title>'
+                '<meta name="description" content="Playback check">'
+                f'<link rel="canonical" href="{site.origin}/subapp/playback.html">'
+                '</head><body><p>Check captions in the native player with sufficient text length for audit.</p></body></html>',
+            )
+            site.extra["/subapp/clip.webm"] = (200, {"Content-Type": "video/webm"}, "binary-video")
+            site.extra["/subapp/sample.srt"] = (200, {"Content-Type": "text/plain"}, "1\n00:00:00,000 --> 00:00:01,000\nHi\n")
+            site.extra["/subapp/sample.vtt"] = (200, {"Content-Type": "text/vtt"}, "WEBVTT\n")
+            site.extra["/subapp/data.csv"] = (200, {"Content-Type": "text/csv"}, "a,b\n1,2\n")
+            site.extra["/subapp/state.json"] = (200, {"Content-Type": "application/json"}, "{}")
+            report = audit.audit(site.origin + "/subapp/", max_pages=10, timeout=5)
+            crawled = [p["url"] for p in report["pages"]]
+            self.assertEqual(crawled, [site.origin + "/subapp/", site.origin + "/subapp/playback.html"])
+            linked = {link["url"] for link in report["pages"][0]["links"]}
+            self.assertIn(site.origin + "/subapp/clip.webm", linked)
+            self.assertIn(site.origin + "/subapp/sample.srt", linked)
+            self.assertIn(site.origin + "/subapp/data.csv", linked)
+            self.assertIn(site.origin + "/subapp/state.json", linked)
+
+
 if __name__ == "__main__":
     unittest.main()
