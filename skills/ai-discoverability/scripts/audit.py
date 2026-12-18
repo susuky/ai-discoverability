@@ -335,6 +335,35 @@ def html_report(response, groups, robots_response):
             "local_preview_links": sorted(set(preview_links)), "invalid_urls": invalid_urls}
 
 
+
+def inspect_llms_txt(site_origin, timeout):
+    """Observe optional /llms.txt without requiring it; flag only HTTP 200 HTML soft-404 fallbacks."""
+    url = urljoin(site_origin + "/", "llms.txt")
+    resp = fetch(url, timeout, site_origin)
+    ctype = ""
+    for k, v in (resp.get("headers") or {}).items():
+        if k.lower() == "content-type":
+            ctype = (v if isinstance(v, str) else ", ".join(v)).lower()
+            break
+    body = resp.get("body") or ""
+    status = resp.get("status")
+    html_fallback = bool(
+        status == 200 and (
+            "text/html" in ctype or re.match(r"^\s*(?:<!doctype\s+html|<html\b)", body, re.I)
+        )
+    )
+    present = bool(status == 200 and body.strip() and not html_fallback)
+    return {
+        "url": resp["url"],
+        "final_url": resp["final_url"],
+        "status": status,
+        "present": present,
+        "has_h1": bool(present and re.search(r"(?m)^#\s+\S", body)),
+        "link_count": len(re.findall(r"\[[^\]]+\]\(https?://[^)\s]+\)", body)) if present else 0,
+        "html_fallback": html_fallback,
+    }
+
+
 def sitemap_locations(xml, entry):
     """Read direct sitemap records, excluding nested extension data such as image:loc."""
     kind = entry["kind"] = xml.tag.split("}")[-1]
@@ -355,7 +384,7 @@ def sitemap_locations(xml, entry):
     return locs
 
 
-def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
+def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None, check_llms_txt=False):
     start = clean_url(url)
     if not start:
         raise ValueError("Provide an absolute http:// or https:// URL.")
@@ -508,13 +537,17 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
     public_robots = {k: v for k, v in robots.items() if k not in ("body", "headers")}
     public_robots["sitemap_declarations"] = declarations
     public_robots["body_excerpt"] = robots["body"][:12000] if robots["status"] == 200 else ""
+    llms_obs = inspect_llms_txt(site_origin, timeout) if check_llms_txt else {"status": "unobserved", "present": None}
+    if check_llms_txt and llms_obs["html_fallback"]:
+        finding("review", "llms_txt_html_fallback", llms_obs["final_url"],
+                "Optional /llms.txt returned HTTP 200 with HTML content; serve plain Markdown or return HTTP 404 if unused.")
     return {"schema_version": 1, "observed_at_utc": datetime.now(timezone.utc).isoformat(),
             "request": {"url": start, "scope": scope_path, "max_pages": max_pages, "timeout_seconds": timeout},
             "method": {"agent": USER_AGENT, "rendering": "initial server HTML; JavaScript is not executed",
                        "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
                        "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
                        "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"},
-            "robots": public_robots, "sitemaps": maps, "pages": pages, "findings": findings,
+            "robots": public_robots, "llms_txt": llms_obs, "sitemaps": maps, "pages": pages, "findings": findings,
             "coverage": {"fetched_pages": len(pages), "discovered_document_urls": len(discovered),
                          "unvisited_urls": sorted(discovered - visited), "pending_sitemaps": pending_maps,
                          "external_links_fetched": False},
@@ -572,11 +605,12 @@ def main():
     parser.add_argument("--timeout", type=float, default=10)
     parser.add_argument("--output", type=Path, help="JSON file; defaults to stdout")
     parser.add_argument("--markdown", type=Path, help="Optional human-readable report")
+    parser.add_argument("--check-llms-txt", action="store_true", help="Optionally inspect /llms.txt for Markdown index vs HTML soft-404")
     args = parser.parse_args()
     if not 1 <= args.max_pages <= 200 or not 0 < args.timeout <= 60:
         parser.error("--max-pages must be 1..200 and --timeout must be greater than 0 and at most 60.")
     try:
-        report = audit(args.url, args.max_pages, args.timeout, args.scope, args.sitemap)
+        report = audit(args.url, args.max_pages, args.timeout, args.scope, args.sitemap, check_llms_txt=args.check_llms_txt)
     except ValueError as exc:
         parser.error(str(exc))
     payload = json.dumps(report, ensure_ascii=False, indent=2) + "\n"

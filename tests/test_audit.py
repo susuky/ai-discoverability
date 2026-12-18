@@ -244,5 +244,45 @@ Allow: /after/guide.html
         ))
 
 
+
+    def test_llms_txt_optional_observation_and_html_fallback(self):
+        html_page = (
+            "<!doctype html><html><head><title>Docs</title>"
+            "<meta name=\"description\" content=\"Docs summary\"></head>"
+            "<body><h1>Docs</h1><p>" + ("word " * 40) + "</p></body></html>"
+        )
+        # Case A: valid Markdown /llms.txt
+        with FixtureServer() as site:
+            site.extra["/llms.txt"] = (
+                200,
+                {"Content-Type": "text/markdown; charset=utf-8"},
+                "# Example Docs\n\n> Concise index\n\n- [Guide](https://example.com/guide)\n- [API](https://example.com/api)\n",
+            )
+            site.extra["/llms-ok"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            rep = audit.audit(site.origin + "/llms-ok", max_pages=1, check_llms_txt=True)
+        self.assertTrue(rep["llms_txt"]["present"])
+        self.assertTrue(rep["llms_txt"]["has_h1"])
+        self.assertEqual(rep["llms_txt"]["link_count"], 2)
+        self.assertFalse(rep["llms_txt"]["html_fallback"])
+        self.assertFalse(any(f["code"] == "llms_txt_html_fallback" for f in rep["findings"]))
+
+        # Case B: absent /llms.txt (404) produces zero llms findings
+        with FixtureServer() as site:
+            site.extra["/llms-absent"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            rep_absent = audit.audit(site.origin + "/llms-absent", max_pages=1, check_llms_txt=True)
+        self.assertFalse(rep_absent["llms_txt"]["present"])
+        self.assertFalse(rep_absent["llms_txt"]["html_fallback"])
+        self.assertFalse(any(f["code"] == "llms_txt_html_fallback" for f in rep_absent["findings"]))
+
+        # Case C: HTTP 200 HTML soft-404 at /llms.txt triggers review finding
+        with FixtureServer() as site:
+            site.extra["/llms.txt"] = (200, {"Content-Type": "text/html; charset=utf-8"}, "<!doctype html><html><body>SPA Shell</body></html>")
+            site.extra["/llms-html"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            rep_html = audit.audit(site.origin + "/llms-html", max_pages=1, check_llms_txt=True)
+        self.assertFalse(rep_html["llms_txt"]["present"])
+        self.assertTrue(rep_html["llms_txt"]["html_fallback"])
+        self.assertTrue(any(f["code"] == "llms_txt_html_fallback" for f in rep_html["findings"]))
+
+
 if __name__ == "__main__":
     unittest.main()

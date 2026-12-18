@@ -27,8 +27,13 @@ class GeneralizationStudyTest(unittest.TestCase):
             self.assertEqual(len(after.get("findings", [])), 0, name)
 
     def test_live_verify_study_passes(self):
+        import hashlib
         import subprocess
         import sys
+        before_hashes = {
+            name: hashlib.sha256((self.ROOT / name / "audit-after.json").read_bytes()).hexdigest()
+            for name, _o, _c in self.SCENARIOS
+        }
         proc = subprocess.run(
             [sys.executable, str(self.ROOT / "verify_study.py")],
             capture_output=True,
@@ -39,6 +44,9 @@ class GeneralizationStudyTest(unittest.TestCase):
         self.assertEqual(len(rows), 3)
         for row in rows:
             self.assertEqual(row["after_count"], 0, row["scenario"])
+        for name, before_h in before_hashes.items():
+            after_h = hashlib.sha256((self.ROOT / name / "audit-after.json").read_bytes()).hexdigest()
+            self.assertEqual(after_h, before_h, f"verify_study.py mutated tracked {name}/audit-after.json")
 
 
 if __name__ == "__main__":

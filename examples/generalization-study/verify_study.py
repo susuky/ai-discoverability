@@ -60,6 +60,7 @@ def run_audit(url: str) -> dict:
 
 
 def main() -> int:
+    write_artifacts = "--write" in sys.argv[1:]
     summary = []
     for name, prod_origin in SCENARIOS:
         sdir = ROOT / name
@@ -73,7 +74,8 @@ def main() -> int:
         finally:
             srv.shutdown()
 
-        (sdir / "audit-after.json").write_text(json.dumps(after, indent=2) + "\n", encoding="utf-8")
+        if write_artifacts:
+            (sdir / "audit-after.json").write_text(json.dumps(after, indent=2) + "\n", encoding="utf-8")
         after_codes = [f["code"] for f in after.get("findings", [])]
         summary.append({
             "scenario": name,
