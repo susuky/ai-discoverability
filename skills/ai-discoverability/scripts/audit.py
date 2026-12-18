@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 
 USER_AGENT = "AI-Discoverability-Audit/0.2"
 MAX_BYTES = 2 * 1024 * 1024
-BOTS = ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot", "GPTBot", "ClaudeBot")
+BOTS = ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "GPTBot", "ClaudeBot")
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 HEAD_TAGS = {"html", "head", "base", "basefont", "bgsound", "link", "meta", "title",
              "noscript", "noframes", "script", "style", "template"}
@@ -494,7 +494,7 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None):
                     "Bing Search is excluded here. Confirm this URL's intended role: retain intentional archive controls and review newly promoted public entries.")
         if page["bingbot_nosnippet"]:
             finding("review", "bingbot_snippet_restricted", target, "Inspect intended Bing preview policy and the content available for Copilot citations.")
-        for bot in BOTS[:4]:
+        for bot in BOTS[:5]:
             if page["robots_policies"][bot]["allowed"] is False:
                 finding("review", "crawler_disallowed", target, f"{bot}: " + "; ".join(page["robots_policies"][bot]["matched_rules"]))
         if page["server_html_text_characters"] < 100:

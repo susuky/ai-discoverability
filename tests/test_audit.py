@@ -218,5 +218,31 @@ Allow: /after/guide.html
         self.assertTrue(audit.robots_policy(groups, "Googlebot", "https://example.com/學習/open", 200)["allowed"])
 
 
+
+    def test_perplexity_bot_disallowed_finding(self):
+        with FixtureServer() as site:
+            site.extra["/robots.txt"] = (
+                200,
+                {"Content-Type": "text/plain"},
+                "User-agent: PerplexityBot\nDisallow: /\nUser-agent: *\nAllow: /\n",
+            )
+            site.extra["/perplexity-check"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                "<!doctype html><html><head><title>Home</title>"
+                "<meta name=\"description\" content=\"Summary\">"
+                f"<link rel=\"canonical\" href=\"{site.origin}/perplexity-check\"></head>"
+                "<body><h1>Home</h1><p>" + ("word " * 40) + "</p></body></html>",
+            )
+            report = audit.audit(site.origin + "/perplexity-check", max_pages=1)
+        home = report["pages"][0]
+        self.assertFalse(home["robots_policies"]["PerplexityBot"]["allowed"])
+        self.assertTrue(home["robots_policies"]["OAI-SearchBot"]["allowed"])
+        self.assertTrue(any(
+            f["code"] == "crawler_disallowed" and "PerplexityBot" in f["detail"]
+            for f in report["findings"]
+        ))
+
+
 if __name__ == "__main__":
     unittest.main()

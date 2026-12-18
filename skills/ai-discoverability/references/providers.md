@@ -30,6 +30,15 @@ Settings are independent. OAI-SearchBot controls automatic search crawling. The 
 
 Anthropic documents robots controls for each. Its October 2026 update adds an evolving general training preference and precedence for explicit ClaudeBot rules. Preserve existing preferences; consult current implementation details. [Anthropic crawlers](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
 
+## Perplexity
+
+| Agent | Purpose | Action |
+| --- | --- | --- |
+| PerplexityBot | Search indexing and answer citations | Inspect access for search-answer visibility |
+| Perplexity-User | User-triggered retrieval | Record access; robots rules may not apply |
+
+PerplexityBot retrieves initial server HTML without executing JavaScript; keep key product summaries, canonicals, and structured metadata in raw HTML. [Perplexity crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
+
 ## Bing and IndexNow
 
 Inspect generic robots rules and Bing-specific meta/X-Robots-Tag directives. The audit exposes bingbot_directives, bingbot_noindex and bingbot_nosnippet separately from Google's fields. Bing noindex excludes a page from search and Copilot; nosnippet or max-snippet:0 restricts preview text. Inspect noarchive and nocache when diagnosing content use in Copilot, preserving the owner's training choices. Use Bing Webmaster Tools for actual indexing and available AI performance observations. [Webmaster guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a) · [Snippet controls](https://blogs.bing.com/webmaster/2020/4/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing/)
