@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Home</title>
+  <link rel="canonical" href="https://kilnandcrumb.example/">
+</head>
+<body>
+  <header><h1>Welcome!</h1></header>
+  <main>
+    <p>Fresh loaves baked weekly. Questions: orders@kilnandcrumb.example</p>
+    <div id="menu-app"></div>
+  </main>
+  <script>
+    const BAKERY = {
+      name: "Kiln & Crumb",
+      neighborhood: "Southeast Portland, OR",
+      pickupWindow: "Saturdays 08:00-12:00",
+      preorderCutoff: "Thursdays 18:00",
+      menu: [
+        { item: "Country Sourdough Boule", price: "$9" },
+        { item: "Roasted Garlic & Rosemary Batard", price: "$11" },
+        { item: "Seeded Rye Loaf", price: "$10" }
+      ]
+    };
+    const root = document.getElementById("menu-app");
+    root.innerHTML = `<h2>${BAKERY.name} — ${BAKERY.neighborhood}</h2>
+      <p>Pickup: ${BAKERY.pickupWindow} (Pre-order by ${BAKERY.preorderCutoff})</p>
+      <ul>${BAKERY.menu.map(m => `<li>${m.item} — ${m.price}</li>`).join("")}</ul>`;
+  </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-18T05:54:07.996748+00:00",
+  "request": {
+    "url": "http://127.0.0.1:60691/",
+    "scope": "/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:60691/robots.txt",
+    "final_url": "http://127.0.0.1:60691/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [],
+    "body_excerpt": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: *\nAllow: /\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:60691/sitemap.xml",
+      "final_url": "http://127.0.0.1:60691/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [],
+      "kind": "urlset",
+      "loc_count": 1,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:60691/",
+      "final_url": "http://127.0.0.1:60691/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "SimpleHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 05:54:07 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "936"
+        ],
+        "last-modified": [
+          "Fri, 18 Dec 2026 05:53:45 GMT"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": false,
+      "title": "CronLoom",
+      "description": [
+        "Cron tool."
+      ],
+      "canonical": [
+        "https://old-playground.example.org/cron"
+      ],
+      "lang": "en",
+      "h1_text": "CronLoom",
+      "server_html_text_characters": 27,
+      "server_html_text_excerpt": "CronLoom Expression Convert",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "PerplexityBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": false,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "disallow: /"
+          ]
+        }
+      },
+      "json_ld": [],
+      "links": [],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "review",
+      "code": "canonical_points_elsewhere",
+      "url": "http://127.0.0.1:60691/",
+      "detail": "Canonical points to https://old-playground.example.org/cron; verify intended consolidation."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:60691/",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 1,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

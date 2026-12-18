@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-18T05:54:07.417028+00:00",
+  "request": {
+    "url": "http://127.0.0.1:54343/",
+    "scope": "/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:54343/robots.txt",
+    "final_url": "http://127.0.0.1:54343/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [],
+    "body_excerpt": "User-agent: *\nDisallow: /menu\nAllow: /\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:54343/sitemap.xml",
+      "final_url": "http://127.0.0.1:54343/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [],
+      "kind": "urlset",
+      "parse_error": "No url records found.",
+      "loc_count": 0,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:54343/",
+      "final_url": "http://127.0.0.1:54343/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "SimpleHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 05:54:07 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "1128"
+        ],
+        "last-modified": [
+          "Fri, 18 Dec 2026 05:53:45 GMT"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": null,
+      "title": "Home | Home",
+      "description": [],
+      "canonical": [
+        "https://kilnandcrumb.example/"
+      ],
+      "lang": "en",
+      "h1_text": "Welcome!",
+      "server_html_text_characters": 74,
+      "server_html_text_excerpt": "Welcome! Fresh loaves baked weekly. Questions: orders@kilnandcrumb.example",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "PerplexityBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [],
+      "links": [],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "review",
+      "code": "missing_description",
+      "url": "http://127.0.0.1:54343/",
+      "detail": "Write an accurate summary if a useful search snippet can be supplied."
+    },
+    {
+      "level": "review",
+      "code": "canonical_points_elsewhere",
+      "url": "http://127.0.0.1:54343/",
+      "detail": "Canonical points to https://kilnandcrumb.example/; verify intended consolidation."
+    },
+    {
+      "level": "review",
+      "code": "little_server_html_text",
+      "url": "http://127.0.0.1:54343/",
+      "detail": "Compare rendered content with this initial HTML; assess prerendering for the actual content."
+    }
+  ],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 1,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

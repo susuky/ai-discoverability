@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferrule</title>
+</head>
+<body>
+  <div id="readme-root">Loading documentation...</div>
+  <script>
+    const DOCS = {
+      name: "Ferrule",
+      tagline: "Validate and diff .env files against TOML schema contracts in CI.",
+      install: "pip install ferrule-cli",
+      usage: "ferrule check .env --schema env.schema.toml",
+      license: "MIT",
+      repo: "https://github.com/ferrule-dev/ferrule"
+    };
+    document.getElementById("readme-root").innerHTML = `
+      <h1>${DOCS.name}</h1>
+      <p>${DOCS.tagline}</p>
+      <pre><code>${DOCS.install}\n${DOCS.usage}</code></pre>
+      <p>License: ${DOCS.license} | Source: <a href="${DOCS.repo}">${DOCS.repo}</a></p>
+    `;
+  </script>
+</body>
+</html>

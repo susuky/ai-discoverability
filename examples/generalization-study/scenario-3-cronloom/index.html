@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CronLoom</title>
+  <meta name="description" content="Cron tool.">
+  <link rel="canonical" href="https://old-playground.example.org/cron">
+</head>
+<body>
+  <main>
+    <h1>CronLoom</h1>
+    <label for="expr">Expression</label>
+    <input id="expr" value="15 3 * * 1-5" aria-label="Cron expression">
+    <button id="run" type="button">Convert</button>
+    <pre id="out"></pre>
+  </main>
+  <script>
+    document.getElementById("run").addEventListener("click", () => {
+      const val = document.getElementById("expr").value.trim();
+      document.getElementById("out").textContent =
+        val === "15 3 * * 1-5"
+          ? "Plain English: At 03:15, Monday through Friday.\nsystemd: OnCalendar=Mon..Fri *-*-* 03:15:00"
+          : `Parsed locally: ${val}`;
+    });
+  </script>
+</body>
+</html>
