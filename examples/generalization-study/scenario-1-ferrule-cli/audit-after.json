@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-18T13:07:55.017376+00:00",
+  "request": {
+    "url": "http://127.0.0.1:43421/",
+    "scope": "/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:43421/robots.txt",
+    "final_url": "http://127.0.0.1:43421/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [
+      "http://127.0.0.1:43421/sitemap.xml"
+    ],
+    "body_excerpt": "User-agent: *\nAllow: /\n\nSitemap: http://127.0.0.1:43421/sitemap.xml\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:43421/sitemap.xml",
+      "final_url": "http://127.0.0.1:43421/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:43421/"
+      ],
+      "kind": "urlset",
+      "loc_count": 1,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:43421/",
+      "final_url": "http://127.0.0.1:43421/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 13:07:54 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "content-length": [
+          "1778"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": true,
+      "title": "Ferrule \u2014 Validate and Diff .env Files Against TOML Schemas in CI",
+      "description": [
+        "Ferrule is an MIT-licensed Python CLI (pip install ferrule-cli) that validates and diffs .env files against TOML schema contracts in CI so teams never ship missing config keys."
+      ],
+      "canonical": [
+        "http://127.0.0.1:43421/"
+      ],
+      "lang": "en",
+      "h1_text": "Ferrule",
+      "server_html_text_characters": 473,
+      "server_html_text_excerpt": "Ferrule Validate and diff .env files against TOML schema contracts in CI so teams never ship missing or mistyped configuration keys. Install pip install ferrule-cli Quickstart in CI ferrule check .env --schema env.schema.toml Ferrule exits non-zero when required keys are missing, extra undeclared keys appear in strict mode, or values fail declared type constraints (string, int, url, bool). License and Source License: MIT | Source: https://github.com/ferrule-dev/ferrule",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "PerplexityBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "SoftwareApplication"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "https://github.com/ferrule-dev/ferrule",
+          "rel": "",
+          "url": "https://github.com/ferrule-dev/ferrule"
+        }
+      ],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 1,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

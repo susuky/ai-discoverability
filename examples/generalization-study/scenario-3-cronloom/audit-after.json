@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-18T13:07:56.183182+00:00",
+  "request": {
+    "url": "http://127.0.0.1:43311/",
+    "scope": "/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:43311/robots.txt",
+    "final_url": "http://127.0.0.1:43311/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [
+      "http://127.0.0.1:43311/sitemap.xml"
+    ],
+    "body_excerpt": "User-agent: *\nAllow: /\n\nSitemap: http://127.0.0.1:43311/sitemap.xml\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:43311/sitemap.xml",
+      "final_url": "http://127.0.0.1:43311/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:43311/",
+        "http://127.0.0.1:43311/sample-schedules.json",
+        "http://127.0.0.1:43311/benchmark-notes.md"
+      ],
+      "kind": "urlset",
+      "loc_count": 3,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:43311/",
+      "final_url": "http://127.0.0.1:43311/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 13:07:56 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "content-length": [
+          "2537"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": true,
+      "title": "CronLoom \u2014 Local Cron Expression Explainer & systemd Timer Converter",
+      "description": [
+        "CronLoom is a free, local-in-browser tool that explains cron schedules in plain English and converts them to systemd OnCalendar timer syntax with sample schedules and accuracy notes."
+      ],
+      "canonical": [
+        "http://127.0.0.1:43311/"
+      ],
+      "lang": "en",
+      "h1_text": "CronLoom \u2014 Cron Explainer & systemd Timer Converter",
+      "server_html_text_characters": 546,
+      "server_html_text_excerpt": "CronLoom \u2014 Cron Explainer & systemd Timer Converter CronLoom explains standard 5-field cron schedules in plain English and converts them into equivalent systemd OnCalendar= timer expressions, running 100% locally in your browser with no server uploads. Interactive Local Converter Cron expression Convert Plain English: At 03:15, Monday through Friday. systemd: OnCalendar=Mon..Fri *-*-* 03:15:00 Sample Schedules & Accuracy Notes Download sample cron-to-systemd schedule pack (JSON) Read CronLoom conversion accuracy & edge-case notes (Markdown)",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "PerplexityBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "WebApplication"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "sample-schedules.json",
+          "rel": "",
+          "url": "http://127.0.0.1:43311/sample-schedules.json"
+        },
+        {
+          "href": "benchmark-notes.md",
+          "rel": "",
+          "url": "http://127.0.0.1:43311/benchmark-notes.md"
+        }
+      ],
+      "local_preview_links": [],
+      "invalid_urls": []
+    },
+    {
+      "url": "http://127.0.0.1:43311/sample-schedules.json",
+      "final_url": "http://127.0.0.1:43311/sample-schedules.json",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 13:07:56 GMT"
+        ],
+        "content-type": [
+          "application/json; charset=utf-8"
+        ],
+        "content-length": [
+          "336"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": false,
+      "sitemap_listed": true
+    },
+    {
+      "url": "http://127.0.0.1:43311/benchmark-notes.md",
+      "final_url": "http://127.0.0.1:43311/benchmark-notes.md",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 13:07:56 GMT"
+        ],
+        "content-type": [
+          "text/markdown; charset=utf-8"
+        ],
+        "content-length": [
+          "300"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": false,
+      "sitemap_listed": true
+    }
+  ],
+  "findings": [],
+  "coverage": {
+    "fetched_pages": 3,
+    "discovered_document_urls": 3,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

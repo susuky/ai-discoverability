@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferrule — Validate and Diff .env Files Against TOML Schemas in CI</title>
+  <meta name="description" content="Ferrule is an MIT-licensed Python CLI (pip install ferrule-cli) that validates and diffs .env files against TOML schema contracts in CI so teams never ship missing config keys.">
+  <link rel="canonical" href="https://ferrule-cli.dev/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Ferrule",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Linux, macOS, Windows",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://ferrule-cli.dev/",
+    "codeRepository": "https://github.com/ferrule-dev/ferrule",
+    "description": "Validate and diff .env files against TOML schema contracts in CI so teams do not ship missing config keys."
+  }
+  </script>
+</head>
+<body>
+  <main id="readme-root">
+    <h1>Ferrule</h1>
+    <p>Validate and diff <code>.env</code> files against TOML schema contracts in CI so teams never ship missing or mistyped configuration keys.</p>
+    <h2>Install</h2>
+    <pre><code>pip install ferrule-cli</code></pre>
+    <h2>Quickstart in CI</h2>
+    <pre><code>ferrule check .env --schema env.schema.toml</code></pre>
+    <p>Ferrule exits non-zero when required keys are missing, extra undeclared keys appear in strict mode, or values fail declared type constraints (string, int, url, bool).</p>
+    <h2>License and Source</h2>
+    <p>License: MIT | Source: <a href="https://github.com/ferrule-dev/ferrule">https://github.com/ferrule-dev/ferrule</a></p>
+  </main>
+</body>
+</html>

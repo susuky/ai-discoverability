@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CronLoom — Local Cron Expression Explainer &amp; systemd Timer Converter</title>
+  <meta name="description" content="CronLoom is a free, local-in-browser tool that explains cron schedules in plain English and converts them to systemd OnCalendar timer syntax with sample schedules and accuracy notes.">
+  <link rel="canonical" href="https://cronloom.tools/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CronLoom",
+    "url": "https://cronloom.tools/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any (runs locally in browser)",
+    "isAccessibleForFree": true,
+    "description": "Free browser-local tool that explains cron expressions in plain English and converts them to systemd OnCalendar timers."
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>CronLoom — Cron Explainer &amp; systemd Timer Converter</h1>
+    <p>CronLoom explains standard 5-field cron schedules in plain English and converts them into equivalent <code>systemd</code> <code>OnCalendar=</code> timer expressions, running 100% locally in your browser with no server uploads.</p>
+    <section aria-labelledby="converter-heading">
+      <h2 id="converter-heading">Interactive Local Converter</h2>
+      <label for="expr">Cron expression</label>
+      <input id="expr" value="15 3 * * 1-5" aria-label="Cron expression">
+      <button id="run" type="button">Convert</button>
+      <pre id="out">Plain English: At 03:15, Monday through Friday.
+systemd: OnCalendar=Mon..Fri *-*-* 03:15:00</pre>
+    </section>
+    <section aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Sample Schedules &amp; Accuracy Notes</h2>
+      <ul>
+        <li><a href="sample-schedules.json">Download sample cron-to-systemd schedule pack (JSON)</a></li>
+        <li><a href="benchmark-notes.md">Read CronLoom conversion accuracy &amp; edge-case notes (Markdown)</a></li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    document.getElementById("run").addEventListener("click", () => {
+      const val = document.getElementById("expr").value.trim();
+      document.getElementById("out").textContent =
+        val === "15 3 * * 1-5"
+          ? "Plain English: At 03:15, Monday through Friday.\nsystemd: OnCalendar=Mon..Fri *-*-* 03:15:00"
+          : `Parsed locally: ${val}`;
+    });
+  </script>
+</body>
+</html>

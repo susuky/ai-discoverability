@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-18T13:07:55.589401+00:00",
+  "request": {
+    "url": "http://127.0.0.1:43277/",
+    "scope": "/",
+    "max_pages": 20,
+    "timeout_seconds": 10
+  },
+  "method": {
+    "agent": "AI-Discoverability-Audit/0.2",
+    "rendering": "initial server HTML; JavaScript is not executed",
+    "robots": "current response; explicit product-token groups, wildcard paths, longest-rule selection",
+    "link_coverage": "document-like URLs found through in-scope anchors and up to three sitemaps",
+    "json_ld": "JSON syntax and reported types; no rich-result or factual eligibility judgment"
+  },
+  "robots": {
+    "url": "http://127.0.0.1:43277/robots.txt",
+    "final_url": "http://127.0.0.1:43277/robots.txt",
+    "status": 200,
+    "redirects": [],
+    "error": null,
+    "truncated": false,
+    "sitemap_declarations": [
+      "http://127.0.0.1:43277/sitemap.xml"
+    ],
+    "body_excerpt": "User-agent: *\nAllow: /\n\nSitemap: http://127.0.0.1:43277/sitemap.xml\n"
+  },
+  "sitemaps": [
+    {
+      "url": "http://127.0.0.1:43277/sitemap.xml",
+      "final_url": "http://127.0.0.1:43277/sitemap.xml",
+      "status": 200,
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "urls_in_scope": [
+        "http://127.0.0.1:43277/"
+      ],
+      "kind": "urlset",
+      "loc_count": 1,
+      "invalid_urls": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://127.0.0.1:43277/",
+      "final_url": "http://127.0.0.1:43277/",
+      "status": 200,
+      "headers": {
+        "server": [
+          "BaseHTTP/0.6 Python/3.12.3"
+        ],
+        "date": [
+          "Fri, 18 Dec 2026 13:07:55 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "content-length": [
+          "1856"
+        ]
+      },
+      "redirects": [],
+      "error": null,
+      "truncated": false,
+      "is_html": true,
+      "sitemap_listed": true,
+      "title": "Kiln & Crumb \u2014 Sourdough Micro-Bakery & Saturday Pickup in Southeast Portland, OR",
+      "description": [
+        "Kiln & Crumb is a sourdough micro-bakery in Southeast Portland, OR. Pre-order loaves by Thursdays at 18:00 for Saturday 08:00-12:00 pickup."
+      ],
+      "canonical": [
+        "http://127.0.0.1:43277/"
+      ],
+      "lang": "en",
+      "h1_text": "Kiln & Crumb \u2014 Southeast Portland Sourdough Micro-Bakery",
+      "server_html_text_characters": 369,
+      "server_html_text_excerpt": "Kiln & Crumb \u2014 Southeast Portland Sourdough Micro-Bakery Weekly Pickup Schedule & Pre-Order Cutoff Location: Southeast Portland, OR Pickup window: Saturdays 08:00-12:00 Pre-order cutoff: Thursdays 18:00 Questions or large orders: orders@kilnandcrumb.example Weekly Sourdough Menu Country Sourdough Boule \u2014 $9 Roasted Garlic & Rosemary Batard \u2014 $11 Seeded Rye Loaf \u2014 $10",
+      "social_metadata": {},
+      "robots_meta": {},
+      "googlebot_directives": [],
+      "googlebot_noindex": false,
+      "googlebot_nosnippet": false,
+      "bingbot_directives": [],
+      "bingbot_noindex": false,
+      "bingbot_nosnippet": false,
+      "robots_policies": {
+        "Googlebot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "bingbot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "OAI-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "Claude-SearchBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "PerplexityBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "GPTBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        },
+        "ClaudeBot": {
+          "allowed": true,
+          "reason": "longest matching path; allow wins ties",
+          "matched_rules": [
+            "allow: /"
+          ]
+        }
+      },
+      "json_ld": [
+        {
+          "valid_json": true,
+          "types": [
+            "Bakery"
+          ]
+        }
+      ],
+      "links": [],
+      "local_preview_links": [],
+      "invalid_urls": []
+    }
+  ],
+  "findings": [],
+  "coverage": {
+    "fetched_pages": 1,
+    "discovered_document_urls": 1,
+    "unvisited_urls": [],
+    "pending_sitemaps": [],
+    "external_links_fetched": false
+  },
+  "search_outcomes": {
+    "google_organic_rank": {
+      "status": "unobserved"
+    },
+    "provider_indexing": {
+      "status": "unobserved"
+    },
+    "ai_answer_citations": {
+      "status": "unobserved"
+    }
+  }
+}

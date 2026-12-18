@@ -1,0 +1,5 @@
+[
+  { "cron": "15 3 * * 1-5", "english": "At 03:15, Monday through Friday", "systemd": "OnCalendar=Mon..Fri *-*-* 03:15:00" },
+  { "cron": "*/10 * * * *", "english": "Every 10 minutes", "systemd": "OnCalendar=*:0/10" },
+  { "cron": "0 0 1 * *", "english": "At 00:00 on day 1 of every month", "systemd": "OnCalendar=*-*-01 00:00:00" }
+]
