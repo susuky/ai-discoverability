@@ -302,5 +302,39 @@ Allow: /after/guide.html
         self.assertFalse(any(f["code"] == "llms_txt_html_fallback" for f in rep["findings"]))
 
 
+
+    def test_check_llms_txt_subpath_scope_fallback(self):
+        html_page = (
+            "<!doctype html><html lang=\"en\"><head><title>Docs</title>"
+            "<meta name=\"description\" content=\"Docs summary\"></head>"
+            "<body><h1>Docs</h1><p>" + ("word " * 40) + "</p></body></html>"
+        )
+        with FixtureServer() as site:
+            site.extra["/docs/"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            site.extra["/docs/llms.txt"] = (200, {"Content-Type": "text/markdown; charset=utf-8"}, "# Docs Index\n\n- [Guide](https://example.com/docs/guide/)\n")
+            report = audit.audit(site.origin + "/docs/", max_pages=2, check_llms_txt=True)
+        self.assertTrue(report["llms_txt"]["present"])
+        self.assertTrue(report["llms_txt"]["has_h1"])
+        self.assertEqual(report["llms_txt"]["link_count"], 1)
+        self.assertTrue(report["llms_txt"].get("scope_fallback"))
+        self.assertTrue(report["llms_txt"]["url"].endswith("/docs/llms.txt"))
+
+    def test_check_llms_txt_root_takes_precedence_over_subpath(self):
+        html_page = (
+            "<!doctype html><html lang=\"en\"><head><title>Docs</title>"
+            "<meta name=\"description\" content=\"Docs summary\"></head>"
+            "<body><h1>Docs</h1><p>" + ("word " * 40) + "</p></body></html>"
+        )
+        with FixtureServer() as site:
+            site.extra["/docs/"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            site.extra["/llms.txt"] = (200, {"Content-Type": "text/markdown; charset=utf-8"}, "# Root Index\n\n- [Home](https://example.com/)\n")
+            site.extra["/docs/llms.txt"] = (200, {"Content-Type": "text/markdown; charset=utf-8"}, "# Docs Index\n\n- [Guide](https://example.com/docs/guide/)\n")
+            report = audit.audit(site.origin + "/docs/", max_pages=2, check_llms_txt=True)
+        self.assertTrue(report["llms_txt"]["present"])
+        self.assertFalse(report["llms_txt"].get("scope_fallback", False))
+        self.assertTrue(report["llms_txt"]["url"].endswith("/llms.txt"))
+        self.assertFalse(report["llms_txt"]["url"].endswith("/docs/llms.txt"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -336,9 +336,7 @@ def html_report(response, groups, robots_response):
 
 
 
-def inspect_llms_txt(site_origin, timeout):
-    """Observe optional /llms.txt without requiring it; flag only HTTP 200 HTML soft-404 fallbacks."""
-    url = urljoin(site_origin + "/", "llms.txt")
+def _probe_llms_url(url, site_origin, timeout):
     resp = fetch(url, timeout, site_origin)
     ctype = ""
     for k, v in (resp.get("headers") or {}).items():
@@ -358,10 +356,26 @@ def inspect_llms_txt(site_origin, timeout):
         "final_url": resp["final_url"],
         "status": status,
         "present": present,
-        "has_h1": bool(present and re.search(r"(?m)^#\s+\S", body)),
-        "link_count": len(re.findall(r"\[[^\]]+\]\(https?://[^)\s]+\)", body)) if present else 0,
+        "has_h1": bool(present and re.search(r"^#\s+\S", body, re.M)),
+        "link_count": len(re.findall(r"\[[^\]]+\]\(https?://[^\)\s]+\)", body)) if present else 0,
         "html_fallback": html_fallback,
     }
+
+
+def inspect_llms_txt(site_origin, timeout, scope_path="/"):
+    """Observe optional /llms.txt without requiring it; fall back to scoped subpath when origin root is absent."""
+    root_url = urljoin(site_origin + "/", "llms.txt")
+    root_obs = _probe_llms_url(root_url, site_origin, timeout)
+    if root_obs["present"] or root_obs["html_fallback"] or not scope_path or scope_path == "/":
+        return root_obs
+    scoped_url = urljoin(site_origin + scope_path, "llms.txt")
+    if scoped_url == root_url:
+        return root_obs
+    scoped_obs = _probe_llms_url(scoped_url, site_origin, timeout)
+    if scoped_obs["present"] or scoped_obs["html_fallback"]:
+        scoped_obs["scope_fallback"] = True
+        return scoped_obs
+    return root_obs
 
 
 def sitemap_locations(xml, entry):
@@ -537,7 +551,7 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None, check_llms_tx
     public_robots = {k: v for k, v in robots.items() if k not in ("body", "headers")}
     public_robots["sitemap_declarations"] = declarations
     public_robots["body_excerpt"] = robots["body"][:12000] if robots["status"] == 200 else ""
-    llms_obs = inspect_llms_txt(site_origin, timeout) if check_llms_txt else {"status": "unobserved", "present": None}
+    llms_obs = inspect_llms_txt(site_origin, timeout, scope_path) if check_llms_txt else {"status": "unobserved", "present": None}
     if check_llms_txt and llms_obs["html_fallback"]:
         finding("review", "llms_txt_html_fallback", llms_obs["final_url"],
                 "Optional /llms.txt returned HTTP 200 with HTML content; serve plain Markdown or return HTTP 404 if unused.")
