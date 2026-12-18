@@ -600,6 +600,19 @@ def markdown(report):
     pending = report["coverage"]["pending_sitemaps"]
     if pending:
         rows.extend(["", f"See `coverage.pending_sitemaps` for unchecked sitemap URLs ({len(pending)})."])
+    llms = report.get("llms_txt") or {}
+    if llms and llms.get("status") != "unobserved":
+        rows.extend(["", "## Optional llms.txt", "", "| URL | HTTP | Result |", "| --- | --- | --- |"])
+        if llms.get("html_fallback"):
+            llms_result = "html_fallback"
+        elif llms.get("present"):
+            h1_label = "H1" if llms.get("has_h1") else "no H1"
+            llms_result = f"present ({h1_label}, {llms.get('link_count', 0)} links)"
+        else:
+            llms_result = "absent"
+        if llms.get("scope_fallback"):
+            llms_result += " [scope fallback]"
+        rows.append(f"| {cell(llms.get('final_url') or llms.get('url', ''))} | {llms.get('status') or 'unknown'} | {cell(llms_result)} |")
     rows.extend(["", "## Page observations", "", "| URL | HTTP | In sitemap | Title | Canonical | Server text characters |",
                  "| --- | --- | --- | --- | --- | --- |"])
     labels = {True: "yes", False: "no", None: "unknown"}

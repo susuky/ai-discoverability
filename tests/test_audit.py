@@ -336,5 +336,30 @@ Allow: /after/guide.html
         self.assertFalse(report["llms_txt"]["url"].endswith("/docs/llms.txt"))
 
 
+    def test_markdown_includes_llms_txt_when_checked(self):
+        with FixtureServer() as site:
+            site.extra["/sub/"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                "<!doctype html><html><head><title>Sub</title></head><body><h1>Sub</h1><p>Content for subpath site.</p></body></html>",
+            )
+            site.extra["/sub/llms.txt"] = (
+                200,
+                {"Content-Type": "text/plain; charset=utf-8"},
+                "# Sub Index\n\n- [Home](https://example.com/sub/)\n- [Docs](https://example.com/sub/docs/)\n",
+            )
+            report = audit.audit(site.origin + "/sub/", max_pages=2, check_llms_txt=True)
+            md = audit.markdown(report)
+            self.assertIn("## Optional llms.txt", md)
+            self.assertIn("/sub/llms.txt", md)
+            self.assertIn("present (H1, 2 links) [scope fallback]", md)
+
+    def test_markdown_omits_llms_txt_when_unobserved(self):
+        with FixtureServer() as site:
+            report = audit.audit(site.origin + "/", max_pages=1, check_llms_txt=False)
+            md = audit.markdown(report)
+            self.assertNotIn("## Optional llms.txt", md)
+
+
 if __name__ == "__main__":
     unittest.main()
