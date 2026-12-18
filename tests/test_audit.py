@@ -283,6 +283,24 @@ Allow: /after/guide.html
         self.assertTrue(rep_html["llms_txt"]["html_fallback"])
         self.assertTrue(any(f["code"] == "llms_txt_html_fallback" for f in rep_html["findings"]))
 
+    def test_llms_txt_default_unobserved_no_extra_request(self):
+        html_page = (
+            "<!doctype html><html><head><title>Docs</title>"
+            "<meta name=\"description\" content=\"Docs summary\"></head>"
+            "<body><h1>Docs</h1><p>" + ("word " * 40) + "</p></body></html>"
+        )
+        with FixtureServer() as site:
+            site.extra["/llms.txt"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                "<!doctype html><html><body>SPA Shell</body></html>",
+            )
+            site.extra["/llms-default"] = (200, {"Content-Type": "text/html; charset=utf-8"}, html_page)
+            rep = audit.audit(site.origin + "/llms-default", max_pages=1)
+        self.assertEqual(rep["llms_txt"], {"status": "unobserved", "present": None})
+        self.assertNotIn("/llms.txt", site.requests)
+        self.assertFalse(any(f["code"] == "llms_txt_html_fallback" for f in rep["findings"]))
+
 
 if __name__ == "__main__":
     unittest.main()
