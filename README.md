@@ -112,7 +112,7 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
   --max-pages 20 --output before.json --markdown before.md
 ```
 
-Repeat the same command after publication with `after.json` and `after.md`. The audit records initial HTML, HTTP responses, robots rules, Google/Bing index controls, canonicals, links, sitemap coverage and JSON-LD. Use `--sitemap URL` for a project's explicit sitemap, `--max-pages 1` for an individual entry, and `--check-llms-txt` to optionally observe `/llms.txt` (zero findings on 404; flags HTTP 200 HTML soft-404 fallbacks). Use a browser to operate the rendered product.
+Repeat the same command after publication with `after.json` and `after.md`. The audit records initial HTML, HTTP responses, robots rules, Google/Bing index controls, canonicals, duplicate titles/descriptions, OpenGraph/Twitter URLs, links, sitemap coverage and JSON-LD. Use `--sitemap URL` for a project's explicit sitemap, `--max-pages 1` for an individual entry, and `--check-llms-txt` to optionally observe `/llms.txt` (zero findings on 404; reports relative links and flags HTTP 200 HTML soft-404 fallbacks). Use a browser to operate the rendered product.
 
 A produced audit exits 0; invalid input or an unavailable entry exits 2. Findings and crawl coverage remain in the report. Search ranks and AI recommendations come from the separately captured provider observations.
 

@@ -28,7 +28,7 @@ python3 "$SKILL_DIR/scripts/audit.py" "$ENTRY" --max-pages 20 \
   --output .work/discovery/before.json --markdown .work/discovery/before.md
 ```
 
-This reads initial HTML, origin robots rules, sitemaps and in-scope document links. Pass `--check-llms-txt` only when you want to observe `/llms.txt` (absent 404 is never flagged; HTTP 200 HTML soft-404s raise a review finding). Inspect important pages and downloads explicitly when the crawl misses them. A preview and the production site have different origins.
+This reads initial HTML, origin robots rules, sitemaps, social/canonical metadata, duplicate titles/descriptions, and in-scope document links. Pass `--check-llms-txt` only when you want to observe `/llms.txt` (absent 404 is never flagged; relative link counts are reported and HTTP 200 HTML soft-404s raise a review finding). Inspect important pages and downloads explicitly when the crawl misses them. A preview and the production site have different origins.
 
 ## Decide what would change the choice
 

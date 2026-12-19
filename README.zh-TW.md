@@ -112,7 +112,7 @@ python3 "$SKILL_DIR/scripts/audit.py" https://susuky.github.io/productive-ui/ \
   --max-pages 20 --output before.json --markdown before.md
 ```
 
-發布後用相同參數產生 `after.json` 與 `after.md`。Audit 保存初始 HTML、HTTP、robots、Google／Bing 索引指令、canonical、連結、sitemap 覆蓋及 JSON-LD。專案 sitemap 可用 `--sitemap URL` 指定；單一入口使用 `--max-pages 1`；若需觀測 `/llms.txt` 可加上選用的 `--check-llms-txt`（404 不誤報，僅於 HTTP 200 回傳 HTML soft-404 時提醒）。實際畫面與操作透過瀏覽器檢查。
+發布後用相同參數產生 `after.json` 與 `after.md`。Audit 保存初始 HTML、HTTP、robots、Google／Bing 索引指令、canonical、重複標題與 meta description、OpenGraph／Twitter 網址驗證、連結、sitemap 覆蓋及 JSON-LD。專案 sitemap 可用 `--sitemap URL` 指定；單一入口使用 `--max-pages 1`；若需觀測 `/llms.txt` 可加上選用的 `--check-llms-txt`（404 不誤報，回報相對連結數並於 HTTP 200 回傳 HTML soft-404 時提醒）。實際畫面與操作透過瀏覽器檢查。
 
 成功產生報告的退出碼為 0；輸入無效或入口無法取得為 2。問題與爬取範圍保留在報告中。搜尋排名及 AI 推薦使用另外取得的服務觀察。
 
