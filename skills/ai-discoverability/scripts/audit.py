@@ -568,6 +568,14 @@ def audit(url, max_pages=20, timeout=10, scope=None, sitemap=None, check_llms_tx
     for title, count in titles.items():
         if count > 1:
             finding("review", "duplicate_title", start, f"{count} fetched pages share the title: {title}")
+    descriptions = Counter(
+        compact(p["description"][:1])
+        for p in pages
+        if p.get("description") and compact(p["description"][:1])
+    )
+    for desc, count in descriptions.items():
+        if count > 1:
+            finding("review", "duplicate_description", start, f"{count} fetched pages share the meta description: {desc[:160]}")
     public_robots = {k: v for k, v in robots.items() if k not in ("body", "headers")}
     public_robots["sitemap_declarations"] = declarations
     public_robots["body_excerpt"] = robots["body"][:12000] if robots["status"] == 200 else ""

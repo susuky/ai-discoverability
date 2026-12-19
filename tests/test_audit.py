@@ -472,5 +472,37 @@ Allow: /after/guide.html
             md = audit.markdown(report)
             self.assertIn("1 links, 1 relative", md)
 
+    def test_duplicate_meta_description_raises_review(self):
+        with FixtureServer() as site:
+            site.extra["/"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                (
+                    "<!doctype html><html lang='en'><head>"
+                    "<title>Page One</title>"
+                    "<meta name='description' content='Shared boilerplate description across routes.'>"
+                    f"<link rel='canonical' href='{site.origin}/'>"
+                    "</head><body><h1>Page One</h1>"
+                    "<p>First page with enough server text to avoid the thin-content review finding.</p>"
+                    "<a href='/two'>Page Two</a></body></html>"
+                ),
+            )
+            site.extra["/two"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                (
+                    "<!doctype html><html lang='en'><head>"
+                    "<title>Page Two</title>"
+                    "<meta name='description' content='Shared boilerplate description across routes.'>"
+                    f"<link rel='canonical' href='{site.origin}/two'>"
+                    "</head><body><h1>Page Two</h1>"
+                    "<p>Second page with enough server text to avoid the thin-content review finding.</p>"
+                    "</body></html>"
+                ),
+            )
+            report = audit.audit(f"{site.origin}/", max_pages=5)
+            codes = [f["code"] for f in report["findings"]]
+            self.assertIn("duplicate_description", codes)
+
 if __name__ == "__main__":
     unittest.main()
