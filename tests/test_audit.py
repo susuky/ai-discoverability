@@ -405,5 +405,72 @@ Allow: /after/guide.html
             self.assertIn(site.origin + "/subapp/state.json", linked)
 
 
+    def test_social_meta_relative_and_local_preview_urls(self):
+        with FixtureServer() as site:
+            site.extra["/"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                (
+                    "<!doctype html><html lang='en'><head>"
+                    "<title>Social Meta Check</title>"
+                    "<meta name='description' content='Checking social meta URLs.'>"
+                    f"<link rel='canonical' href='{f'{site.origin}/'}'>"
+                    "<meta property='og:image' content='preview.jpg'>"
+                    "<meta property='og:url' content='http://127.0.0.1:4173/'>"
+                    "</head><body><h1>Social Meta Check</h1>"
+                    "<p>Public page with a relative og:image and local preview og:url to verify findings.</p>"
+                    "</body></html>"
+                ),
+            )
+            report = audit.audit(f"{site.origin}/", max_pages=5)
+            codes = [(f["code"], f["detail"]) for f in report["findings"]]
+            self.assertTrue(
+                any(code == "invalid_document_url" and "meta og:image" in detail for code, detail in codes),
+                codes,
+            )
+            # Note: FixtureServer itself runs on 127.0.0.1, so test local_preview_url via html_report directly on a public URL
+            pub_resp = {
+                "url": "https://example.com/",
+                "final_url": "https://example.com/",
+                "status": 200,
+                "headers": {"Content-Type": "text/html"},
+                "body": (
+                    "<!doctype html><html><head><title>Pub</title>"
+                    "<meta property='og:image' content='http://localhost:3000/card.png'>"
+                    "<meta name='twitter:image' content='/relative.png'>"
+                    "</head><body><h1>Pub</h1></body></html>"
+                ),
+            }
+            robots_resp = {"status": 404, "truncated": False}
+            page = audit.html_report(pub_resp, {}, robots_resp)
+            self.assertIn("http://localhost:3000/card.png", page["local_preview_links"])
+            self.assertTrue(
+                any(u["attribute"] == "meta twitter:image" and u["value"] == "/relative.png" for u in page["invalid_urls"]),
+                page["invalid_urls"],
+            )
+
+    def test_llms_txt_reports_relative_link_count(self):
+        with FixtureServer() as site:
+            site.extra["/"] = (
+                200,
+                {"Content-Type": "text/html; charset=utf-8"},
+                (
+                    "<!doctype html><html lang='en'><head><title>Home</title>"
+                    f"<link rel='canonical' href='{f'{site.origin}/'}'>"
+                    "</head><body><h1>Home</h1><p>Content for llms.txt relative link counting test.</p></body></html>"
+                ),
+            )
+            site.extra["/llms.txt"] = (
+                200,
+                {"Content-Type": "text/markdown; charset=utf-8"},
+                "# Example\n- [Abs](https://example.com/a)\n- [Rel](/docs/guide.md)\n- [Anchor](#top)\n",
+            )
+            report = audit.audit(f"{site.origin}/", max_pages=3, check_llms_txt=True)
+            self.assertTrue(report["llms_txt"]["present"])
+            self.assertEqual(report["llms_txt"]["link_count"], 1)
+            self.assertEqual(report["llms_txt"]["relative_link_count"], 1)
+            md = audit.markdown(report)
+            self.assertIn("1 links, 1 relative", md)
+
 if __name__ == "__main__":
     unittest.main()

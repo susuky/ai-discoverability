@@ -321,6 +321,19 @@ def html_report(response, groups, robots_response):
             invalid_urls.append({"attribute": "a href", "value": link["href"]})
     preview_links = [] if local_preview_url(response["final_url"]) else [
         link["url"] for link in links if local_preview_url(link["url"])]
+    for meta_key in ("og:url", "og:image", "twitter:image"):
+        for raw_val in parser.meta.get(meta_key, []):
+            val = raw_val.strip()
+            if not val:
+                continue
+            if not re.match(r"(?i)^https?://", val):
+                invalid_urls.append({"attribute": f"meta {meta_key}", "value": raw_val})
+                continue
+            cleaned = clean_url(val)
+            if not cleaned:
+                invalid_urls.append({"attribute": f"meta {meta_key}", "value": raw_val})
+            elif not local_preview_url(response["final_url"]) and local_preview_url(cleaned):
+                preview_links.append(cleaned)
     policies = {bot: robots_policy(groups, bot, response["final_url"], robots_response["status"],
                                   robots_response["truncated"]) for bot in BOTS}
     google = directives(parser.meta, response["headers"], "googlebot")
@@ -362,6 +375,10 @@ def _probe_llms_url(url, site_origin, timeout):
         "present": present,
         "has_h1": bool(present and re.search(r"^#\s+\S", body, re.M)),
         "link_count": len(re.findall(r"\[[^\]]+\]\(https?://[^\)\s]+\)", body)) if present else 0,
+        "relative_link_count": len([
+            m for m in re.findall(r"\[[^\]]+\]\(([^\)\s]+)\)", body)
+            if not re.match(r"(?i)^(?:https?://|#|mailto:|tel:)", m)
+        ]) if present else 0,
         "html_fallback": html_fallback,
     }
 
@@ -610,7 +627,9 @@ def markdown(report):
             llms_result = "html_fallback"
         elif llms.get("present"):
             h1_label = "H1" if llms.get("has_h1") else "no H1"
-            llms_result = f"present ({h1_label}, {llms.get('link_count', 0)} links)"
+            rel_links = llms.get("relative_link_count", 0)
+            rel_suffix = f", {rel_links} relative" if rel_links else ""
+            llms_result = f"present ({h1_label}, {llms.get('link_count', 0)} links{rel_suffix})"
         else:
             llms_result = "absent"
         if llms.get("scope_fallback"):
