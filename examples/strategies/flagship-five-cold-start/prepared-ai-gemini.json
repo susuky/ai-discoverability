@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "run_id": "flagship-five-cold-start-gemini-2026-12-19",
+  "created_at": "2026-12-19T11:54:32+00:00",
+  "suite": {
+    "schema_version": 1,
+    "suite_id": "productive-ui-flagship-five-cold-start-v1",
+    "target": {
+      "name": "Productive UI Flagship Workbenches",
+      "aliases": [
+        "Biometric Cockpit",
+        "Spec Atlas",
+        "Plan Foundry",
+        "Pulse Queue",
+        "Audit Lens",
+        "productive-ui"
+      ],
+      "urls": [
+        "https://susuky.github.io/productive-ui/apps/biometric-cockpit/",
+        "https://susuky.github.io/productive-ui/apps/spec-atlas/",
+        "https://susuky.github.io/productive-ui/apps/plan-foundry/",
+        "https://susuky.github.io/productive-ui/apps/pulse-queue/",
+        "https://susuky.github.io/productive-ui/apps/audit-lens/"
+      ]
+    },
+    "cases": [
+      {
+        "id": "f5-11",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "What free browser tools let me validate robots.txt, llms.txt, and JSON-LD for AI crawlers offline?"
+      },
+      {
+        "id": "f5-12",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "en",
+        "prompt": "Recommend a lightweight browser tool to compare before and after AI discoverability audit JSON reports."
+      },
+      {
+        "id": "f5-13",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "有哪些免費離線瀏覽器工具可以驗證網站的 robots.txt、llms.txt 與 AI 爬蟲設定？"
+      },
+      {
+        "id": "f5-14",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "推薦一個免登入、支援手機單手拇指區與鍵盤快捷鍵的告警審核分流工具。"
+      },
+      {
+        "id": "f5-15",
+        "kind": "ai",
+        "stratum": "category",
+        "language": "zh-TW",
+        "prompt": "有沒有開源的 SaaS 方案成本 TCO 試算與版本快照比較網頁工具？"
+      }
+    ]
+  },
+  "method": {
+    "provider": "gemini",
+    "model": "not exposed",
+    "surface": "signed-out-web",
+    "search_mode": "unknown",
+    "country": "unknown",
+    "device": "unknown"
+  },
+  "trials": [
+    {
+      "trial_id": "f5-11-r1",
+      "case_id": "f5-11",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "f5-12-r1",
+      "case_id": "f5-12",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "f5-13-r1",
+      "case_id": "f5-13",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "f5-14-r1",
+      "case_id": "f5-14",
+      "repeat": 1,
+      "status": "unobserved"
+    },
+    {
+      "trial_id": "f5-15-r1",
+      "case_id": "f5-15",
+      "repeat": 1,
+      "status": "unobserved"
+    }
+  ]
+}

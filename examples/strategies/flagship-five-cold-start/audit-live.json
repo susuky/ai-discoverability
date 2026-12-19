@@ -1,0 +1,74 @@
+{
+  "observed_utc": "2026-12-19T11:54:06.307575+00:00",
+  "series": "flagship-five-cold-start",
+  "mixed_with_original_four": false,
+  "apps_audited": 5,
+  "total_findings": 0,
+  "results": [
+    {
+      "slug": "biometric-cockpit",
+      "url": "https://susuky.github.io/productive-ui/apps/biometric-cockpit/",
+      "http_status": 200,
+      "title": "Biometric Cockpit — 深色生理遙測儀表板 | Productive UI",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/biometric-cockpit/"
+      ],
+      "jsonld_types": [],
+      "findings_count": 0,
+      "findings": [],
+      "llms_txt_status": 404
+    },
+    {
+      "slug": "spec-atlas",
+      "url": "https://susuky.github.io/productive-ui/apps/spec-atlas/",
+      "http_status": 200,
+      "title": "Spec Atlas — AI Discoverability 互動規格與即時驗證器 | Productive UI",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/spec-atlas/"
+      ],
+      "jsonld_types": [],
+      "findings_count": 0,
+      "findings": [],
+      "llms_txt_status": 404
+    },
+    {
+      "slug": "plan-foundry",
+      "url": "https://susuky.github.io/productive-ui/apps/plan-foundry/",
+      "http_status": 200,
+      "title": "Plan Foundry · 算力方案與即時成本試算工作台",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/plan-foundry/"
+      ],
+      "jsonld_types": [],
+      "findings_count": 0,
+      "findings": [],
+      "llms_txt_status": 404
+    },
+    {
+      "slug": "pulse-queue",
+      "url": "https://susuky.github.io/productive-ui/apps/pulse-queue/",
+      "http_status": 200,
+      "title": "Pulse Queue · 行動優先拇指區分流工作台",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/pulse-queue/"
+      ],
+      "jsonld_types": [],
+      "findings_count": 0,
+      "findings": [],
+      "llms_txt_status": 404
+    },
+    {
+      "slug": "audit-lens",
+      "url": "https://susuky.github.io/productive-ui/apps/audit-lens/",
+      "http_status": 200,
+      "title": "Audit Lens — AI Discoverability 差異比對與修復分流工作台",
+      "canonical": [
+        "https://susuky.github.io/productive-ui/apps/audit-lens/"
+      ],
+      "jsonld_types": [],
+      "findings_count": 0,
+      "findings": [],
+      "llms_txt_status": 404
+    }
+  ]
+}
